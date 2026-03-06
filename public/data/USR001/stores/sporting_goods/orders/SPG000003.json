@@ -1,0 +1,22 @@
+{
+  "order_id": "SPG000003",
+  "persona_id": "USR001",
+  "store_id": "sporting_goods",
+  "status": "delivered",
+  "created_at": "2025-11-20T08:50:35",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "FIT012",
+      "name": "Titan Fitness T-3 Squat Stand",
+      "category": "Equipment",
+      "quantity": 1,
+      "price": 299.99,
+      "subtotal": 299.99
+    }
+  ],
+  "total": 299.99,
+  "currency": "USD"
+}

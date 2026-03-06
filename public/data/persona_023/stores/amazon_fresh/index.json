@@ -1,0 +1,97 @@
+{
+  "persona_id": "persona_023",
+  "store_id": "amazon_fresh",
+  "store_name": "Amazon Fresh",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 4,
+    "total_spent": 221.37,
+    "first_date": "2025-12-18",
+    "last_date": "2026-02-07"
+  },
+  "items": [
+    {
+      "order_id": "AMF000062",
+      "status": "delivered",
+      "total": 35.9,
+      "item_count": 5,
+      "created_at": "2026-02-07T13:17:52",
+      "item_preview": "Nature's Best Frozen Corn, Post Croissants Frozen, ..."
+    },
+    {
+      "order_id": "AMF000063",
+      "status": "delivered",
+      "total": 23.87,
+      "item_count": 3,
+      "created_at": "2026-02-03T22:29:48",
+      "item_preview": "Meadow Gold Frozen Vegetables Mix, Nature's Best Frozen Corn, ..."
+    },
+    {
+      "order_id": "AMF000064",
+      "status": "delivered",
+      "total": 84.27,
+      "item_count": 8,
+      "created_at": "2026-01-05T14:49:37",
+      "item_preview": "Haagen-Dazs Frozen Mozzarella Sticks, Nabisco Cookies Chips Ahoy, ..."
+    },
+    {
+      "order_id": "AMF000065",
+      "status": "delivered",
+      "total": 77.33,
+      "item_count": 5,
+      "created_at": "2025-12-18T10:14:44",
+      "item_preview": "Country Best Organic Frozen Pot Pie, Organic Choice Cereal Cheerios, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 4,
+        "total_spent": 221.37,
+        "first_date": "2025-12-18",
+        "last_date": "2026-02-07"
+      },
+      "items": [
+        {
+          "order_id": "AMF000062",
+          "status": "delivered",
+          "total": 35.9,
+          "item_count": 5,
+          "created_at": "2026-02-07T13:17:52",
+          "item_preview": "Nature's Best Frozen Corn, Post Croissants Frozen, ..."
+        },
+        {
+          "order_id": "AMF000063",
+          "status": "delivered",
+          "total": 23.87,
+          "item_count": 3,
+          "created_at": "2026-02-03T22:29:48",
+          "item_preview": "Meadow Gold Frozen Vegetables Mix, Nature's Best Frozen Corn, ..."
+        },
+        {
+          "order_id": "AMF000064",
+          "status": "delivered",
+          "total": 84.27,
+          "item_count": 8,
+          "created_at": "2026-01-05T14:49:37",
+          "item_preview": "Haagen-Dazs Frozen Mozzarella Sticks, Nabisco Cookies Chips Ahoy, ..."
+        },
+        {
+          "order_id": "AMF000065",
+          "status": "delivered",
+          "total": 77.33,
+          "item_count": 5,
+          "created_at": "2025-12-18T10:14:44",
+          "item_preview": "Country Best Organic Frozen Pot Pie, Organic Choice Cereal Cheerios, ..."
+        }
+      ]
+    }
+  ]
+}

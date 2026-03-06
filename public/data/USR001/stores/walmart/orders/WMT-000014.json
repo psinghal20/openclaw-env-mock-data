@@ -1,0 +1,22 @@
+{
+  "order_id": "WMT-000014",
+  "persona_id": "USR001",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2026-02-26T01:02:58",
+  "shipped_at": "2026-03-01T01:02:58",
+  "delivered_at": "2026-03-04T01:02:58",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "WMT00001000",
+      "name": "Logitech Logitech G Pro X 2 Lightspeed",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 233.08,
+      "subtotal": 233.08
+    }
+  ],
+  "total": 233.08,
+  "currency": "USD"
+}

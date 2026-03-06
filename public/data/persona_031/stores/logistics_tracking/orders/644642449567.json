@@ -1,0 +1,35 @@
+{
+  "order_id": "644642449567",
+  "persona_id": "persona_031",
+  "store_id": "logistics_tracking",
+  "tracking_number": "644642449567",
+  "carrier": "FedEx",
+  "status": "InTransit",
+  "origin": "Atlanta, GA",
+  "destination": "999 Suburban Lane, Phoenix, AZ 85001",
+  "estimated_delivery": "2026-02-26",
+  "actual_delivery": "",
+  "created_at": "2026-02-23T18:54:31",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-23T18:54:31"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-26T18:54:31"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Nashville, TN",
+      "location": "Nashville, TN",
+      "timestamp": "2026-02-27T18:54:31"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

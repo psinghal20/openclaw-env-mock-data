@@ -1,0 +1,25 @@
+{
+  "order_id": "GRM-4",
+  "persona_id": "persona_009",
+  "store_id": "pet_store",
+  "type": "grooming",
+  "status": "completed",
+  "appointment_date": "2025-11-25",
+  "appointment_time": "11:00",
+  "items": [
+    {
+      "product_id": "GRM024",
+      "name": "Spa Pawdicure",
+      "description": "Nail trim file and paw pad moisturizing treatment",
+      "pet_name": "",
+      "pet_type": "",
+      "pet_breed": "",
+      "duration_minutes": "30",
+      "quantity": 1,
+      "price": 25.0,
+      "subtotal": 25.0
+    }
+  ],
+  "total": 25.0,
+  "currency": "USD"
+}

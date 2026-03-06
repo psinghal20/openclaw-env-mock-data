@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-23",
+  "persona_id": "persona_027",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "completed",
+  "scheduled_time": "2026-02-25T11:00:00",
+  "notes": "Looking at kitchen updates",
+  "items": [
+    {
+      "product_id": "4881",
+      "name": "7209 Valley Place",
+      "address": "7209 Valley Place",
+      "city": "",
+      "price": 482615.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

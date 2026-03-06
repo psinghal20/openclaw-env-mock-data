@@ -1,0 +1,38 @@
+{
+  "order_id": "AMF000066",
+  "persona_id": "persona_031",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-11-14T20:12:30",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "af_450",
+      "name": "Mountain Fresh Pinto Beans",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 1.99,
+      "subtotal": 1.99
+    },
+    {
+      "product_id": "af_743",
+      "name": "Local Pride Organic Salsa",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 7.11,
+      "subtotal": 7.11
+    },
+    {
+      "product_id": "af_2208",
+      "name": "Planters Chocolate Covered Raisins",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 3.53,
+      "subtotal": 3.53
+    }
+  ],
+  "total": 12.63,
+  "currency": "USD"
+}

@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000047",
+  "persona_id": "persona_014",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-04T07:38:05",
+  "shipped_at": "2026-01-05T07:38:05",
+  "delivered_at": "2026-01-10T07:38:05",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "B0BDGK146K",
+      "name": "Prismacolor Premier Colored Pencils 150 Set",
+      "category": "Arts Crafts",
+      "quantity": 1,
+      "price": 89.99,
+      "subtotal": 89.99
+    }
+  ],
+  "total": 89.99,
+  "currency": "USD"
+}

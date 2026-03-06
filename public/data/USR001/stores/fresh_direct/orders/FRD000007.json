@@ -1,0 +1,54 @@
+{
+  "order_id": "FRD000007",
+  "persona_id": "USR001",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-12-20T20:33:12",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "fd_039",
+      "name": "Mountain Fresh Blueberries",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.08,
+      "subtotal": 6.08
+    },
+    {
+      "product_id": "fd_502",
+      "name": "Farm Fresh Organic Dinner Rolls",
+      "category": "Bakery",
+      "quantity": 1,
+      "price": 6.19,
+      "subtotal": 6.19
+    },
+    {
+      "product_id": "fd_667",
+      "name": "Local Pride Organic Soda Cola",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 1.89,
+      "subtotal": 1.89
+    },
+    {
+      "product_id": "fd_1048",
+      "name": "So Delicious Fresh Mozzarella",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 28.75,
+      "subtotal": 28.75
+    },
+    {
+      "product_id": "fd_1721",
+      "name": "Local Farm Mini Watermelon",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.14,
+      "subtotal": 6.14
+    }
+  ],
+  "total": 49.05,
+  "currency": "USD"
+}

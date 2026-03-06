@@ -1,0 +1,38 @@
+{
+  "order_id": "ORDER-000089",
+  "persona_id": "persona_027",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-11-07T08:41:36",
+  "shipped_at": "2025-11-10T08:41:36",
+  "delivered_at": "2025-11-12T08:41:36",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "B0AMZN1212",
+      "name": "RX Smart Gear EVO G2 Speed Rope",
+      "category": "Sports & Outdoors",
+      "quantity": 1,
+      "price": 54.99,
+      "subtotal": 54.99
+    },
+    {
+      "product_id": "B0AMZN1199",
+      "name": "Titan Fitness X-3 Flat Foot Rack",
+      "category": "Sports & Outdoors",
+      "quantity": 1,
+      "price": 439.99,
+      "subtotal": 439.99
+    },
+    {
+      "product_id": "B0TOYS0164",
+      "name": "Kids Against Maturity Kids Against Maturity",
+      "category": "Toys & Games",
+      "quantity": 1,
+      "price": 25.89,
+      "subtotal": 25.89
+    }
+  ],
+  "total": 520.87,
+  "currency": "USD"
+}

@@ -1,0 +1,23 @@
+{
+  "order_id": "ORD011",
+  "persona_id": "USR001",
+  "store_id": "ticketmaster",
+  "type": "ticketmaster_order",
+  "status": "confirmed",
+  "created_at": "2026-02-10T17:15:00",
+  "confirmation_code": "TM-G6H1J9",
+  "items": [
+    {
+      "product_id": "EVT028",
+      "name": "Coldplay | Music of the Spheres Tour",
+      "event_date": "",
+      "venue": "",
+      "ticket_type": "Premium Reserved",
+      "quantity": 2,
+      "price": 159.22,
+      "subtotal": 318.45
+    }
+  ],
+  "total": 318.45,
+  "currency": "USD"
+}

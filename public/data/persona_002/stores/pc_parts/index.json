@@ -1,0 +1,129 @@
+{
+  "persona_id": "persona_002",
+  "store_id": "pc_parts",
+  "store_name": "PC Parts",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 6,
+    "total_spent": 2064.87,
+    "first_date": "2025-11-23",
+    "last_date": "2026-02-03"
+  },
+  "items": [
+    {
+      "order_id": "ORD-000011",
+      "status": "delivered",
+      "total": 369.98,
+      "item_count": 2,
+      "created_at": "2026-02-03T07:55:01",
+      "item_preview": "P41 Plus, Rocket 4 Plus"
+    },
+    {
+      "order_id": "ORD-000007",
+      "status": "delivered",
+      "total": 424.98,
+      "item_count": 2,
+      "created_at": "2026-01-15T13:37:52",
+      "item_preview": "Platinum P41, 990 Pro"
+    },
+    {
+      "order_id": "ORD-000010",
+      "status": "delivered",
+      "total": 319.98,
+      "item_count": 2,
+      "created_at": "2025-12-04T07:33:59",
+      "item_preview": "970 EVO Plus, 990 Pro"
+    },
+    {
+      "order_id": "ORD-000012",
+      "status": "delivered",
+      "total": 319.98,
+      "item_count": 2,
+      "created_at": "2025-12-03T12:24:48",
+      "item_preview": "990 Pro, NM790"
+    },
+    {
+      "order_id": "ORD-000009",
+      "status": "delivered",
+      "total": 354.98,
+      "item_count": 2,
+      "created_at": "2025-11-24T04:01:46",
+      "item_preview": "970 EVO Plus, Rocket 4 Plus"
+    },
+    {
+      "order_id": "ORD-000008",
+      "status": "cancelled",
+      "total": 274.97,
+      "item_count": 3,
+      "created_at": "2025-11-23T09:49:26",
+      "item_preview": "P3 Plus, Black SN770, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 2064.87,
+        "first_date": "2025-11-23",
+        "last_date": "2026-02-03"
+      },
+      "items": [
+        {
+          "order_id": "ORD-000011",
+          "status": "delivered",
+          "total": 369.98,
+          "item_count": 2,
+          "created_at": "2026-02-03T07:55:01",
+          "item_preview": "P41 Plus, Rocket 4 Plus"
+        },
+        {
+          "order_id": "ORD-000007",
+          "status": "delivered",
+          "total": 424.98,
+          "item_count": 2,
+          "created_at": "2026-01-15T13:37:52",
+          "item_preview": "Platinum P41, 990 Pro"
+        },
+        {
+          "order_id": "ORD-000010",
+          "status": "delivered",
+          "total": 319.98,
+          "item_count": 2,
+          "created_at": "2025-12-04T07:33:59",
+          "item_preview": "970 EVO Plus, 990 Pro"
+        },
+        {
+          "order_id": "ORD-000012",
+          "status": "delivered",
+          "total": 319.98,
+          "item_count": 2,
+          "created_at": "2025-12-03T12:24:48",
+          "item_preview": "990 Pro, NM790"
+        },
+        {
+          "order_id": "ORD-000009",
+          "status": "delivered",
+          "total": 354.98,
+          "item_count": 2,
+          "created_at": "2025-11-24T04:01:46",
+          "item_preview": "970 EVO Plus, Rocket 4 Plus"
+        },
+        {
+          "order_id": "ORD-000008",
+          "status": "cancelled",
+          "total": 274.97,
+          "item_count": 3,
+          "created_at": "2025-11-23T09:49:26",
+          "item_preview": "P3 Plus, Black SN770, ..."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "order_id": "GRC000048",
+  "persona_id": "persona_031",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2025-11-09T07:48:20",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "prod_440",
+      "name": "Home Style Organic Coconut Milk",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 3.31,
+      "subtotal": 3.31
+    },
+    {
+      "product_id": "prod_292",
+      "name": "Heritage Foods Organic Crab Legs",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 31.5,
+      "subtotal": 31.5
+    },
+    {
+      "product_id": "GRO-1657",
+      "name": "Organic Valley Purple Potato",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 3.07,
+      "subtotal": 3.07
+    }
+  ],
+  "total": 37.88,
+  "currency": "USD"
+}

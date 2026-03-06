@@ -1,0 +1,368 @@
+{
+  "persona_id": "persona_013",
+  "speakers": [
+    {
+      "room": "Living Room",
+      "model": "Sonos Beam",
+      "volume": 25,
+      "state": "STOPPED"
+    },
+    {
+      "room": "Garage",
+      "model": "Move 2",
+      "volume": 55,
+      "state": "PLAYING",
+      "now_playing": {
+        "title": "Gasolina",
+        "artist": "Daddy Yankee",
+        "source": "Spotify"
+      }
+    },
+    {
+      "room": "Kitchen",
+      "model": "Era 100",
+      "volume": 20,
+      "state": "IDLE"
+    }
+  ],
+  "groups": [],
+  "favorites": [
+    {
+      "index": 1,
+      "title": "Latin Workout",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Gasolina",
+          "artist": "Daddy Yankee",
+          "album": "Barrio Fino",
+          "duration_seconds": 197
+        },
+        {
+          "title": "Timber",
+          "artist": "Pitbull ft. Ke$ha",
+          "album": "Global Warming",
+          "duration_seconds": 204
+        },
+        {
+          "title": "D\u00e1kiti",
+          "artist": "Bad Bunny & Jhay Cortez",
+          "album": "El \u00daltimo Tour Del Mundo",
+          "duration_seconds": 205
+        },
+        {
+          "title": "Mi Gente",
+          "artist": "J Balvin & Willy William",
+          "album": "Vibras",
+          "duration_seconds": 189
+        },
+        {
+          "title": "La Bicicleta",
+          "artist": "Shakira & Carlos Vives",
+          "album": "El Dorado",
+          "duration_seconds": 227
+        },
+        {
+          "title": "Felices los 4",
+          "artist": "Maluma",
+          "album": "F.A.M.E.",
+          "duration_seconds": 229
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Reggaeton Hits",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Despacito",
+          "artist": "Luis Fonsi ft. Daddy Yankee",
+          "album": "Vida",
+          "duration_seconds": 228
+        },
+        {
+          "title": "Con Calma",
+          "artist": "Daddy Yankee & Snow",
+          "album": "Con Calma",
+          "duration_seconds": 193
+        },
+        {
+          "title": "Tusa",
+          "artist": "Karol G & Nicki Minaj",
+          "album": "KG0516",
+          "duration_seconds": 200
+        },
+        {
+          "title": "Te Bot\u00e9",
+          "artist": "Ozuna, Bad Bunny & Nicky Jam",
+          "album": "Aura",
+          "duration_seconds": 348
+        },
+        {
+          "title": "Yo Perreo Sola",
+          "artist": "Bad Bunny",
+          "album": "YHLQMDLG",
+          "duration_seconds": 172
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Hip-Hop Gym",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Stronger",
+          "artist": "Kanye West",
+          "album": "Graduation",
+          "duration_seconds": 312
+        },
+        {
+          "title": "Lose Yourself",
+          "artist": "Eminem",
+          "album": "8 Mile OST",
+          "duration_seconds": 326
+        },
+        {
+          "title": "Power",
+          "artist": "Kanye West",
+          "album": "My Beautiful Dark Twisted Fantasy",
+          "duration_seconds": 292
+        },
+        {
+          "title": "HUMBLE.",
+          "artist": "Kendrick Lamar",
+          "album": "DAMN.",
+          "duration_seconds": 177
+        },
+        {
+          "title": "All I Do Is Win",
+          "artist": "DJ Khaled",
+          "album": "Victory",
+          "duration_seconds": 228
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Cumbia Classics",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "La Cumbia del Mole",
+          "artist": "Lila Downs",
+          "album": "Una Sangre",
+          "duration_seconds": 206
+        },
+        {
+          "title": "Cumbia Sobre el R\u00edo",
+          "artist": "Celso Pi\u00f1a",
+          "album": "Barrio Bravo",
+          "duration_seconds": 245
+        },
+        {
+          "title": "La Pollera Color\u00e1",
+          "artist": "Wilson Choperena",
+          "album": "Cumbia Colombiana",
+          "duration_seconds": 198
+        },
+        {
+          "title": "Quimbara",
+          "artist": "Celia Cruz",
+          "album": "Quimbara",
+          "duration_seconds": 273
+        },
+        {
+          "title": "La Bamba",
+          "artist": "Ritchie Valens",
+          "album": "Ritchie Valens",
+          "duration_seconds": 124
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "ESPN Radio",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    },
+    {
+      "index": 6,
+      "title": "NBA Courtside Beats",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "All of the Lights",
+          "artist": "Kanye West",
+          "album": "My Beautiful Dark Twisted Fantasy",
+          "duration_seconds": 295
+        },
+        {
+          "title": "Started From the Bottom",
+          "artist": "Drake",
+          "album": "Nothing Was the Same",
+          "duration_seconds": 174
+        },
+        {
+          "title": "Can't Hold Us",
+          "artist": "Macklemore & Ryan Lewis",
+          "album": "The Heist",
+          "duration_seconds": 258
+        },
+        {
+          "title": "Sirius",
+          "artist": "The Alan Parsons Project",
+          "album": "Eye in the Sky",
+          "duration_seconds": 111
+        },
+        {
+          "title": "Jump Around",
+          "artist": "House of Pain",
+          "album": "House of Pain",
+          "duration_seconds": 217
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Salsa Party",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Vivir Mi Vida",
+          "artist": "Marc Anthony",
+          "album": "3.0",
+          "duration_seconds": 274
+        },
+        {
+          "title": "Quimbara",
+          "artist": "Celia Cruz",
+          "album": "Quimbara",
+          "duration_seconds": 273
+        },
+        {
+          "title": "Llorar\u00e1s",
+          "artist": "Oscar D'Le\u00f3n",
+          "album": "Exitos",
+          "duration_seconds": 298
+        },
+        {
+          "title": "Pedro Navaja",
+          "artist": "Rub\u00e9n Blades",
+          "album": "Siembra",
+          "duration_seconds": 442
+        },
+        {
+          "title": "Oye Como Va",
+          "artist": "Tito Puente",
+          "album": "Dance Mania",
+          "duration_seconds": 241
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "title": "Colombian Classics",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "La Tierra del Olvido",
+          "artist": "Carlos Vives",
+          "album": "La Tierra del Olvido",
+          "duration_seconds": 262
+        },
+        {
+          "title": "Waka Waka",
+          "artist": "Shakira",
+          "album": "Sale el Sol",
+          "duration_seconds": 212
+        },
+        {
+          "title": "Hips Don't Lie",
+          "artist": "Shakira ft. Wyclef Jean",
+          "album": "Oral Fixation Vol. 2",
+          "duration_seconds": 218
+        },
+        {
+          "title": "La Gota Fr\u00eda",
+          "artist": "Carlos Vives",
+          "album": "Cl\u00e1sicos de la Provincia",
+          "duration_seconds": 252
+        },
+        {
+          "title": "Chantaje",
+          "artist": "Shakira ft. Maluma",
+          "album": "El Dorado",
+          "duration_seconds": 193
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "title": "Family BBQ Mix",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "September",
+          "artist": "Earth, Wind & Fire",
+          "album": "The Best of Earth, Wind & Fire",
+          "duration_seconds": 215
+        },
+        {
+          "title": "Uptown Funk",
+          "artist": "Bruno Mars",
+          "album": "Uptown Special",
+          "duration_seconds": 270
+        },
+        {
+          "title": "Happy",
+          "artist": "Pharrell Williams",
+          "album": "G I R L",
+          "duration_seconds": 233
+        },
+        {
+          "title": "I Gotta Feeling",
+          "artist": "The Black Eyed Peas",
+          "album": "The E.N.D.",
+          "duration_seconds": 289
+        },
+        {
+          "title": "Suavemente",
+          "artist": "Elvis Crespo",
+          "album": "Suavemente",
+          "duration_seconds": 249
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "title": "Sports Talk 790",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    }
+  ],
+  "summary": {
+    "speaker_count": 3,
+    "favorite_count": 10,
+    "group_count": 0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC4856292672",
+  "persona_id": "persona_013",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC4856292672",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "555 Community Center Rd, Houston, TX 77001",
+  "estimated_delivery": "2026-01-01",
+  "actual_delivery": "2026-01-01",
+  "created_at": "2025-12-31T14:05:18",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2025-12-31T14:05:18"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-01-01T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "555 Community Center Rd, Houston, TX 77001",
+      "timestamp": "2026-01-01T16:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

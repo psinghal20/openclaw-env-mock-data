@@ -1,0 +1,225 @@
+{
+  "persona_id": "persona_002",
+  "store_id": "amazon",
+  "store_name": "Amazon",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 12,
+    "total_spent": 3256.74,
+    "first_date": "2025-11-26",
+    "last_date": "2026-03-01"
+  },
+  "items": [
+    {
+      "order_id": "ORDER-000019",
+      "status": "delivered",
+      "total": 339.98,
+      "item_count": 1,
+      "created_at": "2026-03-01T16:28:03",
+      "item_preview": "Corsair K70 RGB Pro Keyboard"
+    },
+    {
+      "order_id": "ORDER-000012",
+      "status": "delivered",
+      "total": 212.97,
+      "item_count": 1,
+      "created_at": "2026-02-19T03:46:43",
+      "item_preview": "Corsair Corsair K100 RGB Keyboard"
+    },
+    {
+      "order_id": "ORDER-000014",
+      "status": "delivered",
+      "total": 109.99,
+      "item_count": 1,
+      "created_at": "2026-02-06T01:00:04",
+      "item_preview": "Anker 747 GaNPrime Charger"
+    },
+    {
+      "order_id": "ORDER-000011",
+      "status": "delivered",
+      "total": 159.98,
+      "item_count": 2,
+      "created_at": "2026-02-01T05:54:27",
+      "item_preview": "Anker PowerPort III 65W 3-Port Charger, Anker 747 GaNPrime Charger"
+    },
+    {
+      "order_id": "ORDER-000009",
+      "status": "delivered",
+      "total": 49.99,
+      "item_count": 1,
+      "created_at": "2026-01-30T20:52:54",
+      "item_preview": "UGREEN USB-C Hub 10-in-1"
+    },
+    {
+      "order_id": "ORDER-000016",
+      "status": "delivered",
+      "total": 168.47,
+      "item_count": 1,
+      "created_at": "2026-01-28T18:38:44",
+      "item_preview": "Sabrent Rocket 4 Plus SSD"
+    },
+    {
+      "order_id": "ORDER-000015",
+      "status": "delivered",
+      "total": 39.99,
+      "item_count": 1,
+      "created_at": "2026-01-26T14:44:24",
+      "item_preview": "Microsoft Sculpt Ergonomic Mouse"
+    },
+    {
+      "order_id": "ORDER-000010",
+      "status": "cancelled",
+      "total": 249.0,
+      "item_count": 1,
+      "created_at": "2026-01-16T21:39:32",
+      "item_preview": "Audio-Technica AT-LP120XUSB"
+    },
+    {
+      "order_id": "ORDER-000013",
+      "status": "delivered",
+      "total": 35.99,
+      "item_count": 1,
+      "created_at": "2026-01-10T03:19:44",
+      "item_preview": "Anker USB-C Hub 7-in-1"
+    },
+    {
+      "order_id": "ORDER-000018",
+      "status": "delivered",
+      "total": 89.99,
+      "item_count": 1,
+      "created_at": "2026-01-05T11:20:49",
+      "item_preview": "Razer DeathAdder V3 Gaming Mouse"
+    },
+    {
+      "order_id": "ORDER-000017",
+      "status": "delivered",
+      "total": 1039.97,
+      "item_count": 2,
+      "created_at": "2025-12-14T06:41:17",
+      "item_preview": "Microsoft Sculpt Ergonomic Mouse, PlayStation 5 Console"
+    },
+    {
+      "order_id": "ORDER-000008",
+      "status": "delivered",
+      "total": 760.42,
+      "item_count": 2,
+      "created_at": "2025-11-26T06:49:58",
+      "item_preview": "SteelSeries Apex Pro Keyboard, Samsung 983 DCT SSD"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 12,
+        "total_spent": 3256.74,
+        "first_date": "2025-11-26",
+        "last_date": "2026-03-01"
+      },
+      "items": [
+        {
+          "order_id": "ORDER-000019",
+          "status": "delivered",
+          "total": 339.98,
+          "item_count": 1,
+          "created_at": "2026-03-01T16:28:03",
+          "item_preview": "Corsair K70 RGB Pro Keyboard"
+        },
+        {
+          "order_id": "ORDER-000012",
+          "status": "delivered",
+          "total": 212.97,
+          "item_count": 1,
+          "created_at": "2026-02-19T03:46:43",
+          "item_preview": "Corsair Corsair K100 RGB Keyboard"
+        },
+        {
+          "order_id": "ORDER-000014",
+          "status": "delivered",
+          "total": 109.99,
+          "item_count": 1,
+          "created_at": "2026-02-06T01:00:04",
+          "item_preview": "Anker 747 GaNPrime Charger"
+        },
+        {
+          "order_id": "ORDER-000011",
+          "status": "delivered",
+          "total": 159.98,
+          "item_count": 2,
+          "created_at": "2026-02-01T05:54:27",
+          "item_preview": "Anker PowerPort III 65W 3-Port Charger, Anker 747 GaNPrime Charger"
+        },
+        {
+          "order_id": "ORDER-000009",
+          "status": "delivered",
+          "total": 49.99,
+          "item_count": 1,
+          "created_at": "2026-01-30T20:52:54",
+          "item_preview": "UGREEN USB-C Hub 10-in-1"
+        },
+        {
+          "order_id": "ORDER-000016",
+          "status": "delivered",
+          "total": 168.47,
+          "item_count": 1,
+          "created_at": "2026-01-28T18:38:44",
+          "item_preview": "Sabrent Rocket 4 Plus SSD"
+        },
+        {
+          "order_id": "ORDER-000015",
+          "status": "delivered",
+          "total": 39.99,
+          "item_count": 1,
+          "created_at": "2026-01-26T14:44:24",
+          "item_preview": "Microsoft Sculpt Ergonomic Mouse"
+        },
+        {
+          "order_id": "ORDER-000010",
+          "status": "cancelled",
+          "total": 249.0,
+          "item_count": 1,
+          "created_at": "2026-01-16T21:39:32",
+          "item_preview": "Audio-Technica AT-LP120XUSB"
+        },
+        {
+          "order_id": "ORDER-000013",
+          "status": "delivered",
+          "total": 35.99,
+          "item_count": 1,
+          "created_at": "2026-01-10T03:19:44",
+          "item_preview": "Anker USB-C Hub 7-in-1"
+        },
+        {
+          "order_id": "ORDER-000018",
+          "status": "delivered",
+          "total": 89.99,
+          "item_count": 1,
+          "created_at": "2026-01-05T11:20:49",
+          "item_preview": "Razer DeathAdder V3 Gaming Mouse"
+        },
+        {
+          "order_id": "ORDER-000017",
+          "status": "delivered",
+          "total": 1039.97,
+          "item_count": 2,
+          "created_at": "2025-12-14T06:41:17",
+          "item_preview": "Microsoft Sculpt Ergonomic Mouse, PlayStation 5 Console"
+        },
+        {
+          "order_id": "ORDER-000008",
+          "status": "delivered",
+          "total": 760.42,
+          "item_count": 2,
+          "created_at": "2025-11-26T06:49:58",
+          "item_preview": "SteelSeries Apex Pro Keyboard, Samsung 983 DCT SSD"
+        }
+      ]
+    }
+  ]
+}

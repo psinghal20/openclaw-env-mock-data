@@ -1,0 +1,47 @@
+{
+  "order_id": "1ZQRDKLP1956626712",
+  "persona_id": "persona_016",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1ZQRDKLP1956626712",
+  "carrier": "UPS",
+  "status": "Delivered",
+  "origin": "Louisville, KY",
+  "destination": "222 Tech Campus Way, Austin, TX 78701",
+  "estimated_delivery": "2026-01-14T22:46:34",
+  "actual_delivery": "2026-01-14T22:46:34",
+  "created_at": "2026-01-10T22:46:34",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Louisville, KY",
+      "timestamp": "2026-01-10T22:46:34"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Louisville, KY",
+      "timestamp": "2026-01-11T22:46:34"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Portland, OR",
+      "location": "Portland, OR",
+      "timestamp": "2026-01-13T22:46:34"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2026-01-14T08:06:34"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2026-01-14T22:46:34"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

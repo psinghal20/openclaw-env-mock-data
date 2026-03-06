@@ -1,0 +1,97 @@
+{
+  "persona_id": "persona_016",
+  "store_id": "electronics_store",
+  "store_name": "Electronics Store",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 4,
+    "total_spent": 712.1,
+    "first_date": "2025-12-05",
+    "last_date": "2026-02-07"
+  },
+  "items": [
+    {
+      "order_id": "EL000018",
+      "status": "delivered",
+      "total": 29.99,
+      "item_count": 2,
+      "created_at": "2026-02-07T00:12:27",
+      "item_preview": "Apple MagSafe Clear Case, Samsung SmartTag2"
+    },
+    {
+      "order_id": "EL000019",
+      "status": "delivered",
+      "total": 402.13,
+      "item_count": 2,
+      "created_at": "2026-01-21T17:51:33",
+      "item_preview": "GE 45-Pint Smart Dehumidifier, Samsung SmartTag2"
+    },
+    {
+      "order_id": "EL000016",
+      "status": "delivered",
+      "total": 249.99,
+      "item_count": 1,
+      "created_at": "2025-12-19T16:46:44",
+      "item_preview": "Ecobee Smart Thermostat Premium"
+    },
+    {
+      "order_id": "EL000017",
+      "status": "cancelled",
+      "total": 29.99,
+      "item_count": 2,
+      "created_at": "2025-12-05T11:01:39",
+      "item_preview": "Samsung 65W Trio Charger, Samsung SmartTag2"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 4,
+        "total_spent": 712.1,
+        "first_date": "2025-12-05",
+        "last_date": "2026-02-07"
+      },
+      "items": [
+        {
+          "order_id": "EL000018",
+          "status": "delivered",
+          "total": 29.99,
+          "item_count": 2,
+          "created_at": "2026-02-07T00:12:27",
+          "item_preview": "Apple MagSafe Clear Case, Samsung SmartTag2"
+        },
+        {
+          "order_id": "EL000019",
+          "status": "delivered",
+          "total": 402.13,
+          "item_count": 2,
+          "created_at": "2026-01-21T17:51:33",
+          "item_preview": "GE 45-Pint Smart Dehumidifier, Samsung SmartTag2"
+        },
+        {
+          "order_id": "EL000016",
+          "status": "delivered",
+          "total": 249.99,
+          "item_count": 1,
+          "created_at": "2025-12-19T16:46:44",
+          "item_preview": "Ecobee Smart Thermostat Premium"
+        },
+        {
+          "order_id": "EL000017",
+          "status": "cancelled",
+          "total": 29.99,
+          "item_count": 2,
+          "created_at": "2025-12-05T11:01:39",
+          "item_preview": "Samsung 65W Trio Charger, Samsung SmartTag2"
+        }
+      ]
+    }
+  ]
+}

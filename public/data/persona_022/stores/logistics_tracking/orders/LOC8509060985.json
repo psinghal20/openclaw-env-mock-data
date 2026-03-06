@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC8509060985",
+  "persona_id": "persona_022",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC8509060985",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Dallas, TX",
+  "destination": "444 Polish Hill St, Philadelphia, PA 19123",
+  "estimated_delivery": "2025-12-16",
+  "actual_delivery": "2025-12-16",
+  "created_at": "2025-12-14T19:22:07",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Dallas, TX",
+      "timestamp": "2025-12-14T19:22:07"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Dallas, TX",
+      "timestamp": "2025-12-16T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "444 Polish Hill St, Philadelphia, PA 19123",
+      "timestamp": "2025-12-16T18:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

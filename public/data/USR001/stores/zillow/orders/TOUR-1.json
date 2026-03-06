@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-1",
+  "persona_id": "USR001",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "completed",
+  "scheduled_time": "2026-01-21T13:00:00",
+  "notes": "Second viewing",
+  "items": [
+    {
+      "product_id": "3612",
+      "name": "7114 Mountain Lane Unit 1162",
+      "address": "7114 Mountain Lane Unit 1162",
+      "city": "",
+      "price": 1282762.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

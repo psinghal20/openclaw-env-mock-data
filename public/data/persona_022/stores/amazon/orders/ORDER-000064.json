@@ -1,0 +1,30 @@
+{
+  "order_id": "ORDER-000064",
+  "persona_id": "persona_022",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-22T07:46:45",
+  "shipped_at": "2026-01-23T07:46:45",
+  "delivered_at": "2026-01-28T07:46:45",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "B0C6GI291L",
+      "name": "Hill's Science Diet Cat Food 16 lb",
+      "category": "Pet Supplies",
+      "quantity": 1,
+      "price": 49.99,
+      "subtotal": 49.99
+    },
+    {
+      "product_id": "B0BOOK0055",
+      "name": "Mastering the Art of French Cooking by Julia Child",
+      "category": "Books",
+      "quantity": 1,
+      "price": 41.16,
+      "subtotal": 41.16
+    }
+  ],
+  "total": 91.15,
+  "currency": "USD"
+}

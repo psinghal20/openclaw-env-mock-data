@@ -1,0 +1,65 @@
+{
+  "persona_id": "persona_016",
+  "store_id": "sporting_goods",
+  "store_name": "Sporting Goods",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 2,
+    "total_spent": 531.99,
+    "first_date": "2025-11-09",
+    "last_date": "2026-01-18"
+  },
+  "items": [
+    {
+      "order_id": "SPG000015",
+      "status": "delivered",
+      "total": 375.99,
+      "item_count": 2,
+      "created_at": "2026-01-18T11:04:58",
+      "item_preview": "Future Ultimate FG, eKO Lite Mat"
+    },
+    {
+      "order_id": "SPG000016",
+      "status": "delivered",
+      "total": 156.0,
+      "item_count": 1,
+      "created_at": "2025-11-09T14:15:38",
+      "item_preview": "eKO Lite Mat"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 2,
+        "total_spent": 531.99,
+        "first_date": "2025-11-09",
+        "last_date": "2026-01-18"
+      },
+      "items": [
+        {
+          "order_id": "SPG000015",
+          "status": "delivered",
+          "total": 375.99,
+          "item_count": 2,
+          "created_at": "2026-01-18T11:04:58",
+          "item_preview": "Future Ultimate FG, eKO Lite Mat"
+        },
+        {
+          "order_id": "SPG000016",
+          "status": "delivered",
+          "total": 156.0,
+          "item_count": 1,
+          "created_at": "2025-11-09T14:15:38",
+          "item_preview": "eKO Lite Mat"
+        }
+      ]
+    }
+  ]
+}

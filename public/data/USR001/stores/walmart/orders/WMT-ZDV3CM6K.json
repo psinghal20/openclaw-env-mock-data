@@ -1,0 +1,30 @@
+{
+  "order_id": "WMT-ZDV3CM6K",
+  "persona_id": "USR001",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2026-01-10T17:09:16",
+  "shipped_at": "2026-01-11T17:09:16",
+  "delivered_at": "2026-01-14T17:09:16",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "WMT00000332",
+      "name": "Home Style Cumin",
+      "category": "Grocery",
+      "quantity": 1,
+      "price": 4.3,
+      "subtotal": 4.3
+    },
+    {
+      "product_id": "WMT00000067",
+      "name": "Home Style Basil",
+      "category": "Grocery",
+      "quantity": 3,
+      "price": 3.21,
+      "subtotal": 9.63
+    }
+  ],
+  "total": 13.93,
+  "currency": "USD"
+}

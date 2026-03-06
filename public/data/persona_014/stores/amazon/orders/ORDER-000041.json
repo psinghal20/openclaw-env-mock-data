@@ -1,0 +1,38 @@
+{
+  "order_id": "ORDER-000041",
+  "persona_id": "persona_014",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-02-28T21:03:13",
+  "shipped_at": "2026-03-03T21:03:13",
+  "delivered_at": "2026-03-06T21:03:13",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "B0B8GK257L",
+      "name": "Arches Watercolor Paper Block 9x12",
+      "category": "Arts Crafts",
+      "quantity": 1,
+      "price": 49.99,
+      "subtotal": 49.99
+    },
+    {
+      "product_id": "B0BCGK357L",
+      "name": "Kaweco Sport Fountain Pen",
+      "category": "Office Products",
+      "quantity": 1,
+      "price": 29.0,
+      "subtotal": 29.0
+    },
+    {
+      "product_id": "B0C8GK035L",
+      "name": "Cricut Explore 3 Cutting Machine",
+      "category": "Arts Crafts",
+      "quantity": 1,
+      "price": 299.0,
+      "subtotal": 299.0
+    }
+  ],
+  "total": 377.99,
+  "currency": "USD"
+}

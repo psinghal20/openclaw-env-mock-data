@@ -1,0 +1,30 @@
+{
+  "order_id": "TGT-000052",
+  "persona_id": "persona_022",
+  "store_id": "target",
+  "status": "shipped",
+  "created_at": "2026-03-06T14:21:05",
+  "shipped_at": "2026-03-08T14:21:05",
+  "delivered_at": "",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "TGT00001868",
+      "name": "Product TGT00001868",
+      "category": "",
+      "quantity": 1,
+      "price": 227.16,
+      "subtotal": 227.16
+    },
+    {
+      "product_id": "TGT00001512",
+      "name": "Product TGT00001512",
+      "category": "",
+      "quantity": 3,
+      "price": 8.09,
+      "subtotal": 24.27
+    }
+  ],
+  "total": 251.43,
+  "currency": "USD"
+}

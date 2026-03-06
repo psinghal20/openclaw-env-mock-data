@@ -1,0 +1,129 @@
+{
+  "persona_id": "USR001",
+  "store_id": "target",
+  "store_name": "Target",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 6,
+    "total_spent": 1391.18,
+    "first_date": "2025-12-22",
+    "last_date": "2026-02-28"
+  },
+  "items": [
+    {
+      "order_id": "TGT-000005",
+      "status": "cancelled",
+      "total": 10.4,
+      "item_count": 1,
+      "created_at": "2026-02-28T07:28:08",
+      "item_preview": "Product TGT00003552"
+    },
+    {
+      "order_id": "TGT-000001",
+      "status": "delivered",
+      "total": 400.94,
+      "item_count": 3,
+      "created_at": "2026-02-27T05:53:15",
+      "item_preview": "Product TGT00003556, Product TGT00000149, ..."
+    },
+    {
+      "order_id": "TGT-000003",
+      "status": "cancelled",
+      "total": 338.84,
+      "item_count": 2,
+      "created_at": "2026-02-26T01:53:42",
+      "item_preview": "Product TGT00001584, Product TGT00000182"
+    },
+    {
+      "order_id": "TGT-000002",
+      "status": "delivered",
+      "total": 257.99,
+      "item_count": 2,
+      "created_at": "2026-02-15T03:23:21",
+      "item_preview": "Product TGT00001778, Product TGT00000838"
+    },
+    {
+      "order_id": "TGT-000006",
+      "status": "delivered",
+      "total": 153.55,
+      "item_count": 2,
+      "created_at": "2026-02-03T15:19:47",
+      "item_preview": "Product TGT00001511, Product TGT00000410"
+    },
+    {
+      "order_id": "TGT-000004",
+      "status": "delivered",
+      "total": 229.46,
+      "item_count": 2,
+      "created_at": "2025-12-22T20:41:51",
+      "item_preview": "Product TGT00000838, Product TGT00002906"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 1391.18,
+        "first_date": "2025-12-22",
+        "last_date": "2026-02-28"
+      },
+      "items": [
+        {
+          "order_id": "TGT-000005",
+          "status": "cancelled",
+          "total": 10.4,
+          "item_count": 1,
+          "created_at": "2026-02-28T07:28:08",
+          "item_preview": "Product TGT00003552"
+        },
+        {
+          "order_id": "TGT-000001",
+          "status": "delivered",
+          "total": 400.94,
+          "item_count": 3,
+          "created_at": "2026-02-27T05:53:15",
+          "item_preview": "Product TGT00003556, Product TGT00000149, ..."
+        },
+        {
+          "order_id": "TGT-000003",
+          "status": "cancelled",
+          "total": 338.84,
+          "item_count": 2,
+          "created_at": "2026-02-26T01:53:42",
+          "item_preview": "Product TGT00001584, Product TGT00000182"
+        },
+        {
+          "order_id": "TGT-000002",
+          "status": "delivered",
+          "total": 257.99,
+          "item_count": 2,
+          "created_at": "2026-02-15T03:23:21",
+          "item_preview": "Product TGT00001778, Product TGT00000838"
+        },
+        {
+          "order_id": "TGT-000006",
+          "status": "delivered",
+          "total": 153.55,
+          "item_count": 2,
+          "created_at": "2026-02-03T15:19:47",
+          "item_preview": "Product TGT00001511, Product TGT00000410"
+        },
+        {
+          "order_id": "TGT-000004",
+          "status": "delivered",
+          "total": 229.46,
+          "item_count": 2,
+          "created_at": "2025-12-22T20:41:51",
+          "item_preview": "Product TGT00000838, Product TGT00002906"
+        }
+      ]
+    }
+  ]
+}

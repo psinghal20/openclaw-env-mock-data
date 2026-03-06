@@ -1,0 +1,30 @@
+{
+  "order_id": "WMT-QR21WVS8",
+  "persona_id": "USR001",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2025-10-11T19:14:22",
+  "shipped_at": "2025-10-14T19:14:22",
+  "delivered_at": "2025-10-17T19:14:22",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "WMT00001079",
+      "name": "Logitech Logitech G502 X Plus",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 147.06,
+      "subtotal": 147.06
+    },
+    {
+      "product_id": "WMT00000170",
+      "name": "Organic Choice Hot Sauce",
+      "category": "Grocery",
+      "quantity": 1,
+      "price": 4.44,
+      "subtotal": 4.44
+    }
+  ],
+  "total": 151.5,
+  "currency": "USD"
+}

@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000022",
+  "persona_id": "persona_009",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-10T03:36:17",
+  "shipped_at": "2026-01-12T03:36:17",
+  "delivered_at": "2026-01-14T03:36:17",
+  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+  "items": [
+    {
+      "product_id": "B0AMZN1273",
+      "name": "Blackstone 36-Inch Griddle",
+      "category": "Patio Lawn & Garden",
+      "quantity": 1,
+      "price": 399.99,
+      "subtotal": 399.99
+    }
+  ],
+  "total": 399.99,
+  "currency": "USD"
+}

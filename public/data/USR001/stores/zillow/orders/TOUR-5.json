@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-5",
+  "persona_id": "USR001",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "completed",
+  "scheduled_time": "2026-02-01T10:00:00",
+  "notes": "Checking the neighborhood",
+  "items": [
+    {
+      "product_id": "647",
+      "name": "7631 Railroad Street",
+      "address": "7631 Railroad Street",
+      "city": "",
+      "price": 778816.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

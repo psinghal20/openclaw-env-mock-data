@@ -1,0 +1,177 @@
+{
+  "persona_id": "USR001",
+  "store_id": "amazon_fresh",
+  "store_name": "Amazon Fresh",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 9,
+    "total_spent": 520.92,
+    "first_date": "2025-11-08",
+    "last_date": "2026-03-01"
+  },
+  "items": [
+    {
+      "order_id": "AMF000001",
+      "status": "delivered",
+      "total": 39.8,
+      "item_count": 10,
+      "created_at": "2026-03-01T23:45:05",
+      "item_preview": "Mountain Fresh Mustard, Sunrise Farms Organic Kidney Beans, ..."
+    },
+    {
+      "order_id": "AMF000002",
+      "status": "delivered",
+      "total": 68.1,
+      "item_count": 8,
+      "created_at": "2026-01-28T13:17:07",
+      "item_preview": "Green Valley Organic Candy, Mountain Fresh Lentils, ..."
+    },
+    {
+      "order_id": "AMF000003",
+      "status": "delivered",
+      "total": 30.46,
+      "item_count": 3,
+      "created_at": "2026-01-22T19:27:38",
+      "item_preview": "Chiquita Fresh Raspberries, Heritage Foods Organic Powdered Sugar, ..."
+    },
+    {
+      "order_id": "AMF000004",
+      "status": "delivered",
+      "total": 131.21,
+      "item_count": 8,
+      "created_at": "2026-01-16T14:00:16",
+      "item_preview": "Market Fresh Organic Frozen Peas, Plum Organics Apple Puree, ..."
+    },
+    {
+      "order_id": "AMF000009",
+      "status": "delivered",
+      "total": 74.59,
+      "item_count": 5,
+      "created_at": "2026-01-08T16:42:57",
+      "item_preview": "Organic Choice Lasagna Noodles, Fresh Farms Canned Tomatoes, ..."
+    },
+    {
+      "order_id": "AMF000006",
+      "status": "delivered",
+      "total": 17.18,
+      "item_count": 3,
+      "created_at": "2026-01-06T00:58:20",
+      "item_preview": "Fresh Farms Soda Ginger Ale, Golden Harvest Organic Applesauce, ..."
+    },
+    {
+      "order_id": "AMF000005",
+      "status": "delivered",
+      "total": 30.23,
+      "item_count": 5,
+      "created_at": "2025-12-10T17:01:16",
+      "item_preview": "Cal-Organic Kohlrabi, Market Fresh Tuna, ..."
+    },
+    {
+      "order_id": "AMF000008",
+      "status": "delivered",
+      "total": 63.06,
+      "item_count": 8,
+      "created_at": "2025-12-09T23:51:37",
+      "item_preview": "Fresh Farms Organic Potatoes, Classic Kitchen Organic Ranch Dressing, ..."
+    },
+    {
+      "order_id": "AMF000007",
+      "status": "cancelled",
+      "total": 66.29,
+      "item_count": 8,
+      "created_at": "2025-11-08T15:56:23",
+      "item_preview": "Quality First Organic Dishwasher Pods, Organic Choice Lasagna Noodles, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 9,
+        "total_spent": 520.92,
+        "first_date": "2025-11-08",
+        "last_date": "2026-03-01"
+      },
+      "items": [
+        {
+          "order_id": "AMF000001",
+          "status": "delivered",
+          "total": 39.8,
+          "item_count": 10,
+          "created_at": "2026-03-01T23:45:05",
+          "item_preview": "Mountain Fresh Mustard, Sunrise Farms Organic Kidney Beans, ..."
+        },
+        {
+          "order_id": "AMF000002",
+          "status": "delivered",
+          "total": 68.1,
+          "item_count": 8,
+          "created_at": "2026-01-28T13:17:07",
+          "item_preview": "Green Valley Organic Candy, Mountain Fresh Lentils, ..."
+        },
+        {
+          "order_id": "AMF000003",
+          "status": "delivered",
+          "total": 30.46,
+          "item_count": 3,
+          "created_at": "2026-01-22T19:27:38",
+          "item_preview": "Chiquita Fresh Raspberries, Heritage Foods Organic Powdered Sugar, ..."
+        },
+        {
+          "order_id": "AMF000004",
+          "status": "delivered",
+          "total": 131.21,
+          "item_count": 8,
+          "created_at": "2026-01-16T14:00:16",
+          "item_preview": "Market Fresh Organic Frozen Peas, Plum Organics Apple Puree, ..."
+        },
+        {
+          "order_id": "AMF000009",
+          "status": "delivered",
+          "total": 74.59,
+          "item_count": 5,
+          "created_at": "2026-01-08T16:42:57",
+          "item_preview": "Organic Choice Lasagna Noodles, Fresh Farms Canned Tomatoes, ..."
+        },
+        {
+          "order_id": "AMF000006",
+          "status": "delivered",
+          "total": 17.18,
+          "item_count": 3,
+          "created_at": "2026-01-06T00:58:20",
+          "item_preview": "Fresh Farms Soda Ginger Ale, Golden Harvest Organic Applesauce, ..."
+        },
+        {
+          "order_id": "AMF000005",
+          "status": "delivered",
+          "total": 30.23,
+          "item_count": 5,
+          "created_at": "2025-12-10T17:01:16",
+          "item_preview": "Cal-Organic Kohlrabi, Market Fresh Tuna, ..."
+        },
+        {
+          "order_id": "AMF000008",
+          "status": "delivered",
+          "total": 63.06,
+          "item_count": 8,
+          "created_at": "2025-12-09T23:51:37",
+          "item_preview": "Fresh Farms Organic Potatoes, Classic Kitchen Organic Ranch Dressing, ..."
+        },
+        {
+          "order_id": "AMF000007",
+          "status": "cancelled",
+          "total": 66.29,
+          "item_count": 8,
+          "created_at": "2025-11-08T15:56:23",
+          "item_preview": "Quality First Organic Dishwasher Pods, Organic Choice Lasagna Noodles, ..."
+        }
+      ]
+    }
+  ]
+}

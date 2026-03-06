@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000032",
+  "persona_id": "persona_009",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-19T23:12:39",
+  "shipped_at": "2026-01-22T23:12:39",
+  "delivered_at": "2026-01-25T23:12:39",
+  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+  "items": [
+    {
+      "product_id": "B0BOOK0036",
+      "name": "The Wind-Up Bird Chronicle by Haruki Murakami",
+      "category": "Books",
+      "quantity": 1,
+      "price": 18.59,
+      "subtotal": 18.59
+    }
+  ],
+  "total": 18.59,
+  "currency": "USD"
+}

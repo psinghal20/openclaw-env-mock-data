@@ -1,0 +1,145 @@
+{
+  "persona_id": "persona_002",
+  "store_id": "amazon_fresh",
+  "store_name": "Amazon Fresh",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 7,
+    "total_spent": 416.07,
+    "first_date": "2025-11-07",
+    "last_date": "2026-02-11"
+  },
+  "items": [
+    {
+      "order_id": "AMF000016",
+      "status": "delivered",
+      "total": 17.39,
+      "item_count": 3,
+      "created_at": "2026-02-11T07:44:08",
+      "item_preview": "Local Pride Organic Frozen Vegetables Mix, Country Best Frozen Mixed Berries, ..."
+    },
+    {
+      "order_id": "AMF000010",
+      "status": "delivered",
+      "total": 70.15,
+      "item_count": 8,
+      "created_at": "2026-01-24T22:38:34",
+      "item_preview": "Golden Harvest Frozen Mixed Berries, Tyson Frozen Supreme Pizza, ..."
+    },
+    {
+      "order_id": "AMF000014",
+      "status": "delivered",
+      "total": 50.72,
+      "item_count": 5,
+      "created_at": "2026-01-06T07:59:57",
+      "item_preview": "Kettle Brand Whole Grain Crackers, Ben & Jerry's Ice Cream Bars, ..."
+    },
+    {
+      "order_id": "AMF000011",
+      "status": "delivered",
+      "total": 69.35,
+      "item_count": 5,
+      "created_at": "2025-12-19T04:54:52",
+      "item_preview": "Talenti Shepherd's Pie, Post Croissants Frozen, ..."
+    },
+    {
+      "order_id": "AMF000013",
+      "status": "delivered",
+      "total": 97.59,
+      "item_count": 10,
+      "created_at": "2025-12-02T04:11:43",
+      "item_preview": "Country Best Frozen Mixed Berries, Market Fresh Organic Frozen Peas, ..."
+    },
+    {
+      "order_id": "AMF000012",
+      "status": "delivered",
+      "total": 86.1,
+      "item_count": 8,
+      "created_at": "2025-11-13T02:22:18",
+      "item_preview": "Golden Harvest Chocolate Chips, Perdue Bone In Chicken Thigh, ..."
+    },
+    {
+      "order_id": "AMF000015",
+      "status": "delivered",
+      "total": 24.77,
+      "item_count": 3,
+      "created_at": "2025-11-07T23:38:57",
+      "item_preview": "Birds Eye Frozen Popcorn Shrimp, H\u00e4agen-Dazs Frozen Strawberries, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 7,
+        "total_spent": 416.07,
+        "first_date": "2025-11-07",
+        "last_date": "2026-02-11"
+      },
+      "items": [
+        {
+          "order_id": "AMF000016",
+          "status": "delivered",
+          "total": 17.39,
+          "item_count": 3,
+          "created_at": "2026-02-11T07:44:08",
+          "item_preview": "Local Pride Organic Frozen Vegetables Mix, Country Best Frozen Mixed Berries, ..."
+        },
+        {
+          "order_id": "AMF000010",
+          "status": "delivered",
+          "total": 70.15,
+          "item_count": 8,
+          "created_at": "2026-01-24T22:38:34",
+          "item_preview": "Golden Harvest Frozen Mixed Berries, Tyson Frozen Supreme Pizza, ..."
+        },
+        {
+          "order_id": "AMF000014",
+          "status": "delivered",
+          "total": 50.72,
+          "item_count": 5,
+          "created_at": "2026-01-06T07:59:57",
+          "item_preview": "Kettle Brand Whole Grain Crackers, Ben & Jerry's Ice Cream Bars, ..."
+        },
+        {
+          "order_id": "AMF000011",
+          "status": "delivered",
+          "total": 69.35,
+          "item_count": 5,
+          "created_at": "2025-12-19T04:54:52",
+          "item_preview": "Talenti Shepherd's Pie, Post Croissants Frozen, ..."
+        },
+        {
+          "order_id": "AMF000013",
+          "status": "delivered",
+          "total": 97.59,
+          "item_count": 10,
+          "created_at": "2025-12-02T04:11:43",
+          "item_preview": "Country Best Frozen Mixed Berries, Market Fresh Organic Frozen Peas, ..."
+        },
+        {
+          "order_id": "AMF000012",
+          "status": "delivered",
+          "total": 86.1,
+          "item_count": 8,
+          "created_at": "2025-11-13T02:22:18",
+          "item_preview": "Golden Harvest Chocolate Chips, Perdue Bone In Chicken Thigh, ..."
+        },
+        {
+          "order_id": "AMF000015",
+          "status": "delivered",
+          "total": 24.77,
+          "item_count": 3,
+          "created_at": "2025-11-07T23:38:57",
+          "item_preview": "Birds Eye Frozen Popcorn Shrimp, H\u00e4agen-Dazs Frozen Strawberries, ..."
+        }
+      ]
+    }
+  ]
+}

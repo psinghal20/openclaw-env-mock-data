@@ -1,0 +1,23 @@
+{
+  "order_id": "WISH-39",
+  "persona_id": "persona_031",
+  "store_id": "toy_store",
+  "type": "wishlist",
+  "status": "high",
+  "created_at": "2025-11-30T21:27:47",
+  "items": [
+    {
+      "product_id": "TOY-411",
+      "name": "4M Green Science Weather Station",
+      "category": "Science & Discovery",
+      "child_name": "Miguel",
+      "occasion": "Just Because",
+      "priority": "high",
+      "quantity": 1,
+      "price": 24.99,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

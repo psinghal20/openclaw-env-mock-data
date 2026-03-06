@@ -1,0 +1,94 @@
+{
+  "order_id": "AMF000079",
+  "persona_id": "persona_023",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-02-20T18:47:47",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "777 East Side Ave, Cleveland, OH 44114",
+  "items": [
+    {
+      "product_id": "af_819",
+      "name": "Farm Fresh Cumin",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 4.07,
+      "subtotal": 4.07
+    },
+    {
+      "product_id": "af_297",
+      "name": "Organic Choice Mussels",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 8.45,
+      "subtotal": 8.45
+    },
+    {
+      "product_id": "af_052",
+      "name": "Daily Delight Organic Mangoes",
+      "category": "Produce",
+      "quantity": 3,
+      "price": 6.75,
+      "subtotal": 20.25
+    },
+    {
+      "product_id": "af_697",
+      "name": "Nature's Best Organic Pretzels",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 6.52,
+      "subtotal": 6.52
+    },
+    {
+      "product_id": "af_735",
+      "name": "Meadow Gold Organic Beef Jerky",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 9.19,
+      "subtotal": 9.19
+    },
+    {
+      "product_id": "af_2026",
+      "name": "Haagen-Dazs Frozen Green Beans",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 6.43,
+      "subtotal": 6.43
+    },
+    {
+      "product_id": "af_2041",
+      "name": "Totino's Frozen Cherries",
+      "category": "Frozen",
+      "quantity": 2,
+      "price": 6.61,
+      "subtotal": 13.22
+    },
+    {
+      "product_id": "af_2073",
+      "name": "Breyers Frozen Jalapeno Poppers",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 5.74,
+      "subtotal": 5.74
+    },
+    {
+      "product_id": "af_2067",
+      "name": "DiGiorno Frozen Hash Browns Patties",
+      "category": "Frozen",
+      "quantity": 2,
+      "price": 4.34,
+      "subtotal": 8.68
+    },
+    {
+      "product_id": "af_1487",
+      "name": "Patak's Seaweed Snacks",
+      "category": "International",
+      "quantity": 1,
+      "price": 13.66,
+      "subtotal": 13.66
+    }
+  ],
+  "total": 47.73,
+  "currency": "USD"
+}

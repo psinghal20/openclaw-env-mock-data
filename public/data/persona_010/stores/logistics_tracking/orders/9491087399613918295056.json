@@ -1,0 +1,47 @@
+{
+  "order_id": "9491087399613918295056",
+  "persona_id": "persona_010",
+  "store_id": "logistics_tracking",
+  "tracking_number": "9491087399613918295056",
+  "carrier": "USPS",
+  "status": "Delivered",
+  "origin": "Dallas, TX",
+  "destination": "321 French Quarter Ave, New Orleans, LA 70116",
+  "estimated_delivery": "2026-01-30T11:48:34",
+  "actual_delivery": "2026-01-30T11:48:34",
+  "created_at": "2026-01-24T11:48:34",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Dallas, TX",
+      "timestamp": "2026-01-24T11:48:34"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Dallas, TX",
+      "timestamp": "2026-01-25T11:48:34"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Phoenix, AZ",
+      "location": "Phoenix, AZ",
+      "timestamp": "2026-01-26T11:48:34"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2026-01-30T08:24:34"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2026-01-30T11:48:34"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

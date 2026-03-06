@@ -1,0 +1,47 @@
+{
+  "order_id": "706597403023",
+  "persona_id": "persona_013",
+  "store_id": "logistics_tracking",
+  "tracking_number": "706597403023",
+  "carrier": "FedEx",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "555 Community Center Rd, Houston, TX 77001",
+  "estimated_delivery": "2026-01-04T13:01:58",
+  "actual_delivery": "2026-01-04T13:01:58",
+  "created_at": "2026-01-01T13:01:58",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2026-01-01T13:01:58"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Chicago, IL",
+      "timestamp": "2026-01-02T13:01:58"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Portland, OR",
+      "location": "Portland, OR",
+      "timestamp": "2026-01-03T13:01:58"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "555 Community Center Rd, Houston, TX 77001",
+      "timestamp": "2026-01-04T08:12:58"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "555 Community Center Rd, Houston, TX 77001",
+      "timestamp": "2026-01-04T13:01:58"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

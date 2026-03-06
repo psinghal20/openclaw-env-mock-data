@@ -1,0 +1,78 @@
+{
+  "order_id": "FRD000018",
+  "persona_id": "persona_010",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2026-03-04T03:09:46",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "fd_521",
+      "name": "Farm Fresh Pound Cake",
+      "category": "Bakery",
+      "quantity": 1,
+      "price": 6.51,
+      "subtotal": 6.51
+    },
+    {
+      "product_id": "fd_056",
+      "name": "Home Style Organic Watermelon",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 9.16,
+      "subtotal": 9.16
+    },
+    {
+      "product_id": "fd_0979",
+      "name": "Dole Lychee",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.44,
+      "subtotal": 7.44
+    },
+    {
+      "product_id": "fd_537",
+      "name": "Heritage Foods Organic Frozen Peas",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 2.83,
+      "subtotal": 2.83
+    },
+    {
+      "product_id": "fd_065",
+      "name": "Premium Select Pears",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.96,
+      "subtotal": 4.96
+    },
+    {
+      "product_id": "fd_1546",
+      "name": "Seventh Generation Organic Formula",
+      "category": "Baby",
+      "quantity": 3,
+      "price": 28.67,
+      "subtotal": 86.01
+    },
+    {
+      "product_id": "fd_1033",
+      "name": "Local Farm King Trumpet Mushrooms",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.93,
+      "subtotal": 7.93
+    },
+    {
+      "product_id": "fd_0981",
+      "name": "Driscoll's Durian",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.11,
+      "subtotal": 4.11
+    }
+  ],
+  "total": 128.95,
+  "currency": "USD"
+}

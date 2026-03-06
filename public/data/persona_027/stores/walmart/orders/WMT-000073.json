@@ -1,0 +1,22 @@
+{
+  "order_id": "WMT-000073",
+  "persona_id": "persona_027",
+  "store_id": "walmart",
+  "status": "cancelled",
+  "created_at": "2026-02-16T18:00:12",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "WMT00000349",
+      "name": "Home Style Italian Dressing",
+      "category": "Grocery",
+      "quantity": 1,
+      "price": 3.41,
+      "subtotal": 3.41
+    }
+  ],
+  "total": 3.41,
+  "currency": "USD"
+}

@@ -1,0 +1,78 @@
+{
+  "order_id": "FRD000066",
+  "persona_id": "persona_027",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-12-19T07:17:43",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "fd_655",
+      "name": "Golden Harvest Organic Cold Brew Coffee",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 9.12,
+      "subtotal": 9.12
+    },
+    {
+      "product_id": "fd_145",
+      "name": "Organic Choice Brussels Sprouts",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 12.39,
+      "subtotal": 12.39
+    },
+    {
+      "product_id": "fd_672",
+      "name": "Market Fresh Soda Root Beer",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 1.69,
+      "subtotal": 1.69
+    },
+    {
+      "product_id": "fd_1721",
+      "name": "Local Farm Mini Watermelon",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.14,
+      "subtotal": 6.14
+    },
+    {
+      "product_id": "fd_285",
+      "name": "Pure & Simple Organic Cod",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 43.6,
+      "subtotal": 43.6
+    },
+    {
+      "product_id": "fd_973",
+      "name": "Quality First Organic Cat Litter",
+      "category": "Pet",
+      "quantity": 1,
+      "price": 21.06,
+      "subtotal": 21.06
+    },
+    {
+      "product_id": "fd_621",
+      "name": "Country Best Organic Apple Juice",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 6.85,
+      "subtotal": 6.85
+    },
+    {
+      "product_id": "fd_426",
+      "name": "Local Pride Organic Vegetable Broth",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 4.15,
+      "subtotal": 4.15
+    }
+  ],
+  "total": 105.0,
+  "currency": "USD"
+}

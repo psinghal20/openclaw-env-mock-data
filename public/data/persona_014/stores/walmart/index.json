@@ -1,0 +1,193 @@
+{
+  "persona_id": "persona_014",
+  "store_id": "walmart",
+  "store_name": "Walmart",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 10,
+    "total_spent": 1187.76,
+    "first_date": "2025-11-26",
+    "last_date": "2026-02-19"
+  },
+  "items": [
+    {
+      "order_id": "WMT-000046",
+      "status": "delivered",
+      "total": 112.24,
+      "item_count": 3,
+      "created_at": "2026-02-19T17:32:40",
+      "item_preview": "MGA Entertainment LOL Surprise OMG Doll, Spirograph Spirograph Deluxe Set, ..."
+    },
+    {
+      "order_id": "WMT-000041",
+      "status": "delivered",
+      "total": 31.02,
+      "item_count": 1,
+      "created_at": "2026-02-15T00:52:48",
+      "item_preview": "Spirograph Spirograph Deluxe Set"
+    },
+    {
+      "order_id": "WMT-000040",
+      "status": "delivered",
+      "total": 111.43,
+      "item_count": 2,
+      "created_at": "2026-02-02T22:28:09",
+      "item_preview": "Barbie Ken Doll Fashionista, Fashion Forward Velvet Shirt Dress"
+    },
+    {
+      "order_id": "WMT-000039",
+      "status": "cancelled",
+      "total": 127.57,
+      "item_count": 2,
+      "created_at": "2026-01-24T16:51:09",
+      "item_preview": "Old Fashioned Donut, Fashion Forward Jersey Sweater"
+    },
+    {
+      "order_id": "WMT-000037",
+      "status": "delivered",
+      "total": 296.95,
+      "item_count": 2,
+      "created_at": "2026-01-15T18:06:38",
+      "item_preview": "Fashion Forward Polyester Leather Jacket, MGA Entertainment Na Na Na Surprise"
+    },
+    {
+      "order_id": "WMT-000038",
+      "status": "delivered",
+      "total": 36.54,
+      "item_count": 2,
+      "created_at": "2026-01-04T05:53:06",
+      "item_preview": "dbrand dbrand Teardown iPhone 15 Pro Skin, Barbie Ken Doll Fashionista"
+    },
+    {
+      "order_id": "WMT-000042",
+      "status": "cancelled",
+      "total": 151.78,
+      "item_count": 2,
+      "created_at": "2025-12-31T07:24:59",
+      "item_preview": "Fashion Forward Velvet Shirt Dress, LEGO LEGO Classic Large Creative Box"
+    },
+    {
+      "order_id": "WMT-000044",
+      "status": "delivered",
+      "total": 234.72,
+      "item_count": 1,
+      "created_at": "2025-12-07T19:30:11",
+      "item_preview": "Fashion Forward Cashmere Trench Coat"
+    },
+    {
+      "order_id": "WMT-000045",
+      "status": "delivered",
+      "total": 67.1,
+      "item_count": 2,
+      "created_at": "2025-12-04T15:28:12",
+      "item_preview": "Old Fashioned Donut, Make It Real Fashion Design Sketchbook"
+    },
+    {
+      "order_id": "WMT-000043",
+      "status": "delivered",
+      "total": 18.41,
+      "item_count": 1,
+      "created_at": "2025-11-26T07:47:35",
+      "item_preview": "MGA Entertainment Na Na Na Surprise"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 10,
+        "total_spent": 1187.76,
+        "first_date": "2025-11-26",
+        "last_date": "2026-02-19"
+      },
+      "items": [
+        {
+          "order_id": "WMT-000046",
+          "status": "delivered",
+          "total": 112.24,
+          "item_count": 3,
+          "created_at": "2026-02-19T17:32:40",
+          "item_preview": "MGA Entertainment LOL Surprise OMG Doll, Spirograph Spirograph Deluxe Set, ..."
+        },
+        {
+          "order_id": "WMT-000041",
+          "status": "delivered",
+          "total": 31.02,
+          "item_count": 1,
+          "created_at": "2026-02-15T00:52:48",
+          "item_preview": "Spirograph Spirograph Deluxe Set"
+        },
+        {
+          "order_id": "WMT-000040",
+          "status": "delivered",
+          "total": 111.43,
+          "item_count": 2,
+          "created_at": "2026-02-02T22:28:09",
+          "item_preview": "Barbie Ken Doll Fashionista, Fashion Forward Velvet Shirt Dress"
+        },
+        {
+          "order_id": "WMT-000039",
+          "status": "cancelled",
+          "total": 127.57,
+          "item_count": 2,
+          "created_at": "2026-01-24T16:51:09",
+          "item_preview": "Old Fashioned Donut, Fashion Forward Jersey Sweater"
+        },
+        {
+          "order_id": "WMT-000037",
+          "status": "delivered",
+          "total": 296.95,
+          "item_count": 2,
+          "created_at": "2026-01-15T18:06:38",
+          "item_preview": "Fashion Forward Polyester Leather Jacket, MGA Entertainment Na Na Na Surprise"
+        },
+        {
+          "order_id": "WMT-000038",
+          "status": "delivered",
+          "total": 36.54,
+          "item_count": 2,
+          "created_at": "2026-01-04T05:53:06",
+          "item_preview": "dbrand dbrand Teardown iPhone 15 Pro Skin, Barbie Ken Doll Fashionista"
+        },
+        {
+          "order_id": "WMT-000042",
+          "status": "cancelled",
+          "total": 151.78,
+          "item_count": 2,
+          "created_at": "2025-12-31T07:24:59",
+          "item_preview": "Fashion Forward Velvet Shirt Dress, LEGO LEGO Classic Large Creative Box"
+        },
+        {
+          "order_id": "WMT-000044",
+          "status": "delivered",
+          "total": 234.72,
+          "item_count": 1,
+          "created_at": "2025-12-07T19:30:11",
+          "item_preview": "Fashion Forward Cashmere Trench Coat"
+        },
+        {
+          "order_id": "WMT-000045",
+          "status": "delivered",
+          "total": 67.1,
+          "item_count": 2,
+          "created_at": "2025-12-04T15:28:12",
+          "item_preview": "Old Fashioned Donut, Make It Real Fashion Design Sketchbook"
+        },
+        {
+          "order_id": "WMT-000043",
+          "status": "delivered",
+          "total": 18.41,
+          "item_count": 1,
+          "created_at": "2025-11-26T07:47:35",
+          "item_preview": "MGA Entertainment Na Na Na Surprise"
+        }
+      ]
+    }
+  ]
+}

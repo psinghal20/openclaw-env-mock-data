@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000043",
+  "persona_id": "persona_013",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-11-22T22:43:21",
+  "shipped_at": "2025-11-24T22:43:21",
+  "delivered_at": "2025-11-29T22:43:21",
+  "shipping_address": "555 Community Center Rd, Houston, TX 77001",
+  "items": [
+    {
+      "product_id": "B0AMZN1182",
+      "name": "Chirp Wheel+ 3-Pack",
+      "category": "Sports & Outdoors",
+      "quantity": 1,
+      "price": 99.99,
+      "subtotal": 99.99
+    }
+  ],
+  "total": 99.99,
+  "currency": "USD"
+}

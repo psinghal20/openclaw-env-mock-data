@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC6695184040",
+  "persona_id": "persona_002",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC6695184040",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Memphis, TN",
+  "destination": "456 Tech Park Drive, San Jose, CA 95110",
+  "estimated_delivery": "2025-11-10",
+  "actual_delivery": "2025-11-10",
+  "created_at": "2025-11-07T23:38:57",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Memphis, TN",
+      "timestamp": "2025-11-07T23:38:57"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Memphis, TN",
+      "timestamp": "2025-11-10T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "456 Tech Park Drive, San Jose, CA 95110",
+      "timestamp": "2025-11-10T12:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

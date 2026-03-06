@@ -1,0 +1,38 @@
+{
+  "order_id": "TGT-000061",
+  "persona_id": "persona_031",
+  "store_id": "target",
+  "status": "shipped",
+  "created_at": "2026-02-23T18:54:31",
+  "shipped_at": "2026-02-26T18:54:31",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "TGT00000182",
+      "name": "Product TGT00000182",
+      "category": "",
+      "quantity": 1,
+      "price": 238.85,
+      "subtotal": 238.85
+    },
+    {
+      "product_id": "TGT00002154",
+      "name": "Product TGT00002154",
+      "category": "",
+      "quantity": 1,
+      "price": 17.18,
+      "subtotal": 17.18
+    },
+    {
+      "product_id": "TGT00001526",
+      "name": "Product TGT00001526",
+      "category": "",
+      "quantity": 1,
+      "price": 11.12,
+      "subtotal": 11.12
+    }
+  ],
+  "total": 267.15,
+  "currency": "USD"
+}

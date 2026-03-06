@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000081",
+  "persona_id": "persona_027",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-01T13:06:51",
+  "shipped_at": "2026-01-04T13:06:51",
+  "delivered_at": "2026-01-07T13:06:51",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "B0AMZN1184",
+      "name": "Pso-Rite Psoas Muscle Release Tool",
+      "category": "Sports & Outdoors",
+      "quantity": 1,
+      "price": 79.95,
+      "subtotal": 79.95
+    }
+  ],
+  "total": 79.95,
+  "currency": "USD"
+}

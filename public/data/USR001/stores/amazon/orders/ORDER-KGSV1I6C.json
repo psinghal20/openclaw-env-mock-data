@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-KGSV1I6C",
+  "persona_id": "USR001",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-05T02:55:03",
+  "shipped_at": "2026-01-08T02:55:03",
+  "delivered_at": "2026-01-13T02:55:03",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "B0AMZN1775",
+      "name": "Rain Design mStand Laptop Stand",
+      "category": "Office Products",
+      "quantity": 1,
+      "price": 49.99,
+      "subtotal": 49.99
+    }
+  ],
+  "total": 49.99,
+  "currency": "USD"
+}

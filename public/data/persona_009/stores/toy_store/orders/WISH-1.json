@@ -1,0 +1,23 @@
+{
+  "order_id": "WISH-1",
+  "persona_id": "persona_009",
+  "store_id": "toy_store",
+  "type": "wishlist",
+  "status": "low",
+  "created_at": "2025-12-09T07:01:18",
+  "items": [
+    {
+      "product_id": "TOY-208",
+      "name": "Warmies Lavender Bear",
+      "category": "Plush & Stuffed Animals",
+      "child_name": "Tommy",
+      "occasion": "Just Because",
+      "priority": "low",
+      "quantity": 1,
+      "price": 24.99,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

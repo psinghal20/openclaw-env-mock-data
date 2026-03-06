@@ -1,0 +1,22 @@
+{
+  "order_id": "WMT-000060",
+  "persona_id": "persona_022",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2026-01-05T07:32:07",
+  "shipped_at": "2026-01-07T07:32:07",
+  "delivered_at": "2026-01-09T07:32:07",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "WMT00001501",
+      "name": "Fancy Feast Fancy Feast Gourmet Variety Pack",
+      "category": "Pets",
+      "quantity": 2,
+      "price": 25.04,
+      "subtotal": 50.08
+    }
+  ],
+  "total": 50.08,
+  "currency": "USD"
+}

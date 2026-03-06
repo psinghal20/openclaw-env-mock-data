@@ -1,0 +1,54 @@
+{
+  "order_id": "AMF000059",
+  "persona_id": "persona_014",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-01-10T00:42:15",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "af_900",
+      "name": "Organic Choice Fabric Softener",
+      "category": "Household",
+      "quantity": 3,
+      "price": 9.73,
+      "subtotal": 29.19
+    },
+    {
+      "product_id": "af_286",
+      "name": "Pure & Simple Tuna Steak",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 19.32,
+      "subtotal": 19.32
+    },
+    {
+      "product_id": "af_788",
+      "name": "Farm Fresh Organic Pancake Mix",
+      "category": "Breakfast",
+      "quantity": 1,
+      "price": 6.33,
+      "subtotal": 6.33
+    },
+    {
+      "product_id": "af_383",
+      "name": "Mountain Fresh Organic Apple Cider Vinegar",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 5.19,
+      "subtotal": 5.19
+    },
+    {
+      "product_id": "af_353",
+      "name": "Market Fresh All Purpose Flour",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 3.56,
+      "subtotal": 3.56
+    }
+  ],
+  "total": 63.59,
+  "currency": "USD"
+}

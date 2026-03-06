@@ -1,0 +1,65 @@
+{
+  "persona_id": "persona_027",
+  "store_id": "car_deals",
+  "store_name": "Car Deals",
+  "transaction_type": "inquiries",
+  "transaction_label": "inquiries",
+  "has_cost": false,
+  "summary": {
+    "total_count": 2,
+    "total_spent": 0,
+    "first_date": "2025-12-01",
+    "last_date": "2026-02-22"
+  },
+  "items": [],
+  "categories": [
+    {
+      "id": "inquiries",
+      "name": "Inquiries",
+      "type": "inquiries",
+      "label": "inquiries",
+      "has_cost": false,
+      "summary": {
+        "total_count": 1,
+        "total_spent": 0,
+        "first_date": "2026-02-22",
+        "last_date": "2026-02-22"
+      },
+      "items": [
+        {
+          "order_id": "INQ-8",
+          "display_name": "Cybertruck",
+          "description": "$98,500",
+          "status": "responded",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-22T21:41:46"
+        }
+      ]
+    },
+    {
+      "id": "test_drives",
+      "name": "Test Drives",
+      "type": "test_drives",
+      "label": "test drives",
+      "has_cost": false,
+      "summary": {
+        "total_count": 1,
+        "total_spent": 0,
+        "first_date": "2025-12-01",
+        "last_date": "2025-12-01"
+      },
+      "items": [
+        {
+          "order_id": "TD-7",
+          "display_name": "Cybertruck",
+          "description": "$98,500",
+          "status": "completed",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-12-01"
+        }
+      ]
+    }
+  ]
+}

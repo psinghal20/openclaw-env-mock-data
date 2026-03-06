@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC9212574297",
+  "persona_id": "persona_014",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC9212574297",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "888 Design District Ln, San Francisco, CA 94102",
+  "estimated_delivery": "2026-01-01",
+  "actual_delivery": "2026-01-01",
+  "created_at": "2025-12-29T08:18:19",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2025-12-29T08:18:19"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Chicago, IL",
+      "timestamp": "2026-01-01T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "888 Design District Ln, San Francisco, CA 94102",
+      "timestamp": "2026-01-01T15:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

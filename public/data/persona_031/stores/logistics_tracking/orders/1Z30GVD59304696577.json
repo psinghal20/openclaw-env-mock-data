@@ -1,0 +1,47 @@
+{
+  "order_id": "1Z30GVD59304696577",
+  "persona_id": "persona_031",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1Z30GVD59304696577",
+  "carrier": "UPS",
+  "status": "Delivered",
+  "origin": "Louisville, KY",
+  "destination": "999 Suburban Lane, Phoenix, AZ 85001",
+  "estimated_delivery": "2026-02-07T14:19:09",
+  "actual_delivery": "2026-02-07T14:19:09",
+  "created_at": "2026-02-01T14:19:09",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Louisville, KY",
+      "timestamp": "2026-02-01T14:19:09"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Louisville, KY",
+      "timestamp": "2026-02-02T14:19:09"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Portland, OR",
+      "location": "Portland, OR",
+      "timestamp": "2026-02-03T14:19:09"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "999 Suburban Lane, Phoenix, AZ 85001",
+      "timestamp": "2026-02-07T08:29:09"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "999 Suburban Lane, Phoenix, AZ 85001",
+      "timestamp": "2026-02-07T14:19:09"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,22 @@
+{
+  "order_id": "SPH000007",
+  "persona_id": "persona_010",
+  "store_id": "sephora",
+  "status": "delivered",
+  "created_at": "2025-12-23T00:38:33",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "SPH0241",
+      "name": "Overnight Mask",
+      "category": "Skincare",
+      "quantity": 1,
+      "price": 26.43,
+      "subtotal": 26.43
+    }
+  ],
+  "total": 26.43,
+  "currency": "USD"
+}

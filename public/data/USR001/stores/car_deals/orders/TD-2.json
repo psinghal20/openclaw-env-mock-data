@@ -1,0 +1,21 @@
+{
+  "order_id": "TD-2",
+  "persona_id": "USR001",
+  "store_id": "car_deals",
+  "type": "test_drive",
+  "status": "completed",
+  "scheduled_date": "2026-02-24",
+  "preferred_time": "10:00",
+  "notes": "Excited to test this vehicle",
+  "items": [
+    {
+      "product_id": "CAR841",
+      "name": "Model 3",
+      "quantity": 1,
+      "price": 32500.0,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

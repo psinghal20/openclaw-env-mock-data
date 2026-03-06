@@ -1,0 +1,25 @@
+{
+  "order_id": "GRM-6",
+  "persona_id": "persona_031",
+  "store_id": "pet_store",
+  "type": "grooming",
+  "status": "scheduled",
+  "appointment_date": "2026-01-04",
+  "appointment_time": "10:00",
+  "items": [
+    {
+      "product_id": "GRM002",
+      "name": "Basic Bath & Brush",
+      "description": "Bath with shampoo and conditioner plus brushing and blow dry",
+      "pet_name": "",
+      "pet_type": "",
+      "pet_breed": "",
+      "duration_minutes": "60",
+      "quantity": 1,
+      "price": 45.0,
+      "subtotal": 45.0
+    }
+  ],
+  "total": 45.0,
+  "currency": "USD"
+}

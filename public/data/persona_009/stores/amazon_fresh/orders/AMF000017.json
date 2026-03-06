@@ -1,0 +1,38 @@
+{
+  "order_id": "AMF000017",
+  "persona_id": "persona_009",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-02-16T09:18:45",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+  "items": [
+    {
+      "product_id": "af_1887",
+      "name": "Tyson Lobster Meat",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 27.35,
+      "subtotal": 27.35
+    },
+    {
+      "product_id": "af_165",
+      "name": "Fresh Farms Ginger",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.59,
+      "subtotal": 5.59
+    },
+    {
+      "product_id": "af_056",
+      "name": "Home Style Organic Watermelon",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 8.19,
+      "subtotal": 8.19
+    }
+  ],
+  "total": 41.13,
+  "currency": "USD"
+}

@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-10",
+  "persona_id": "persona_009",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "completed",
+  "scheduled_time": "2026-01-16T15:00:00",
+  "notes": "Looking at kitchen updates",
+  "items": [
+    {
+      "product_id": "15",
+      "name": "234 Williamsburg Waterfront",
+      "address": "234 Williamsburg Waterfront",
+      "city": "",
+      "price": 1450000.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

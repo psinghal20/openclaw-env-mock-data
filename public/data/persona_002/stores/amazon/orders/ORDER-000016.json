@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000016",
+  "persona_id": "persona_002",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-28T18:38:44",
+  "shipped_at": "2026-01-29T18:38:44",
+  "delivered_at": "2026-02-02T18:38:44",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "B0PCPT0004",
+      "name": "Sabrent Rocket 4 Plus SSD",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 168.47,
+      "subtotal": 168.47
+    }
+  ],
+  "total": 168.47,
+  "currency": "USD"
+}

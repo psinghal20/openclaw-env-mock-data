@@ -1,0 +1,38 @@
+{
+  "order_id": "AMF000022",
+  "persona_id": "persona_002",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-01-06T02:10:41",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "af_1102",
+      "name": "Bell & Evans Free Range Chicken Breast",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 16.61,
+      "subtotal": 16.61
+    },
+    {
+      "product_id": "af_652",
+      "name": "Fresh Farms Organic Instant Coffee",
+      "category": "Beverages",
+      "quantity": 2,
+      "price": 11.7,
+      "subtotal": 23.4
+    },
+    {
+      "product_id": "af_655",
+      "name": "Golden Harvest Organic Cold Brew Coffee",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 11.42,
+      "subtotal": 11.42
+    }
+  ],
+  "total": 51.43,
+  "currency": "USD"
+}

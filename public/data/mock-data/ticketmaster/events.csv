@@ -1,0 +1,91 @@
+id,name,date,time,venue_id,status,min_price,max_price,segment,genre,sub_genre,ticket_limit,on_sale_date,presale_date
+EVT001,Taylor Swift | The Eras Tour,2026-06-14,19:00,VEN002,on_sale,89.50,449.50,Music,Pop,Pop,4,2026-01-15,2026-01-10
+EVT002,Taylor Swift | The Eras Tour,2026-06-15,19:00,VEN002,on_sale,89.50,449.50,Music,Pop,Pop,4,2026-01-15,2026-01-10
+EVT003,Beyonce | Renaissance World Tour,2026-07-19,20:00,VEN001,on_sale,75.00,399.00,Music,R&B,R&B,6,2026-02-01,2026-01-25
+EVT004,Beyonce | Renaissance World Tour,2026-07-20,20:00,VEN001,limited,75.00,399.00,Music,R&B,R&B,6,2026-02-01,2026-01-25
+EVT005,Kendrick Lamar | Grand National Tour,2026-05-10,20:00,VEN011,on_sale,65.00,275.00,Music,Hip-Hop,Hip-Hop,8,2026-02-10,2026-02-05
+EVT006,Kendrick Lamar | Grand National Tour,2026-05-17,20:00,VEN005,on_sale,65.00,275.00,Music,Hip-Hop,Hip-Hop,8,2026-02-10,2026-02-05
+EVT007,Billie Eilish | Hit Me Hard and Soft Tour,2026-04-25,19:30,VEN001,on_sale,59.50,225.00,Music,Pop,Pop,6,2026-01-20,2026-01-15
+EVT008,Billie Eilish | Hit Me Hard and Soft Tour,2026-04-26,19:30,VEN001,limited,59.50,225.00,Music,Pop,Pop,6,2026-01-20,2026-01-15
+EVT009,Bad Bunny | Most Wanted Tour,2026-08-02,20:00,VEN012,on_sale,69.00,350.00,Music,Pop,Pop,6,2026-03-01,2026-02-25
+EVT010,Drake | Its All A Blur Tour,2026-09-12,20:30,VEN009,presale,79.00,325.00,Music,Hip-Hop,Hip-Hop,8,2026-04-01,2026-03-15
+EVT011,Adele | Weekends With Adele,2026-10-03,20:00,VEN014,on_sale,85.00,450.00,Music,Pop,Pop,4,2026-04-15,2026-04-10
+EVT012,The Weeknd | After Hours Til Dawn Tour,2026-06-28,20:00,VEN009,on_sale,55.00,295.00,Music,R&B,R&B,8,2026-02-15,2026-02-10
+EVT013,Morgan Wallen | One Night At A Time Tour,2026-07-04,19:00,VEN006,on_sale,45.00,199.00,Music,Country,Country,8,2026-02-01,2026-01-28
+EVT014,Morgan Wallen | One Night At A Time Tour,2026-07-11,19:00,VEN003,on_sale,55.00,175.00,Music,Country,Country,8,2026-02-01,2026-01-28
+EVT015,Zach Bryan | The Quittin Time Tour,2026-05-24,19:00,VEN003,sold_out,49.50,185.00,Music,Country,Country,6,2026-01-10,2026-01-05
+EVT016,Zach Bryan | The Quittin Time Tour,2026-06-07,19:00,VEN018,on_sale,49.50,185.00,Music,Country,Country,6,2026-01-10,2026-01-05
+EVT017,SZA | SOS Tour,2026-08-15,20:00,VEN005,on_sale,59.00,249.00,Music,R&B,R&B,6,2026-03-10,2026-03-05
+EVT018,Dua Lipa | Radical Optimism Tour,2026-09-20,20:00,VEN001,presale,65.00,295.00,Music,Pop,Pop,6,2026-04-20,2026-03-20
+EVT019,Tyler The Creator | Chromakopia Tour,2026-04-12,20:00,VEN010,on_sale,55.00,195.00,Music,Hip-Hop,Hip-Hop,8,2026-01-25,2026-01-20
+EVT020,Sabrina Carpenter | Short N Sweet Tour,2026-05-03,19:30,VEN017,sold_out,49.50,199.00,Music,Pop,Pop,4,2026-01-05,2025-12-30
+EVT021,Sabrina Carpenter | Short N Sweet Tour,2026-05-31,19:30,VEN007,on_sale,49.50,199.00,Music,Pop,Pop,4,2026-01-05,2025-12-30
+EVT022,Chappell Roan | The Midwest Princess Tour,2026-06-21,20:00,VEN016,sold_out,45.00,149.00,Music,Pop,Pop,4,2026-01-15,2026-01-10
+EVT023,Chappell Roan | The Midwest Princess Tour,2026-07-05,20:00,VEN010,on_sale,45.00,149.00,Music,Pop,Pop,4,2026-01-15,2026-01-10
+EVT024,Foo Fighters | Everything Or Nothing At All Tour,2026-08-22,19:30,VEN003,on_sale,59.50,225.00,Music,Rock,Rock,8,2026-03-15,2026-03-10
+EVT025,Foo Fighters | Everything Or Nothing At All Tour,2026-08-29,19:30,VEN018,on_sale,59.50,225.00,Music,Rock,Rock,8,2026-03-15,2026-03-10
+EVT026,Radiohead | In Rainbows Anniversary Tour,2026-10-10,20:00,VEN017,presale,75.00,250.00,Music,Rock,Rock,4,2026-05-01,2026-04-15
+EVT027,Red Hot Chili Peppers | Unlimited Love Tour,2026-07-26,19:00,VEN002,on_sale,65.00,275.00,Music,Rock,Rock,8,2026-03-01,2026-02-25
+EVT028,Coldplay | Music of the Spheres Tour,2026-06-06,19:30,VEN004,on_sale,55.00,249.00,Music,Rock,Rock,6,2026-02-01,2026-01-28
+EVT029,Green Day | The Saviors Tour,2026-08-08,19:00,VEN008,on_sale,49.50,189.00,Music,Rock,Rock,8,2026-03-20,2026-03-15
+EVT030,Metallica | M72 World Tour,2026-09-06,18:30,VEN002,on_sale,89.50,350.00,Music,Rock,Rock,6,2026-04-01,2026-03-25
+EVT031,Imagine Dragons | Loom World Tour,2026-05-17,19:30,VEN008,on_sale,45.00,195.00,Music,Rock,Rock,8,2026-02-15,2026-02-10
+EVT032,The Rolling Stones | Hackney Diamonds Tour,2026-10-24,19:00,VEN001,presale,99.50,500.00,Music,Rock,Rock,4,2026-06-01,2026-05-15
+EVT033,Lakers vs Bulls,2026-03-15,19:30,VEN014,on_sale,45.00,350.00,Sports,NBA,NBA,8,2026-01-10,
+EVT034,Lakers vs Warriors,2026-03-22,19:30,VEN014,on_sale,55.00,425.00,Sports,NBA,NBA,8,2026-01-10,
+EVT035,Lakers vs Heat,2026-04-05,17:00,VEN014,on_sale,40.00,295.00,Sports,NBA,NBA,8,2026-01-10,
+EVT036,Bulls vs Lakers,2026-03-28,19:00,VEN005,on_sale,35.00,275.00,Sports,NBA,NBA,8,2026-01-10,
+EVT037,Warriors vs Lakers,2026-04-11,19:30,VEN011,on_sale,50.00,375.00,Sports,NBA,NBA,8,2026-01-10,
+EVT038,Heat vs Bulls,2026-04-19,19:00,VEN012,on_sale,30.00,225.00,Sports,NBA,NBA,8,2026-01-10,
+EVT039,Yankees vs Red Sox,2026-06-20,19:05,VEN001,on_sale,35.00,250.00,Sports,MLB,MLB,8,2026-02-15,
+EVT040,Yankees vs Red Sox,2026-06-21,13:05,VEN001,on_sale,35.00,250.00,Sports,MLB,MLB,8,2026-02-15,
+EVT041,Red Sox vs Yankees,2026-07-18,19:05,VEN004,on_sale,30.00,225.00,Sports,MLB,MLB,8,2026-02-15,
+EVT042,Red Sox vs Yankees,2026-07-19,16:05,VEN004,on_sale,30.00,225.00,Sports,MLB,MLB,8,2026-02-15,
+EVT043,Cubs vs Red Sox,2026-08-01,14:20,VEN015,on_sale,25.00,195.00,Sports,MLB,MLB,8,2026-02-15,
+EVT044,Astros vs Yankees,2026-08-15,19:10,VEN013,on_sale,28.00,210.00,Sports,MLB,MLB,8,2026-02-15,
+EVT045,Packers vs Cowboys,2026-09-14,16:25,VEN002,on_sale,95.00,550.00,Sports,NFL,NFL,4,2026-05-01,
+EVT046,Packers vs Bears,2026-10-18,12:00,VEN015,on_sale,75.00,425.00,Sports,NFL,NFL,4,2026-05-01,
+EVT047,Cowboys vs Giants,2026-11-01,20:15,VEN001,presale,85.00,475.00,Sports,NFL,NFL,4,2026-05-15,2026-05-01
+EVT048,Lakers vs Celtics,2026-12-25,17:00,VEN014,presale,125.00,650.00,Sports,NBA,NBA,4,2026-08-01,2026-07-15
+EVT049,Warriors vs Celtics,2026-11-15,19:30,VEN011,on_sale,55.00,350.00,Sports,NBA,NBA,8,2026-01-10,
+EVT050,Yankees Home Opener,2026-04-03,13:05,VEN001,sold_out,45.00,300.00,Sports,MLB,MLB,8,2026-02-15,
+EVT051,Red Sox Home Opener,2026-04-07,14:05,VEN004,limited,40.00,275.00,Sports,MLB,MLB,8,2026-02-15,
+EVT052,Astros vs Cubs,2026-09-05,19:10,VEN013,on_sale,22.00,175.00,Sports,MLB,MLB,8,2026-02-15,
+EVT053,Cowboys vs Eagles,2026-12-07,16:25,VEN002,on_sale,110.00,575.00,Sports,NFL,NFL,4,2026-05-01,
+EVT054,Packers vs Vikings,2026-11-22,12:00,VEN002,postponed,80.00,400.00,Sports,NFL,NFL,4,2026-05-01,
+EVT055,Heat vs Celtics,2026-05-02,19:30,VEN012,cancelled,45.00,325.00,Sports,NBA,NBA,8,2026-01-10,
+EVT056,Hamilton,2026-04-05,14:00,VEN017,on_sale,99.00,399.00,Arts & Theater,Musical,Musical,6,2026-01-15,2026-01-10
+EVT057,Hamilton,2026-04-05,20:00,VEN017,on_sale,99.00,399.00,Arts & Theater,Musical,Musical,6,2026-01-15,2026-01-10
+EVT058,Hamilton,2026-04-12,14:00,VEN017,on_sale,99.00,399.00,Arts & Theater,Musical,Musical,6,2026-01-15,2026-01-10
+EVT059,Hamilton,2026-04-12,20:00,VEN017,limited,99.00,399.00,Arts & Theater,Musical,Musical,6,2026-01-15,2026-01-10
+EVT060,Wicked,2026-05-10,14:00,VEN007,on_sale,69.00,299.00,Arts & Theater,Musical,Musical,6,2026-02-01,2026-01-25
+EVT061,Wicked,2026-05-10,19:30,VEN007,on_sale,69.00,299.00,Arts & Theater,Musical,Musical,6,2026-02-01,2026-01-25
+EVT062,Wicked,2026-06-14,14:00,VEN017,on_sale,79.00,349.00,Arts & Theater,Musical,Musical,6,2026-02-01,2026-01-25
+EVT063,The Lion King,2026-05-23,14:00,VEN017,on_sale,79.00,325.00,Arts & Theater,Musical,Musical,6,2026-02-10,2026-02-05
+EVT064,The Lion King,2026-05-23,19:30,VEN017,on_sale,79.00,325.00,Arts & Theater,Musical,Musical,6,2026-02-10,2026-02-05
+EVT065,The Lion King,2026-06-20,14:00,VEN007,on_sale,69.00,299.00,Arts & Theater,Musical,Musical,6,2026-02-10,2026-02-05
+EVT066,Six The Musical,2026-04-19,14:00,VEN006,on_sale,49.00,175.00,Arts & Theater,Musical,Musical,8,2026-01-20,2026-01-15
+EVT067,Six The Musical,2026-04-19,19:30,VEN006,on_sale,49.00,175.00,Arts & Theater,Musical,Musical,8,2026-01-20,2026-01-15
+EVT068,Six The Musical,2026-05-17,14:00,VEN010,on_sale,55.00,189.00,Arts & Theater,Musical,Musical,8,2026-01-20,2026-01-15
+EVT069,Hamilton,2026-08-15,20:00,VEN006,presale,89.00,375.00,Arts & Theater,Musical,Musical,6,2026-04-01,2026-03-15
+EVT070,Wicked,2026-09-06,19:30,VEN006,presale,65.00,279.00,Arts & Theater,Musical,Musical,6,2026-04-15,2026-04-01
+EVT071,John Mulaney | Everybody's In LA,2026-04-18,20:00,VEN017,on_sale,55.00,149.00,Comedy,Stand-Up,Stand-Up,6,2026-01-25,2026-01-20
+EVT072,John Mulaney | Everybody's In LA,2026-04-19,20:00,VEN017,sold_out,55.00,149.00,Comedy,Stand-Up,Stand-Up,6,2026-01-25,2026-01-20
+EVT073,Trevor Noah | Off The Record Tour,2026-05-09,20:00,VEN010,on_sale,49.50,135.00,Comedy,Stand-Up,Stand-Up,8,2026-02-01,2026-01-28
+EVT074,Nate Bargatze | Big Dumb Eyes Tour,2026-06-13,19:30,VEN006,on_sale,45.00,125.00,Comedy,Stand-Up,Stand-Up,8,2026-02-15,2026-02-10
+EVT075,Nate Bargatze | Big Dumb Eyes Tour,2026-06-27,19:30,VEN007,on_sale,45.00,125.00,Comedy,Stand-Up,Stand-Up,8,2026-02-15,2026-02-10
+EVT076,Matt Rife | ProbleMATTic World Tour,2026-07-12,20:00,VEN008,on_sale,49.50,175.00,Comedy,Stand-Up,Stand-Up,6,2026-03-01,2026-02-25
+EVT077,Ali Wong | Single Lady Tour,2026-08-09,20:00,VEN016,on_sale,59.00,185.00,Comedy,Stand-Up,Stand-Up,6,2026-03-15,2026-03-10
+EVT078,Shane Gillis | Shane Gillis Live,2026-09-19,20:00,VEN010,on_sale,45.00,125.00,Comedy,Stand-Up,Stand-Up,8,2026-04-01,2026-03-25
+EVT079,John Mulaney | Everybody's In LA,2026-10-11,20:00,VEN005,on_sale,55.00,149.00,Comedy,Stand-Up,Stand-Up,6,2026-05-01,2026-04-25
+EVT080,Trevor Noah | Off The Record Tour,2026-11-08,20:00,VEN007,cancelled,49.50,135.00,Comedy,Stand-Up,Stand-Up,8,2026-02-01,2026-01-28
+EVT081,Disney On Ice | Frozen & Friends,2026-03-21,14:00,VEN005,on_sale,25.00,95.00,Family,Show,Show,8,2026-01-05,
+EVT082,Disney On Ice | Frozen & Friends,2026-03-21,18:00,VEN005,on_sale,25.00,95.00,Family,Show,Show,8,2026-01-05,
+EVT083,Disney On Ice | Frozen & Friends,2026-03-22,11:00,VEN005,on_sale,25.00,95.00,Family,Show,Show,8,2026-01-05,
+EVT084,Cirque du Soleil | Kooza,2026-04-04,19:30,VEN009,on_sale,69.00,195.00,Family,Show,Show,6,2026-01-15,2026-01-10
+EVT085,Cirque du Soleil | Kooza,2026-04-05,14:00,VEN009,on_sale,69.00,195.00,Family,Show,Show,6,2026-01-15,2026-01-10
+EVT086,Disney On Ice | Moana & Friends,2026-05-16,14:00,VEN012,on_sale,25.00,89.00,Family,Show,Show,8,2026-02-01,
+EVT087,Disney On Ice | Moana & Friends,2026-05-16,18:00,VEN012,limited,25.00,89.00,Family,Show,Show,8,2026-02-01,
+EVT088,Cirque du Soleil | Alegria,2026-06-06,19:30,VEN017,on_sale,75.00,225.00,Family,Show,Show,6,2026-02-15,2026-02-10
+EVT089,Cirque du Soleil | Alegria,2026-06-07,14:00,VEN017,on_sale,75.00,225.00,Family,Show,Show,6,2026-02-15,2026-02-10
+EVT090,Disney On Ice | Encanto Adventure,2026-11-28,14:00,VEN013,postponed,25.00,89.00,Family,Show,Show,8,2026-07-01,

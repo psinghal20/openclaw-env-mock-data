@@ -1,0 +1,38 @@
+{
+  "order_id": "FRD000031",
+  "persona_id": "persona_016",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-11-21T23:33:52",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "fd_1733",
+      "name": "Organic Valley Fresh Blueberries",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 0.98,
+      "subtotal": 0.98
+    },
+    {
+      "product_id": "fd_807",
+      "name": "Farm Fresh Black Pepper",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 5.64,
+      "subtotal": 5.64
+    },
+    {
+      "product_id": "fd_068",
+      "name": "Local Pride Cherries",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 19.26,
+      "subtotal": 19.26
+    }
+  ],
+  "total": 25.88,
+  "currency": "USD"
+}

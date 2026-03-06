@@ -1,0 +1,38 @@
+{
+  "order_id": "AMF000090",
+  "persona_id": "persona_031",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-11-16T02:53:16",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "af_963",
+      "name": "Fresh Farms Dog Treats",
+      "category": "Pet",
+      "quantity": 1,
+      "price": 9.97,
+      "subtotal": 9.97
+    },
+    {
+      "product_id": "af_1034",
+      "name": "Fresh Express Chanterelle Mushrooms",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 10.53,
+      "subtotal": 10.53
+    },
+    {
+      "product_id": "af_143",
+      "name": "Market Fresh Cauliflower",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.05,
+      "subtotal": 4.05
+    }
+  ],
+  "total": 24.55,
+  "currency": "USD"
+}

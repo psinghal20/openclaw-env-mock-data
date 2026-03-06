@@ -1,0 +1,38 @@
+{
+  "order_id": "FRD000017",
+  "persona_id": "persona_010",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-11-14T19:56:42",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "fd_746",
+      "name": "Fresh Farms Cheese Dip",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 5.64,
+      "subtotal": 5.64
+    },
+    {
+      "product_id": "fd_0990",
+      "name": "Earthbound Farm Mangosteen",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 3.97,
+      "subtotal": 3.97
+    },
+    {
+      "product_id": "fd_933",
+      "name": "Premium Select Organic Diapers",
+      "category": "Baby",
+      "quantity": 1,
+      "price": 42.87,
+      "subtotal": 42.87
+    }
+  ],
+  "total": 52.48,
+  "currency": "USD"
+}

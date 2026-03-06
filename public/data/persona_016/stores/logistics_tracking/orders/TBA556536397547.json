@@ -1,0 +1,47 @@
+{
+  "order_id": "TBA556536397547",
+  "persona_id": "persona_016",
+  "store_id": "logistics_tracking",
+  "tracking_number": "TBA556536397547",
+  "carrier": "Amazon Logistics",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "222 Tech Campus Way, Austin, TX 78701",
+  "estimated_delivery": "2026-01-19T11:03:10",
+  "actual_delivery": "2026-01-19T11:03:10",
+  "created_at": "2026-01-14T11:03:10",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-01-14T11:03:10"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-01-15T11:03:10"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Nashville, TN",
+      "location": "Nashville, TN",
+      "timestamp": "2026-01-16T11:03:10"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2026-01-19T08:16:10"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2026-01-19T11:03:10"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,38 @@
+{
+  "order_id": "AMF000006",
+  "persona_id": "USR001",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-01-06T00:58:20",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "af_676",
+      "name": "Fresh Farms Soda Ginger Ale",
+      "category": "Beverages",
+      "quantity": 3,
+      "price": 1.67,
+      "subtotal": 5.01
+    },
+    {
+      "product_id": "af_471",
+      "name": "Golden Harvest Organic Applesauce",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 6.1,
+      "subtotal": 6.1
+    },
+    {
+      "product_id": "af_841",
+      "name": "Heritage Foods Organic Rosemary",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 6.07,
+      "subtotal": 6.07
+    }
+  ],
+  "total": 17.18,
+  "currency": "USD"
+}

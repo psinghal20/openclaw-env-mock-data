@@ -1,0 +1,30 @@
+{
+  "order_id": "ORDER-000084",
+  "persona_id": "persona_027",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-12-14T11:27:57",
+  "shipped_at": "2025-12-15T11:27:57",
+  "delivered_at": "2025-12-20T11:27:57",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "B0BDGI168K",
+      "name": "Lacrosse Ball Set (2 pack)",
+      "category": "Sports & Outdoors",
+      "quantity": 1,
+      "price": 9.99,
+      "subtotal": 9.99
+    },
+    {
+      "product_id": "B0C8GJ857L",
+      "name": "Krylon Fusion All-In-One Spray Paint 12 oz",
+      "category": "Tools & Home Improvement",
+      "quantity": 1,
+      "price": 8.98,
+      "subtotal": 8.98
+    }
+  ],
+  "total": 18.97,
+  "currency": "USD"
+}

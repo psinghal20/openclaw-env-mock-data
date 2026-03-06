@@ -1,0 +1,47 @@
+{
+  "order_id": "TBA062926288035",
+  "persona_id": "persona_010",
+  "store_id": "logistics_tracking",
+  "tracking_number": "TBA062926288035",
+  "carrier": "Amazon Logistics",
+  "status": "Delivered",
+  "origin": "Dallas, TX",
+  "destination": "321 French Quarter Ave, New Orleans, LA 70116",
+  "estimated_delivery": "2026-03-07T06:27:26",
+  "actual_delivery": "2026-03-07T06:27:26",
+  "created_at": "2026-03-02T06:27:26",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Dallas, TX",
+      "timestamp": "2026-03-02T06:27:26"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Dallas, TX",
+      "timestamp": "2026-03-05T06:27:26"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Denver, CO",
+      "location": "Denver, CO",
+      "timestamp": "2026-03-07T06:27:26"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2026-03-07T08:09:26"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2026-03-07T06:27:26"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

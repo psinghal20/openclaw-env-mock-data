@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000009",
+  "persona_id": "persona_002",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-30T20:52:54",
+  "shipped_at": "2026-02-01T20:52:54",
+  "delivered_at": "2026-02-06T20:52:54",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "B0C6GK724K",
+      "name": "UGREEN USB-C Hub 10-in-1",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 49.99,
+      "subtotal": 49.99
+    }
+  ],
+  "total": 49.99,
+  "currency": "USD"
+}

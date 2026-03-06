@@ -1,0 +1,38 @@
+{
+  "order_id": "FRD000014",
+  "persona_id": "persona_010",
+  "store_id": "fresh_direct",
+  "status": "shipped",
+  "created_at": "2026-03-04T09:15:04",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "fd_217",
+      "name": "Mountain Fresh Organic Yogurt",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 1.36,
+      "subtotal": 1.36
+    },
+    {
+      "product_id": "fd_616",
+      "name": "Fresh Farms Organic Bottled Water",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 1.7,
+      "subtotal": 1.7
+    },
+    {
+      "product_id": "fd_1024",
+      "name": "Local Farm Fresh Chervil",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 12.33,
+      "subtotal": 12.33
+    }
+  ],
+  "total": 15.39,
+  "currency": "USD"
+}

@@ -1,0 +1,47 @@
+{
+  "order_id": "9487700115223030618649",
+  "persona_id": "persona_009",
+  "store_id": "logistics_tracking",
+  "tracking_number": "9487700115223030618649",
+  "carrier": "USPS",
+  "status": "Delivered",
+  "origin": "Louisville, KY",
+  "destination": "789 Veterans Blvd, Tampa, FL 33602",
+  "estimated_delivery": "2026-02-05T12:55:34",
+  "actual_delivery": "2026-02-05T12:55:34",
+  "created_at": "2026-01-31T12:55:34",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Louisville, KY",
+      "timestamp": "2026-01-31T12:55:34"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Louisville, KY",
+      "timestamp": "2026-02-02T12:55:34"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Nashville, TN",
+      "location": "Nashville, TN",
+      "timestamp": "2026-02-04T12:55:34"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "789 Veterans Blvd, Tampa, FL 33602",
+      "timestamp": "2026-02-05T08:06:34"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "789 Veterans Blvd, Tampa, FL 33602",
+      "timestamp": "2026-02-05T12:55:34"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

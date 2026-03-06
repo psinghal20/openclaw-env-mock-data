@@ -1,0 +1,22 @@
+{
+  "order_id": "TGT-000042",
+  "persona_id": "persona_014",
+  "store_id": "target",
+  "status": "delivered",
+  "created_at": "2026-02-05T16:33:38",
+  "shipped_at": "2026-02-06T16:33:38",
+  "delivered_at": "2026-02-10T16:33:38",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "TGT00002880",
+      "name": "Product TGT00002880",
+      "category": "",
+      "quantity": 1,
+      "price": 90.03,
+      "subtotal": 90.03
+    }
+  ],
+  "total": 90.03,
+  "currency": "USD"
+}

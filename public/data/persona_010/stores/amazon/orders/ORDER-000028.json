@@ -1,0 +1,30 @@
+{
+  "order_id": "ORDER-000028",
+  "persona_id": "persona_010",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-02-04T10:41:05",
+  "shipped_at": "2026-02-06T10:41:05",
+  "delivered_at": "2026-02-08T10:41:05",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "B073709724",
+      "name": "Breville Die-Cast 4-Slice Smart Toaster",
+      "category": "Home & Kitchen",
+      "quantity": 1,
+      "price": 181.46,
+      "subtotal": 181.46
+    },
+    {
+      "product_id": "B093394260",
+      "name": "Breville Scraper Mixer Pro",
+      "category": "Home & Kitchen",
+      "quantity": 1,
+      "price": 381.12,
+      "subtotal": 381.12
+    }
+  ],
+  "total": 562.58,
+  "currency": "USD"
+}

@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC8091096597",
+  "persona_id": "persona_023",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC8091096597",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "777 East Side Ave, Cleveland, OH 44114",
+  "estimated_delivery": "2025-12-18",
+  "actual_delivery": "2025-12-18",
+  "created_at": "2025-12-18T10:14:44",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2025-12-18T10:14:44"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Chicago, IL",
+      "timestamp": "2025-12-18T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "777 East Side Ave, Cleveland, OH 44114",
+      "timestamp": "2025-12-18T11:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

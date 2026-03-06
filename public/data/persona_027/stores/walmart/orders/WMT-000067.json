@@ -1,0 +1,30 @@
+{
+  "order_id": "WMT-000067",
+  "persona_id": "persona_027",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2025-12-19T20:03:59",
+  "shipped_at": "2025-12-22T20:03:59",
+  "delivered_at": "2025-12-25T20:03:59",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "WMT00001203",
+      "name": "Barbie Barbie Camper Van",
+      "category": "Toys",
+      "quantity": 3,
+      "price": 101.19,
+      "subtotal": 303.57
+    },
+    {
+      "product_id": "WMT00000324",
+      "name": "Daily Delight Breakfast Bars",
+      "category": "Grocery",
+      "quantity": 1,
+      "price": 5.59,
+      "subtotal": 5.59
+    }
+  ],
+  "total": 309.16,
+  "currency": "USD"
+}

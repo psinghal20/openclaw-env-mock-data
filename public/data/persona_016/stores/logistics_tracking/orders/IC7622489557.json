@@ -1,0 +1,35 @@
+{
+  "order_id": "IC7622489557",
+  "persona_id": "persona_016",
+  "store_id": "logistics_tracking",
+  "tracking_number": "IC7622489557",
+  "carrier": "Instacart",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "222 Tech Campus Way, Austin, TX 78701",
+  "estimated_delivery": "2025-12-30",
+  "actual_delivery": "2025-12-30",
+  "created_at": "2025-12-30T03:11:14",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2025-12-30T03:11:14"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Atlanta, GA",
+      "timestamp": "2025-12-30T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2025-12-30T14:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

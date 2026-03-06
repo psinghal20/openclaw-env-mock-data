@@ -1,0 +1,47 @@
+{
+  "order_id": "703863418126",
+  "persona_id": "persona_010",
+  "store_id": "logistics_tracking",
+  "tracking_number": "703863418126",
+  "carrier": "FedEx",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "321 French Quarter Ave, New Orleans, LA 70116",
+  "estimated_delivery": "2025-11-28T02:00:25",
+  "actual_delivery": "2025-11-28T02:00:25",
+  "created_at": "2025-11-23T02:00:25",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2025-11-23T02:00:25"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Chicago, IL",
+      "timestamp": "2025-11-25T02:00:25"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Charlotte, NC",
+      "location": "Charlotte, NC",
+      "timestamp": "2025-11-26T02:00:25"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2025-11-28T08:30:25"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2025-11-28T02:00:25"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

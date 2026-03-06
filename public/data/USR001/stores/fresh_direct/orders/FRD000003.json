@@ -1,0 +1,78 @@
+{
+  "order_id": "FRD000003",
+  "persona_id": "USR001",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2026-02-19T21:19:27",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "fd_631",
+      "name": "Farm Fresh Organic Iced Tea",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 6.32,
+      "subtotal": 6.32
+    },
+    {
+      "product_id": "fd_123",
+      "name": "Mountain Fresh Organic Mushrooms",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.6,
+      "subtotal": 5.6
+    },
+    {
+      "product_id": "fd_068",
+      "name": "Local Pride Cherries",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.57,
+      "subtotal": 7.57
+    },
+    {
+      "product_id": "fd_1649",
+      "name": "Organic Valley Red Onion",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 3.08,
+      "subtotal": 3.08
+    },
+    {
+      "product_id": "fd_378",
+      "name": "Premium Select Coconut Oil",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 6.49,
+      "subtotal": 6.49
+    },
+    {
+      "product_id": "fd_0977",
+      "name": "Taylor Farms Passion Fruit",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.86,
+      "subtotal": 6.86
+    },
+    {
+      "product_id": "fd_111",
+      "name": "Premium Select Onions",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.5,
+      "subtotal": 2.5
+    },
+    {
+      "product_id": "fd_271",
+      "name": "Organic Choice Chicken Wings",
+      "category": "Meat & Seafood",
+      "quantity": 3,
+      "price": 16.02,
+      "subtotal": 48.06
+    }
+  ],
+  "total": 86.48,
+  "currency": "USD"
+}

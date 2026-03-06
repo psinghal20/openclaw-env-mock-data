@@ -1,0 +1,22 @@
+{
+  "order_id": "WMT-000083",
+  "persona_id": "persona_031",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2025-12-27T23:19:28",
+  "shipped_at": "2025-12-30T23:19:28",
+  "delivered_at": "2026-01-03T23:19:28",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "WMT00001313",
+      "name": "Big Time Toys Sea Monkeys Ocean Zoo",
+      "category": "Toys",
+      "quantity": 1,
+      "price": 15.41,
+      "subtotal": 15.41
+    }
+  ],
+  "total": 15.41,
+  "currency": "USD"
+}

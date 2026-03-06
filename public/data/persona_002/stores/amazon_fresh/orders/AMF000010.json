@@ -1,0 +1,78 @@
+{
+  "order_id": "AMF000010",
+  "persona_id": "persona_002",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-01-24T22:38:34",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "af_551",
+      "name": "Golden Harvest Frozen Mixed Berries",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 7.0,
+      "subtotal": 7.0
+    },
+    {
+      "product_id": "af_2045",
+      "name": "Tyson Frozen Supreme Pizza",
+      "category": "Frozen",
+      "quantity": 2,
+      "price": 8.54,
+      "subtotal": 17.08
+    },
+    {
+      "product_id": "af_613",
+      "name": "Daily Delight Ice Cream Sandwiches",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 6.54,
+      "subtotal": 6.54
+    },
+    {
+      "product_id": "af_2054",
+      "name": "Birds Eye Frozen Popcorn Shrimp",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 9.6,
+      "subtotal": 9.6
+    },
+    {
+      "product_id": "af_276",
+      "name": "Fresh Farms Whole Chicken",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 5.53,
+      "subtotal": 5.53
+    },
+    {
+      "product_id": "af_547",
+      "name": "Fresh Farms Frozen Blueberries",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 5.91,
+      "subtotal": 5.91
+    },
+    {
+      "product_id": "af_1345",
+      "name": "RXBar Cassava Chips",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 11.1,
+      "subtotal": 11.1
+    },
+    {
+      "product_id": "af_550",
+      "name": "Country Best Frozen Mixed Berries",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 7.39,
+      "subtotal": 7.39
+    }
+  ],
+  "total": 70.15,
+  "currency": "USD"
+}

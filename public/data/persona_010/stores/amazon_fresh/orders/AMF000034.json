@@ -1,0 +1,94 @@
+{
+  "order_id": "AMF000034",
+  "persona_id": "persona_010",
+  "store_id": "amazon_fresh",
+  "status": "cancelled",
+  "created_at": "2025-12-14T05:42:51",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "af_136",
+      "name": "Mountain Fresh Lettuce",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.52,
+      "subtotal": 2.52
+    },
+    {
+      "product_id": "af_587",
+      "name": "Heritage Foods Organic Frozen Lasagna",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 16.04,
+      "subtotal": 16.04
+    },
+    {
+      "product_id": "af_1733",
+      "name": "Organic Valley Fresh Blueberries",
+      "category": "Produce",
+      "quantity": 2,
+      "price": 0.98,
+      "subtotal": 1.96
+    },
+    {
+      "product_id": "af_201",
+      "name": "Fresh Farms Feta Cheese",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 6.76,
+      "subtotal": 6.76
+    },
+    {
+      "product_id": "af_217",
+      "name": "Mountain Fresh Organic Yogurt",
+      "category": "Dairy",
+      "quantity": 2,
+      "price": 1.45,
+      "subtotal": 2.9
+    },
+    {
+      "product_id": "af_621",
+      "name": "Country Best Organic Apple Juice",
+      "category": "Beverages",
+      "quantity": 3,
+      "price": 6.93,
+      "subtotal": 20.79
+    },
+    {
+      "product_id": "af_0998",
+      "name": "Cal-Organic Kohlrabi",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.82,
+      "subtotal": 4.82
+    },
+    {
+      "product_id": "af_1726",
+      "name": "Driscoll's Fresh Coconut",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.59,
+      "subtotal": 6.59
+    },
+    {
+      "product_id": "af_708",
+      "name": "Mountain Fresh Graham Crackers",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 3.99,
+      "subtotal": 3.99
+    },
+    {
+      "product_id": "af_411",
+      "name": "Heritage Foods Organic Honey",
+      "category": "Pantry",
+      "quantity": 2,
+      "price": 11.29,
+      "subtotal": 22.58
+    }
+  ],
+  "total": 88.95,
+  "currency": "USD"
+}

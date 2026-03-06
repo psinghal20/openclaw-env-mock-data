@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000071",
+  "persona_id": "persona_023",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-02-22T02:49:22",
+  "shipped_at": "2026-02-24T02:49:22",
+  "delivered_at": "2026-02-26T02:49:22",
+  "shipping_address": "777 East Side Ave, Cleveland, OH 44114",
+  "items": [
+    {
+      "product_id": "B0AMZN1809",
+      "name": "Glorious PC Gaming Wrist Rest",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 29.99,
+      "subtotal": 29.99
+    }
+  ],
+  "total": 29.99,
+  "currency": "USD"
+}

@@ -1,0 +1,20 @@
+{
+  "order_id": "INQ-8",
+  "persona_id": "persona_027",
+  "store_id": "car_deals",
+  "type": "inquiry",
+  "status": "responded",
+  "created_at": "2026-02-22T21:41:46",
+  "message": "Can you tell me more about the features and options on this vehicle?",
+  "items": [
+    {
+      "product_id": "CAR175",
+      "name": "Cybertruck",
+      "quantity": 1,
+      "price": 98500.0,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

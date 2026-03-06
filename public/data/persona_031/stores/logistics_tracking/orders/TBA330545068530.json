@@ -1,0 +1,47 @@
+{
+  "order_id": "TBA330545068530",
+  "persona_id": "persona_031",
+  "store_id": "logistics_tracking",
+  "tracking_number": "TBA330545068530",
+  "carrier": "Amazon Logistics",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "999 Suburban Lane, Phoenix, AZ 85001",
+  "estimated_delivery": "2025-12-17T20:48:02",
+  "actual_delivery": "2025-12-17T20:48:02",
+  "created_at": "2025-12-09T20:48:02",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2025-12-09T20:48:02"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Chicago, IL",
+      "timestamp": "2025-12-12T20:48:02"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Portland, OR",
+      "location": "Portland, OR",
+      "timestamp": "2025-12-13T20:48:02"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "999 Suburban Lane, Phoenix, AZ 85001",
+      "timestamp": "2025-12-17T08:12:02"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "999 Suburban Lane, Phoenix, AZ 85001",
+      "timestamp": "2025-12-17T20:48:02"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

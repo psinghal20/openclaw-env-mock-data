@@ -1,0 +1,129 @@
+{
+  "persona_id": "persona_013",
+  "store_id": "amazon",
+  "store_name": "Amazon",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 6,
+    "total_spent": 1897.08,
+    "first_date": "2025-11-20",
+    "last_date": "2026-01-27"
+  },
+  "items": [
+    {
+      "order_id": "ORDER-000036",
+      "status": "delivered",
+      "total": 40.0,
+      "item_count": 1,
+      "created_at": "2026-01-27T09:02:19",
+      "item_preview": "YETI Rambler 26 oz Bottle"
+    },
+    {
+      "order_id": "ORDER-000035",
+      "status": "cancelled",
+      "total": 95.0,
+      "item_count": 1,
+      "created_at": "2026-01-05T05:56:04",
+      "item_preview": "Rogue Monster Bands Set"
+    },
+    {
+      "order_id": "ORDER-000038",
+      "status": "delivered",
+      "total": 429.0,
+      "item_count": 1,
+      "created_at": "2025-12-24T17:28:34",
+      "item_preview": "Bowflex SelectTech 552 Dumbbells"
+    },
+    {
+      "order_id": "ORDER-000034",
+      "status": "delivered",
+      "total": 179.89,
+      "item_count": 2,
+      "created_at": "2025-12-05T11:47:27",
+      "item_preview": "Chirp Wheel+ 3-Pack, RAD Roller Original"
+    },
+    {
+      "order_id": "ORDER-000037",
+      "status": "delivered",
+      "total": 138.21,
+      "item_count": 2,
+      "created_at": "2025-12-03T01:40:06",
+      "item_preview": "Pso-Rite Psoas Muscle Release Tool, Panini NBA Trading Cards Box"
+    },
+    {
+      "order_id": "ORDER-000033",
+      "status": "cancelled",
+      "total": 1014.98,
+      "item_count": 3,
+      "created_at": "2025-11-20T14:53:02",
+      "item_preview": "Montblanc Meisterst\u00fcck Classique Ballpoint, Lacrosse Ball Set (2 pack), ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 1897.08,
+        "first_date": "2025-11-20",
+        "last_date": "2026-01-27"
+      },
+      "items": [
+        {
+          "order_id": "ORDER-000036",
+          "status": "delivered",
+          "total": 40.0,
+          "item_count": 1,
+          "created_at": "2026-01-27T09:02:19",
+          "item_preview": "YETI Rambler 26 oz Bottle"
+        },
+        {
+          "order_id": "ORDER-000035",
+          "status": "cancelled",
+          "total": 95.0,
+          "item_count": 1,
+          "created_at": "2026-01-05T05:56:04",
+          "item_preview": "Rogue Monster Bands Set"
+        },
+        {
+          "order_id": "ORDER-000038",
+          "status": "delivered",
+          "total": 429.0,
+          "item_count": 1,
+          "created_at": "2025-12-24T17:28:34",
+          "item_preview": "Bowflex SelectTech 552 Dumbbells"
+        },
+        {
+          "order_id": "ORDER-000034",
+          "status": "delivered",
+          "total": 179.89,
+          "item_count": 2,
+          "created_at": "2025-12-05T11:47:27",
+          "item_preview": "Chirp Wheel+ 3-Pack, RAD Roller Original"
+        },
+        {
+          "order_id": "ORDER-000037",
+          "status": "delivered",
+          "total": 138.21,
+          "item_count": 2,
+          "created_at": "2025-12-03T01:40:06",
+          "item_preview": "Pso-Rite Psoas Muscle Release Tool, Panini NBA Trading Cards Box"
+        },
+        {
+          "order_id": "ORDER-000033",
+          "status": "cancelled",
+          "total": 1014.98,
+          "item_count": 3,
+          "created_at": "2025-11-20T14:53:02",
+          "item_preview": "Montblanc Meisterst\u00fcck Classique Ballpoint, Lacrosse Ball Set (2 pack), ..."
+        }
+      ]
+    }
+  ]
+}

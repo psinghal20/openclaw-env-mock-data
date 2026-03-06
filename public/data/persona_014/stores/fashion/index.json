@@ -1,0 +1,129 @@
+{
+  "persona_id": "persona_014",
+  "store_id": "fashion",
+  "store_name": "Fashion",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 6,
+    "total_spent": 955.37,
+    "first_date": "2025-11-28",
+    "last_date": "2026-02-08"
+  },
+  "items": [
+    {
+      "order_id": "FSH000014",
+      "status": "delivered",
+      "total": 370.8,
+      "item_count": 2,
+      "created_at": "2026-02-08T18:33:14",
+      "item_preview": "Modern Muse Polyester Cardigan, Modern Muse Rayon Turtleneck"
+    },
+    {
+      "order_id": "FSH000012",
+      "status": "delivered",
+      "total": 41.15,
+      "item_count": 1,
+      "created_at": "2026-02-02T10:23:12",
+      "item_preview": "Chic Studio Rayon Leggings"
+    },
+    {
+      "order_id": "FSH000009",
+      "status": "delivered",
+      "total": 45.57,
+      "item_count": 1,
+      "created_at": "2026-01-24T09:37:52",
+      "item_preview": "Modern Muse Jersey Crop Top"
+    },
+    {
+      "order_id": "FSH000011",
+      "status": "delivered",
+      "total": 114.12,
+      "item_count": 3,
+      "created_at": "2025-12-22T20:05:35",
+      "item_preview": "Classic Cotton T-Shirt, Modern Muse Linen Chinos, ..."
+    },
+    {
+      "order_id": "FSH000010",
+      "status": "delivered",
+      "total": 221.89,
+      "item_count": 2,
+      "created_at": "2025-12-11T17:30:08",
+      "item_preview": "Chic Studio Jersey Cardigan Coat, Chic Studio Rayon Leggings"
+    },
+    {
+      "order_id": "FSH000013",
+      "status": "delivered",
+      "total": 161.84,
+      "item_count": 2,
+      "created_at": "2025-11-28T15:19:52",
+      "item_preview": "Chic Studio Rayon Scarf, Modern Muse Rayon Turtleneck"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 955.37,
+        "first_date": "2025-11-28",
+        "last_date": "2026-02-08"
+      },
+      "items": [
+        {
+          "order_id": "FSH000014",
+          "status": "delivered",
+          "total": 370.8,
+          "item_count": 2,
+          "created_at": "2026-02-08T18:33:14",
+          "item_preview": "Modern Muse Polyester Cardigan, Modern Muse Rayon Turtleneck"
+        },
+        {
+          "order_id": "FSH000012",
+          "status": "delivered",
+          "total": 41.15,
+          "item_count": 1,
+          "created_at": "2026-02-02T10:23:12",
+          "item_preview": "Chic Studio Rayon Leggings"
+        },
+        {
+          "order_id": "FSH000009",
+          "status": "delivered",
+          "total": 45.57,
+          "item_count": 1,
+          "created_at": "2026-01-24T09:37:52",
+          "item_preview": "Modern Muse Jersey Crop Top"
+        },
+        {
+          "order_id": "FSH000011",
+          "status": "delivered",
+          "total": 114.12,
+          "item_count": 3,
+          "created_at": "2025-12-22T20:05:35",
+          "item_preview": "Classic Cotton T-Shirt, Modern Muse Linen Chinos, ..."
+        },
+        {
+          "order_id": "FSH000010",
+          "status": "delivered",
+          "total": 221.89,
+          "item_count": 2,
+          "created_at": "2025-12-11T17:30:08",
+          "item_preview": "Chic Studio Jersey Cardigan Coat, Chic Studio Rayon Leggings"
+        },
+        {
+          "order_id": "FSH000013",
+          "status": "delivered",
+          "total": 161.84,
+          "item_count": 2,
+          "created_at": "2025-11-28T15:19:52",
+          "item_preview": "Chic Studio Rayon Scarf, Modern Muse Rayon Turtleneck"
+        }
+      ]
+    }
+  ]
+}

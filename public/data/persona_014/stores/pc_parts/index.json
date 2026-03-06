@@ -1,0 +1,81 @@
+{
+  "persona_id": "persona_014",
+  "store_id": "pc_parts",
+  "store_name": "PC Parts",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 3,
+    "total_spent": 299.97,
+    "first_date": "2025-11-20",
+    "last_date": "2025-12-27"
+  },
+  "items": [
+    {
+      "order_id": "ORD-000014",
+      "status": "delivered",
+      "total": 109.99,
+      "item_count": 1,
+      "created_at": "2025-12-27T10:14:22",
+      "item_preview": "Pure Base 500DX"
+    },
+    {
+      "order_id": "ORD-000015",
+      "status": "delivered",
+      "total": 109.99,
+      "item_count": 1,
+      "created_at": "2025-11-29T05:19:38",
+      "item_preview": "Pure Power 12 M"
+    },
+    {
+      "order_id": "ORD-000013",
+      "status": "delivered",
+      "total": 79.99,
+      "item_count": 1,
+      "created_at": "2025-11-20T11:47:16",
+      "item_preview": "System Power 10"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 3,
+        "total_spent": 299.97,
+        "first_date": "2025-11-20",
+        "last_date": "2025-12-27"
+      },
+      "items": [
+        {
+          "order_id": "ORD-000014",
+          "status": "delivered",
+          "total": 109.99,
+          "item_count": 1,
+          "created_at": "2025-12-27T10:14:22",
+          "item_preview": "Pure Base 500DX"
+        },
+        {
+          "order_id": "ORD-000015",
+          "status": "delivered",
+          "total": 109.99,
+          "item_count": 1,
+          "created_at": "2025-11-29T05:19:38",
+          "item_preview": "Pure Power 12 M"
+        },
+        {
+          "order_id": "ORD-000013",
+          "status": "delivered",
+          "total": 79.99,
+          "item_count": 1,
+          "created_at": "2025-11-20T11:47:16",
+          "item_preview": "System Power 10"
+        }
+      ]
+    }
+  ]
+}

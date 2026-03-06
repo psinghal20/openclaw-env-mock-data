@@ -1,0 +1,47 @@
+{
+  "order_id": "TBA361952875202",
+  "persona_id": "persona_002",
+  "store_id": "logistics_tracking",
+  "tracking_number": "TBA361952875202",
+  "carrier": "Amazon Logistics",
+  "status": "Delivered",
+  "origin": "Dallas, TX",
+  "destination": "456 Tech Park Drive, San Jose, CA 95110",
+  "estimated_delivery": "2026-02-12T01:00:04",
+  "actual_delivery": "2026-02-12T01:00:04",
+  "created_at": "2026-02-06T01:00:04",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Dallas, TX",
+      "timestamp": "2026-02-06T01:00:04"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Dallas, TX",
+      "timestamp": "2026-02-08T01:00:04"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Charlotte, NC",
+      "location": "Charlotte, NC",
+      "timestamp": "2026-02-09T01:00:04"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "456 Tech Park Drive, San Jose, CA 95110",
+      "timestamp": "2026-02-12T08:13:04"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "456 Tech Park Drive, San Jose, CA 95110",
+      "timestamp": "2026-02-12T01:00:04"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

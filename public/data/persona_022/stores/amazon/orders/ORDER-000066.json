@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000066",
+  "persona_id": "persona_022",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-12-04T14:06:13",
+  "shipped_at": "2025-12-07T14:06:13",
+  "delivered_at": "2025-12-10T14:06:13",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "B0PETS0122",
+      "name": "Catit Catit Senses 2.0 Self Groomer",
+      "category": "Pet Supplies",
+      "quantity": 1,
+      "price": 14.11,
+      "subtotal": 14.11
+    }
+  ],
+  "total": 14.11,
+  "currency": "USD"
+}

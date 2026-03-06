@@ -1,0 +1,54 @@
+{
+  "order_id": "AMF000056",
+  "persona_id": "persona_016",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-11-14T18:16:22",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "af_705",
+      "name": "Local Pride Organic Saltine Crackers",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 4.29,
+      "subtotal": 4.29
+    },
+    {
+      "product_id": "af_206",
+      "name": "Fresh Farms Blue Cheese",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 7.2,
+      "subtotal": 7.2
+    },
+    {
+      "product_id": "af_1028",
+      "name": "Earthbound Farm Fresh Curry Leaves",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.56,
+      "subtotal": 7.56
+    },
+    {
+      "product_id": "af_136",
+      "name": "Mountain Fresh Lettuce",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.52,
+      "subtotal": 2.52
+    },
+    {
+      "product_id": "af_312",
+      "name": "Fresh Farms Deli Ham",
+      "category": "Meat & Seafood",
+      "quantity": 2,
+      "price": 8.81,
+      "subtotal": 17.62
+    }
+  ],
+  "total": 39.19,
+  "currency": "USD"
+}

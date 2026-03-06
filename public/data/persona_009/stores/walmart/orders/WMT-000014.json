@@ -1,0 +1,30 @@
+{
+  "order_id": "WMT-000014",
+  "persona_id": "persona_009",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2026-02-20T17:44:57",
+  "shipped_at": "2026-02-23T17:44:57",
+  "delivered_at": "2026-02-28T17:44:57",
+  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+  "items": [
+    {
+      "product_id": "WMT00001176",
+      "name": "Build-A-Bear Build-A-Bear Workshop Teddy",
+      "category": "Toys",
+      "quantity": 1,
+      "price": 32.88,
+      "subtotal": 32.88
+    },
+    {
+      "product_id": "WMT00001235",
+      "name": "Gen42 Games Hive",
+      "category": "Toys",
+      "quantity": 1,
+      "price": 33.36,
+      "subtotal": 33.36
+    }
+  ],
+  "total": 66.24,
+  "currency": "USD"
+}

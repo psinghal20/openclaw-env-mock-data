@@ -1,0 +1,23 @@
+{
+  "order_id": "ORD003",
+  "persona_id": "USR001",
+  "store_id": "ticketmaster",
+  "type": "ticketmaster_order",
+  "status": "confirmed",
+  "created_at": "2026-01-20T09:45:00",
+  "confirmation_code": "TM-E4G6H2",
+  "items": [
+    {
+      "product_id": "EVT056",
+      "name": "Hamilton",
+      "event_date": "",
+      "venue": "",
+      "ticket_type": "Orchestra",
+      "quantity": 2,
+      "price": 189.22,
+      "subtotal": 378.45
+    }
+  ],
+  "total": 378.45,
+  "currency": "USD"
+}

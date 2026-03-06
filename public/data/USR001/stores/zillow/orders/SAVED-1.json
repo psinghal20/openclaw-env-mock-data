@@ -1,0 +1,26 @@
+{
+  "order_id": "SAVED-1",
+  "persona_id": "USR001",
+  "store_id": "zillow",
+  "type": "saved_property",
+  "status": "saved",
+  "created_at": "2026-01-30T05:29:22",
+  "notes": "Nice backyard",
+  "items": [
+    {
+      "product_id": "3245",
+      "name": "2925 Cypress Circle Unit 2461",
+      "address": "2925 Cypress Circle Unit 2461",
+      "city": "",
+      "price": 2209640.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,21 @@
+{
+  "order_id": "TD-6",
+  "persona_id": "persona_013",
+  "store_id": "car_deals",
+  "type": "test_drive",
+  "status": "pending",
+  "scheduled_date": "2026-01-10",
+  "preferred_time": "11:00",
+  "notes": "",
+  "items": [
+    {
+      "product_id": "CAR229",
+      "name": "QX50",
+      "quantity": 1,
+      "price": 52900.0,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

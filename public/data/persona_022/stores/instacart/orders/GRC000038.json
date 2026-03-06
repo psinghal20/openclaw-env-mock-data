@@ -1,0 +1,38 @@
+{
+  "order_id": "GRC000038",
+  "persona_id": "persona_022",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2026-02-06T18:41:41",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "GRO-1741",
+      "name": "Driscoll's Fresh Ginger Root",
+      "category": "Produce",
+      "quantity": 2,
+      "price": 8.69,
+      "subtotal": 17.38
+    },
+    {
+      "product_id": "prod_373",
+      "name": "Simply Good Vegetable Oil",
+      "category": "Pantry",
+      "quantity": 2,
+      "price": 4.96,
+      "subtotal": 9.92
+    },
+    {
+      "product_id": "prod_829",
+      "name": "Market Fresh Organic Oregano",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 6.25,
+      "subtotal": 6.25
+    }
+  ],
+  "total": 33.55,
+  "currency": "USD"
+}

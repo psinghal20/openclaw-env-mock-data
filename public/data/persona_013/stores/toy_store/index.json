@@ -1,0 +1,149 @@
+{
+  "persona_id": "persona_013",
+  "store_id": "toy_store",
+  "store_name": "Toy Store",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 12,
+    "total_spent": 419.91,
+    "first_date": "2025-12-03",
+    "last_date": "2026-03-03"
+  },
+  "items": [],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 419.91,
+        "first_date": "2025-12-04",
+        "last_date": "2026-03-03"
+      },
+      "items": [
+        {
+          "order_id": "TOY000016",
+          "status": "delivered",
+          "total": 34.99,
+          "item_count": 1,
+          "created_at": "2026-03-03T18:27:50",
+          "item_preview": "SKLZ Pro Mini Hoop"
+        },
+        {
+          "order_id": "TOY000018",
+          "status": "delivered",
+          "total": 49.99,
+          "item_count": 1,
+          "created_at": "2026-02-03T06:22:46",
+          "item_preview": "Bluey Family Home Playset"
+        },
+        {
+          "order_id": "TOY000013",
+          "status": "delivered",
+          "total": 89.98,
+          "item_count": 2,
+          "created_at": "2026-01-08T20:57:26",
+          "item_preview": "Bitzee Interactive Pet, Spikeball Standard Set"
+        },
+        {
+          "order_id": "TOY000015",
+          "status": "delivered",
+          "total": 74.98,
+          "item_count": 2,
+          "created_at": "2026-01-04T22:16:37",
+          "item_preview": "Frisbee Golf Set, Pogo Stick"
+        },
+        {
+          "order_id": "TOY000014",
+          "status": "delivered",
+          "total": 109.98,
+          "item_count": 2,
+          "created_at": "2025-12-05T06:31:51",
+          "item_preview": "Bluey Family Home Playset, Baby Born Interactive Doll"
+        },
+        {
+          "order_id": "TOY000017",
+          "status": "delivered",
+          "total": 59.99,
+          "item_count": 1,
+          "created_at": "2025-12-04T18:43:43",
+          "item_preview": "Spikeball Standard Set"
+        }
+      ]
+    },
+    {
+      "id": "wishlists",
+      "name": "Wishlists",
+      "type": "wishlists",
+      "label": "wishlist items",
+      "has_cost": false,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 0,
+        "first_date": "2025-12-03",
+        "last_date": "2026-02-17"
+      },
+      "items": [
+        {
+          "order_id": "WISH-16",
+          "display_name": "Webkinz Classic Pet",
+          "description": "For Diego \u2022 Birthday",
+          "status": "low",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-17T16:02:41"
+        },
+        {
+          "order_id": "WISH-18",
+          "display_name": "Exploding Kittens",
+          "description": "For Maria \u2022 Just Because",
+          "status": "medium",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-16T19:12:56"
+        },
+        {
+          "order_id": "WISH-19",
+          "display_name": "Wingspan Board Game",
+          "description": "For Maria \u2022 Christmas",
+          "status": "medium",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-22T23:52:02"
+        },
+        {
+          "order_id": "WISH-17",
+          "display_name": "Magna-Tiles 100pc Set",
+          "description": "For Diego \u2022 Birthday",
+          "status": "low",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-09T10:40:11"
+        },
+        {
+          "order_id": "WISH-20",
+          "display_name": "Power Rangers Lightning Collection",
+          "description": "For Maria \u2022 Birthday",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-12-27T10:19:14"
+        },
+        {
+          "order_id": "WISH-15",
+          "display_name": "Alex Spa Hair Chalk Pens",
+          "description": "For Diego \u2022 Christmas",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-12-03T09:16:42"
+        }
+      ]
+    }
+  ]
+}

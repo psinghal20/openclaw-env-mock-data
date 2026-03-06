@@ -1,0 +1,22 @@
+{
+  "order_id": "WMT-000068",
+  "persona_id": "persona_027",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2026-01-31T07:31:39",
+  "shipped_at": "2026-02-03T07:31:39",
+  "delivered_at": "2026-02-08T07:31:39",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "WMT00000254",
+      "name": "Home Style Green Tea",
+      "category": "Grocery",
+      "quantity": 1,
+      "price": 3.73,
+      "subtotal": 3.73
+    }
+  ],
+  "total": 3.73,
+  "currency": "USD"
+}

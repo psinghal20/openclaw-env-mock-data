@@ -1,0 +1,47 @@
+{
+  "order_id": "1ZRJ60KC5177239907",
+  "persona_id": "persona_009",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1ZRJ60KC5177239907",
+  "carrier": "UPS",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "789 Veterans Blvd, Tampa, FL 33602",
+  "estimated_delivery": "2026-02-09T11:53:11",
+  "actual_delivery": "2026-02-09T11:53:11",
+  "created_at": "2026-02-03T11:53:11",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-03T11:53:11"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-05T11:53:11"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Portland, OR",
+      "location": "Portland, OR",
+      "timestamp": "2026-02-07T11:53:11"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "789 Veterans Blvd, Tampa, FL 33602",
+      "timestamp": "2026-02-09T08:07:11"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "789 Veterans Blvd, Tampa, FL 33602",
+      "timestamp": "2026-02-09T11:53:11"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

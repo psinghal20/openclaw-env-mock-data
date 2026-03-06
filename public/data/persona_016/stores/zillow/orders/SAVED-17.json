@@ -1,0 +1,26 @@
+{
+  "order_id": "SAVED-17",
+  "persona_id": "persona_016",
+  "store_id": "zillow",
+  "type": "saved_property",
+  "status": "saved",
+  "created_at": "2026-01-10T15:07:07",
+  "notes": "Need to schedule tour",
+  "items": [
+    {
+      "product_id": "1747",
+      "name": "5389 Palm Street",
+      "address": "5389 Palm Street",
+      "city": "",
+      "price": 1651023.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

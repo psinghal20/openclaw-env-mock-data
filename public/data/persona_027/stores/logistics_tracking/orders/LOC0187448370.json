@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC0187448370",
+  "persona_id": "persona_027",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC0187448370",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "estimated_delivery": "2026-02-03",
+  "actual_delivery": "2026-02-03",
+  "created_at": "2026-02-02T15:35:03",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2026-02-02T15:35:03"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Chicago, IL",
+      "timestamp": "2026-02-03T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Jamaica Plain Rd, Boston, MA 02130",
+      "timestamp": "2026-02-03T14:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

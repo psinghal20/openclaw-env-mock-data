@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000025",
+  "persona_id": "persona_002",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-03-03T10:20:38",
+  "shipped_at": "2026-03-04T10:20:38",
+  "delivered_at": "2026-03-09T10:20:38",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "B0AMZN1795",
+      "name": "Glorious Model O 2",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 79.99,
+      "subtotal": 79.99
+    }
+  ],
+  "total": 79.99,
+  "currency": "USD"
+}

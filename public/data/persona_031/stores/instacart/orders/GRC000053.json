@@ -1,0 +1,54 @@
+{
+  "order_id": "GRC000053",
+  "persona_id": "persona_031",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2026-01-30T18:58:51",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "prod_422",
+      "name": "Farm Fresh Organic Tomato Paste",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 2.57,
+      "subtotal": 2.57
+    },
+    {
+      "product_id": "prod_746",
+      "name": "Fresh Farms Cheese Dip",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 6.62,
+      "subtotal": 6.62
+    },
+    {
+      "product_id": "prod_292",
+      "name": "Heritage Foods Organic Crab Legs",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 31.5,
+      "subtotal": 31.5
+    },
+    {
+      "product_id": "prod_214",
+      "name": "Fresh Farms Mascarpone",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 7.58,
+      "subtotal": 7.58
+    },
+    {
+      "product_id": "GRO-1012",
+      "name": "Cal-Organic Kabocha Squash",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.46,
+      "subtotal": 2.46
+    }
+  ],
+  "total": 50.73,
+  "currency": "USD"
+}

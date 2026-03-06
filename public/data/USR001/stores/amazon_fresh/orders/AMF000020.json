@@ -1,0 +1,54 @@
+{
+  "order_id": "AMF000020",
+  "persona_id": "USR001",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-02-24T23:58:54",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "af_230",
+      "name": "Heritage Foods Organic Ribeye Steak",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 22.24,
+      "subtotal": 22.24
+    },
+    {
+      "product_id": "af_568",
+      "name": "Golden Harvest Organic Chicken Tenders",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 11.01,
+      "subtotal": 11.01
+    },
+    {
+      "product_id": "af_590",
+      "name": "Fresh Farms Frozen Mac and Cheese",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 5.96,
+      "subtotal": 5.96
+    },
+    {
+      "product_id": "af_310",
+      "name": "Local Pride Organic Hot Dogs",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 8.94,
+      "subtotal": 8.94
+    },
+    {
+      "product_id": "af_539",
+      "name": "Market Fresh Organic Frozen Peas",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 3.23,
+      "subtotal": 3.23
+    }
+  ],
+  "total": 51.38,
+  "currency": "USD"
+}

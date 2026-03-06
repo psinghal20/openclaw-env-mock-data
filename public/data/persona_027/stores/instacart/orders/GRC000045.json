@@ -1,0 +1,78 @@
+{
+  "order_id": "GRC000045",
+  "persona_id": "persona_027",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2025-12-22T20:04:04",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "GRO-1817",
+      "name": "Applegate Beef Chuck Roast",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 22.08,
+      "subtotal": 22.08
+    },
+    {
+      "product_id": "GRO-2140",
+      "name": "Lay's Potato Chips BBQ",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 9.06,
+      "subtotal": 9.06
+    },
+    {
+      "product_id": "prod_282",
+      "name": "Fresh Farms Tilapia",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 8.7,
+      "subtotal": 8.7
+    },
+    {
+      "product_id": "prod_230",
+      "name": "Heritage Foods Organic Ribeye Steak",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 66.58,
+      "subtotal": 66.58
+    },
+    {
+      "product_id": "GRO-1875",
+      "name": "Foster Farms Mahi Mahi Fillet",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 21.86,
+      "subtotal": 21.86
+    },
+    {
+      "product_id": "GRO-1831",
+      "name": "Tyson Chicken Tenders",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 22.56,
+      "subtotal": 22.56
+    },
+    {
+      "product_id": "prod_272",
+      "name": "Daily Delight Chicken Wings",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 15.04,
+      "subtotal": 15.04
+    },
+    {
+      "product_id": "GRO-1092",
+      "name": "Applegate Berkshire Pork Chops",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 77.14,
+      "subtotal": 77.14
+    }
+  ],
+  "total": 243.02,
+  "currency": "USD"
+}

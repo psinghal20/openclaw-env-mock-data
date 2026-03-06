@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000010",
+  "persona_id": "persona_002",
+  "store_id": "amazon",
+  "status": "cancelled",
+  "created_at": "2026-01-16T21:39:32",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "B0AMZN1740",
+      "name": "Audio-Technica AT-LP120XUSB",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 249.0,
+      "subtotal": 249.0
+    }
+  ],
+  "total": 249.0,
+  "currency": "USD"
+}

@@ -1,0 +1,22 @@
+{
+  "order_id": "TGT-000029",
+  "persona_id": "persona_010",
+  "store_id": "target",
+  "status": "delivered",
+  "created_at": "2026-01-18T03:21:26",
+  "shipped_at": "2026-01-21T03:21:26",
+  "delivered_at": "2026-01-23T03:21:26",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "TGT00000182",
+      "name": "Product TGT00000182",
+      "category": "",
+      "quantity": 1,
+      "price": 238.85,
+      "subtotal": 238.85
+    }
+  ],
+  "total": 238.85,
+  "currency": "USD"
+}

@@ -1,0 +1,38 @@
+{
+  "order_id": "ORDER-000070",
+  "persona_id": "persona_016",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-11-21T07:12:00",
+  "shipped_at": "2025-11-24T07:12:00",
+  "delivered_at": "2025-11-26T07:12:00",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "B0BOOK0139",
+      "name": "Fluent Python by Luciano Ramalho",
+      "category": "Books",
+      "quantity": 1,
+      "price": 80.12,
+      "subtotal": 80.12
+    },
+    {
+      "product_id": "B0AMZN1189",
+      "name": "Yoga Design Lab Combo Mat",
+      "category": "Sports & Outdoors",
+      "quantity": 1,
+      "price": 95.0,
+      "subtotal": 95.0
+    },
+    {
+      "product_id": "B0BOOK0250",
+      "name": "Python Crash Course by Eric Matthes",
+      "category": "Books",
+      "quantity": 1,
+      "price": 46.6,
+      "subtotal": 46.6
+    }
+  ],
+  "total": 221.72,
+  "currency": "USD"
+}

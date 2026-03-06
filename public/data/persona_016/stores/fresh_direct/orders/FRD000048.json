@@ -1,0 +1,38 @@
+{
+  "order_id": "FRD000048",
+  "persona_id": "persona_016",
+  "store_id": "fresh_direct",
+  "status": "cancelled",
+  "created_at": "2026-02-21T01:43:43",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "fd_708",
+      "name": "Mountain Fresh Graham Crackers",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 3.54,
+      "subtotal": 3.54
+    },
+    {
+      "product_id": "fd_1300",
+      "name": "LaCroix Green Tea",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 14.73,
+      "subtotal": 14.73
+    },
+    {
+      "product_id": "fd_1004",
+      "name": "Driscoll's Mustard Greens",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.69,
+      "subtotal": 6.69
+    }
+  ],
+  "total": 24.96,
+  "currency": "USD"
+}

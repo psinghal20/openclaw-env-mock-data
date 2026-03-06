@@ -1,0 +1,161 @@
+{
+  "persona_id": "persona_016",
+  "store_id": "fresh_direct",
+  "store_name": "FreshDirect",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 8,
+    "total_spent": 362.49,
+    "first_date": "2025-11-18",
+    "last_date": "2026-02-13"
+  },
+  "items": [
+    {
+      "order_id": "FRD000032",
+      "status": "delivered",
+      "total": 30.05,
+      "item_count": 5,
+      "created_at": "2026-02-13T14:15:14",
+      "item_preview": "Local Pride Ice Cream Strawberry, Local Farm Elephant Garlic, ..."
+    },
+    {
+      "order_id": "FRD000029",
+      "status": "delivered",
+      "total": 20.68,
+      "item_count": 5,
+      "created_at": "2026-01-20T23:00:07",
+      "item_preview": "Home Style Organic Taco Seasoning, Mountain Fresh Organic Yogurt, ..."
+    },
+    {
+      "order_id": "FRD000035",
+      "status": "delivered",
+      "total": 163.5,
+      "item_count": 8,
+      "created_at": "2026-01-13T13:53:40",
+      "item_preview": "Fresh Farms Organic Swiss Cheese, Applegate Flank Steak, ..."
+    },
+    {
+      "order_id": "FRD000033",
+      "status": "cancelled",
+      "total": 30.3,
+      "item_count": 5,
+      "created_at": "2026-01-08T00:20:56",
+      "item_preview": "Organic Choice Tomatoes, Organic Valley White Onion, ..."
+    },
+    {
+      "order_id": "FRD000030",
+      "status": "delivered",
+      "total": 13.49,
+      "item_count": 3,
+      "created_at": "2026-01-03T15:43:22",
+      "item_preview": "Birch Benders Organic Granola, Home Style Organic Taco Seasoning, ..."
+    },
+    {
+      "order_id": "FRD000028",
+      "status": "delivered",
+      "total": 31.25,
+      "item_count": 5,
+      "created_at": "2025-12-08T18:59:11",
+      "item_preview": "Organic Valley Fresh Blueberries, Organic Valley Fresh Blackberries, ..."
+    },
+    {
+      "order_id": "FRD000031",
+      "status": "delivered",
+      "total": 25.88,
+      "item_count": 3,
+      "created_at": "2025-11-21T23:33:52",
+      "item_preview": "Organic Valley Fresh Blueberries, Farm Fresh Black Pepper, ..."
+    },
+    {
+      "order_id": "FRD000034",
+      "status": "delivered",
+      "total": 47.34,
+      "item_count": 5,
+      "created_at": "2025-11-18T13:47:50",
+      "item_preview": "Organic Valley White Onion, Premium Select Coconut Oil, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 8,
+        "total_spent": 362.49,
+        "first_date": "2025-11-18",
+        "last_date": "2026-02-13"
+      },
+      "items": [
+        {
+          "order_id": "FRD000032",
+          "status": "delivered",
+          "total": 30.05,
+          "item_count": 5,
+          "created_at": "2026-02-13T14:15:14",
+          "item_preview": "Local Pride Ice Cream Strawberry, Local Farm Elephant Garlic, ..."
+        },
+        {
+          "order_id": "FRD000029",
+          "status": "delivered",
+          "total": 20.68,
+          "item_count": 5,
+          "created_at": "2026-01-20T23:00:07",
+          "item_preview": "Home Style Organic Taco Seasoning, Mountain Fresh Organic Yogurt, ..."
+        },
+        {
+          "order_id": "FRD000035",
+          "status": "delivered",
+          "total": 163.5,
+          "item_count": 8,
+          "created_at": "2026-01-13T13:53:40",
+          "item_preview": "Fresh Farms Organic Swiss Cheese, Applegate Flank Steak, ..."
+        },
+        {
+          "order_id": "FRD000033",
+          "status": "cancelled",
+          "total": 30.3,
+          "item_count": 5,
+          "created_at": "2026-01-08T00:20:56",
+          "item_preview": "Organic Choice Tomatoes, Organic Valley White Onion, ..."
+        },
+        {
+          "order_id": "FRD000030",
+          "status": "delivered",
+          "total": 13.49,
+          "item_count": 3,
+          "created_at": "2026-01-03T15:43:22",
+          "item_preview": "Birch Benders Organic Granola, Home Style Organic Taco Seasoning, ..."
+        },
+        {
+          "order_id": "FRD000028",
+          "status": "delivered",
+          "total": 31.25,
+          "item_count": 5,
+          "created_at": "2025-12-08T18:59:11",
+          "item_preview": "Organic Valley Fresh Blueberries, Organic Valley Fresh Blackberries, ..."
+        },
+        {
+          "order_id": "FRD000031",
+          "status": "delivered",
+          "total": 25.88,
+          "item_count": 3,
+          "created_at": "2025-11-21T23:33:52",
+          "item_preview": "Organic Valley Fresh Blueberries, Farm Fresh Black Pepper, ..."
+        },
+        {
+          "order_id": "FRD000034",
+          "status": "delivered",
+          "total": 47.34,
+          "item_count": 5,
+          "created_at": "2025-11-18T13:47:50",
+          "item_preview": "Organic Valley White Onion, Premium Select Coconut Oil, ..."
+        }
+      ]
+    }
+  ]
+}

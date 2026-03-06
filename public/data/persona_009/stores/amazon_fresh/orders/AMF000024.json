@@ -1,0 +1,78 @@
+{
+  "order_id": "AMF000024",
+  "persona_id": "persona_009",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-12-16T09:25:29",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+  "items": [
+    {
+      "product_id": "af_286",
+      "name": "Pure & Simple Tuna Steak",
+      "category": "Meat & Seafood",
+      "quantity": 2,
+      "price": 19.32,
+      "subtotal": 38.64
+    },
+    {
+      "product_id": "af_442",
+      "name": "Quality First Coconut Milk",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 2.97,
+      "subtotal": 2.97
+    },
+    {
+      "product_id": "af_069",
+      "name": "Pure & Simple Cherries",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 8.64,
+      "subtotal": 8.64
+    },
+    {
+      "product_id": "af_884",
+      "name": "Fresh Farms Organic Toilet Paper",
+      "category": "Household",
+      "quantity": 1,
+      "price": 18.48,
+      "subtotal": 18.48
+    },
+    {
+      "product_id": "af_081",
+      "name": "Fresh Farms Pomegranate",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 3.82,
+      "subtotal": 3.82
+    },
+    {
+      "product_id": "af_318",
+      "name": "Market Fresh Deli Turkey",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 10.96,
+      "subtotal": 10.96
+    },
+    {
+      "product_id": "af_096",
+      "name": "Mountain Fresh Carrots",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.0,
+      "subtotal": 5.0
+    },
+    {
+      "product_id": "af_789",
+      "name": "Pure & Simple Waffle Mix",
+      "category": "Breakfast",
+      "quantity": 1,
+      "price": 3.84,
+      "subtotal": 3.84
+    }
+  ],
+  "total": 92.35,
+  "currency": "USD"
+}

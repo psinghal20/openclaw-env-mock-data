@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-13",
+  "persona_id": "persona_016",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "completed",
+  "scheduled_time": "2026-02-16T16:00:00",
+  "notes": "",
+  "items": [
+    {
+      "product_id": "8827",
+      "name": "5889 Main Drive",
+      "address": "5889 Main Drive",
+      "city": "",
+      "price": 403461.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

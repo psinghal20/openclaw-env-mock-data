@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC7194618354",
+  "persona_id": "persona_027",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC7194618354",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "estimated_delivery": "2026-02-02",
+  "actual_delivery": "2026-02-02",
+  "created_at": "2026-02-02T00:18:31",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-02T00:18:31"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-02T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Jamaica Plain Rd, Boston, MA 02130",
+      "timestamp": "2026-02-02T18:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000015",
+  "persona_id": "persona_002",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-26T14:44:24",
+  "shipped_at": "2026-01-27T14:44:24",
+  "delivered_at": "2026-01-31T14:44:24",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "B0BCGK835L",
+      "name": "Microsoft Sculpt Ergonomic Mouse",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 39.99,
+      "subtotal": 39.99
+    }
+  ],
+  "total": 39.99,
+  "currency": "USD"
+}

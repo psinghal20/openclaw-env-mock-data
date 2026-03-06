@@ -1,0 +1,47 @@
+{
+  "order_id": "9480388611280044863975",
+  "persona_id": "USR001",
+  "store_id": "logistics_tracking",
+  "tracking_number": "9480388611280044863975",
+  "carrier": "USPS",
+  "status": "Delivered",
+  "origin": "Indianapolis, IN",
+  "destination": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "estimated_delivery": "2025-12-13T08:36:46",
+  "actual_delivery": "2025-12-13T08:36:46",
+  "created_at": "2025-12-09T08:36:46",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Indianapolis, IN",
+      "timestamp": "2025-12-09T08:36:46"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Indianapolis, IN",
+      "timestamp": "2025-12-10T08:36:46"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Portland, OR",
+      "location": "Portland, OR",
+      "timestamp": "2025-12-11T08:36:46"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+      "timestamp": "2025-12-13T08:15:46"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+      "timestamp": "2025-12-13T08:36:46"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

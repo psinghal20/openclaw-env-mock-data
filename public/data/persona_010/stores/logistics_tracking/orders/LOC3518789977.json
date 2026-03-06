@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC3518789977",
+  "persona_id": "persona_010",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC3518789977",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Memphis, TN",
+  "destination": "321 French Quarter Ave, New Orleans, LA 70116",
+  "estimated_delivery": "2025-12-12",
+  "actual_delivery": "2025-12-12",
+  "created_at": "2025-12-11T08:44:27",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Memphis, TN",
+      "timestamp": "2025-12-11T08:44:27"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Memphis, TN",
+      "timestamp": "2025-12-12T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2025-12-12T18:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,47 @@
+{
+  "order_id": "9418355315621906858980",
+  "persona_id": "USR001",
+  "store_id": "logistics_tracking",
+  "tracking_number": "9418355315621906858980",
+  "carrier": "USPS",
+  "status": "Delivered",
+  "origin": "Dallas, TX",
+  "destination": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "estimated_delivery": "2026-02-11T03:59:54",
+  "actual_delivery": "2026-02-11T03:59:54",
+  "created_at": "2026-02-05T03:59:54",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Dallas, TX",
+      "timestamp": "2026-02-05T03:59:54"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Dallas, TX",
+      "timestamp": "2026-02-08T03:59:54"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Portland, OR",
+      "location": "Portland, OR",
+      "timestamp": "2026-02-10T03:59:54"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+      "timestamp": "2026-02-11T08:13:54"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+      "timestamp": "2026-02-11T03:59:54"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

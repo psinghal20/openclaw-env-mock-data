@@ -1,0 +1,30 @@
+{
+  "order_id": "SPH000013",
+  "persona_id": "persona_016",
+  "store_id": "sephora",
+  "status": "delivered",
+  "created_at": "2026-02-08T09:50:20",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "SPH0508",
+      "name": "Chemical Exfoliant",
+      "category": "Skincare",
+      "quantity": 1,
+      "price": 53.12,
+      "subtotal": 53.12
+    },
+    {
+      "product_id": "SPH0229",
+      "name": "Vitamin C Serum",
+      "category": "Skincare",
+      "quantity": 1,
+      "price": 31.67,
+      "subtotal": 31.67
+    }
+  ],
+  "total": 84.79,
+  "currency": "USD"
+}

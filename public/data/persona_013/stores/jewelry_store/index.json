@@ -1,0 +1,65 @@
+{
+  "persona_id": "persona_013",
+  "store_id": "jewelry_store",
+  "store_name": "Jewelry Store",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 2,
+    "total_spent": 649.98,
+    "first_date": "2025-11-20",
+    "last_date": "2026-02-10"
+  },
+  "items": [
+    {
+      "order_id": "JWL000006",
+      "status": "delivered",
+      "total": 349.99,
+      "item_count": 1,
+      "created_at": "2026-02-10T04:40:52",
+      "item_preview": "Gold Hoop Earrings"
+    },
+    {
+      "order_id": "JWL000005",
+      "status": "cancelled",
+      "total": 299.99,
+      "item_count": 1,
+      "created_at": "2025-11-20T20:15:33",
+      "item_preview": "Gold Bar Tie Clip"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 2,
+        "total_spent": 649.98,
+        "first_date": "2025-11-20",
+        "last_date": "2026-02-10"
+      },
+      "items": [
+        {
+          "order_id": "JWL000006",
+          "status": "delivered",
+          "total": 349.99,
+          "item_count": 1,
+          "created_at": "2026-02-10T04:40:52",
+          "item_preview": "Gold Hoop Earrings"
+        },
+        {
+          "order_id": "JWL000005",
+          "status": "cancelled",
+          "total": 299.99,
+          "item_count": 1,
+          "created_at": "2025-11-20T20:15:33",
+          "item_preview": "Gold Bar Tie Clip"
+        }
+      ]
+    }
+  ]
+}

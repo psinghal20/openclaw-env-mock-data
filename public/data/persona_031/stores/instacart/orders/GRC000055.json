@@ -1,0 +1,38 @@
+{
+  "order_id": "GRC000055",
+  "persona_id": "persona_031",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2026-02-09T07:09:20",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "prod_282",
+      "name": "Fresh Farms Tilapia",
+      "category": "Meat & Seafood",
+      "quantity": 3,
+      "price": 8.7,
+      "subtotal": 26.1
+    },
+    {
+      "product_id": "prod_191",
+      "name": "Sunrise Farms Organic Mozzarella",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 5.86,
+      "subtotal": 5.86
+    },
+    {
+      "product_id": "prod_853",
+      "name": "Farm Fresh Ranch Dressing",
+      "category": "Condiments & Spices",
+      "quantity": 2,
+      "price": 4.77,
+      "subtotal": 9.54
+    }
+  ],
+  "total": 41.5,
+  "currency": "USD"
+}

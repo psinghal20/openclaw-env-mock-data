@@ -1,0 +1,23 @@
+{
+  "order_id": "ORD018",
+  "persona_id": "persona_009",
+  "store_id": "ticketmaster",
+  "type": "ticketmaster_order",
+  "status": "confirmed",
+  "created_at": "2026-02-05T10:30:00",
+  "confirmation_code": "TM-WT02Q5",
+  "items": [
+    {
+      "product_id": "EVT086",
+      "name": "Disney On Ice | Moana & Friends",
+      "event_date": "",
+      "venue": "",
+      "ticket_type": "Reserved Seating",
+      "quantity": 4,
+      "price": 62.74,
+      "subtotal": 250.95
+    }
+  ],
+  "total": 250.95,
+  "currency": "USD"
+}

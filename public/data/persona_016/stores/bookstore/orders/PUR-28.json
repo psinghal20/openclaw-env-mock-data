@@ -1,0 +1,19 @@
+{
+  "order_id": "PUR-28",
+  "persona_id": "persona_016",
+  "store_id": "bookstore",
+  "status": "completed",
+  "created_at": "2026-03-04T09:50:06",
+  "items": [
+    {
+      "product_id": "288",
+      "name": "The Hard Thing About Hard Things",
+      "category": "Business",
+      "quantity": 1,
+      "price": 29.99,
+      "subtotal": 29.99
+    }
+  ],
+  "total": 29.99,
+  "currency": "USD"
+}

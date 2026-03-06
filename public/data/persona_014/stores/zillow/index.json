@@ -1,0 +1,128 @@
+{
+  "persona_id": "persona_014",
+  "store_id": "zillow",
+  "store_name": "Zillow",
+  "transaction_type": "tours",
+  "transaction_label": "tours",
+  "has_cost": false,
+  "summary": {
+    "total_count": 9,
+    "total_spent": 0,
+    "first_date": "2025-11-25",
+    "last_date": "2026-03-04"
+  },
+  "items": [],
+  "categories": [
+    {
+      "id": "tours",
+      "name": "Scheduled Tours",
+      "type": "tours",
+      "label": "tours",
+      "has_cost": false,
+      "summary": {
+        "total_count": 3,
+        "total_spent": 0,
+        "first_date": "2025-12-04",
+        "last_date": "2026-03-01"
+      },
+      "items": [
+        {
+          "order_id": "TOUR-10",
+          "display_name": "890 Knox Henderson Lofts",
+          "description": "$485,000",
+          "status": "scheduled",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-03-01T13:00:00"
+        },
+        {
+          "order_id": "TOUR-11",
+          "display_name": "890 Wilshire Boulevard Unit 2401",
+          "description": "$975,000",
+          "status": "scheduled",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-15T14:00:00"
+        },
+        {
+          "order_id": "TOUR-12",
+          "display_name": "890 Tribeca Lofts",
+          "description": "$3,850,000",
+          "status": "scheduled",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-12-04T15:00:00"
+        }
+      ]
+    },
+    {
+      "id": "saved",
+      "name": "Saved Properties",
+      "type": "saved",
+      "label": "saved properties",
+      "has_cost": false,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 0,
+        "first_date": "2025-11-25",
+        "last_date": "2026-03-04"
+      },
+      "items": [
+        {
+          "order_id": "SAVED-13",
+          "display_name": "9270 Hill Boulevard",
+          "description": "$604,751",
+          "status": "saved",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-03-04T03:25:32"
+        },
+        {
+          "order_id": "SAVED-14",
+          "display_name": "456 Capitol Hill Condos",
+          "description": "$650,000",
+          "status": "saved",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-25T07:37:42"
+        },
+        {
+          "order_id": "SAVED-12",
+          "display_name": "123 Arts District Plaza",
+          "description": "$1,150,000",
+          "status": "saved",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-04T10:45:43"
+        },
+        {
+          "order_id": "SAVED-16",
+          "display_name": "789 Downtown Austin Tower",
+          "description": "$695,000",
+          "status": "saved",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-13T14:00:32"
+        },
+        {
+          "order_id": "SAVED-11",
+          "display_name": "890 Lake Shore Drive Unit 3201",
+          "description": "$2,450,000",
+          "status": "saved",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-29T18:27:22"
+        },
+        {
+          "order_id": "SAVED-15",
+          "display_name": "567 SOMA Tech Lofts",
+          "description": "$985,000",
+          "status": "saved",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-25T19:48:43"
+        }
+      ]
+    }
+  ]
+}

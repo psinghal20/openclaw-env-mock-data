@@ -1,0 +1,161 @@
+{
+  "persona_id": "persona_009",
+  "store_id": "amazon",
+  "store_name": "Amazon",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 8,
+    "total_spent": 1047.39,
+    "first_date": "2025-12-27",
+    "last_date": "2026-02-13"
+  },
+  "items": [
+    {
+      "order_id": "ORDER-000023",
+      "status": "delivered",
+      "total": 36.42,
+      "item_count": 2,
+      "created_at": "2026-02-13T07:46:34",
+      "item_preview": "Fiskars Steel Garden Trowel, War and Peace by Leo Tolstoy"
+    },
+    {
+      "order_id": "ORDER-000021",
+      "status": "delivered",
+      "total": 35.02,
+      "item_count": 1,
+      "created_at": "2026-02-11T17:26:16",
+      "item_preview": "Insect Lore Butterfly Garden"
+    },
+    {
+      "order_id": "ORDER-000025",
+      "status": "delivered",
+      "total": 45.0,
+      "item_count": 3,
+      "created_at": "2026-02-08T00:09:57",
+      "item_preview": "GoCat GoCat Da Bird Feather Wand, Fox Farm Ocean Forest Potting Soil 12 qt, ..."
+    },
+    {
+      "order_id": "ORDER-000024",
+      "status": "delivered",
+      "total": 309.98,
+      "item_count": 2,
+      "created_at": "2026-02-03T11:53:11",
+      "item_preview": "Weber iGrill 2 Thermometer, Rachio 3 Smart Sprinkler Controller 8-Zone"
+    },
+    {
+      "order_id": "ORDER-000026",
+      "status": "delivered",
+      "total": 67.01,
+      "item_count": 3,
+      "created_at": "2026-01-11T15:52:51",
+      "item_preview": "The Secret History by Donna Tartt, Fiskars Steel Pruning Shears, ..."
+    },
+    {
+      "order_id": "ORDER-000022",
+      "status": "delivered",
+      "total": 399.99,
+      "item_count": 1,
+      "created_at": "2026-01-10T03:36:17",
+      "item_preview": "Blackstone 36-Inch Griddle"
+    },
+    {
+      "order_id": "ORDER-000027",
+      "status": "delivered",
+      "total": 59.95,
+      "item_count": 1,
+      "created_at": "2026-01-06T06:29:24",
+      "item_preview": "Felco F-2 Classic Manual Hand Pruner"
+    },
+    {
+      "order_id": "ORDER-000020",
+      "status": "delivered",
+      "total": 94.02,
+      "item_count": 2,
+      "created_at": "2025-12-27T18:19:46",
+      "item_preview": "Pso-Rite Psoas Muscle Release Tool, Insect Lore Butterfly Garden"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 8,
+        "total_spent": 1047.39,
+        "first_date": "2025-12-27",
+        "last_date": "2026-02-13"
+      },
+      "items": [
+        {
+          "order_id": "ORDER-000023",
+          "status": "delivered",
+          "total": 36.42,
+          "item_count": 2,
+          "created_at": "2026-02-13T07:46:34",
+          "item_preview": "Fiskars Steel Garden Trowel, War and Peace by Leo Tolstoy"
+        },
+        {
+          "order_id": "ORDER-000021",
+          "status": "delivered",
+          "total": 35.02,
+          "item_count": 1,
+          "created_at": "2026-02-11T17:26:16",
+          "item_preview": "Insect Lore Butterfly Garden"
+        },
+        {
+          "order_id": "ORDER-000025",
+          "status": "delivered",
+          "total": 45.0,
+          "item_count": 3,
+          "created_at": "2026-02-08T00:09:57",
+          "item_preview": "GoCat GoCat Da Bird Feather Wand, Fox Farm Ocean Forest Potting Soil 12 qt, ..."
+        },
+        {
+          "order_id": "ORDER-000024",
+          "status": "delivered",
+          "total": 309.98,
+          "item_count": 2,
+          "created_at": "2026-02-03T11:53:11",
+          "item_preview": "Weber iGrill 2 Thermometer, Rachio 3 Smart Sprinkler Controller 8-Zone"
+        },
+        {
+          "order_id": "ORDER-000026",
+          "status": "delivered",
+          "total": 67.01,
+          "item_count": 3,
+          "created_at": "2026-01-11T15:52:51",
+          "item_preview": "The Secret History by Donna Tartt, Fiskars Steel Pruning Shears, ..."
+        },
+        {
+          "order_id": "ORDER-000022",
+          "status": "delivered",
+          "total": 399.99,
+          "item_count": 1,
+          "created_at": "2026-01-10T03:36:17",
+          "item_preview": "Blackstone 36-Inch Griddle"
+        },
+        {
+          "order_id": "ORDER-000027",
+          "status": "delivered",
+          "total": 59.95,
+          "item_count": 1,
+          "created_at": "2026-01-06T06:29:24",
+          "item_preview": "Felco F-2 Classic Manual Hand Pruner"
+        },
+        {
+          "order_id": "ORDER-000020",
+          "status": "delivered",
+          "total": 94.02,
+          "item_count": 2,
+          "created_at": "2025-12-27T18:19:46",
+          "item_preview": "Pso-Rite Psoas Muscle Release Tool, Insect Lore Butterfly Garden"
+        }
+      ]
+    }
+  ]
+}

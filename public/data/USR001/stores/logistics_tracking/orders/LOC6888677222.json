@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC6888677222",
+  "persona_id": "USR001",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC6888677222",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Memphis, TN",
+  "destination": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "estimated_delivery": "2026-01-29",
+  "actual_delivery": "2026-01-29",
+  "created_at": "2026-01-28T13:17:07",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Memphis, TN",
+      "timestamp": "2026-01-28T13:17:07"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Memphis, TN",
+      "timestamp": "2026-01-29T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+      "timestamp": "2026-01-29T13:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

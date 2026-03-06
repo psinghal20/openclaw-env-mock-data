@@ -1,0 +1,47 @@
+{
+  "order_id": "9493956590706679254578",
+  "persona_id": "persona_022",
+  "store_id": "logistics_tracking",
+  "tracking_number": "9493956590706679254578",
+  "carrier": "USPS",
+  "status": "Delivered",
+  "origin": "Dallas, TX",
+  "destination": "444 Polish Hill St, Philadelphia, PA 19123",
+  "estimated_delivery": "2026-01-09T07:32:07",
+  "actual_delivery": "2026-01-09T07:32:07",
+  "created_at": "2026-01-05T07:32:07",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Dallas, TX",
+      "timestamp": "2026-01-05T07:32:07"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Dallas, TX",
+      "timestamp": "2026-01-07T07:32:07"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Columbus, OH",
+      "location": "Columbus, OH",
+      "timestamp": "2026-01-09T07:32:07"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "444 Polish Hill St, Philadelphia, PA 19123",
+      "timestamp": "2026-01-09T08:03:07"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "444 Polish Hill St, Philadelphia, PA 19123",
+      "timestamp": "2026-01-09T07:32:07"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

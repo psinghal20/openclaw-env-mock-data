@@ -1,0 +1,22 @@
+{
+  "order_id": "TGT-000056",
+  "persona_id": "persona_027",
+  "store_id": "target",
+  "status": "delivered",
+  "created_at": "2026-01-02T17:31:18",
+  "shipped_at": "2026-01-03T17:31:18",
+  "delivered_at": "2026-01-05T17:31:18",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "TGT00000442",
+      "name": "Product TGT00000442",
+      "category": "",
+      "quantity": 1,
+      "price": 199.99,
+      "subtotal": 199.99
+    }
+  ],
+  "total": 199.99,
+  "currency": "USD"
+}

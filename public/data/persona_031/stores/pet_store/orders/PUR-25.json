@@ -1,0 +1,19 @@
+{
+  "order_id": "PUR-25",
+  "persona_id": "persona_031",
+  "store_id": "pet_store",
+  "status": "completed",
+  "created_at": "2026-03-01T14:20:55",
+  "items": [
+    {
+      "product_id": "DOG043",
+      "name": "Playology Dual Layer Bone",
+      "category": "Toys",
+      "quantity": 1,
+      "price": 14.99,
+      "subtotal": 14.99
+    }
+  ],
+  "total": 14.99,
+  "currency": "USD"
+}

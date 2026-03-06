@@ -1,0 +1,94 @@
+{
+  "order_id": "AMF000046",
+  "persona_id": "persona_013",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-12-21T19:38:10",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "555 Community Center Rd, Houston, TX 77001",
+  "items": [
+    {
+      "product_id": "af_152",
+      "name": "Farm Fresh Bell Peppers",
+      "category": "Produce",
+      "quantity": 2,
+      "price": 1.57,
+      "subtotal": 3.14
+    },
+    {
+      "product_id": "af_077",
+      "name": "Market Fresh Kiwi",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 0.85,
+      "subtotal": 0.85
+    },
+    {
+      "product_id": "af_525",
+      "name": "Market Fresh Apple Pie",
+      "category": "Bakery",
+      "quantity": 1,
+      "price": 23.56,
+      "subtotal": 23.56
+    },
+    {
+      "product_id": "af_2144",
+      "name": "Doritos Kettle Chips Jalapeno",
+      "category": "Snacks",
+      "quantity": 2,
+      "price": 8.43,
+      "subtotal": 16.86
+    },
+    {
+      "product_id": "af_2185",
+      "name": "Doritos Goldfish Crackers",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 4.74,
+      "subtotal": 4.74
+    },
+    {
+      "product_id": "af_1154",
+      "name": "Lee Kum Kee Basmati Rice",
+      "category": "Pantry",
+      "quantity": 2,
+      "price": 23.32,
+      "subtotal": 46.64
+    },
+    {
+      "product_id": "af_814",
+      "name": "Market Fresh Onion Powder",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 4.4,
+      "subtotal": 4.4
+    },
+    {
+      "product_id": "af_913",
+      "name": "Green Valley Disinfecting Wipes",
+      "category": "Household",
+      "quantity": 1,
+      "price": 8.32,
+      "subtotal": 8.32
+    },
+    {
+      "product_id": "af_543",
+      "name": "Market Fresh Frozen Spinach",
+      "category": "Frozen",
+      "quantity": 2,
+      "price": 3.21,
+      "subtotal": 6.42
+    },
+    {
+      "product_id": "af_1726",
+      "name": "Driscoll's Fresh Coconut",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.59,
+      "subtotal": 6.59
+    }
+  ],
+  "total": 121.52,
+  "currency": "USD"
+}

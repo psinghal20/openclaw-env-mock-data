@@ -1,0 +1,30 @@
+{
+  "order_id": "SPH000018",
+  "persona_id": "persona_031",
+  "store_id": "sephora",
+  "status": "delivered",
+  "created_at": "2026-01-28T09:18:14",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "SPH0465",
+      "name": "Natural Lashes",
+      "category": "Eyes",
+      "quantity": 1,
+      "price": 37.78,
+      "subtotal": 37.78
+    },
+    {
+      "product_id": "SPH0369",
+      "name": "Mineral Sunscreen",
+      "category": "Skincare",
+      "quantity": 1,
+      "price": 38.39,
+      "subtotal": 38.39
+    }
+  ],
+  "total": 76.17,
+  "currency": "USD"
+}

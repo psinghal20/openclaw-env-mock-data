@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-8",
+  "persona_id": "persona_009",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "scheduled",
+  "scheduled_time": "2026-01-23T15:00:00",
+  "notes": "Want to see the garage",
+  "items": [
+    {
+      "product_id": "97",
+      "name": "234 Sarasota Ringling",
+      "address": "234 Sarasota Ringling",
+      "city": "",
+      "price": 1850000.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,406 @@
+{
+  "persona_id": "persona_010",
+  "speakers": [
+    {
+      "room": "Kitchen",
+      "model": "Era 100",
+      "volume": 35,
+      "state": "PLAYING",
+      "now_playing": {
+        "title": "Take Five",
+        "artist": "Dave Brubeck",
+        "source": "Spotify"
+      }
+    },
+    {
+      "room": "Living Room",
+      "model": "Era 300",
+      "volume": 20,
+      "state": "STOPPED"
+    },
+    {
+      "room": "Dining Room",
+      "model": "Era 100",
+      "volume": 25,
+      "state": "IDLE"
+    }
+  ],
+  "groups": [],
+  "favorites": [
+    {
+      "index": 1,
+      "title": "Jazz Classics",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Take Five",
+          "artist": "Dave Brubeck",
+          "album": "Time Out",
+          "duration_seconds": 324
+        },
+        {
+          "title": "So What",
+          "artist": "Miles Davis",
+          "album": "Kind of Blue",
+          "duration_seconds": 562
+        },
+        {
+          "title": "My Favorite Things",
+          "artist": "John Coltrane",
+          "album": "My Favorite Things",
+          "duration_seconds": 822
+        },
+        {
+          "title": "Summertime",
+          "artist": "Ella Fitzgerald & Louis Armstrong",
+          "album": "Porgy and Bess",
+          "duration_seconds": 289
+        },
+        {
+          "title": "Round Midnight",
+          "artist": "Thelonious Monk",
+          "album": "Genius of Modern Music",
+          "duration_seconds": 349
+        },
+        {
+          "title": "Feeling Good",
+          "artist": "Nina Simone",
+          "album": "I Put a Spell on You",
+          "duration_seconds": 177
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "French Chanson",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "La Vie en Rose",
+          "artist": "Edith Piaf",
+          "album": "La Vie en Rose",
+          "duration_seconds": 197
+        },
+        {
+          "title": "Non, je ne regrette rien",
+          "artist": "Edith Piaf",
+          "album": "Non, je ne regrette rien",
+          "duration_seconds": 132
+        },
+        {
+          "title": "Ne me quitte pas",
+          "artist": "Jacques Brel",
+          "album": "Ne me quitte pas",
+          "duration_seconds": 252
+        },
+        {
+          "title": "La Mer",
+          "artist": "Charles Trenet",
+          "album": "La Mer",
+          "duration_seconds": 195
+        },
+        {
+          "title": "Les Champs-\u00c9lys\u00e9es",
+          "artist": "Joe Dassin",
+          "album": "Les Champs-\u00c9lys\u00e9es",
+          "duration_seconds": 190
+        },
+        {
+          "title": "Sympathique",
+          "artist": "Pink Martini",
+          "album": "Sympathique",
+          "duration_seconds": 208
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Cajun & Zydeco",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Jambalaya",
+          "artist": "Hank Williams",
+          "album": "40 Greatest Hits",
+          "duration_seconds": 174
+        },
+        {
+          "title": "Zydeco Boogaloo",
+          "artist": "Buckwheat Zydeco",
+          "album": "On a Night Like This",
+          "duration_seconds": 241
+        },
+        {
+          "title": "Jolie Blonde",
+          "artist": "Harry Choates",
+          "album": "Cajun Classics",
+          "duration_seconds": 180
+        },
+        {
+          "title": "My Toot Toot",
+          "artist": "Rockin' Sidney",
+          "album": "My Toot Toot",
+          "duration_seconds": 195
+        },
+        {
+          "title": "Bon Temps Rouler",
+          "artist": "Beausoleil",
+          "album": "L'amour ou la Folie",
+          "duration_seconds": 224
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Classical for Cooking",
+      "type": "playlist",
+      "source": "Apple Music",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Clair de Lune",
+          "artist": "Claude Debussy",
+          "album": "Suite bergamasque",
+          "duration_seconds": 303
+        },
+        {
+          "title": "Gymnop\u00e9die No. 1",
+          "artist": "Erik Satie",
+          "album": "Gymnop\u00e9dies",
+          "duration_seconds": 197
+        },
+        {
+          "title": "Canon in D",
+          "artist": "Johann Pachelbel",
+          "album": "Baroque Favorites",
+          "duration_seconds": 330
+        },
+        {
+          "title": "The Swan",
+          "artist": "Camille Saint-Sa\u00ebns",
+          "album": "Carnival of the Animals",
+          "duration_seconds": 193
+        },
+        {
+          "title": "R\u00eaverie",
+          "artist": "Claude Debussy",
+          "album": "R\u00eaverie",
+          "duration_seconds": 287
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Edith Piaf Essentials",
+      "type": "artist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "La Vie en Rose",
+          "artist": "Edith Piaf",
+          "album": "La Vie en Rose",
+          "duration_seconds": 197
+        },
+        {
+          "title": "Non, je ne regrette rien",
+          "artist": "Edith Piaf",
+          "album": "Non, je ne regrette rien",
+          "duration_seconds": 132
+        },
+        {
+          "title": "Milord",
+          "artist": "Edith Piaf",
+          "album": "Milord",
+          "duration_seconds": 193
+        },
+        {
+          "title": "Padam Padam",
+          "artist": "Edith Piaf",
+          "album": "Padam Padam",
+          "duration_seconds": 178
+        },
+        {
+          "title": "L'Hymne \u00e0 l'amour",
+          "artist": "Edith Piaf",
+          "album": "L'Hymne \u00e0 l'amour",
+          "duration_seconds": 197
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "New Orleans Jazz",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "When the Saints Go Marching In",
+          "artist": "Louis Armstrong",
+          "album": "Greatest Hits",
+          "duration_seconds": 195
+        },
+        {
+          "title": "St. James Infirmary Blues",
+          "artist": "Louis Armstrong",
+          "album": "Hot Fives & Sevens",
+          "duration_seconds": 201
+        },
+        {
+          "title": "Basin Street Blues",
+          "artist": "Louis Armstrong",
+          "album": "Greatest Hits",
+          "duration_seconds": 227
+        },
+        {
+          "title": "Do You Know What It Means to Miss New Orleans",
+          "artist": "Louis Armstrong",
+          "album": "New Orleans",
+          "duration_seconds": 182
+        },
+        {
+          "title": "Treme Song",
+          "artist": "John Boutte",
+          "album": "Treme OST",
+          "duration_seconds": 198
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Bossa Nova Brunch",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "The Girl from Ipanema",
+          "artist": "Stan Getz & Astrud Gilberto",
+          "album": "Getz/Gilberto",
+          "duration_seconds": 327
+        },
+        {
+          "title": "Corcovado",
+          "artist": "Antonio Carlos Jobim",
+          "album": "Wave",
+          "duration_seconds": 264
+        },
+        {
+          "title": "Mas Que Nada",
+          "artist": "Sergio Mendes",
+          "album": "Herb Alpert Presents",
+          "duration_seconds": 177
+        },
+        {
+          "title": "Desafinado",
+          "artist": "Stan Getz & Jo\u00e3o Gilberto",
+          "album": "Getz/Gilberto",
+          "duration_seconds": 259
+        },
+        {
+          "title": "\u00c1guas de Mar\u00e7o",
+          "artist": "Antonio Carlos Jobim",
+          "album": "Elis & Tom",
+          "duration_seconds": 205
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "title": "WWOZ New Orleans",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    },
+    {
+      "index": 9,
+      "title": "French Pop",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Derni\u00e8re Danse",
+          "artist": "Indila",
+          "album": "Mini World",
+          "duration_seconds": 218
+        },
+        {
+          "title": "Je Veux",
+          "artist": "Zaz",
+          "album": "Zaz",
+          "duration_seconds": 199
+        },
+        {
+          "title": "Formidable",
+          "artist": "Stromae",
+          "album": "Racine carr\u00e9e",
+          "duration_seconds": 221
+        },
+        {
+          "title": "Alors on danse",
+          "artist": "Stromae",
+          "album": "Cheese",
+          "duration_seconds": 207
+        },
+        {
+          "title": "Tout oublier",
+          "artist": "Ang\u00e8le",
+          "album": "Brol",
+          "duration_seconds": 197
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "title": "Sunday Morning Classical",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Morning Mood",
+          "artist": "Edvard Grieg",
+          "album": "Peer Gynt",
+          "duration_seconds": 241
+        },
+        {
+          "title": "Air on the G String",
+          "artist": "J.S. Bach",
+          "album": "Orchestral Suites",
+          "duration_seconds": 302
+        },
+        {
+          "title": "F\u00fcr Elise",
+          "artist": "Ludwig van Beethoven",
+          "album": "Piano Pieces",
+          "duration_seconds": 187
+        },
+        {
+          "title": "The Four Seasons - Spring",
+          "artist": "Antonio Vivaldi",
+          "album": "The Four Seasons",
+          "duration_seconds": 208
+        },
+        {
+          "title": "Arabesque No. 1",
+          "artist": "Claude Debussy",
+          "album": "Deux Arabesques",
+          "duration_seconds": 282
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "speaker_count": 3,
+    "favorite_count": 10,
+    "group_count": 0
+  }
+}

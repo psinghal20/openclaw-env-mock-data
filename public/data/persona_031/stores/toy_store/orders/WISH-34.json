@@ -1,0 +1,23 @@
+{
+  "order_id": "WISH-34",
+  "persona_id": "persona_031",
+  "store_id": "toy_store",
+  "type": "wishlist",
+  "status": "medium",
+  "created_at": "2026-02-13T14:23:34",
+  "items": [
+    {
+      "product_id": "TOY-299",
+      "name": "Nintendo Switch Pro Controller",
+      "category": "Video Games",
+      "child_name": "Miguel",
+      "occasion": "Christmas",
+      "priority": "medium",
+      "quantity": 1,
+      "price": 69.99,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

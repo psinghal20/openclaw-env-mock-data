@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC4820922393",
+  "persona_id": "persona_013",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC4820922393",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Dallas, TX",
+  "destination": "555 Community Center Rd, Houston, TX 77001",
+  "estimated_delivery": "2025-11-26",
+  "actual_delivery": "2025-11-26",
+  "created_at": "2025-11-26T21:34:08",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Dallas, TX",
+      "timestamp": "2025-11-26T21:34:08"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Dallas, TX",
+      "timestamp": "2025-11-26T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "555 Community Center Rd, Houston, TX 77001",
+      "timestamp": "2025-11-26T17:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

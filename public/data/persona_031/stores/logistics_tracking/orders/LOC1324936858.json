@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC1324936858",
+  "persona_id": "persona_031",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC1324936858",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Indianapolis, IN",
+  "destination": "999 Suburban Lane, Phoenix, AZ 85001",
+  "estimated_delivery": "2025-11-21",
+  "actual_delivery": "2025-11-21",
+  "created_at": "2025-11-21T09:50:41",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Indianapolis, IN",
+      "timestamp": "2025-11-21T09:50:41"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Indianapolis, IN",
+      "timestamp": "2025-11-21T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "999 Suburban Lane, Phoenix, AZ 85001",
+      "timestamp": "2025-11-21T15:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

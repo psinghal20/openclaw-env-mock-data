@@ -1,0 +1,23 @@
+{
+  "order_id": "ORD036",
+  "persona_id": "persona_016",
+  "store_id": "ticketmaster",
+  "type": "ticketmaster_order",
+  "status": "confirmed",
+  "created_at": "2026-02-05T16:00:00",
+  "confirmation_code": "TM-PS03J5",
+  "items": [
+    {
+      "product_id": "EVT073",
+      "name": "Trevor Noah | Off The Record Tour",
+      "event_date": "",
+      "venue": "",
+      "ticket_type": "Reserved Seating",
+      "quantity": 2,
+      "price": 114.22,
+      "subtotal": 228.45
+    }
+  ],
+  "total": 228.45,
+  "currency": "USD"
+}

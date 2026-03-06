@@ -1,0 +1,23 @@
+{
+  "order_id": "ORD004",
+  "persona_id": "USR001",
+  "store_id": "ticketmaster",
+  "type": "ticketmaster_order",
+  "status": "confirmed",
+  "created_at": "2026-01-10T16:20:00",
+  "confirmation_code": "TM-J8K1L3",
+  "items": [
+    {
+      "product_id": "EVT081",
+      "name": "Disney On Ice | Frozen & Friends",
+      "event_date": "",
+      "venue": "",
+      "ticket_type": "Reserved Seating",
+      "quantity": 3,
+      "price": 70.73,
+      "subtotal": 212.2
+    }
+  ],
+  "total": 212.2,
+  "currency": "USD"
+}

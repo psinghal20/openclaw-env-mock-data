@@ -1,0 +1,78 @@
+{
+  "order_id": "AMF000026",
+  "persona_id": "persona_009",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-12-22T14:46:55",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+  "items": [
+    {
+      "product_id": "af_318",
+      "name": "Market Fresh Deli Turkey",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 27.8,
+      "subtotal": 27.8
+    },
+    {
+      "product_id": "af_077",
+      "name": "Market Fresh Kiwi",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.1,
+      "subtotal": 2.1
+    },
+    {
+      "product_id": "af_1458",
+      "name": "Maille Bread and Butter Pickles",
+      "category": "Condiments",
+      "quantity": 1,
+      "price": 8.05,
+      "subtotal": 8.05
+    },
+    {
+      "product_id": "af_672",
+      "name": "Market Fresh Soda Root Beer",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 1.92,
+      "subtotal": 1.92
+    },
+    {
+      "product_id": "af_434",
+      "name": "Market Fresh Tuna",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 2.46,
+      "subtotal": 2.46
+    },
+    {
+      "product_id": "af_259",
+      "name": "Meadow Gold Organic Ground Pork",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 6.26,
+      "subtotal": 6.26
+    },
+    {
+      "product_id": "af_221",
+      "name": "Home Style Almond Milk",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 4.71,
+      "subtotal": 4.71
+    },
+    {
+      "product_id": "af_1220",
+      "name": "Dave's Killer Bread Apple Turnover",
+      "category": "Bakery",
+      "quantity": 1,
+      "price": 31.58,
+      "subtotal": 31.58
+    }
+  ],
+  "total": 84.88,
+  "currency": "USD"
+}

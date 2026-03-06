@@ -1,0 +1,47 @@
+{
+  "order_id": "571527000447",
+  "persona_id": "persona_016",
+  "store_id": "logistics_tracking",
+  "tracking_number": "571527000447",
+  "carrier": "FedEx",
+  "status": "Delivered",
+  "origin": "Indianapolis, IN",
+  "destination": "222 Tech Campus Way, Austin, TX 78701",
+  "estimated_delivery": "2025-11-22T23:54:20",
+  "actual_delivery": "2025-11-22T23:54:20",
+  "created_at": "2025-11-15T23:54:20",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Indianapolis, IN",
+      "timestamp": "2025-11-15T23:54:20"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Indianapolis, IN",
+      "timestamp": "2025-11-17T23:54:20"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Columbus, OH",
+      "location": "Columbus, OH",
+      "timestamp": "2025-11-18T23:54:20"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2025-11-22T08:00:20"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2025-11-22T23:54:20"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

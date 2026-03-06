@@ -1,0 +1,78 @@
+{
+  "order_id": "AMF000012",
+  "persona_id": "persona_002",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-11-13T02:22:18",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "af_748",
+      "name": "Golden Harvest Chocolate Chips",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 5.28,
+      "subtotal": 5.28
+    },
+    {
+      "product_id": "af_1833",
+      "name": "Perdue Bone In Chicken Thigh",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 8.55,
+      "subtotal": 8.55
+    },
+    {
+      "product_id": "af_1367",
+      "name": "Kettle Brand Whole Grain Crackers",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 6.24,
+      "subtotal": 6.24
+    },
+    {
+      "product_id": "af_1327",
+      "name": "Health-Ade Energy Drink Natural",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 9.1,
+      "subtotal": 9.1
+    },
+    {
+      "product_id": "af_711",
+      "name": "Country Best Organic Mixed Nuts",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 13.18,
+      "subtotal": 13.18
+    },
+    {
+      "product_id": "af_2135",
+      "name": "Folgers Protein Shake Vanilla",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 20.92,
+      "subtotal": 20.92
+    },
+    {
+      "product_id": "af_1257",
+      "name": "Talenti Coffee Ice Cream",
+      "category": "Frozen",
+      "quantity": 2,
+      "price": 10.19,
+      "subtotal": 20.38
+    },
+    {
+      "product_id": "af_534",
+      "name": "Quality First Frozen Corn",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 2.45,
+      "subtotal": 2.45
+    }
+  ],
+  "total": 86.1,
+  "currency": "USD"
+}

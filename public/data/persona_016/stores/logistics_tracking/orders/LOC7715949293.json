@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC7715949293",
+  "persona_id": "persona_016",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC7715949293",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "222 Tech Campus Way, Austin, TX 78701",
+  "estimated_delivery": "2026-01-14",
+  "actual_delivery": "2026-01-14",
+  "created_at": "2026-01-13T13:53:40",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2026-01-13T13:53:40"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Chicago, IL",
+      "timestamp": "2026-01-14T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2026-01-14T18:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

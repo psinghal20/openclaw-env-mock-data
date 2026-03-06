@@ -1,0 +1,54 @@
+{
+  "order_id": "GRC000006",
+  "persona_id": "USR001",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2026-02-18T07:31:03",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "prod_062",
+      "name": "Nature's Best Organic Peaches",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 12.39,
+      "subtotal": 12.39
+    },
+    {
+      "product_id": "prod_150",
+      "name": "Simply Good Organic Eggplant",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 9.4,
+      "subtotal": 9.4
+    },
+    {
+      "product_id": "prod_693",
+      "name": "Farm Fresh Tortilla Chips",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 3.61,
+      "subtotal": 3.61
+    },
+    {
+      "product_id": "prod_077",
+      "name": "Market Fresh Kiwi",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 0.85,
+      "subtotal": 0.85
+    },
+    {
+      "product_id": "GRO-1032",
+      "name": "Cal-Organic Maitake Mushrooms",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 8.9,
+      "subtotal": 8.9
+    }
+  ],
+  "total": 35.15,
+  "currency": "USD"
+}

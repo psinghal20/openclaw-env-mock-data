@@ -1,0 +1,38 @@
+{
+  "order_id": "FRD000030",
+  "persona_id": "persona_016",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2026-01-03T15:43:22",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "fd_1384",
+      "name": "Birch Benders Organic Granola",
+      "category": "Breakfast",
+      "quantity": 1,
+      "price": 7.89,
+      "subtotal": 7.89
+    },
+    {
+      "product_id": "fd_850",
+      "name": "Home Style Organic Taco Seasoning",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 3.05,
+      "subtotal": 3.05
+    },
+    {
+      "product_id": "fd_124",
+      "name": "Sunrise Farms Organic Zucchini",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.55,
+      "subtotal": 2.55
+    }
+  ],
+  "total": 13.49,
+  "currency": "USD"
+}

@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC1915395996",
+  "persona_id": "persona_002",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC1915395996",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "456 Tech Park Drive, San Jose, CA 95110",
+  "estimated_delivery": "2026-02-11",
+  "actual_delivery": "2026-02-11",
+  "created_at": "2026-02-11T07:44:08",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2026-02-11T07:44:08"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Chicago, IL",
+      "timestamp": "2026-02-11T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "456 Tech Park Drive, San Jose, CA 95110",
+      "timestamp": "2026-02-11T12:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

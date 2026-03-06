@@ -1,0 +1,310 @@
+{
+  "persona_id": "persona_023",
+  "speakers": [
+    {
+      "room": "Bedroom",
+      "model": "Era 100",
+      "volume": 40,
+      "state": "PLAYING",
+      "now_playing": {
+        "title": "HUMBLE.",
+        "artist": "Kendrick Lamar",
+        "source": "Spotify"
+      }
+    }
+  ],
+  "groups": [],
+  "favorites": [
+    {
+      "index": 1,
+      "title": "Hip-Hop Bangers",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "HUMBLE.",
+          "artist": "Kendrick Lamar",
+          "album": "DAMN.",
+          "duration_seconds": 177
+        },
+        {
+          "title": "God's Plan",
+          "artist": "Drake",
+          "album": "Scorpion",
+          "duration_seconds": 199
+        },
+        {
+          "title": "Sicko Mode",
+          "artist": "Travis Scott",
+          "album": "Astroworld",
+          "duration_seconds": 312
+        },
+        {
+          "title": "Middle Child",
+          "artist": "J. Cole",
+          "album": "Revenge of the Dreamers III",
+          "duration_seconds": 213
+        },
+        {
+          "title": "A Lot",
+          "artist": "21 Savage",
+          "album": "I Am > I Was",
+          "duration_seconds": 266
+        },
+        {
+          "title": "Creepin'",
+          "artist": "Metro Boomin, The Weeknd & 21 Savage",
+          "album": "Heroes & Villains",
+          "duration_seconds": 221
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Gaming Anthems",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Doom Eternal Main Theme",
+          "artist": "Mick Gordon",
+          "album": "Doom Eternal OST",
+          "duration_seconds": 312
+        },
+        {
+          "title": "BFG Division",
+          "artist": "Mick Gordon",
+          "album": "Doom 2016 OST",
+          "duration_seconds": 522
+        },
+        {
+          "title": "Dragonborn",
+          "artist": "Jeremy Soule",
+          "album": "Skyrim OST",
+          "duration_seconds": 228
+        },
+        {
+          "title": "One Final Effort",
+          "artist": "Martin O'Donnell",
+          "album": "Halo 3 OST",
+          "duration_seconds": 183
+        },
+        {
+          "title": "Main Theme",
+          "artist": "C418",
+          "album": "Minecraft Volume Alpha",
+          "duration_seconds": 252
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Trap Nation",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Mask Off",
+          "artist": "Future",
+          "album": "FUTURE",
+          "duration_seconds": 202
+        },
+        {
+          "title": "XO Tour Llif3",
+          "artist": "Lil Uzi Vert",
+          "album": "Luv Is Rage 2",
+          "duration_seconds": 183
+        },
+        {
+          "title": "Bad and Boujee",
+          "artist": "Migos",
+          "album": "Culture",
+          "duration_seconds": 263
+        },
+        {
+          "title": "Plug Walk",
+          "artist": "Rich the Kid",
+          "album": "The World Is Yours",
+          "duration_seconds": 175
+        },
+        {
+          "title": "Nonstop",
+          "artist": "Drake",
+          "album": "Scorpion",
+          "duration_seconds": 238
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Lofi Study",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Snowman",
+          "artist": "WYS",
+          "album": "Lo-Fi Chill",
+          "duration_seconds": 180
+        },
+        {
+          "title": "Affection",
+          "artist": "Jinsang",
+          "album": "Life",
+          "duration_seconds": 154
+        },
+        {
+          "title": "Daydream",
+          "artist": "Tomppabeats",
+          "album": "Harbor",
+          "duration_seconds": 168
+        },
+        {
+          "title": "Coffee",
+          "artist": "beabadoobee",
+          "album": "Loveworm",
+          "duration_seconds": 197
+        },
+        {
+          "title": "Moon",
+          "artist": "Idealism",
+          "album": "Contrasts",
+          "duration_seconds": 192
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "NBA 2K Soundtrack",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "All of the Lights",
+          "artist": "Kanye West",
+          "album": "My Beautiful Dark Twisted Fantasy",
+          "duration_seconds": 295
+        },
+        {
+          "title": "Started From the Bottom",
+          "artist": "Drake",
+          "album": "Nothing Was the Same",
+          "duration_seconds": 174
+        },
+        {
+          "title": "Can't Hold Us",
+          "artist": "Macklemore & Ryan Lewis",
+          "album": "The Heist",
+          "duration_seconds": 258
+        },
+        {
+          "title": "Jump Around",
+          "artist": "House of Pain",
+          "album": "House of Pain",
+          "duration_seconds": 217
+        },
+        {
+          "title": "Sabotage",
+          "artist": "Beastie Boys",
+          "album": "Ill Communication",
+          "duration_seconds": 179
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "Cleveland Vibes",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Cleveland Is the Reason",
+          "artist": "Kid Cudi",
+          "album": "A Kid Named Cudi",
+          "duration_seconds": 246
+        },
+        {
+          "title": "Day 'N' Nite",
+          "artist": "Kid Cudi",
+          "album": "Man on the Moon",
+          "duration_seconds": 259
+        },
+        {
+          "title": "Pursuit of Happiness",
+          "artist": "Kid Cudi",
+          "album": "Man on the Moon",
+          "duration_seconds": 295
+        },
+        {
+          "title": "Bone Thugs-N-Harmony",
+          "artist": "Bone Thugs-N-Harmony",
+          "album": "E. 1999 Eternal",
+          "duration_seconds": 278
+        },
+        {
+          "title": "Down in the DM",
+          "artist": "Yo Gotti",
+          "album": "The Art of Hustle",
+          "duration_seconds": 200
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Kendrick Lamar Radio",
+      "type": "radio",
+      "source": "Spotify",
+      "track_count": 0
+    },
+    {
+      "index": 8,
+      "title": "Chill Rap",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Moonlight",
+          "artist": "XXXTENTACION",
+          "album": "?",
+          "duration_seconds": 135
+        },
+        {
+          "title": "Sunflower",
+          "artist": "Post Malone & Swae Lee",
+          "album": "Spider-Verse OST",
+          "duration_seconds": 158
+        },
+        {
+          "title": "Best Part",
+          "artist": "Daniel Caesar ft. H.E.R.",
+          "album": "Freudian",
+          "duration_seconds": 213
+        },
+        {
+          "title": "Location",
+          "artist": "Khalid",
+          "album": "American Teen",
+          "duration_seconds": 219
+        },
+        {
+          "title": "Slow Dancing in the Dark",
+          "artist": "Joji",
+          "album": "Ballads 1",
+          "duration_seconds": 213
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "speaker_count": 1,
+    "favorite_count": 8,
+    "group_count": 0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC1467668773",
+  "persona_id": "persona_010",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC1467668773",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "321 French Quarter Ave, New Orleans, LA 70116",
+  "estimated_delivery": "2025-12-03",
+  "actual_delivery": "2025-12-03",
+  "created_at": "2025-12-01T21:29:30",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2025-12-01T21:29:30"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Atlanta, GA",
+      "timestamp": "2025-12-03T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2025-12-03T13:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,22 @@
+{
+  "order_id": "WMT-000075",
+  "persona_id": "persona_027",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2026-03-05T03:04:04",
+  "shipped_at": "2026-03-08T03:04:04",
+  "delivered_at": "2026-03-11T03:04:04",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "WMT00000324",
+      "name": "Daily Delight Breakfast Bars",
+      "category": "Grocery",
+      "quantity": 1,
+      "price": 5.59,
+      "subtotal": 5.59
+    }
+  ],
+  "total": 5.59,
+  "currency": "USD"
+}

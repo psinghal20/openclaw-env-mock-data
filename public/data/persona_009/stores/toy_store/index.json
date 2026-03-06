@@ -1,0 +1,221 @@
+{
+  "persona_id": "persona_009",
+  "store_id": "toy_store",
+  "store_name": "Toy Store",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 20,
+    "total_spent": 449.87,
+    "first_date": "2025-11-07",
+    "last_date": "2026-03-03"
+  },
+  "items": [],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 449.87,
+        "first_date": "2025-11-07",
+        "last_date": "2026-03-03"
+      },
+      "items": [
+        {
+          "order_id": "TOY000007",
+          "status": "pending",
+          "total": 119.96,
+          "item_count": 3,
+          "created_at": "2026-03-03T12:39:40",
+          "item_preview": "Super Soaker XP100, Risk, ..."
+        },
+        {
+          "order_id": "TOY000010",
+          "status": "delivered",
+          "total": 104.96,
+          "item_count": 3,
+          "created_at": "2026-02-21T23:18:28",
+          "item_preview": "Kanoodle Genius, Risk, ..."
+        },
+        {
+          "order_id": "TOY000008",
+          "status": "delivered",
+          "total": 14.99,
+          "item_count": 1,
+          "created_at": "2026-02-16T17:11:40",
+          "item_preview": "Kanoodle Genius"
+        },
+        {
+          "order_id": "TOY000009",
+          "status": "delivered",
+          "total": 144.99,
+          "item_count": 2,
+          "created_at": "2026-02-12T00:38:50",
+          "item_preview": "Scrabble, Wingspan Board Game"
+        },
+        {
+          "order_id": "TOY000012",
+          "status": "delivered",
+          "total": 24.99,
+          "item_count": 1,
+          "created_at": "2025-11-27T21:57:39",
+          "item_preview": "Clue"
+        },
+        {
+          "order_id": "TOY000011",
+          "status": "cancelled",
+          "total": 39.98,
+          "item_count": 2,
+          "created_at": "2025-11-07T06:51:33",
+          "item_preview": "Scrabble, Candy Land"
+        }
+      ]
+    },
+    {
+      "id": "wishlists",
+      "name": "Wishlists",
+      "type": "wishlists",
+      "label": "wishlist items",
+      "has_cost": false,
+      "summary": {
+        "total_count": 14,
+        "total_spent": 0,
+        "first_date": "2025-11-12",
+        "last_date": "2026-03-03"
+      },
+      "items": [
+        {
+          "order_id": "WISH-3",
+          "display_name": "Roominate Studio",
+          "description": "For Tommy \u2022 Christmas",
+          "status": "medium",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-03-03T17:54:55"
+        },
+        {
+          "order_id": "WISH-11",
+          "display_name": "Original Blocks Kapla 200",
+          "description": "For Sarah \u2022 Just Because",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-16T08:10:04"
+        },
+        {
+          "order_id": "WISH-6",
+          "display_name": "Cra-Z-Art Shimmer n Sparkle",
+          "description": "For Tommy \u2022 Birthday",
+          "status": "medium",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-11T19:55:40"
+        },
+        {
+          "order_id": "WISH-4",
+          "display_name": "Osmo Genius Starter Kit",
+          "description": "For Tommy \u2022 Christmas",
+          "status": "low",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-11T14:23:58"
+        },
+        {
+          "order_id": "WISH-2",
+          "display_name": "Aurora World Penguin",
+          "description": "For Tommy \u2022 Good Grades",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-07T03:31:05"
+        },
+        {
+          "order_id": "WISH-9",
+          "display_name": "Kanoodle",
+          "description": "For Sarah \u2022 Birthday",
+          "status": "low",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-29T13:43:25"
+        },
+        {
+          "order_id": "WISH-8",
+          "display_name": "Uno Card Game",
+          "description": "For Tommy \u2022 Birthday",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-24T08:04:51"
+        },
+        {
+          "order_id": "WISH-12",
+          "display_name": "Fingerlings Monkey",
+          "description": "For Sarah \u2022 Birthday",
+          "status": "low",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-12-27T20:57:35"
+        },
+        {
+          "order_id": "WISH-1",
+          "display_name": "Warmies Lavender Bear",
+          "description": "For Tommy \u2022 Just Because",
+          "status": "low",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-12-09T07:01:18"
+        },
+        {
+          "order_id": "WISH-13",
+          "display_name": "Kano Harry Potter Wand",
+          "description": "For Sarah \u2022 Just Because",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-24T20:38:29"
+        },
+        {
+          "order_id": "WISH-5",
+          "display_name": "LEGO Dots Bracelet Mega Pack",
+          "description": "For Tommy \u2022 Good Grades",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-24T00:22:08"
+        },
+        {
+          "order_id": "WISH-10",
+          "display_name": "Pusheen Plush",
+          "description": "For Sarah \u2022 Birthday",
+          "status": "low",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-15T08:53:42"
+        },
+        {
+          "order_id": "WISH-14",
+          "display_name": "Sophie la Girafe",
+          "description": "For Sarah \u2022 Christmas",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-14T15:22:33"
+        },
+        {
+          "order_id": "WISH-7",
+          "display_name": "Magic Mixies Cauldron",
+          "description": "For Tommy \u2022 Just Because",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-12T20:50:51"
+        }
+      ]
+    }
+  ]
+}

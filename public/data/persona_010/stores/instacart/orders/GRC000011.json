@@ -1,0 +1,54 @@
+{
+  "order_id": "GRC000011",
+  "persona_id": "persona_010",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2026-02-14T10:39:43",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "prod_392",
+      "name": "Farm Fresh BBQ Sauce",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 4.8,
+      "subtotal": 4.8
+    },
+    {
+      "product_id": "GRO-1958",
+      "name": "Del Monte White Wine Vinegar",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 6.54,
+      "subtotal": 6.54
+    },
+    {
+      "product_id": "prod_134",
+      "name": "Meadow Gold Organic Corn",
+      "category": "Produce",
+      "quantity": 3,
+      "price": 1.26,
+      "subtotal": 3.78
+    },
+    {
+      "product_id": "GRO-1726",
+      "name": "Driscoll's Fresh Coconut",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.19,
+      "subtotal": 6.19
+    },
+    {
+      "product_id": "GRO-1723",
+      "name": "Organic Valley Fresh Pineapple",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 3.1,
+      "subtotal": 3.1
+    }
+  ],
+  "total": 24.41,
+  "currency": "USD"
+}

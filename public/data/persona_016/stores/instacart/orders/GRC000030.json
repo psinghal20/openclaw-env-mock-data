@@ -1,0 +1,38 @@
+{
+  "order_id": "GRC000030",
+  "persona_id": "persona_016",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2026-02-05T15:53:09",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "GRO-1015",
+      "name": "Cal-Organic Chayote",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.56,
+      "subtotal": 2.56
+    },
+    {
+      "product_id": "prod_926",
+      "name": "Sunrise Farms Organic Zip Lock Bags",
+      "category": "Household",
+      "quantity": 1,
+      "price": 7.49,
+      "subtotal": 7.49
+    },
+    {
+      "product_id": "prod_310",
+      "name": "Local Pride Organic Hot Dogs",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 8.48,
+      "subtotal": 8.48
+    }
+  ],
+  "total": 18.53,
+  "currency": "USD"
+}

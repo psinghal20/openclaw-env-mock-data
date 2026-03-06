@@ -1,0 +1,38 @@
+{
+  "order_id": "ORDER-000088",
+  "persona_id": "persona_031",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-12-30T07:56:32",
+  "shipped_at": "2026-01-02T07:56:32",
+  "delivered_at": "2026-01-07T07:56:32",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "B0B8GHR89L",
+      "name": "Codenames Board Game",
+      "category": "Toys",
+      "quantity": 1,
+      "price": 15.99,
+      "subtotal": 15.99
+    },
+    {
+      "product_id": "B0TOYS0161",
+      "name": "Educational Insights Playfoam Combo 8-Pack",
+      "category": "Toys & Games",
+      "quantity": 1,
+      "price": 12.48,
+      "subtotal": 12.48
+    },
+    {
+      "product_id": "B0TOYS0188",
+      "name": "Calico Critters Calico Critters Family Set",
+      "category": "Toys & Games",
+      "quantity": 1,
+      "price": 25.99,
+      "subtotal": 25.99
+    }
+  ],
+  "total": 54.46,
+  "currency": "USD"
+}

@@ -1,0 +1,22 @@
+{
+  "order_id": "TGT-000016",
+  "persona_id": "persona_002",
+  "store_id": "target",
+  "status": "delivered",
+  "created_at": "2026-01-26T12:36:48",
+  "shipped_at": "2026-01-28T12:36:48",
+  "delivered_at": "2026-01-31T12:36:48",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "TGT00001839",
+      "name": "Product TGT00001839",
+      "category": "",
+      "quantity": 1,
+      "price": 139.47,
+      "subtotal": 139.47
+    }
+  ],
+  "total": 139.47,
+  "currency": "USD"
+}

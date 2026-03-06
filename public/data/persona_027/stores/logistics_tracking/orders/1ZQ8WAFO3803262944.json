@@ -1,0 +1,47 @@
+{
+  "order_id": "1ZQ8WAFO3803262944",
+  "persona_id": "persona_027",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1ZQ8WAFO3803262944",
+  "carrier": "UPS",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "estimated_delivery": "2026-01-05T17:31:18",
+  "actual_delivery": "2026-01-05T17:31:18",
+  "created_at": "2026-01-02T17:31:18",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2026-01-02T17:31:18"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Chicago, IL",
+      "timestamp": "2026-01-03T17:31:18"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Charlotte, NC",
+      "location": "Charlotte, NC",
+      "timestamp": "2026-01-04T17:31:18"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "123 Jamaica Plain Rd, Boston, MA 02130",
+      "timestamp": "2026-01-05T08:27:18"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Jamaica Plain Rd, Boston, MA 02130",
+      "timestamp": "2026-01-05T17:31:18"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

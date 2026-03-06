@@ -1,0 +1,38 @@
+{
+  "order_id": "FSH000011",
+  "persona_id": "persona_014",
+  "store_id": "fashion",
+  "status": "delivered",
+  "created_at": "2025-12-22T20:05:35",
+  "shipped_at": "2025-12-23T20:05:35",
+  "delivered_at": "2025-12-28T20:05:35",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "prod_001",
+      "name": "Classic Cotton T-Shirt",
+      "category": "Tops",
+      "quantity": 1,
+      "price": 29.99,
+      "subtotal": 29.99
+    },
+    {
+      "product_id": "prod_196",
+      "name": "Modern Muse Linen Chinos",
+      "category": "Bottoms",
+      "quantity": 1,
+      "price": 63.81,
+      "subtotal": 63.81
+    },
+    {
+      "product_id": "prod_518",
+      "name": "Chic Studio Rayon Scarf",
+      "category": "Accessories",
+      "quantity": 1,
+      "price": 50.31,
+      "subtotal": 50.31
+    }
+  ],
+  "total": 114.12,
+  "currency": "USD"
+}

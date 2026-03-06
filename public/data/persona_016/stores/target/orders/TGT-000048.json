@@ -1,0 +1,22 @@
+{
+  "order_id": "TGT-000048",
+  "persona_id": "persona_016",
+  "store_id": "target",
+  "status": "shipped",
+  "created_at": "2026-02-25T10:01:58",
+  "shipped_at": "2026-02-28T10:01:58",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "TGT00003065",
+      "name": "Product TGT00003065",
+      "category": "",
+      "quantity": 1,
+      "price": 2.15,
+      "subtotal": 2.15
+    }
+  ],
+  "total": 2.15,
+  "currency": "USD"
+}

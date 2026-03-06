@@ -1,0 +1,81 @@
+{
+  "persona_id": "persona_009",
+  "store_id": "furniture_store",
+  "store_name": "Furniture Store",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 3,
+    "total_spent": 699.96,
+    "first_date": "2025-12-01",
+    "last_date": "2026-02-27"
+  },
+  "items": [
+    {
+      "order_id": "FRN000003",
+      "status": "delivered",
+      "total": 249.98,
+      "item_count": 2,
+      "created_at": "2026-02-27T04:52:05",
+      "item_preview": "Pacific Outdoor Rug, Harbor Side Table"
+    },
+    {
+      "order_id": "FRN000005",
+      "status": "delivered",
+      "total": 149.99,
+      "item_count": 1,
+      "created_at": "2026-01-14T20:12:14",
+      "item_preview": "Pacific Outdoor Rug"
+    },
+    {
+      "order_id": "FRN000004",
+      "status": "cancelled",
+      "total": 299.99,
+      "item_count": 1,
+      "created_at": "2025-12-01T19:29:15",
+      "item_preview": "Marina Bistro Set"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 3,
+        "total_spent": 699.96,
+        "first_date": "2025-12-01",
+        "last_date": "2026-02-27"
+      },
+      "items": [
+        {
+          "order_id": "FRN000003",
+          "status": "delivered",
+          "total": 249.98,
+          "item_count": 2,
+          "created_at": "2026-02-27T04:52:05",
+          "item_preview": "Pacific Outdoor Rug, Harbor Side Table"
+        },
+        {
+          "order_id": "FRN000005",
+          "status": "delivered",
+          "total": 149.99,
+          "item_count": 1,
+          "created_at": "2026-01-14T20:12:14",
+          "item_preview": "Pacific Outdoor Rug"
+        },
+        {
+          "order_id": "FRN000004",
+          "status": "cancelled",
+          "total": 299.99,
+          "item_count": 1,
+          "created_at": "2025-12-01T19:29:15",
+          "item_preview": "Marina Bistro Set"
+        }
+      ]
+    }
+  ]
+}

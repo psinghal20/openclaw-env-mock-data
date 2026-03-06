@@ -1,0 +1,47 @@
+{
+  "order_id": "1Z1SASH68303358728",
+  "persona_id": "persona_014",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1Z1SASH68303358728",
+  "carrier": "UPS",
+  "status": "Delivered",
+  "origin": "Dallas, TX",
+  "destination": "888 Design District Ln, San Francisco, CA 94102",
+  "estimated_delivery": "2025-11-25T00:28:45",
+  "actual_delivery": "2025-11-25T00:28:45",
+  "created_at": "2025-11-20T00:28:45",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Dallas, TX",
+      "timestamp": "2025-11-20T00:28:45"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Dallas, TX",
+      "timestamp": "2025-11-22T00:28:45"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Nashville, TN",
+      "location": "Nashville, TN",
+      "timestamp": "2025-11-23T00:28:45"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "888 Design District Ln, San Francisco, CA 94102",
+      "timestamp": "2025-11-25T08:16:45"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "888 Design District Ln, San Francisco, CA 94102",
+      "timestamp": "2025-11-25T00:28:45"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,47 @@
+{
+  "order_id": "TBA803042604083",
+  "persona_id": "persona_014",
+  "store_id": "logistics_tracking",
+  "tracking_number": "TBA803042604083",
+  "carrier": "Amazon Logistics",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "888 Design District Ln, San Francisco, CA 94102",
+  "estimated_delivery": "2025-11-15T19:37:45",
+  "actual_delivery": "2025-11-15T19:37:45",
+  "created_at": "2025-11-08T19:37:45",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2025-11-08T19:37:45"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Atlanta, GA",
+      "timestamp": "2025-11-11T19:37:45"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Denver, CO",
+      "location": "Denver, CO",
+      "timestamp": "2025-11-13T19:37:45"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "888 Design District Ln, San Francisco, CA 94102",
+      "timestamp": "2025-11-15T08:04:45"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "888 Design District Ln, San Francisco, CA 94102",
+      "timestamp": "2025-11-15T19:37:45"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

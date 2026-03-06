@@ -1,0 +1,177 @@
+{
+  "persona_id": "persona_010",
+  "store_id": "amazon_fresh",
+  "store_name": "Amazon Fresh",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 9,
+    "total_spent": 731.45,
+    "first_date": "2025-12-05",
+    "last_date": "2026-02-22"
+  },
+  "items": [
+    {
+      "order_id": "AMF000027",
+      "status": "delivered",
+      "total": 36.26,
+      "item_count": 3,
+      "created_at": "2026-02-22T10:53:44",
+      "item_preview": "Golden Harvest Organic Bratwurst, Fresh Farms Apples, ..."
+    },
+    {
+      "order_id": "AMF000029",
+      "status": "shipped",
+      "total": 97.28,
+      "item_count": 5,
+      "created_at": "2026-02-21T09:09:38",
+      "item_preview": "Fresh Farms Frozen Mixed Berries, Heritage Foods Organic Crab Legs, ..."
+    },
+    {
+      "order_id": "AMF000032",
+      "status": "delivered",
+      "total": 47.26,
+      "item_count": 5,
+      "created_at": "2026-01-25T05:44:16",
+      "item_preview": "Green Valley Organic Candy, Sunrise Farms Organic Tomato Paste, ..."
+    },
+    {
+      "order_id": "AMF000031",
+      "status": "delivered",
+      "total": 93.28,
+      "item_count": 8,
+      "created_at": "2026-01-11T02:39:51",
+      "item_preview": "Market Fresh All Purpose Flour, Sunrise Farms Organic Zip Lock Bags, ..."
+    },
+    {
+      "order_id": "AMF000033",
+      "status": "delivered",
+      "total": 96.28,
+      "item_count": 8,
+      "created_at": "2025-12-20T14:08:00",
+      "item_preview": "Cal-Organic Radicchio, Heritage Foods Organic Rosemary, ..."
+    },
+    {
+      "order_id": "AMF000034",
+      "status": "cancelled",
+      "total": 88.95,
+      "item_count": 10,
+      "created_at": "2025-12-14T05:42:51",
+      "item_preview": "Mountain Fresh Lettuce, Heritage Foods Organic Frozen Lasagna, ..."
+    },
+    {
+      "order_id": "AMF000035",
+      "status": "delivered",
+      "total": 47.5,
+      "item_count": 5,
+      "created_at": "2025-12-11T08:44:27",
+      "item_preview": "Organic Valley White Onion, Organic Choice Frozen Meatballs, ..."
+    },
+    {
+      "order_id": "AMF000028",
+      "status": "delivered",
+      "total": 98.47,
+      "item_count": 5,
+      "created_at": "2025-12-05T16:06:22",
+      "item_preview": "Organic Choice Brown Sugar, Roland Fresh Pasta Sheets, ..."
+    },
+    {
+      "order_id": "AMF000030",
+      "status": "delivered",
+      "total": 126.17,
+      "item_count": 10,
+      "created_at": "2025-12-05T03:03:03",
+      "item_preview": "Heritage Foods Organic Honey, Fresh Express Chanterelle Mushrooms, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 9,
+        "total_spent": 731.45,
+        "first_date": "2025-12-05",
+        "last_date": "2026-02-22"
+      },
+      "items": [
+        {
+          "order_id": "AMF000027",
+          "status": "delivered",
+          "total": 36.26,
+          "item_count": 3,
+          "created_at": "2026-02-22T10:53:44",
+          "item_preview": "Golden Harvest Organic Bratwurst, Fresh Farms Apples, ..."
+        },
+        {
+          "order_id": "AMF000029",
+          "status": "shipped",
+          "total": 97.28,
+          "item_count": 5,
+          "created_at": "2026-02-21T09:09:38",
+          "item_preview": "Fresh Farms Frozen Mixed Berries, Heritage Foods Organic Crab Legs, ..."
+        },
+        {
+          "order_id": "AMF000032",
+          "status": "delivered",
+          "total": 47.26,
+          "item_count": 5,
+          "created_at": "2026-01-25T05:44:16",
+          "item_preview": "Green Valley Organic Candy, Sunrise Farms Organic Tomato Paste, ..."
+        },
+        {
+          "order_id": "AMF000031",
+          "status": "delivered",
+          "total": 93.28,
+          "item_count": 8,
+          "created_at": "2026-01-11T02:39:51",
+          "item_preview": "Market Fresh All Purpose Flour, Sunrise Farms Organic Zip Lock Bags, ..."
+        },
+        {
+          "order_id": "AMF000033",
+          "status": "delivered",
+          "total": 96.28,
+          "item_count": 8,
+          "created_at": "2025-12-20T14:08:00",
+          "item_preview": "Cal-Organic Radicchio, Heritage Foods Organic Rosemary, ..."
+        },
+        {
+          "order_id": "AMF000034",
+          "status": "cancelled",
+          "total": 88.95,
+          "item_count": 10,
+          "created_at": "2025-12-14T05:42:51",
+          "item_preview": "Mountain Fresh Lettuce, Heritage Foods Organic Frozen Lasagna, ..."
+        },
+        {
+          "order_id": "AMF000035",
+          "status": "delivered",
+          "total": 47.5,
+          "item_count": 5,
+          "created_at": "2025-12-11T08:44:27",
+          "item_preview": "Organic Valley White Onion, Organic Choice Frozen Meatballs, ..."
+        },
+        {
+          "order_id": "AMF000028",
+          "status": "delivered",
+          "total": 98.47,
+          "item_count": 5,
+          "created_at": "2025-12-05T16:06:22",
+          "item_preview": "Organic Choice Brown Sugar, Roland Fresh Pasta Sheets, ..."
+        },
+        {
+          "order_id": "AMF000030",
+          "status": "delivered",
+          "total": 126.17,
+          "item_count": 10,
+          "created_at": "2025-12-05T03:03:03",
+          "item_preview": "Heritage Foods Organic Honey, Fresh Express Chanterelle Mushrooms, ..."
+        }
+      ]
+    }
+  ]
+}

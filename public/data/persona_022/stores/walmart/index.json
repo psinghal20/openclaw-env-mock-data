@@ -1,0 +1,177 @@
+{
+  "persona_id": "persona_022",
+  "store_id": "walmart",
+  "store_name": "Walmart",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 9,
+    "total_spent": 813.18,
+    "first_date": "2025-11-19",
+    "last_date": "2026-02-20"
+  },
+  "items": [
+    {
+      "order_id": "WMT-000055",
+      "status": "delivered",
+      "total": 77.56,
+      "item_count": 1,
+      "created_at": "2026-02-20T22:43:14",
+      "item_preview": "Tiki Cat Tiki Cat Luau Variety Pack"
+    },
+    {
+      "order_id": "WMT-000061",
+      "status": "delivered",
+      "total": 239.98,
+      "item_count": 1,
+      "created_at": "2026-02-13T23:59:21",
+      "item_preview": "KitchenAid 13-Cup Food Processor"
+    },
+    {
+      "order_id": "WMT-000062",
+      "status": "delivered",
+      "total": 20.23,
+      "item_count": 1,
+      "created_at": "2026-01-28T06:27:15",
+      "item_preview": "Bergan Bergan Turbo Scratcher"
+    },
+    {
+      "order_id": "WMT-000058",
+      "status": "delivered",
+      "total": 247.82,
+      "item_count": 2,
+      "created_at": "2026-01-08T01:23:42",
+      "item_preview": "JW Pet JW Pet GripSoft Cat Brush, Finnex Finnex Planted+ 24/7 LED"
+    },
+    {
+      "order_id": "WMT-000060",
+      "status": "delivered",
+      "total": 50.08,
+      "item_count": 1,
+      "created_at": "2026-01-05T07:32:07",
+      "item_preview": "Fancy Feast Fancy Feast Gourmet Variety Pack"
+    },
+    {
+      "order_id": "WMT-000056",
+      "status": "delivered",
+      "total": 25.04,
+      "item_count": 1,
+      "created_at": "2026-01-01T18:45:59",
+      "item_preview": "Fancy Feast Fancy Feast Gourmet Variety Pack"
+    },
+    {
+      "order_id": "WMT-000059",
+      "status": "delivered",
+      "total": 51.72,
+      "item_count": 2,
+      "created_at": "2025-12-21T16:52:52",
+      "item_preview": "Lickimat Lickimat Casper Cat Mat, K&H K&H EZ Mount Window Bed"
+    },
+    {
+      "order_id": "WMT-000057",
+      "status": "delivered",
+      "total": 91.47,
+      "item_count": 2,
+      "created_at": "2025-11-25T15:24:10",
+      "item_preview": "Orijen Orijen Cat & Kitten Dry Food, Tiki Cat Tiki Cat Luau Variety Pack"
+    },
+    {
+      "order_id": "WMT-000054",
+      "status": "delivered",
+      "total": 9.28,
+      "item_count": 1,
+      "created_at": "2025-11-19T19:30:37",
+      "item_preview": "JW Pet JW Pet GripSoft Cat Brush"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 9,
+        "total_spent": 813.18,
+        "first_date": "2025-11-19",
+        "last_date": "2026-02-20"
+      },
+      "items": [
+        {
+          "order_id": "WMT-000055",
+          "status": "delivered",
+          "total": 77.56,
+          "item_count": 1,
+          "created_at": "2026-02-20T22:43:14",
+          "item_preview": "Tiki Cat Tiki Cat Luau Variety Pack"
+        },
+        {
+          "order_id": "WMT-000061",
+          "status": "delivered",
+          "total": 239.98,
+          "item_count": 1,
+          "created_at": "2026-02-13T23:59:21",
+          "item_preview": "KitchenAid 13-Cup Food Processor"
+        },
+        {
+          "order_id": "WMT-000062",
+          "status": "delivered",
+          "total": 20.23,
+          "item_count": 1,
+          "created_at": "2026-01-28T06:27:15",
+          "item_preview": "Bergan Bergan Turbo Scratcher"
+        },
+        {
+          "order_id": "WMT-000058",
+          "status": "delivered",
+          "total": 247.82,
+          "item_count": 2,
+          "created_at": "2026-01-08T01:23:42",
+          "item_preview": "JW Pet JW Pet GripSoft Cat Brush, Finnex Finnex Planted+ 24/7 LED"
+        },
+        {
+          "order_id": "WMT-000060",
+          "status": "delivered",
+          "total": 50.08,
+          "item_count": 1,
+          "created_at": "2026-01-05T07:32:07",
+          "item_preview": "Fancy Feast Fancy Feast Gourmet Variety Pack"
+        },
+        {
+          "order_id": "WMT-000056",
+          "status": "delivered",
+          "total": 25.04,
+          "item_count": 1,
+          "created_at": "2026-01-01T18:45:59",
+          "item_preview": "Fancy Feast Fancy Feast Gourmet Variety Pack"
+        },
+        {
+          "order_id": "WMT-000059",
+          "status": "delivered",
+          "total": 51.72,
+          "item_count": 2,
+          "created_at": "2025-12-21T16:52:52",
+          "item_preview": "Lickimat Lickimat Casper Cat Mat, K&H K&H EZ Mount Window Bed"
+        },
+        {
+          "order_id": "WMT-000057",
+          "status": "delivered",
+          "total": 91.47,
+          "item_count": 2,
+          "created_at": "2025-11-25T15:24:10",
+          "item_preview": "Orijen Orijen Cat & Kitten Dry Food, Tiki Cat Tiki Cat Luau Variety Pack"
+        },
+        {
+          "order_id": "WMT-000054",
+          "status": "delivered",
+          "total": 9.28,
+          "item_count": 1,
+          "created_at": "2025-11-19T19:30:37",
+          "item_preview": "JW Pet JW Pet GripSoft Cat Brush"
+        }
+      ]
+    }
+  ]
+}

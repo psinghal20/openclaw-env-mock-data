@@ -1,0 +1,94 @@
+{
+  "order_id": "AMF000001",
+  "persona_id": "USR001",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-03-01T23:45:05",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "af_399",
+      "name": "Mountain Fresh Mustard",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 3.76,
+      "subtotal": 3.76
+    },
+    {
+      "product_id": "af_447",
+      "name": "Sunrise Farms Organic Kidney Beans",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 1.75,
+      "subtotal": 1.75
+    },
+    {
+      "product_id": "af_337",
+      "name": "Heritage Foods Organic Alfredo Sauce",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 4.68,
+      "subtotal": 4.68
+    },
+    {
+      "product_id": "af_044",
+      "name": "Simply Good Organic Lemons",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 1.89,
+      "subtotal": 1.89
+    },
+    {
+      "product_id": "af_1019",
+      "name": "Taylor Farms Fresh Thyme",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.42,
+      "subtotal": 7.42
+    },
+    {
+      "product_id": "af_136",
+      "name": "Mountain Fresh Lettuce",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.52,
+      "subtotal": 2.52
+    },
+    {
+      "product_id": "af_0998",
+      "name": "Cal-Organic Kohlrabi",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.82,
+      "subtotal": 4.82
+    },
+    {
+      "product_id": "af_098",
+      "name": "Market Fresh Celery",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.2,
+      "subtotal": 2.2
+    },
+    {
+      "product_id": "af_1030",
+      "name": "Fresh Express Oyster Mushrooms",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.78,
+      "subtotal": 7.78
+    },
+    {
+      "product_id": "af_0987",
+      "name": "Organic Valley Persimmon",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.98,
+      "subtotal": 2.98
+    }
+  ],
+  "total": 39.8,
+  "currency": "USD"
+}

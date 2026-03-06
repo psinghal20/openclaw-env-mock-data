@@ -1,0 +1,47 @@
+{
+  "order_id": "293343749469",
+  "persona_id": "persona_022",
+  "store_id": "logistics_tracking",
+  "tracking_number": "293343749469",
+  "carrier": "FedEx",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "444 Polish Hill St, Philadelphia, PA 19123",
+  "estimated_delivery": "2025-12-24T16:52:52",
+  "actual_delivery": "2025-12-24T16:52:52",
+  "created_at": "2025-12-21T16:52:52",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2025-12-21T16:52:52"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Atlanta, GA",
+      "timestamp": "2025-12-22T16:52:52"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Phoenix, AZ",
+      "location": "Phoenix, AZ",
+      "timestamp": "2025-12-24T16:52:52"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "444 Polish Hill St, Philadelphia, PA 19123",
+      "timestamp": "2025-12-24T08:07:52"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "444 Polish Hill St, Philadelphia, PA 19123",
+      "timestamp": "2025-12-24T16:52:52"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

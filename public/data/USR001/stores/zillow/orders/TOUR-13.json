@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-13",
+  "persona_id": "USR001",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "cancelled",
+  "scheduled_time": "2025-10-24T11:00:00",
+  "notes": "Second viewing",
+  "items": [
+    {
+      "product_id": "6828",
+      "name": "3773 Madison Street",
+      "address": "3773 Madison Street",
+      "city": "",
+      "price": 795864.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

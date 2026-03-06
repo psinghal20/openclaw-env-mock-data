@@ -1,0 +1,54 @@
+{
+  "persona_id": "persona_009",
+  "server_id": "pharmacy",
+  "server_name": "Pharmacy",
+  "summary": {
+    "total_items": 4,
+    "category_count": 1
+  },
+  "categories": [
+    {
+      "id": "purchases",
+      "name": "Purchases",
+      "item_count": 4,
+      "items": [
+        {
+          "id": "5",
+          "user_id": "persona_009",
+          "medicine_id": "248",
+          "quantity": "1",
+          "total_price": "16.99",
+          "prescription_verified": "0",
+          "purchased_at": "2025-11-30T05:46:14"
+        },
+        {
+          "id": "6",
+          "user_id": "persona_009",
+          "medicine_id": "255",
+          "quantity": "1",
+          "total_price": "9.99",
+          "prescription_verified": "0",
+          "purchased_at": "2025-12-13T21:53:48"
+        },
+        {
+          "id": "7",
+          "user_id": "persona_009",
+          "medicine_id": "12",
+          "quantity": "1",
+          "total_price": "12.99",
+          "prescription_verified": "0",
+          "purchased_at": "2026-01-30T05:06:13"
+        },
+        {
+          "id": "8",
+          "user_id": "persona_009",
+          "medicine_id": "259",
+          "quantity": "1",
+          "total_price": "24.99",
+          "prescription_verified": "0",
+          "purchased_at": "2025-11-26T12:53:29"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "order_id": "TBA917264397504",
+  "persona_id": "persona_031",
+  "store_id": "logistics_tracking",
+  "tracking_number": "TBA917264397504",
+  "carrier": "Amazon Logistics",
+  "status": "InTransit",
+  "origin": "Louisville, KY",
+  "destination": "999 Suburban Lane, Phoenix, AZ 85001",
+  "estimated_delivery": "2026-03-03",
+  "actual_delivery": "",
+  "created_at": "2026-03-02T00:26:45",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Louisville, KY",
+      "timestamp": "2026-03-02T00:26:45"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Louisville, KY",
+      "timestamp": "2026-03-03T00:26:45"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Phoenix, AZ",
+      "location": "Phoenix, AZ",
+      "timestamp": "2026-03-05T00:26:45"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

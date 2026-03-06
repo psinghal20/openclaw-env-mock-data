@@ -1,0 +1,128 @@
+{
+  "persona_id": "persona_022",
+  "store_id": "pet_store",
+  "store_name": "Pet Store",
+  "transaction_type": "purchases",
+  "transaction_label": "purchases",
+  "has_cost": true,
+  "summary": {
+    "total_count": 8,
+    "total_spent": 199.94,
+    "first_date": "2025-12-15",
+    "last_date": "2026-03-05"
+  },
+  "items": [],
+  "categories": [
+    {
+      "id": "purchases",
+      "name": "Purchases",
+      "type": "purchases",
+      "label": "purchases",
+      "has_cost": true,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 124.94,
+        "first_date": "2025-12-15",
+        "last_date": "2026-03-05"
+      },
+      "items": [
+        {
+          "order_id": "PUR-19",
+          "status": "completed",
+          "total": 14.99,
+          "item_count": 1,
+          "created_at": "2026-03-05T03:53:39",
+          "item_preview": "Pet Republique Dematting Comb"
+        },
+        {
+          "order_id": "PUR-17",
+          "status": "completed",
+          "total": 12.99,
+          "item_count": 1,
+          "created_at": "2026-03-03T10:41:40",
+          "item_preview": "PetRageous Frisky Kitty Bowls"
+        },
+        {
+          "order_id": "PUR-20",
+          "status": "completed",
+          "total": 29.99,
+          "item_count": 1,
+          "created_at": "2026-01-05T18:38:32",
+          "item_preview": "Cat Mate Pet Fountain"
+        },
+        {
+          "order_id": "PUR-15",
+          "status": "completed",
+          "total": 24.99,
+          "item_count": 1,
+          "created_at": "2026-01-03T06:52:24",
+          "item_preview": "Midwest Curious Cat Cube"
+        },
+        {
+          "order_id": "PUR-18",
+          "status": "completed",
+          "total": 29.99,
+          "item_count": 1,
+          "created_at": "2026-01-02T06:14:56",
+          "item_preview": "Cat Mate Pet Fountain"
+        },
+        {
+          "order_id": "PUR-16",
+          "status": "completed",
+          "total": 11.99,
+          "item_count": 1,
+          "created_at": "2025-12-15T11:15:13",
+          "item_preview": "Lickimat Casper Cat Mat"
+        }
+      ]
+    },
+    {
+      "id": "grooming",
+      "name": "Grooming Appointments",
+      "type": "grooming",
+      "label": "appointments",
+      "has_cost": true,
+      "summary": {
+        "total_count": 1,
+        "total_spent": 75.0,
+        "first_date": "2025-12-21",
+        "last_date": "2025-12-21"
+      },
+      "items": [
+        {
+          "order_id": "GRM-5",
+          "display_name": "Full Grooming Package",
+          "description": "2025-12-21 at 10:00",
+          "status": "scheduled",
+          "total": 75.0,
+          "item_count": 1,
+          "created_at": "2025-12-21T10:00:00"
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "name": "Pet Profiles",
+      "type": "pets",
+      "label": "pets",
+      "has_cost": false,
+      "summary": {
+        "total_count": 1,
+        "total_spent": 0,
+        "first_date": "",
+        "last_date": ""
+      },
+      "items": [
+        {
+          "order_id": "PET-02203",
+          "display_name": "Whiskers",
+          "description": "Maine Coon (Cats)",
+          "status": "active",
+          "total": 0,
+          "item_count": 1,
+          "created_at": ""
+        }
+      ]
+    }
+  ]
+}

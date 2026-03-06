@@ -1,0 +1,30 @@
+{
+  "order_id": "ORDER-000090",
+  "persona_id": "persona_027",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-12-20T18:34:23",
+  "shipped_at": "2025-12-23T18:34:23",
+  "delivered_at": "2025-12-27T18:34:23",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "B0BCGI001L",
+      "name": "TRX All-in-One Suspension Trainer",
+      "category": "Sports & Outdoors",
+      "quantity": 1,
+      "price": 149.95,
+      "subtotal": 149.95
+    },
+    {
+      "product_id": "B0C8GJ946K",
+      "name": "Wagner Flexio 3000 Paint Sprayer",
+      "category": "Tools & Home Improvement",
+      "quantity": 1,
+      "price": 179.0,
+      "subtotal": 179.0
+    }
+  ],
+  "total": 328.95,
+  "currency": "USD"
+}

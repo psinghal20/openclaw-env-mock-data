@@ -1,0 +1,38 @@
+{
+  "order_id": "AMF000018",
+  "persona_id": "persona_009",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-11-21T15:22:59",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+  "items": [
+    {
+      "product_id": "af_1723",
+      "name": "Organic Valley Fresh Pineapple",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.99,
+      "subtotal": 2.99
+    },
+    {
+      "product_id": "af_1049",
+      "name": "So Delicious Oat Milk Original",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 22.46,
+      "subtotal": 22.46
+    },
+    {
+      "product_id": "af_353",
+      "name": "Market Fresh All Purpose Flour",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 3.56,
+      "subtotal": 3.56
+    }
+  ],
+  "total": 29.01,
+  "currency": "USD"
+}

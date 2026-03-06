@@ -1,0 +1,54 @@
+{
+  "order_id": "GRC000044",
+  "persona_id": "persona_027",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2025-12-14T02:54:48",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "prod_244",
+      "name": "Mountain Fresh Ground Turkey",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 7.89,
+      "subtotal": 7.89
+    },
+    {
+      "product_id": "GRO-1834",
+      "name": "Applegate Boneless Chicken Thigh",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 25.13,
+      "subtotal": 25.13
+    },
+    {
+      "product_id": "prod_672",
+      "name": "Market Fresh Soda Root Beer",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 1.98,
+      "subtotal": 1.98
+    },
+    {
+      "product_id": "GRO-1339",
+      "name": "Blue Diamond Sweet Potato Chips",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 13.55,
+      "subtotal": 13.55
+    },
+    {
+      "product_id": "GRO-2141",
+      "name": "Nabisco Potato Chips Sour Cream",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 4.23,
+      "subtotal": 4.23
+    }
+  ],
+  "total": 52.78,
+  "currency": "USD"
+}

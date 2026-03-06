@@ -1,0 +1,47 @@
+{
+  "order_id": "1ZYBVJQA1003718352",
+  "persona_id": "persona_022",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1ZYBVJQA1003718352",
+  "carrier": "UPS",
+  "status": "Delivered",
+  "origin": "Louisville, KY",
+  "destination": "444 Polish Hill St, Philadelphia, PA 19123",
+  "estimated_delivery": "2026-01-07T02:54:25",
+  "actual_delivery": "2026-01-07T02:54:25",
+  "created_at": "2026-01-03T02:54:25",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Louisville, KY",
+      "timestamp": "2026-01-03T02:54:25"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Louisville, KY",
+      "timestamp": "2026-01-05T02:54:25"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Charlotte, NC",
+      "location": "Charlotte, NC",
+      "timestamp": "2026-01-06T02:54:25"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "444 Polish Hill St, Philadelphia, PA 19123",
+      "timestamp": "2026-01-07T08:20:25"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "444 Polish Hill St, Philadelphia, PA 19123",
+      "timestamp": "2026-01-07T02:54:25"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

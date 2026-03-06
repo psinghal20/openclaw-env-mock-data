@@ -1,0 +1,38 @@
+{
+  "order_id": "FRD000022",
+  "persona_id": "persona_014",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-11-18T07:47:38",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "fd_063",
+      "name": "Farm Fresh Peaches",
+      "category": "Produce",
+      "quantity": 2,
+      "price": 3.09,
+      "subtotal": 6.18
+    },
+    {
+      "product_id": "fd_1008",
+      "name": "Local Farm Endive",
+      "category": "Produce",
+      "quantity": 3,
+      "price": 7.71,
+      "subtotal": 23.13
+    },
+    {
+      "product_id": "fd_1681",
+      "name": "Local Farm Romanesco",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.84,
+      "subtotal": 2.84
+    }
+  ],
+  "total": 32.15,
+  "currency": "USD"
+}

@@ -1,0 +1,47 @@
+{
+  "order_id": "9402638654269037207639",
+  "persona_id": "persona_027",
+  "store_id": "logistics_tracking",
+  "tracking_number": "9402638654269037207639",
+  "carrier": "USPS",
+  "status": "Delivered",
+  "origin": "Indianapolis, IN",
+  "destination": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "estimated_delivery": "2026-02-07T20:38:06",
+  "actual_delivery": "2026-02-07T20:38:06",
+  "created_at": "2026-02-01T20:38:06",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Indianapolis, IN",
+      "timestamp": "2026-02-01T20:38:06"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Indianapolis, IN",
+      "timestamp": "2026-02-04T20:38:06"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Columbus, OH",
+      "location": "Columbus, OH",
+      "timestamp": "2026-02-05T20:38:06"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "123 Jamaica Plain Rd, Boston, MA 02130",
+      "timestamp": "2026-02-07T08:10:06"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Jamaica Plain Rd, Boston, MA 02130",
+      "timestamp": "2026-02-07T20:38:06"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-22",
+  "persona_id": "persona_027",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "completed",
+  "scheduled_time": "2025-11-21T14:00:00",
+  "notes": "Bringing spouse to see",
+  "items": [
+    {
+      "product_id": "6645",
+      "name": "8336 Palm Lane",
+      "address": "8336 Palm Lane",
+      "city": "",
+      "price": 992351.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

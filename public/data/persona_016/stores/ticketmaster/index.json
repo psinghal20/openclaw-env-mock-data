@@ -1,0 +1,105 @@
+{
+  "persona_id": "persona_016",
+  "store_id": "ticketmaster",
+  "store_name": "Ticketmaster",
+  "transaction_type": "ticketmaster_orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 4,
+    "total_spent": 1238.8,
+    "first_date": "2026-02-05",
+    "last_date": "2026-03-22"
+  },
+  "items": [
+    {
+      "order_id": "ORD034",
+      "display_name": "Green Day | The Saviors Tour",
+      "description": "2 x Reserved Seating",
+      "status": "confirmed",
+      "total": 253.45,
+      "item_count": 2,
+      "created_at": "2026-03-22T10:00:00"
+    },
+    {
+      "order_id": "ORD035",
+      "display_name": "Imagine Dragons | Loom World Tour",
+      "description": "2 x Premium Reserved",
+      "status": "confirmed",
+      "total": 378.45,
+      "item_count": 2,
+      "created_at": "2026-02-18T12:30:00"
+    },
+    {
+      "order_id": "ORD037",
+      "display_name": "The Lion King",
+      "description": "2 x Mezzanine",
+      "status": "confirmed",
+      "total": 378.45,
+      "item_count": 2,
+      "created_at": "2026-02-15T09:45:00"
+    },
+    {
+      "order_id": "ORD036",
+      "display_name": "Trevor Noah | Off The Record Tour",
+      "description": "2 x Reserved Seating",
+      "status": "confirmed",
+      "total": 228.45,
+      "item_count": 2,
+      "created_at": "2026-02-05T16:00:00"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "ticketmaster_orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 4,
+        "total_spent": 1238.8,
+        "first_date": "2026-02-05",
+        "last_date": "2026-03-22"
+      },
+      "items": [
+        {
+          "order_id": "ORD034",
+          "display_name": "Green Day | The Saviors Tour",
+          "description": "2 x Reserved Seating",
+          "status": "confirmed",
+          "total": 253.45,
+          "item_count": 2,
+          "created_at": "2026-03-22T10:00:00"
+        },
+        {
+          "order_id": "ORD035",
+          "display_name": "Imagine Dragons | Loom World Tour",
+          "description": "2 x Premium Reserved",
+          "status": "confirmed",
+          "total": 378.45,
+          "item_count": 2,
+          "created_at": "2026-02-18T12:30:00"
+        },
+        {
+          "order_id": "ORD037",
+          "display_name": "The Lion King",
+          "description": "2 x Mezzanine",
+          "status": "confirmed",
+          "total": 378.45,
+          "item_count": 2,
+          "created_at": "2026-02-15T09:45:00"
+        },
+        {
+          "order_id": "ORD036",
+          "display_name": "Trevor Noah | Off The Record Tour",
+          "description": "2 x Reserved Seating",
+          "status": "confirmed",
+          "total": 228.45,
+          "item_count": 2,
+          "created_at": "2026-02-05T16:00:00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC9747832454",
+  "persona_id": "persona_009",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC9747832454",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Memphis, TN",
+  "destination": "789 Veterans Blvd, Tampa, FL 33602",
+  "estimated_delivery": "2026-02-25",
+  "actual_delivery": "2026-02-25",
+  "created_at": "2026-02-22T14:13:07",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Memphis, TN",
+      "timestamp": "2026-02-22T14:13:07"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Memphis, TN",
+      "timestamp": "2026-02-25T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "789 Veterans Blvd, Tampa, FL 33602",
+      "timestamp": "2026-02-25T18:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

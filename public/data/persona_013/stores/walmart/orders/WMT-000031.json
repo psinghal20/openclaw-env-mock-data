@@ -1,0 +1,38 @@
+{
+  "order_id": "WMT-000031",
+  "persona_id": "persona_013",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2026-02-20T01:14:14",
+  "shipped_at": "2026-02-23T01:14:14",
+  "delivered_at": "2026-02-26T01:14:14",
+  "shipping_address": "555 Community Center Rd, Houston, TX 77001",
+  "items": [
+    {
+      "product_id": "WMT00001850",
+      "name": "Kelty Cosmic 20 Sleeping Bag",
+      "category": "Sports",
+      "quantity": 1,
+      "price": 100.78,
+      "subtotal": 100.78
+    },
+    {
+      "product_id": "WMT00001848",
+      "name": "Specialized S-Works Power Saddle",
+      "category": "Sports",
+      "quantity": 1,
+      "price": 279.26,
+      "subtotal": 279.26
+    },
+    {
+      "product_id": "WMT00002048",
+      "name": "Dublin Dublin Pinnacle II Boots",
+      "category": "Sports",
+      "quantity": 1,
+      "price": 155.11,
+      "subtotal": 155.11
+    }
+  ],
+  "total": 535.15,
+  "currency": "USD"
+}

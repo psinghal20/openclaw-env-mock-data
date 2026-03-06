@@ -1,0 +1,22 @@
+{
+  "order_id": "ORD-20260218-PF0001",
+  "persona_id": "USR001",
+  "store_id": "perfume_shop",
+  "status": "delivered",
+  "created_at": "2026-02-18T17:58:20",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "PF010",
+      "name": "Y Eau de Parfum",
+      "category": "men",
+      "quantity": 1,
+      "price": 140.0,
+      "subtotal": 140.0
+    }
+  ],
+  "total": 140.0,
+  "currency": "USD"
+}

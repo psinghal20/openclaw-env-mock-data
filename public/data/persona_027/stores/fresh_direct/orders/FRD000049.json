@@ -1,0 +1,54 @@
+{
+  "order_id": "FRD000049",
+  "persona_id": "persona_027",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2026-02-02T00:18:31",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "fd_763",
+      "name": "Organic Choice Cereal Corn Flakes",
+      "category": "Breakfast",
+      "quantity": 1,
+      "price": 5.78,
+      "subtotal": 5.78
+    },
+    {
+      "product_id": "fd_309",
+      "name": "Quality First Organic Hot Dogs",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 7.39,
+      "subtotal": 7.39
+    },
+    {
+      "product_id": "fd_1728",
+      "name": "Del Monte Coconut Meat",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 3.52,
+      "subtotal": 3.52
+    },
+    {
+      "product_id": "fd_1603",
+      "name": "Organic Valley Bosc Pear",
+      "category": "Produce",
+      "quantity": 3,
+      "price": 6.33,
+      "subtotal": 18.99
+    },
+    {
+      "product_id": "fd_168",
+      "name": "Organic Choice Milk 2%",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 3.15,
+      "subtotal": 3.15
+    }
+  ],
+  "total": 38.83,
+  "currency": "USD"
+}

@@ -1,0 +1,128 @@
+{
+  "persona_id": "USR001",
+  "store_id": "zillow",
+  "store_name": "Zillow",
+  "transaction_type": "tours",
+  "transaction_label": "tours",
+  "has_cost": false,
+  "summary": {
+    "total_count": 9,
+    "total_spent": 0,
+    "first_date": "2025-11-21",
+    "last_date": "2026-02-28"
+  },
+  "items": [],
+  "categories": [
+    {
+      "id": "tours",
+      "name": "Scheduled Tours",
+      "type": "tours",
+      "label": "tours",
+      "has_cost": false,
+      "summary": {
+        "total_count": 4,
+        "total_spent": 0,
+        "first_date": "2025-11-21",
+        "last_date": "2026-02-28"
+      },
+      "items": [
+        {
+          "order_id": "TOUR-4",
+          "display_name": "456 Capitol Hill Condos",
+          "description": "$650,000",
+          "status": "completed",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-28T16:00:00"
+        },
+        {
+          "order_id": "TOUR-2",
+          "display_name": "2925 Cypress Circle Unit 2461",
+          "description": "$2,209,640",
+          "status": "completed",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-20T13:00:00"
+        },
+        {
+          "order_id": "TOUR-1",
+          "display_name": "7114 Mountain Lane Unit 1162",
+          "description": "$1,282,762",
+          "status": "completed",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-21T13:00:00"
+        },
+        {
+          "order_id": "TOUR-3",
+          "display_name": "789 Downtown Austin Tower",
+          "description": "$695,000",
+          "status": "completed",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-21T15:00:00"
+        }
+      ]
+    },
+    {
+      "id": "saved",
+      "name": "Saved Properties",
+      "type": "saved",
+      "label": "saved properties",
+      "has_cost": false,
+      "summary": {
+        "total_count": 5,
+        "total_spent": 0,
+        "first_date": "2025-12-09",
+        "last_date": "2026-02-27"
+      },
+      "items": [
+        {
+          "order_id": "SAVED-2",
+          "display_name": "1118 Fifth Way Unit 2996",
+          "description": "$2,293,846",
+          "status": "saved",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-27T17:11:29"
+        },
+        {
+          "order_id": "SAVED-1",
+          "display_name": "2925 Cypress Circle Unit 2461",
+          "description": "$2,209,640",
+          "status": "saved",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-30T05:29:22"
+        },
+        {
+          "order_id": "SAVED-3",
+          "display_name": "234 Austin Downtown",
+          "description": "$3,500",
+          "status": "saved",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-28T16:25:43"
+        },
+        {
+          "order_id": "SAVED-5",
+          "display_name": "7082 Magnolia Avenue",
+          "description": "$1,714,638",
+          "status": "saved",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-12-31T14:57:30"
+        },
+        {
+          "order_id": "SAVED-4",
+          "display_name": "1967 Cypress Street Unit 1616",
+          "description": "$965,502",
+          "status": "saved",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-12-09T04:55:23"
+        }
+      ]
+    }
+  ]
+}

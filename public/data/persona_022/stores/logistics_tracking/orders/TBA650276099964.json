@@ -1,0 +1,47 @@
+{
+  "order_id": "TBA650276099964",
+  "persona_id": "persona_022",
+  "store_id": "logistics_tracking",
+  "tracking_number": "TBA650276099964",
+  "carrier": "Amazon Logistics",
+  "status": "Delivered",
+  "origin": "Louisville, KY",
+  "destination": "444 Polish Hill St, Philadelphia, PA 19123",
+  "estimated_delivery": "2026-03-06T21:43:55",
+  "actual_delivery": "2026-03-06T21:43:55",
+  "created_at": "2026-02-27T21:43:55",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Louisville, KY",
+      "timestamp": "2026-02-27T21:43:55"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Louisville, KY",
+      "timestamp": "2026-03-01T21:43:55"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Columbus, OH",
+      "location": "Columbus, OH",
+      "timestamp": "2026-03-03T21:43:55"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "444 Polish Hill St, Philadelphia, PA 19123",
+      "timestamp": "2026-03-06T08:03:55"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "444 Polish Hill St, Philadelphia, PA 19123",
+      "timestamp": "2026-03-06T21:43:55"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

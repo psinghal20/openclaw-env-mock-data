@@ -1,0 +1,23 @@
+{
+  "order_id": "BK00000012",
+  "persona_id": "persona_013",
+  "store_id": "movie_theater",
+  "type": "booking",
+  "status": "cancelled",
+  "created_at": "2025-11-10T17:24:43",
+  "confirmation_code": "AMC-EZJ67F",
+  "items": [
+    {
+      "product_id": "MOV032",
+      "name": "Barbie",
+      "showtime": "",
+      "theater": "",
+      "seats": "G5,G6,G7",
+      "quantity": 3,
+      "price": 19.99,
+      "subtotal": 59.97
+    }
+  ],
+  "total": 59.97,
+  "currency": "USD"
+}

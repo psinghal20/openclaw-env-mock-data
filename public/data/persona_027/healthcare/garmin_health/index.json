@@ -1,0 +1,6494 @@
+{
+  "persona_id": "persona_027",
+  "server_id": "garmin_health",
+  "server_name": "Garmin Health",
+  "summary": {
+    "total_items": 672,
+    "category_count": 9
+  },
+  "categories": [
+    {
+      "id": "daily_stats",
+      "name": "Daily Stats",
+      "item_count": 90,
+      "items": [
+        {
+          "id": "2026-03-04",
+          "date": "2026-03-04",
+          "steps": 9721,
+          "distance_meters": 7776,
+          "calories_total": 2281,
+          "calories_active": 601,
+          "floors_climbed": 15,
+          "intensity_minutes": 42
+        },
+        {
+          "id": "2026-03-03",
+          "date": "2026-03-03",
+          "steps": 7819,
+          "distance_meters": 6255,
+          "calories_total": 2232,
+          "calories_active": 552,
+          "floors_climbed": 16,
+          "intensity_minutes": 50
+        },
+        {
+          "id": "2026-03-02",
+          "date": "2026-03-02",
+          "steps": 4984,
+          "distance_meters": 3987,
+          "calories_total": 1879,
+          "calories_active": 199,
+          "floors_climbed": 7,
+          "intensity_minutes": 27
+        },
+        {
+          "id": "2026-03-01",
+          "date": "2026-03-01",
+          "steps": 8150,
+          "distance_meters": 6520,
+          "calories_total": 2233,
+          "calories_active": 553,
+          "floors_climbed": 18,
+          "intensity_minutes": 52
+        },
+        {
+          "id": "2026-02-28",
+          "date": "2026-02-28",
+          "steps": 5183,
+          "distance_meters": 4146,
+          "calories_total": 2110,
+          "calories_active": 430,
+          "floors_climbed": 14,
+          "intensity_minutes": 50
+        },
+        {
+          "id": "2026-02-27",
+          "date": "2026-02-27",
+          "steps": 8588,
+          "distance_meters": 6870,
+          "calories_total": 2278,
+          "calories_active": 598,
+          "floors_climbed": 10,
+          "intensity_minutes": 47
+        },
+        {
+          "id": "2026-02-26",
+          "date": "2026-02-26",
+          "steps": 5077,
+          "distance_meters": 4061,
+          "calories_total": 2036,
+          "calories_active": 356,
+          "floors_climbed": 7,
+          "intensity_minutes": 36
+        },
+        {
+          "id": "2026-02-25",
+          "date": "2026-02-25",
+          "steps": 9677,
+          "distance_meters": 7741,
+          "calories_total": 2245,
+          "calories_active": 565,
+          "floors_climbed": 17,
+          "intensity_minutes": 39
+        },
+        {
+          "id": "2026-02-24",
+          "date": "2026-02-24",
+          "steps": 8350,
+          "distance_meters": 6680,
+          "calories_total": 2019,
+          "calories_active": 339,
+          "floors_climbed": 18,
+          "intensity_minutes": 27
+        },
+        {
+          "id": "2026-02-23",
+          "date": "2026-02-23",
+          "steps": 5097,
+          "distance_meters": 4077,
+          "calories_total": 2173,
+          "calories_active": 493,
+          "floors_climbed": 9,
+          "intensity_minutes": 57
+        },
+        {
+          "id": "2026-02-22",
+          "date": "2026-02-22",
+          "steps": 8301,
+          "distance_meters": 6640,
+          "calories_total": 2137,
+          "calories_active": 457,
+          "floors_climbed": 13,
+          "intensity_minutes": 34
+        },
+        {
+          "id": "2026-02-21",
+          "date": "2026-02-21",
+          "steps": 6685,
+          "distance_meters": 5348,
+          "calories_total": 2188,
+          "calories_active": 508,
+          "floors_climbed": 12,
+          "intensity_minutes": 54
+        },
+        {
+          "id": "2026-02-20",
+          "date": "2026-02-20",
+          "steps": 9244,
+          "distance_meters": 7395,
+          "calories_total": 2058,
+          "calories_active": 378,
+          "floors_climbed": 12,
+          "intensity_minutes": 27
+        },
+        {
+          "id": "2026-02-19",
+          "date": "2026-02-19",
+          "steps": 9563,
+          "distance_meters": 7650,
+          "calories_total": 2230,
+          "calories_active": 550,
+          "floors_climbed": 7,
+          "intensity_minutes": 43
+        },
+        {
+          "id": "2026-02-18",
+          "date": "2026-02-18",
+          "steps": 4945,
+          "distance_meters": 3956,
+          "calories_total": 2044,
+          "calories_active": 364,
+          "floors_climbed": 13,
+          "intensity_minutes": 39
+        },
+        {
+          "id": "2026-02-17",
+          "date": "2026-02-17",
+          "steps": 8704,
+          "distance_meters": 6963,
+          "calories_total": 2244,
+          "calories_active": 564,
+          "floors_climbed": 3,
+          "intensity_minutes": 43
+        },
+        {
+          "id": "2026-02-16",
+          "date": "2026-02-16",
+          "steps": 5834,
+          "distance_meters": 4667,
+          "calories_total": 2212,
+          "calories_active": 532,
+          "floors_climbed": 17,
+          "intensity_minutes": 56
+        },
+        {
+          "id": "2026-02-15",
+          "date": "2026-02-15",
+          "steps": 7618,
+          "distance_meters": 6094,
+          "calories_total": 2216,
+          "calories_active": 536,
+          "floors_climbed": 13,
+          "intensity_minutes": 48
+        },
+        {
+          "id": "2026-02-14",
+          "date": "2026-02-14",
+          "steps": 5328,
+          "distance_meters": 4262,
+          "calories_total": 2114,
+          "calories_active": 434,
+          "floors_climbed": 19,
+          "intensity_minutes": 45
+        },
+        {
+          "id": "2026-02-13",
+          "date": "2026-02-13",
+          "steps": 6160,
+          "distance_meters": 4928,
+          "calories_total": 2033,
+          "calories_active": 353,
+          "floors_climbed": 19,
+          "intensity_minutes": 32
+        },
+        {
+          "id": "2026-02-12",
+          "date": "2026-02-12",
+          "steps": 7667,
+          "distance_meters": 6133,
+          "calories_total": 1971,
+          "calories_active": 291,
+          "floors_climbed": 15,
+          "intensity_minutes": 27
+        },
+        {
+          "id": "2026-02-11",
+          "date": "2026-02-11",
+          "steps": 9404,
+          "distance_meters": 7523,
+          "calories_total": 2166,
+          "calories_active": 486,
+          "floors_climbed": 9,
+          "intensity_minutes": 34
+        },
+        {
+          "id": "2026-02-10",
+          "date": "2026-02-10",
+          "steps": 8179,
+          "distance_meters": 6543,
+          "calories_total": 2215,
+          "calories_active": 535,
+          "floors_climbed": 13,
+          "intensity_minutes": 48
+        },
+        {
+          "id": "2026-02-09",
+          "date": "2026-02-09",
+          "steps": 4720,
+          "distance_meters": 3776,
+          "calories_total": 2061,
+          "calories_active": 381,
+          "floors_climbed": 5,
+          "intensity_minutes": 43
+        },
+        {
+          "id": "2026-02-08",
+          "date": "2026-02-08",
+          "steps": 6993,
+          "distance_meters": 5594,
+          "calories_total": 2148,
+          "calories_active": 468,
+          "floors_climbed": 14,
+          "intensity_minutes": 40
+        },
+        {
+          "id": "2026-02-07",
+          "date": "2026-02-07",
+          "steps": 5306,
+          "distance_meters": 4244,
+          "calories_total": 2069,
+          "calories_active": 389,
+          "floors_climbed": 20,
+          "intensity_minutes": 45
+        },
+        {
+          "id": "2026-02-06",
+          "date": "2026-02-06",
+          "steps": 8065,
+          "distance_meters": 6452,
+          "calories_total": 2131,
+          "calories_active": 451,
+          "floors_climbed": 12,
+          "intensity_minutes": 32
+        },
+        {
+          "id": "2026-02-05",
+          "date": "2026-02-05",
+          "steps": 8910,
+          "distance_meters": 7128,
+          "calories_total": 2273,
+          "calories_active": 593,
+          "floors_climbed": 8,
+          "intensity_minutes": 45
+        },
+        {
+          "id": "2026-02-04",
+          "date": "2026-02-04",
+          "steps": 4973,
+          "distance_meters": 3978,
+          "calories_total": 2057,
+          "calories_active": 377,
+          "floors_climbed": 20,
+          "intensity_minutes": 42
+        },
+        {
+          "id": "2026-02-03",
+          "date": "2026-02-03",
+          "steps": 9646,
+          "distance_meters": 7716,
+          "calories_total": 2283,
+          "calories_active": 603,
+          "floors_climbed": 17,
+          "intensity_minutes": 50
+        },
+        {
+          "id": "2026-02-02",
+          "date": "2026-02-02",
+          "steps": 7092,
+          "distance_meters": 5673,
+          "calories_total": 2180,
+          "calories_active": 500,
+          "floors_climbed": 16,
+          "intensity_minutes": 47
+        },
+        {
+          "id": "2026-02-01",
+          "date": "2026-02-01",
+          "steps": 8122,
+          "distance_meters": 6497,
+          "calories_total": 2256,
+          "calories_active": 576,
+          "floors_climbed": 11,
+          "intensity_minutes": 50
+        },
+        {
+          "id": "2026-01-31",
+          "date": "2026-01-31",
+          "steps": 5236,
+          "distance_meters": 4188,
+          "calories_total": 2204,
+          "calories_active": 524,
+          "floors_climbed": 14,
+          "intensity_minutes": 57
+        },
+        {
+          "id": "2026-01-30",
+          "date": "2026-01-30",
+          "steps": 5151,
+          "distance_meters": 4120,
+          "calories_total": 2095,
+          "calories_active": 415,
+          "floors_climbed": 5,
+          "intensity_minutes": 42
+        },
+        {
+          "id": "2026-01-29",
+          "date": "2026-01-29",
+          "steps": 9268,
+          "distance_meters": 7414,
+          "calories_total": 2224,
+          "calories_active": 544,
+          "floors_climbed": 5,
+          "intensity_minutes": 33
+        },
+        {
+          "id": "2026-01-28",
+          "date": "2026-01-28",
+          "steps": 8841,
+          "distance_meters": 7072,
+          "calories_total": 2222,
+          "calories_active": 542,
+          "floors_climbed": 18,
+          "intensity_minutes": 35
+        },
+        {
+          "id": "2026-01-27",
+          "date": "2026-01-27",
+          "steps": 4858,
+          "distance_meters": 3886,
+          "calories_total": 2054,
+          "calories_active": 374,
+          "floors_climbed": 9,
+          "intensity_minutes": 38
+        },
+        {
+          "id": "2026-01-26",
+          "date": "2026-01-26",
+          "steps": 5102,
+          "distance_meters": 4081,
+          "calories_total": 2057,
+          "calories_active": 377,
+          "floors_climbed": 13,
+          "intensity_minutes": 43
+        },
+        {
+          "id": "2026-01-25",
+          "date": "2026-01-25",
+          "steps": 4834,
+          "distance_meters": 3867,
+          "calories_total": 2100,
+          "calories_active": 420,
+          "floors_climbed": 20,
+          "intensity_minutes": 49
+        },
+        {
+          "id": "2026-01-24",
+          "date": "2026-01-24",
+          "steps": 6763,
+          "distance_meters": 5410,
+          "calories_total": 2209,
+          "calories_active": 529,
+          "floors_climbed": 4,
+          "intensity_minutes": 52
+        },
+        {
+          "id": "2026-01-23",
+          "date": "2026-01-23",
+          "steps": 9665,
+          "distance_meters": 7732,
+          "calories_total": 2246,
+          "calories_active": 566,
+          "floors_climbed": 13,
+          "intensity_minutes": 40
+        },
+        {
+          "id": "2026-01-22",
+          "date": "2026-01-22",
+          "steps": 5323,
+          "distance_meters": 4258,
+          "calories_total": 2053,
+          "calories_active": 373,
+          "floors_climbed": 12,
+          "intensity_minutes": 36
+        },
+        {
+          "id": "2026-01-21",
+          "date": "2026-01-21",
+          "steps": 5327,
+          "distance_meters": 4261,
+          "calories_total": 2089,
+          "calories_active": 409,
+          "floors_climbed": 14,
+          "intensity_minutes": 49
+        },
+        {
+          "id": "2026-01-20",
+          "date": "2026-01-20",
+          "steps": 4784,
+          "distance_meters": 3827,
+          "calories_total": 2061,
+          "calories_active": 381,
+          "floors_climbed": 4,
+          "intensity_minutes": 39
+        },
+        {
+          "id": "2026-01-19",
+          "date": "2026-01-19",
+          "steps": 7802,
+          "distance_meters": 6241,
+          "calories_total": 2272,
+          "calories_active": 592,
+          "floors_climbed": 14,
+          "intensity_minutes": 55
+        },
+        {
+          "id": "2026-01-18",
+          "date": "2026-01-18",
+          "steps": 6577,
+          "distance_meters": 5261,
+          "calories_total": 2096,
+          "calories_active": 416,
+          "floors_climbed": 4,
+          "intensity_minutes": 37
+        },
+        {
+          "id": "2026-01-17",
+          "date": "2026-01-17",
+          "steps": 7237,
+          "distance_meters": 5789,
+          "calories_total": 1974,
+          "calories_active": 294,
+          "floors_climbed": 13,
+          "intensity_minutes": 27
+        },
+        {
+          "id": "2026-01-16",
+          "date": "2026-01-16",
+          "steps": 4814,
+          "distance_meters": 3851,
+          "calories_total": 2055,
+          "calories_active": 375,
+          "floors_climbed": 8,
+          "intensity_minutes": 38
+        },
+        {
+          "id": "2026-01-15",
+          "date": "2026-01-15",
+          "steps": 5605,
+          "distance_meters": 4484,
+          "calories_total": 2177,
+          "calories_active": 497,
+          "floors_climbed": 3,
+          "intensity_minutes": 54
+        },
+        {
+          "id": "2026-01-14",
+          "date": "2026-01-14",
+          "steps": 7800,
+          "distance_meters": 6240,
+          "calories_total": 2288,
+          "calories_active": 608,
+          "floors_climbed": 3,
+          "intensity_minutes": 58
+        },
+        {
+          "id": "2026-01-13",
+          "date": "2026-01-13",
+          "steps": 7992,
+          "distance_meters": 6393,
+          "calories_total": 2150,
+          "calories_active": 470,
+          "floors_climbed": 12,
+          "intensity_minutes": 33
+        },
+        {
+          "id": "2026-01-12",
+          "date": "2026-01-12",
+          "steps": 7637,
+          "distance_meters": 6109,
+          "calories_total": 2287,
+          "calories_active": 607,
+          "floors_climbed": 8,
+          "intensity_minutes": 55
+        },
+        {
+          "id": "2026-01-11",
+          "date": "2026-01-11",
+          "steps": 6086,
+          "distance_meters": 4868,
+          "calories_total": 2058,
+          "calories_active": 378,
+          "floors_climbed": 16,
+          "intensity_minutes": 36
+        },
+        {
+          "id": "2026-01-10",
+          "date": "2026-01-10",
+          "steps": 4722,
+          "distance_meters": 3777,
+          "calories_total": 2049,
+          "calories_active": 369,
+          "floors_climbed": 3,
+          "intensity_minutes": 39
+        },
+        {
+          "id": "2026-01-09",
+          "date": "2026-01-09",
+          "steps": 6771,
+          "distance_meters": 5416,
+          "calories_total": 2179,
+          "calories_active": 499,
+          "floors_climbed": 14,
+          "intensity_minutes": 44
+        },
+        {
+          "id": "2026-01-08",
+          "date": "2026-01-08",
+          "steps": 8971,
+          "distance_meters": 7176,
+          "calories_total": 2247,
+          "calories_active": 567,
+          "floors_climbed": 7,
+          "intensity_minutes": 44
+        },
+        {
+          "id": "2026-01-07",
+          "date": "2026-01-07",
+          "steps": 6241,
+          "distance_meters": 4992,
+          "calories_total": 2110,
+          "calories_active": 430,
+          "floors_climbed": 6,
+          "intensity_minutes": 40
+        },
+        {
+          "id": "2026-01-06",
+          "date": "2026-01-06",
+          "steps": 9008,
+          "distance_meters": 7206,
+          "calories_total": 2139,
+          "calories_active": 459,
+          "floors_climbed": 12,
+          "intensity_minutes": 33
+        },
+        {
+          "id": "2026-01-05",
+          "date": "2026-01-05",
+          "steps": 7551,
+          "distance_meters": 6040,
+          "calories_total": 2254,
+          "calories_active": 574,
+          "floors_climbed": 12,
+          "intensity_minutes": 50
+        },
+        {
+          "id": "2026-01-04",
+          "date": "2026-01-04",
+          "steps": 5501,
+          "distance_meters": 4400,
+          "calories_total": 2002,
+          "calories_active": 322,
+          "floors_climbed": 4,
+          "intensity_minutes": 32
+        },
+        {
+          "id": "2026-01-03",
+          "date": "2026-01-03",
+          "steps": 7071,
+          "distance_meters": 5656,
+          "calories_total": 2142,
+          "calories_active": 462,
+          "floors_climbed": 10,
+          "intensity_minutes": 45
+        },
+        {
+          "id": "2026-01-02",
+          "date": "2026-01-02",
+          "steps": 5172,
+          "distance_meters": 4137,
+          "calories_total": 2032,
+          "calories_active": 352,
+          "floors_climbed": 8,
+          "intensity_minutes": 36
+        },
+        {
+          "id": "2026-01-01",
+          "date": "2026-01-01",
+          "steps": 7639,
+          "distance_meters": 6111,
+          "calories_total": 2008,
+          "calories_active": 328,
+          "floors_climbed": 12,
+          "intensity_minutes": 27
+        },
+        {
+          "id": "2025-12-31",
+          "date": "2025-12-31",
+          "steps": 7044,
+          "distance_meters": 5635,
+          "calories_total": 2110,
+          "calories_active": 430,
+          "floors_climbed": 15,
+          "intensity_minutes": 38
+        },
+        {
+          "id": "2025-12-30",
+          "date": "2025-12-30",
+          "steps": 4717,
+          "distance_meters": 3773,
+          "calories_total": 2149,
+          "calories_active": 469,
+          "floors_climbed": 12,
+          "intensity_minutes": 51
+        },
+        {
+          "id": "2025-12-29",
+          "date": "2025-12-29",
+          "steps": 5259,
+          "distance_meters": 4207,
+          "calories_total": 1889,
+          "calories_active": 209,
+          "floors_climbed": 14,
+          "intensity_minutes": 27
+        },
+        {
+          "id": "2025-12-28",
+          "date": "2025-12-28",
+          "steps": 7962,
+          "distance_meters": 6369,
+          "calories_total": 2150,
+          "calories_active": 470,
+          "floors_climbed": 13,
+          "intensity_minutes": 39
+        },
+        {
+          "id": "2025-12-27",
+          "date": "2025-12-27",
+          "steps": 8514,
+          "distance_meters": 6811,
+          "calories_total": 2214,
+          "calories_active": 534,
+          "floors_climbed": 7,
+          "intensity_minutes": 40
+        },
+        {
+          "id": "2025-12-26",
+          "date": "2025-12-26",
+          "steps": 9340,
+          "distance_meters": 7472,
+          "calories_total": 2203,
+          "calories_active": 523,
+          "floors_climbed": 12,
+          "intensity_minutes": 42
+        },
+        {
+          "id": "2025-12-25",
+          "date": "2025-12-25",
+          "steps": 4837,
+          "distance_meters": 3869,
+          "calories_total": 2071,
+          "calories_active": 391,
+          "floors_climbed": 20,
+          "intensity_minutes": 44
+        },
+        {
+          "id": "2025-12-24",
+          "date": "2025-12-24",
+          "steps": 8176,
+          "distance_meters": 6540,
+          "calories_total": 2291,
+          "calories_active": 611,
+          "floors_climbed": 19,
+          "intensity_minutes": 53
+        },
+        {
+          "id": "2025-12-23",
+          "date": "2025-12-23",
+          "steps": 6503,
+          "distance_meters": 5202,
+          "calories_total": 2112,
+          "calories_active": 432,
+          "floors_climbed": 10,
+          "intensity_minutes": 42
+        },
+        {
+          "id": "2025-12-22",
+          "date": "2025-12-22",
+          "steps": 6779,
+          "distance_meters": 5423,
+          "calories_total": 2195,
+          "calories_active": 515,
+          "floors_climbed": 11,
+          "intensity_minutes": 49
+        },
+        {
+          "id": "2025-12-21",
+          "date": "2025-12-21",
+          "steps": 7009,
+          "distance_meters": 5607,
+          "calories_total": 2185,
+          "calories_active": 505,
+          "floors_climbed": 17,
+          "intensity_minutes": 52
+        },
+        {
+          "id": "2025-12-20",
+          "date": "2025-12-20",
+          "steps": 5192,
+          "distance_meters": 4153,
+          "calories_total": 1882,
+          "calories_active": 202,
+          "floors_climbed": 20,
+          "intensity_minutes": 27
+        },
+        {
+          "id": "2025-12-19",
+          "date": "2025-12-19",
+          "steps": 9444,
+          "distance_meters": 7555,
+          "calories_total": 2240,
+          "calories_active": 560,
+          "floors_climbed": 16,
+          "intensity_minutes": 41
+        },
+        {
+          "id": "2025-12-18",
+          "date": "2025-12-18",
+          "steps": 9341,
+          "distance_meters": 7472,
+          "calories_total": 2249,
+          "calories_active": 569,
+          "floors_climbed": 13,
+          "intensity_minutes": 49
+        },
+        {
+          "id": "2025-12-17",
+          "date": "2025-12-17",
+          "steps": 8368,
+          "distance_meters": 6694,
+          "calories_total": 2239,
+          "calories_active": 559,
+          "floors_climbed": 7,
+          "intensity_minutes": 44
+        },
+        {
+          "id": "2025-12-16",
+          "date": "2025-12-16",
+          "steps": 7831,
+          "distance_meters": 6264,
+          "calories_total": 2311,
+          "calories_active": 631,
+          "floors_climbed": 3,
+          "intensity_minutes": 54
+        },
+        {
+          "id": "2025-12-15",
+          "date": "2025-12-15",
+          "steps": 8517,
+          "distance_meters": 6813,
+          "calories_total": 2253,
+          "calories_active": 573,
+          "floors_climbed": 3,
+          "intensity_minutes": 55
+        },
+        {
+          "id": "2025-12-14",
+          "date": "2025-12-14",
+          "steps": 5123,
+          "distance_meters": 4098,
+          "calories_total": 2061,
+          "calories_active": 381,
+          "floors_climbed": 5,
+          "intensity_minutes": 42
+        },
+        {
+          "id": "2025-12-13",
+          "date": "2025-12-13",
+          "steps": 8085,
+          "distance_meters": 6468,
+          "calories_total": 2010,
+          "calories_active": 330,
+          "floors_climbed": 8,
+          "intensity_minutes": 27
+        },
+        {
+          "id": "2025-12-12",
+          "date": "2025-12-12",
+          "steps": 7828,
+          "distance_meters": 6262,
+          "calories_total": 2221,
+          "calories_active": 541,
+          "floors_climbed": 5,
+          "intensity_minutes": 44
+        },
+        {
+          "id": "2025-12-11",
+          "date": "2025-12-11",
+          "steps": 6207,
+          "distance_meters": 4965,
+          "calories_total": 2206,
+          "calories_active": 526,
+          "floors_climbed": 11,
+          "intensity_minutes": 51
+        },
+        {
+          "id": "2025-12-10",
+          "date": "2025-12-10",
+          "steps": 8663,
+          "distance_meters": 6930,
+          "calories_total": 2278,
+          "calories_active": 598,
+          "floors_climbed": 9,
+          "intensity_minutes": 49
+        },
+        {
+          "id": "2025-12-09",
+          "date": "2025-12-09",
+          "steps": 6745,
+          "distance_meters": 5396,
+          "calories_total": 1968,
+          "calories_active": 288,
+          "floors_climbed": 15,
+          "intensity_minutes": 27
+        },
+        {
+          "id": "2025-12-08",
+          "date": "2025-12-08",
+          "steps": 5318,
+          "distance_meters": 4254,
+          "calories_total": 1891,
+          "calories_active": 211,
+          "floors_climbed": 8,
+          "intensity_minutes": 27
+        },
+        {
+          "id": "2025-12-07",
+          "date": "2025-12-07",
+          "steps": 7942,
+          "distance_meters": 6353,
+          "calories_total": 2213,
+          "calories_active": 533,
+          "floors_climbed": 18,
+          "intensity_minutes": 50
+        },
+        {
+          "id": "2025-12-06",
+          "date": "2025-12-06",
+          "steps": 6022,
+          "distance_meters": 4817,
+          "calories_total": 2211,
+          "calories_active": 531,
+          "floors_climbed": 16,
+          "intensity_minutes": 54
+        },
+        {
+          "id": "2025-12-05",
+          "date": "2025-12-05",
+          "steps": 6407,
+          "distance_meters": 5125,
+          "calories_total": 2152,
+          "calories_active": 472,
+          "floors_climbed": 19,
+          "intensity_minutes": 49
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "name": "Sleep",
+      "item_count": 90,
+      "items": [
+        {
+          "id": "2026-03-04",
+          "date": "2026-03-04",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 80
+        },
+        {
+          "id": "2026-03-03",
+          "date": "2026-03-03",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 64
+        },
+        {
+          "id": "2026-03-02",
+          "date": "2026-03-02",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 66
+        },
+        {
+          "id": "2026-03-01",
+          "date": "2026-03-01",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 76
+        },
+        {
+          "id": "2026-02-28",
+          "date": "2026-02-28",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 65
+        },
+        {
+          "id": "2026-02-27",
+          "date": "2026-02-27",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 77
+        },
+        {
+          "id": "2026-02-26",
+          "date": "2026-02-26",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 77
+        },
+        {
+          "id": "2026-02-25",
+          "date": "2026-02-25",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 81
+        },
+        {
+          "id": "2026-02-24",
+          "date": "2026-02-24",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 70
+        },
+        {
+          "id": "2026-02-23",
+          "date": "2026-02-23",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 77
+        },
+        {
+          "id": "2026-02-22",
+          "date": "2026-02-22",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 76
+        },
+        {
+          "id": "2026-02-21",
+          "date": "2026-02-21",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 67
+        },
+        {
+          "id": "2026-02-20",
+          "date": "2026-02-20",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 69
+        },
+        {
+          "id": "2026-02-19",
+          "date": "2026-02-19",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 81
+        },
+        {
+          "id": "2026-02-18",
+          "date": "2026-02-18",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 79
+        },
+        {
+          "id": "2026-02-17",
+          "date": "2026-02-17",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 68
+        },
+        {
+          "id": "2026-02-16",
+          "date": "2026-02-16",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 77
+        },
+        {
+          "id": "2026-02-15",
+          "date": "2026-02-15",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 77
+        },
+        {
+          "id": "2026-02-14",
+          "date": "2026-02-14",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 79
+        },
+        {
+          "id": "2026-02-13",
+          "date": "2026-02-13",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 68
+        },
+        {
+          "id": "2026-02-12",
+          "date": "2026-02-12",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 80
+        },
+        {
+          "id": "2026-02-11",
+          "date": "2026-02-11",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 63
+        },
+        {
+          "id": "2026-02-10",
+          "date": "2026-02-10",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 72
+        },
+        {
+          "id": "2026-02-09",
+          "date": "2026-02-09",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 79
+        },
+        {
+          "id": "2026-02-08",
+          "date": "2026-02-08",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 82
+        },
+        {
+          "id": "2026-02-07",
+          "date": "2026-02-07",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 74
+        },
+        {
+          "id": "2026-02-06",
+          "date": "2026-02-06",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 66
+        },
+        {
+          "id": "2026-02-05",
+          "date": "2026-02-05",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 64
+        },
+        {
+          "id": "2026-02-04",
+          "date": "2026-02-04",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 77
+        },
+        {
+          "id": "2026-02-03",
+          "date": "2026-02-03",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 63
+        },
+        {
+          "id": "2026-02-02",
+          "date": "2026-02-02",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 69
+        },
+        {
+          "id": "2026-02-01",
+          "date": "2026-02-01",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 80
+        },
+        {
+          "id": "2026-01-31",
+          "date": "2026-01-31",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 80
+        },
+        {
+          "id": "2026-01-30",
+          "date": "2026-01-30",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 76
+        },
+        {
+          "id": "2026-01-29",
+          "date": "2026-01-29",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 70
+        },
+        {
+          "id": "2026-01-28",
+          "date": "2026-01-28",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 77
+        },
+        {
+          "id": "2026-01-27",
+          "date": "2026-01-27",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 76
+        },
+        {
+          "id": "2026-01-26",
+          "date": "2026-01-26",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 75
+        },
+        {
+          "id": "2026-01-25",
+          "date": "2026-01-25",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 78
+        },
+        {
+          "id": "2026-01-24",
+          "date": "2026-01-24",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 71
+        },
+        {
+          "id": "2026-01-23",
+          "date": "2026-01-23",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 65
+        },
+        {
+          "id": "2026-01-22",
+          "date": "2026-01-22",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 76
+        },
+        {
+          "id": "2026-01-21",
+          "date": "2026-01-21",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 77
+        },
+        {
+          "id": "2026-01-20",
+          "date": "2026-01-20",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 77
+        },
+        {
+          "id": "2026-01-19",
+          "date": "2026-01-19",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 74
+        },
+        {
+          "id": "2026-01-18",
+          "date": "2026-01-18",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 80
+        },
+        {
+          "id": "2026-01-17",
+          "date": "2026-01-17",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 76
+        },
+        {
+          "id": "2026-01-16",
+          "date": "2026-01-16",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 66
+        },
+        {
+          "id": "2026-01-15",
+          "date": "2026-01-15",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 64
+        },
+        {
+          "id": "2026-01-14",
+          "date": "2026-01-14",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 78
+        },
+        {
+          "id": "2026-01-13",
+          "date": "2026-01-13",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 68
+        },
+        {
+          "id": "2026-01-12",
+          "date": "2026-01-12",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 72
+        },
+        {
+          "id": "2026-01-11",
+          "date": "2026-01-11",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 78
+        },
+        {
+          "id": "2026-01-10",
+          "date": "2026-01-10",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 81
+        },
+        {
+          "id": "2026-01-09",
+          "date": "2026-01-09",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 80
+        },
+        {
+          "id": "2026-01-08",
+          "date": "2026-01-08",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 67
+        },
+        {
+          "id": "2026-01-07",
+          "date": "2026-01-07",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 68
+        },
+        {
+          "id": "2026-01-06",
+          "date": "2026-01-06",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 69
+        },
+        {
+          "id": "2026-01-05",
+          "date": "2026-01-05",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 80
+        },
+        {
+          "id": "2026-01-04",
+          "date": "2026-01-04",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 72
+        },
+        {
+          "id": "2026-01-03",
+          "date": "2026-01-03",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 77
+        },
+        {
+          "id": "2026-01-02",
+          "date": "2026-01-02",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 79
+        },
+        {
+          "id": "2026-01-01",
+          "date": "2026-01-01",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 76
+        },
+        {
+          "id": "2025-12-31",
+          "date": "2025-12-31",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 71
+        },
+        {
+          "id": "2025-12-30",
+          "date": "2025-12-30",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 73
+        },
+        {
+          "id": "2025-12-29",
+          "date": "2025-12-29",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 82
+        },
+        {
+          "id": "2025-12-28",
+          "date": "2025-12-28",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 78
+        },
+        {
+          "id": "2025-12-27",
+          "date": "2025-12-27",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 77
+        },
+        {
+          "id": "2025-12-26",
+          "date": "2025-12-26",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 80
+        },
+        {
+          "id": "2025-12-25",
+          "date": "2025-12-25",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 71
+        },
+        {
+          "id": "2025-12-24",
+          "date": "2025-12-24",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 79
+        },
+        {
+          "id": "2025-12-23",
+          "date": "2025-12-23",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 75
+        },
+        {
+          "id": "2025-12-22",
+          "date": "2025-12-22",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 76
+        },
+        {
+          "id": "2025-12-21",
+          "date": "2025-12-21",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 76
+        },
+        {
+          "id": "2025-12-20",
+          "date": "2025-12-20",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 80
+        },
+        {
+          "id": "2025-12-19",
+          "date": "2025-12-19",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 78
+        },
+        {
+          "id": "2025-12-18",
+          "date": "2025-12-18",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 82
+        },
+        {
+          "id": "2025-12-17",
+          "date": "2025-12-17",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 79
+        },
+        {
+          "id": "2025-12-16",
+          "date": "2025-12-16",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 74
+        },
+        {
+          "id": "2025-12-15",
+          "date": "2025-12-15",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 80
+        },
+        {
+          "id": "2025-12-14",
+          "date": "2025-12-14",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 77
+        },
+        {
+          "id": "2025-12-13",
+          "date": "2025-12-13",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 76
+        },
+        {
+          "id": "2025-12-12",
+          "date": "2025-12-12",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 74
+        },
+        {
+          "id": "2025-12-11",
+          "date": "2025-12-11",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 79
+        },
+        {
+          "id": "2025-12-10",
+          "date": "2025-12-10",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 69
+        },
+        {
+          "id": "2025-12-09",
+          "date": "2025-12-09",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 81
+        },
+        {
+          "id": "2025-12-08",
+          "date": "2025-12-08",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 69
+        },
+        {
+          "id": "2025-12-07",
+          "date": "2025-12-07",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 78
+        },
+        {
+          "id": "2025-12-06",
+          "date": "2025-12-06",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 67
+        },
+        {
+          "id": "2025-12-05",
+          "date": "2025-12-05",
+          "duration_seconds": 0,
+          "duration_hours": 0.0,
+          "deep_seconds": 0,
+          "light_seconds": 0,
+          "rem_seconds": 0,
+          "awake_seconds": 0,
+          "sleep_score": 78
+        }
+      ]
+    },
+    {
+      "id": "stress",
+      "name": "Stress",
+      "item_count": 90,
+      "items": [
+        {
+          "id": "2026-03-04",
+          "date": "2026-03-04",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-03-03",
+          "date": "2026-03-03",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-03-02",
+          "date": "2026-03-02",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-03-01",
+          "date": "2026-03-01",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-28",
+          "date": "2026-02-28",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-27",
+          "date": "2026-02-27",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-26",
+          "date": "2026-02-26",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-25",
+          "date": "2026-02-25",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-24",
+          "date": "2026-02-24",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-23",
+          "date": "2026-02-23",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-22",
+          "date": "2026-02-22",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-21",
+          "date": "2026-02-21",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-20",
+          "date": "2026-02-20",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-19",
+          "date": "2026-02-19",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-18",
+          "date": "2026-02-18",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-17",
+          "date": "2026-02-17",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-16",
+          "date": "2026-02-16",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-15",
+          "date": "2026-02-15",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-14",
+          "date": "2026-02-14",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-13",
+          "date": "2026-02-13",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-12",
+          "date": "2026-02-12",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-11",
+          "date": "2026-02-11",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-10",
+          "date": "2026-02-10",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-09",
+          "date": "2026-02-09",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-08",
+          "date": "2026-02-08",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-07",
+          "date": "2026-02-07",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-06",
+          "date": "2026-02-06",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-05",
+          "date": "2026-02-05",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-04",
+          "date": "2026-02-04",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-03",
+          "date": "2026-02-03",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-02",
+          "date": "2026-02-02",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-02-01",
+          "date": "2026-02-01",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-31",
+          "date": "2026-01-31",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-30",
+          "date": "2026-01-30",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-29",
+          "date": "2026-01-29",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-28",
+          "date": "2026-01-28",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-27",
+          "date": "2026-01-27",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-26",
+          "date": "2026-01-26",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-25",
+          "date": "2026-01-25",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-24",
+          "date": "2026-01-24",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-23",
+          "date": "2026-01-23",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-22",
+          "date": "2026-01-22",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-21",
+          "date": "2026-01-21",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-20",
+          "date": "2026-01-20",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-19",
+          "date": "2026-01-19",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-18",
+          "date": "2026-01-18",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-17",
+          "date": "2026-01-17",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-16",
+          "date": "2026-01-16",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-15",
+          "date": "2026-01-15",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-14",
+          "date": "2026-01-14",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-13",
+          "date": "2026-01-13",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-12",
+          "date": "2026-01-12",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-11",
+          "date": "2026-01-11",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-10",
+          "date": "2026-01-10",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-09",
+          "date": "2026-01-09",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-08",
+          "date": "2026-01-08",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-07",
+          "date": "2026-01-07",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-06",
+          "date": "2026-01-06",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-05",
+          "date": "2026-01-05",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-04",
+          "date": "2026-01-04",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-03",
+          "date": "2026-01-03",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-02",
+          "date": "2026-01-02",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2026-01-01",
+          "date": "2026-01-01",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-31",
+          "date": "2025-12-31",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-30",
+          "date": "2025-12-30",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-29",
+          "date": "2025-12-29",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-28",
+          "date": "2025-12-28",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-27",
+          "date": "2025-12-27",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-26",
+          "date": "2025-12-26",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-25",
+          "date": "2025-12-25",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-24",
+          "date": "2025-12-24",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-23",
+          "date": "2025-12-23",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-22",
+          "date": "2025-12-22",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-21",
+          "date": "2025-12-21",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-20",
+          "date": "2025-12-20",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-19",
+          "date": "2025-12-19",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-18",
+          "date": "2025-12-18",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-17",
+          "date": "2025-12-17",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-16",
+          "date": "2025-12-16",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-15",
+          "date": "2025-12-15",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-14",
+          "date": "2025-12-14",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-13",
+          "date": "2025-12-13",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-12",
+          "date": "2025-12-12",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-11",
+          "date": "2025-12-11",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-10",
+          "date": "2025-12-10",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-09",
+          "date": "2025-12-09",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-08",
+          "date": "2025-12-08",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-07",
+          "date": "2025-12-07",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-06",
+          "date": "2025-12-06",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        },
+        {
+          "id": "2025-12-05",
+          "date": "2025-12-05",
+          "overall_score": 0,
+          "rest_stress": 0,
+          "low_stress": 0,
+          "medium_stress": 0,
+          "high_stress": 0
+        }
+      ]
+    },
+    {
+      "id": "body_battery",
+      "name": "Body Battery",
+      "item_count": 90,
+      "items": [
+        {
+          "id": "2026-03-04",
+          "date": "2026-03-04",
+          "high": 0,
+          "low": 0,
+          "charged": 47,
+          "drained": 52
+        },
+        {
+          "id": "2026-03-03",
+          "date": "2026-03-03",
+          "high": 0,
+          "low": 0,
+          "charged": 73,
+          "drained": 52
+        },
+        {
+          "id": "2026-03-02",
+          "date": "2026-03-02",
+          "high": 0,
+          "low": 0,
+          "charged": 51,
+          "drained": 75
+        },
+        {
+          "id": "2026-03-01",
+          "date": "2026-03-01",
+          "high": 0,
+          "low": 0,
+          "charged": 50,
+          "drained": 62
+        },
+        {
+          "id": "2026-02-28",
+          "date": "2026-02-28",
+          "high": 0,
+          "low": 0,
+          "charged": 66,
+          "drained": 53
+        },
+        {
+          "id": "2026-02-27",
+          "date": "2026-02-27",
+          "high": 0,
+          "low": 0,
+          "charged": 63,
+          "drained": 55
+        },
+        {
+          "id": "2026-02-26",
+          "date": "2026-02-26",
+          "high": 0,
+          "low": 0,
+          "charged": 43,
+          "drained": 49
+        },
+        {
+          "id": "2026-02-25",
+          "date": "2026-02-25",
+          "high": 0,
+          "low": 0,
+          "charged": 62,
+          "drained": 50
+        },
+        {
+          "id": "2026-02-24",
+          "date": "2026-02-24",
+          "high": 0,
+          "low": 0,
+          "charged": 72,
+          "drained": 56
+        },
+        {
+          "id": "2026-02-23",
+          "date": "2026-02-23",
+          "high": 0,
+          "low": 0,
+          "charged": 47,
+          "drained": 47
+        },
+        {
+          "id": "2026-02-22",
+          "date": "2026-02-22",
+          "high": 0,
+          "low": 0,
+          "charged": 45,
+          "drained": 56
+        },
+        {
+          "id": "2026-02-21",
+          "date": "2026-02-21",
+          "high": 0,
+          "low": 0,
+          "charged": 49,
+          "drained": 54
+        },
+        {
+          "id": "2026-02-20",
+          "date": "2026-02-20",
+          "high": 0,
+          "low": 0,
+          "charged": 60,
+          "drained": 58
+        },
+        {
+          "id": "2026-02-19",
+          "date": "2026-02-19",
+          "high": 0,
+          "low": 0,
+          "charged": 63,
+          "drained": 63
+        },
+        {
+          "id": "2026-02-18",
+          "date": "2026-02-18",
+          "high": 0,
+          "low": 0,
+          "charged": 57,
+          "drained": 61
+        },
+        {
+          "id": "2026-02-17",
+          "date": "2026-02-17",
+          "high": 0,
+          "low": 0,
+          "charged": 54,
+          "drained": 56
+        },
+        {
+          "id": "2026-02-16",
+          "date": "2026-02-16",
+          "high": 0,
+          "low": 0,
+          "charged": 73,
+          "drained": 72
+        },
+        {
+          "id": "2026-02-15",
+          "date": "2026-02-15",
+          "high": 0,
+          "low": 0,
+          "charged": 57,
+          "drained": 70
+        },
+        {
+          "id": "2026-02-14",
+          "date": "2026-02-14",
+          "high": 0,
+          "low": 0,
+          "charged": 62,
+          "drained": 47
+        },
+        {
+          "id": "2026-02-13",
+          "date": "2026-02-13",
+          "high": 0,
+          "low": 0,
+          "charged": 65,
+          "drained": 52
+        },
+        {
+          "id": "2026-02-12",
+          "date": "2026-02-12",
+          "high": 0,
+          "low": 0,
+          "charged": 63,
+          "drained": 58
+        },
+        {
+          "id": "2026-02-11",
+          "date": "2026-02-11",
+          "high": 0,
+          "low": 0,
+          "charged": 61,
+          "drained": 57
+        },
+        {
+          "id": "2026-02-10",
+          "date": "2026-02-10",
+          "high": 0,
+          "low": 0,
+          "charged": 62,
+          "drained": 51
+        },
+        {
+          "id": "2026-02-09",
+          "date": "2026-02-09",
+          "high": 0,
+          "low": 0,
+          "charged": 62,
+          "drained": 49
+        },
+        {
+          "id": "2026-02-08",
+          "date": "2026-02-08",
+          "high": 0,
+          "low": 0,
+          "charged": 50,
+          "drained": 70
+        },
+        {
+          "id": "2026-02-07",
+          "date": "2026-02-07",
+          "high": 0,
+          "low": 0,
+          "charged": 54,
+          "drained": 67
+        },
+        {
+          "id": "2026-02-06",
+          "date": "2026-02-06",
+          "high": 0,
+          "low": 0,
+          "charged": 62,
+          "drained": 56
+        },
+        {
+          "id": "2026-02-05",
+          "date": "2026-02-05",
+          "high": 0,
+          "low": 0,
+          "charged": 55,
+          "drained": 52
+        },
+        {
+          "id": "2026-02-04",
+          "date": "2026-02-04",
+          "high": 0,
+          "low": 0,
+          "charged": 57,
+          "drained": 46
+        },
+        {
+          "id": "2026-02-03",
+          "date": "2026-02-03",
+          "high": 0,
+          "low": 0,
+          "charged": 70,
+          "drained": 70
+        },
+        {
+          "id": "2026-02-02",
+          "date": "2026-02-02",
+          "high": 0,
+          "low": 0,
+          "charged": 75,
+          "drained": 46
+        },
+        {
+          "id": "2026-02-01",
+          "date": "2026-02-01",
+          "high": 0,
+          "low": 0,
+          "charged": 70,
+          "drained": 62
+        },
+        {
+          "id": "2026-01-31",
+          "date": "2026-01-31",
+          "high": 0,
+          "low": 0,
+          "charged": 44,
+          "drained": 59
+        },
+        {
+          "id": "2026-01-30",
+          "date": "2026-01-30",
+          "high": 0,
+          "low": 0,
+          "charged": 64,
+          "drained": 53
+        },
+        {
+          "id": "2026-01-29",
+          "date": "2026-01-29",
+          "high": 0,
+          "low": 0,
+          "charged": 64,
+          "drained": 45
+        },
+        {
+          "id": "2026-01-28",
+          "date": "2026-01-28",
+          "high": 0,
+          "low": 0,
+          "charged": 56,
+          "drained": 54
+        },
+        {
+          "id": "2026-01-27",
+          "date": "2026-01-27",
+          "high": 0,
+          "low": 0,
+          "charged": 61,
+          "drained": 51
+        },
+        {
+          "id": "2026-01-26",
+          "date": "2026-01-26",
+          "high": 0,
+          "low": 0,
+          "charged": 56,
+          "drained": 59
+        },
+        {
+          "id": "2026-01-25",
+          "date": "2026-01-25",
+          "high": 0,
+          "low": 0,
+          "charged": 49,
+          "drained": 70
+        },
+        {
+          "id": "2026-01-24",
+          "date": "2026-01-24",
+          "high": 0,
+          "low": 0,
+          "charged": 59,
+          "drained": 72
+        },
+        {
+          "id": "2026-01-23",
+          "date": "2026-01-23",
+          "high": 0,
+          "low": 0,
+          "charged": 54,
+          "drained": 63
+        },
+        {
+          "id": "2026-01-22",
+          "date": "2026-01-22",
+          "high": 0,
+          "low": 0,
+          "charged": 61,
+          "drained": 48
+        },
+        {
+          "id": "2026-01-21",
+          "date": "2026-01-21",
+          "high": 0,
+          "low": 0,
+          "charged": 72,
+          "drained": 47
+        },
+        {
+          "id": "2026-01-20",
+          "date": "2026-01-20",
+          "high": 0,
+          "low": 0,
+          "charged": 64,
+          "drained": 65
+        },
+        {
+          "id": "2026-01-19",
+          "date": "2026-01-19",
+          "high": 0,
+          "low": 0,
+          "charged": 66,
+          "drained": 68
+        },
+        {
+          "id": "2026-01-18",
+          "date": "2026-01-18",
+          "high": 0,
+          "low": 0,
+          "charged": 69,
+          "drained": 75
+        },
+        {
+          "id": "2026-01-17",
+          "date": "2026-01-17",
+          "high": 0,
+          "low": 0,
+          "charged": 54,
+          "drained": 64
+        },
+        {
+          "id": "2026-01-16",
+          "date": "2026-01-16",
+          "high": 0,
+          "low": 0,
+          "charged": 51,
+          "drained": 54
+        },
+        {
+          "id": "2026-01-15",
+          "date": "2026-01-15",
+          "high": 0,
+          "low": 0,
+          "charged": 81,
+          "drained": 50
+        },
+        {
+          "id": "2026-01-14",
+          "date": "2026-01-14",
+          "high": 0,
+          "low": 0,
+          "charged": 70,
+          "drained": 67
+        },
+        {
+          "id": "2026-01-13",
+          "date": "2026-01-13",
+          "high": 0,
+          "low": 0,
+          "charged": 53,
+          "drained": 75
+        },
+        {
+          "id": "2026-01-12",
+          "date": "2026-01-12",
+          "high": 0,
+          "low": 0,
+          "charged": 47,
+          "drained": 47
+        },
+        {
+          "id": "2026-01-11",
+          "date": "2026-01-11",
+          "high": 0,
+          "low": 0,
+          "charged": 83,
+          "drained": 59
+        },
+        {
+          "id": "2026-01-10",
+          "date": "2026-01-10",
+          "high": 0,
+          "low": 0,
+          "charged": 60,
+          "drained": 50
+        },
+        {
+          "id": "2026-01-09",
+          "date": "2026-01-09",
+          "high": 0,
+          "low": 0,
+          "charged": 53,
+          "drained": 45
+        },
+        {
+          "id": "2026-01-08",
+          "date": "2026-01-08",
+          "high": 0,
+          "low": 0,
+          "charged": 61,
+          "drained": 57
+        },
+        {
+          "id": "2026-01-07",
+          "date": "2026-01-07",
+          "high": 0,
+          "low": 0,
+          "charged": 72,
+          "drained": 63
+        },
+        {
+          "id": "2026-01-06",
+          "date": "2026-01-06",
+          "high": 0,
+          "low": 0,
+          "charged": 66,
+          "drained": 57
+        },
+        {
+          "id": "2026-01-05",
+          "date": "2026-01-05",
+          "high": 0,
+          "low": 0,
+          "charged": 59,
+          "drained": 63
+        },
+        {
+          "id": "2026-01-04",
+          "date": "2026-01-04",
+          "high": 0,
+          "low": 0,
+          "charged": 67,
+          "drained": 73
+        },
+        {
+          "id": "2026-01-03",
+          "date": "2026-01-03",
+          "high": 0,
+          "low": 0,
+          "charged": 61,
+          "drained": 47
+        },
+        {
+          "id": "2026-01-02",
+          "date": "2026-01-02",
+          "high": 0,
+          "low": 0,
+          "charged": 79,
+          "drained": 64
+        },
+        {
+          "id": "2026-01-01",
+          "date": "2026-01-01",
+          "high": 0,
+          "low": 0,
+          "charged": 63,
+          "drained": 66
+        },
+        {
+          "id": "2025-12-31",
+          "date": "2025-12-31",
+          "high": 0,
+          "low": 0,
+          "charged": 68,
+          "drained": 60
+        },
+        {
+          "id": "2025-12-30",
+          "date": "2025-12-30",
+          "high": 0,
+          "low": 0,
+          "charged": 48,
+          "drained": 68
+        },
+        {
+          "id": "2025-12-29",
+          "date": "2025-12-29",
+          "high": 0,
+          "low": 0,
+          "charged": 67,
+          "drained": 53
+        },
+        {
+          "id": "2025-12-28",
+          "date": "2025-12-28",
+          "high": 0,
+          "low": 0,
+          "charged": 72,
+          "drained": 60
+        },
+        {
+          "id": "2025-12-27",
+          "date": "2025-12-27",
+          "high": 0,
+          "low": 0,
+          "charged": 68,
+          "drained": 58
+        },
+        {
+          "id": "2025-12-26",
+          "date": "2025-12-26",
+          "high": 0,
+          "low": 0,
+          "charged": 55,
+          "drained": 66
+        },
+        {
+          "id": "2025-12-25",
+          "date": "2025-12-25",
+          "high": 0,
+          "low": 0,
+          "charged": 55,
+          "drained": 68
+        },
+        {
+          "id": "2025-12-24",
+          "date": "2025-12-24",
+          "high": 0,
+          "low": 0,
+          "charged": 73,
+          "drained": 71
+        },
+        {
+          "id": "2025-12-23",
+          "date": "2025-12-23",
+          "high": 0,
+          "low": 0,
+          "charged": 64,
+          "drained": 58
+        },
+        {
+          "id": "2025-12-22",
+          "date": "2025-12-22",
+          "high": 0,
+          "low": 0,
+          "charged": 66,
+          "drained": 73
+        },
+        {
+          "id": "2025-12-21",
+          "date": "2025-12-21",
+          "high": 0,
+          "low": 0,
+          "charged": 62,
+          "drained": 53
+        },
+        {
+          "id": "2025-12-20",
+          "date": "2025-12-20",
+          "high": 0,
+          "low": 0,
+          "charged": 65,
+          "drained": 49
+        },
+        {
+          "id": "2025-12-19",
+          "date": "2025-12-19",
+          "high": 0,
+          "low": 0,
+          "charged": 58,
+          "drained": 47
+        },
+        {
+          "id": "2025-12-18",
+          "date": "2025-12-18",
+          "high": 0,
+          "low": 0,
+          "charged": 65,
+          "drained": 52
+        },
+        {
+          "id": "2025-12-17",
+          "date": "2025-12-17",
+          "high": 0,
+          "low": 0,
+          "charged": 57,
+          "drained": 63
+        },
+        {
+          "id": "2025-12-16",
+          "date": "2025-12-16",
+          "high": 0,
+          "low": 0,
+          "charged": 75,
+          "drained": 46
+        },
+        {
+          "id": "2025-12-15",
+          "date": "2025-12-15",
+          "high": 0,
+          "low": 0,
+          "charged": 61,
+          "drained": 49
+        },
+        {
+          "id": "2025-12-14",
+          "date": "2025-12-14",
+          "high": 0,
+          "low": 0,
+          "charged": 64,
+          "drained": 71
+        },
+        {
+          "id": "2025-12-13",
+          "date": "2025-12-13",
+          "high": 0,
+          "low": 0,
+          "charged": 65,
+          "drained": 66
+        },
+        {
+          "id": "2025-12-12",
+          "date": "2025-12-12",
+          "high": 0,
+          "low": 0,
+          "charged": 64,
+          "drained": 54
+        },
+        {
+          "id": "2025-12-11",
+          "date": "2025-12-11",
+          "high": 0,
+          "low": 0,
+          "charged": 41,
+          "drained": 71
+        },
+        {
+          "id": "2025-12-10",
+          "date": "2025-12-10",
+          "high": 0,
+          "low": 0,
+          "charged": 49,
+          "drained": 55
+        },
+        {
+          "id": "2025-12-09",
+          "date": "2025-12-09",
+          "high": 0,
+          "low": 0,
+          "charged": 55,
+          "drained": 61
+        },
+        {
+          "id": "2025-12-08",
+          "date": "2025-12-08",
+          "high": 0,
+          "low": 0,
+          "charged": 72,
+          "drained": 74
+        },
+        {
+          "id": "2025-12-07",
+          "date": "2025-12-07",
+          "high": 0,
+          "low": 0,
+          "charged": 58,
+          "drained": 46
+        },
+        {
+          "id": "2025-12-06",
+          "date": "2025-12-06",
+          "high": 0,
+          "low": 0,
+          "charged": 51,
+          "drained": 63
+        },
+        {
+          "id": "2025-12-05",
+          "date": "2025-12-05",
+          "high": 0,
+          "low": 0,
+          "charged": 46,
+          "drained": 63
+        }
+      ]
+    },
+    {
+      "id": "activities",
+      "name": "Activities",
+      "item_count": 12,
+      "items": [
+        {
+          "id": "",
+          "user_id": "persona_027",
+          "activity_id": "ACT-P027-001",
+          "activity_type": "strength_training",
+          "activity_name": "Lower Body",
+          "start_time": "2025-12-25T12:28:00",
+          "duration_seconds": "2749",
+          "distance_meters": "0",
+          "calories": "368",
+          "avg_hr": "126",
+          "max_hr": "159",
+          "avg_pace_seconds_per_km": "0",
+          "elevation_gain_meters": "0",
+          "steps": "6",
+          "avg_cadence": "0",
+          "training_effect_aerobic": "3.5",
+          "training_effect_anaerobic": "1.6",
+          "vo2_max": "0"
+        },
+        {
+          "id": "",
+          "user_id": "persona_027",
+          "activity_id": "ACT-P027-002",
+          "activity_type": "walking",
+          "activity_name": "Morning Walk",
+          "start_time": "2025-12-28T19:08:00",
+          "duration_seconds": "3070",
+          "distance_meters": "3891",
+          "calories": "291",
+          "avg_hr": "120",
+          "max_hr": "144",
+          "avg_pace_seconds_per_km": "789",
+          "elevation_gain_meters": "0",
+          "steps": "4669",
+          "avg_cadence": "0",
+          "training_effect_aerobic": "2.5",
+          "training_effect_anaerobic": "2.1",
+          "vo2_max": "0"
+        },
+        {
+          "id": "",
+          "user_id": "persona_027",
+          "activity_id": "ACT-P027-003",
+          "activity_type": "strength_training",
+          "activity_name": "Upper Body",
+          "start_time": "2026-01-03T17:19:00",
+          "duration_seconds": "3536",
+          "distance_meters": "0",
+          "calories": "477",
+          "avg_hr": "141",
+          "max_hr": "173",
+          "avg_pace_seconds_per_km": "0",
+          "elevation_gain_meters": "0",
+          "steps": "2402",
+          "avg_cadence": "0",
+          "training_effect_aerobic": "2.0",
+          "training_effect_anaerobic": "2.3",
+          "vo2_max": "0"
+        },
+        {
+          "id": "",
+          "user_id": "persona_027",
+          "activity_id": "ACT-P027-004",
+          "activity_type": "cycling",
+          "activity_name": "Endurance Ride",
+          "start_time": "2026-01-11T12:21:00",
+          "duration_seconds": "5093",
+          "distance_meters": "47051",
+          "calories": "958",
+          "avg_hr": "123",
+          "max_hr": "158",
+          "avg_pace_seconds_per_km": "0",
+          "elevation_gain_meters": "170",
+          "steps": "56461",
+          "avg_cadence": "71",
+          "training_effect_aerobic": "4.1",
+          "training_effect_anaerobic": "1.3",
+          "vo2_max": "0"
+        },
+        {
+          "id": "",
+          "user_id": "persona_027",
+          "activity_id": "ACT-P027-005",
+          "activity_type": "golf",
+          "activity_name": "Driving Range",
+          "start_time": "2026-02-01T12:11:00",
+          "duration_seconds": "5603",
+          "distance_meters": "8126",
+          "calories": "338",
+          "avg_hr": "143",
+          "max_hr": "171",
+          "avg_pace_seconds_per_km": "0",
+          "elevation_gain_meters": "0",
+          "steps": "9751",
+          "avg_cadence": "0",
+          "training_effect_aerobic": "1.9",
+          "training_effect_anaerobic": "0.8",
+          "vo2_max": "0"
+        },
+        {
+          "id": "",
+          "user_id": "persona_027",
+          "activity_id": "ACT-P027-006",
+          "activity_type": "strength_training",
+          "activity_name": "Lower Body",
+          "start_time": "2026-02-06T07:27:00",
+          "duration_seconds": "3147",
+          "distance_meters": "0",
+          "calories": "338",
+          "avg_hr": "132",
+          "max_hr": "151",
+          "avg_pace_seconds_per_km": "0",
+          "elevation_gain_meters": "0",
+          "steps": "623",
+          "avg_cadence": "0",
+          "training_effect_aerobic": "3.5",
+          "training_effect_anaerobic": "2.6",
+          "vo2_max": "0"
+        },
+        {
+          "id": "",
+          "user_id": "persona_027",
+          "activity_id": "ACT-P027-007",
+          "activity_type": "cycling",
+          "activity_name": "Hill Climb",
+          "start_time": "2026-02-09T07:14:00",
+          "duration_seconds": "3679",
+          "distance_meters": "30346",
+          "calories": "529",
+          "avg_hr": "123",
+          "max_hr": "150",
+          "avg_pace_seconds_per_km": "0",
+          "elevation_gain_meters": "100",
+          "steps": "36415",
+          "avg_cadence": "72",
+          "training_effect_aerobic": "4.4",
+          "training_effect_anaerobic": "1.0",
+          "vo2_max": "0"
+        },
+        {
+          "id": "",
+          "user_id": "persona_027",
+          "activity_id": "ACT-P027-008",
+          "activity_type": "cycling",
+          "activity_name": "Hill Climb",
+          "start_time": "2026-02-12T19:11:00",
+          "duration_seconds": "3429",
+          "distance_meters": "19916",
+          "calories": "597",
+          "avg_hr": "120",
+          "max_hr": "142",
+          "avg_pace_seconds_per_km": "0",
+          "elevation_gain_meters": "79",
+          "steps": "23899",
+          "avg_cadence": "77",
+          "training_effect_aerobic": "1.6",
+          "training_effect_anaerobic": "1.1",
+          "vo2_max": "0"
+        },
+        {
+          "id": "",
+          "user_id": "persona_027",
+          "activity_id": "ACT-P027-009",
+          "activity_type": "golf",
+          "activity_name": "Driving Range",
+          "start_time": "2026-02-22T07:14:00",
+          "duration_seconds": "10154",
+          "distance_meters": "8916",
+          "calories": "576",
+          "avg_hr": "123",
+          "max_hr": "139",
+          "avg_pace_seconds_per_km": "0",
+          "elevation_gain_meters": "0",
+          "steps": "10699",
+          "avg_cadence": "0",
+          "training_effect_aerobic": "2.3",
+          "training_effect_anaerobic": "3.2",
+          "vo2_max": "0"
+        },
+        {
+          "id": "",
+          "user_id": "persona_027",
+          "activity_id": "ACT-P027-010",
+          "activity_type": "golf",
+          "activity_name": "Driving Range",
+          "start_time": "2026-02-23T12:02:00",
+          "duration_seconds": "6738",
+          "distance_meters": "10733",
+          "calories": "504",
+          "avg_hr": "136",
+          "max_hr": "165",
+          "avg_pace_seconds_per_km": "0",
+          "elevation_gain_meters": "0",
+          "steps": "12879",
+          "avg_cadence": "0",
+          "training_effect_aerobic": "3.7",
+          "training_effect_anaerobic": "0.7",
+          "vo2_max": "0"
+        },
+        {
+          "id": "",
+          "user_id": "persona_027",
+          "activity_id": "ACT-P027-011",
+          "activity_type": "cycling",
+          "activity_name": "Evening Ride",
+          "start_time": "2026-02-26T17:14:00",
+          "duration_seconds": "3785",
+          "distance_meters": "22869",
+          "calories": "610",
+          "avg_hr": "120",
+          "max_hr": "147",
+          "avg_pace_seconds_per_km": "0",
+          "elevation_gain_meters": "177",
+          "steps": "27442",
+          "avg_cadence": "95",
+          "training_effect_aerobic": "4.0",
+          "training_effect_anaerobic": "1.9",
+          "vo2_max": "0"
+        },
+        {
+          "id": "",
+          "user_id": "persona_027",
+          "activity_id": "ACT-P027-012",
+          "activity_type": "golf",
+          "activity_name": "18 Holes",
+          "start_time": "2026-03-02T19:15:00",
+          "duration_seconds": "10033",
+          "distance_meters": "8838",
+          "calories": "618",
+          "avg_hr": "126",
+          "max_hr": "152",
+          "avg_pace_seconds_per_km": "0",
+          "elevation_gain_meters": "0",
+          "steps": "10605",
+          "avg_cadence": "0",
+          "training_effect_aerobic": "2.7",
+          "training_effect_anaerobic": "1.6",
+          "vo2_max": "0"
+        }
+      ]
+    },
+    {
+      "id": "heart_rate",
+      "name": "Heart Rate",
+      "item_count": 90,
+      "items": [
+        {
+          "id": "2025-12-05",
+          "user_id": "persona_027",
+          "date": "2025-12-05",
+          "resting_hr": "81",
+          "min_hr": "77",
+          "max_hr": "142",
+          "avg_hr": "94"
+        },
+        {
+          "id": "2025-12-06",
+          "user_id": "persona_027",
+          "date": "2025-12-06",
+          "resting_hr": "76",
+          "min_hr": "68",
+          "max_hr": "153",
+          "avg_hr": "95"
+        },
+        {
+          "id": "2025-12-07",
+          "user_id": "persona_027",
+          "date": "2025-12-07",
+          "resting_hr": "84",
+          "min_hr": "80",
+          "max_hr": "197",
+          "avg_hr": "99"
+        },
+        {
+          "id": "2025-12-08",
+          "user_id": "persona_027",
+          "date": "2025-12-08",
+          "resting_hr": "80",
+          "min_hr": "73",
+          "max_hr": "193",
+          "avg_hr": "97"
+        },
+        {
+          "id": "2025-12-09",
+          "user_id": "persona_027",
+          "date": "2025-12-09",
+          "resting_hr": "81",
+          "min_hr": "76",
+          "max_hr": "145",
+          "avg_hr": "93"
+        },
+        {
+          "id": "2025-12-10",
+          "user_id": "persona_027",
+          "date": "2025-12-10",
+          "resting_hr": "81",
+          "min_hr": "74",
+          "max_hr": "174",
+          "avg_hr": "99"
+        },
+        {
+          "id": "2025-12-11",
+          "user_id": "persona_027",
+          "date": "2025-12-11",
+          "resting_hr": "88",
+          "min_hr": "83",
+          "max_hr": "165",
+          "avg_hr": "102"
+        },
+        {
+          "id": "2025-12-12",
+          "user_id": "persona_027",
+          "date": "2025-12-12",
+          "resting_hr": "91",
+          "min_hr": "85",
+          "max_hr": "156",
+          "avg_hr": "101"
+        },
+        {
+          "id": "2025-12-13",
+          "user_id": "persona_027",
+          "date": "2025-12-13",
+          "resting_hr": "83",
+          "min_hr": "77",
+          "max_hr": "181",
+          "avg_hr": "94"
+        },
+        {
+          "id": "2025-12-14",
+          "user_id": "persona_027",
+          "date": "2025-12-14",
+          "resting_hr": "77",
+          "min_hr": "69",
+          "max_hr": "172",
+          "avg_hr": "90"
+        },
+        {
+          "id": "2025-12-15",
+          "user_id": "persona_027",
+          "date": "2025-12-15",
+          "resting_hr": "80",
+          "min_hr": "75",
+          "max_hr": "192",
+          "avg_hr": "95"
+        },
+        {
+          "id": "2025-12-16",
+          "user_id": "persona_027",
+          "date": "2025-12-16",
+          "resting_hr": "78",
+          "min_hr": "73",
+          "max_hr": "172",
+          "avg_hr": "91"
+        },
+        {
+          "id": "2025-12-17",
+          "user_id": "persona_027",
+          "date": "2025-12-17",
+          "resting_hr": "78",
+          "min_hr": "71",
+          "max_hr": "195",
+          "avg_hr": "89"
+        },
+        {
+          "id": "2025-12-18",
+          "user_id": "persona_027",
+          "date": "2025-12-18",
+          "resting_hr": "80",
+          "min_hr": "75",
+          "max_hr": "156",
+          "avg_hr": "91"
+        },
+        {
+          "id": "2025-12-19",
+          "user_id": "persona_027",
+          "date": "2025-12-19",
+          "resting_hr": "77",
+          "min_hr": "69",
+          "max_hr": "178",
+          "avg_hr": "87"
+        },
+        {
+          "id": "2025-12-20",
+          "user_id": "persona_027",
+          "date": "2025-12-20",
+          "resting_hr": "78",
+          "min_hr": "72",
+          "max_hr": "163",
+          "avg_hr": "95"
+        },
+        {
+          "id": "2025-12-21",
+          "user_id": "persona_027",
+          "date": "2025-12-21",
+          "resting_hr": "85",
+          "min_hr": "77",
+          "max_hr": "162",
+          "avg_hr": "105"
+        },
+        {
+          "id": "2025-12-22",
+          "user_id": "persona_027",
+          "date": "2025-12-22",
+          "resting_hr": "76",
+          "min_hr": "71",
+          "max_hr": "154",
+          "avg_hr": "91"
+        },
+        {
+          "id": "2025-12-23",
+          "user_id": "persona_027",
+          "date": "2025-12-23",
+          "resting_hr": "84",
+          "min_hr": "77",
+          "max_hr": "177",
+          "avg_hr": "102"
+        },
+        {
+          "id": "2025-12-24",
+          "user_id": "persona_027",
+          "date": "2025-12-24",
+          "resting_hr": "85",
+          "min_hr": "79",
+          "max_hr": "162",
+          "avg_hr": "97"
+        },
+        {
+          "id": "2025-12-25",
+          "user_id": "persona_027",
+          "date": "2025-12-25",
+          "resting_hr": "84",
+          "min_hr": "80",
+          "max_hr": "196",
+          "avg_hr": "100"
+        },
+        {
+          "id": "2025-12-26",
+          "user_id": "persona_027",
+          "date": "2025-12-26",
+          "resting_hr": "87",
+          "min_hr": "83",
+          "max_hr": "167",
+          "avg_hr": "102"
+        },
+        {
+          "id": "2025-12-27",
+          "user_id": "persona_027",
+          "date": "2025-12-27",
+          "resting_hr": "85",
+          "min_hr": "81",
+          "max_hr": "180",
+          "avg_hr": "103"
+        },
+        {
+          "id": "2025-12-28",
+          "user_id": "persona_027",
+          "date": "2025-12-28",
+          "resting_hr": "74",
+          "min_hr": "68",
+          "max_hr": "158",
+          "avg_hr": "90"
+        },
+        {
+          "id": "2025-12-29",
+          "user_id": "persona_027",
+          "date": "2025-12-29",
+          "resting_hr": "86",
+          "min_hr": "80",
+          "max_hr": "167",
+          "avg_hr": "103"
+        },
+        {
+          "id": "2025-12-30",
+          "user_id": "persona_027",
+          "date": "2025-12-30",
+          "resting_hr": "77",
+          "min_hr": "73",
+          "max_hr": "187",
+          "avg_hr": "97"
+        },
+        {
+          "id": "2025-12-31",
+          "user_id": "persona_027",
+          "date": "2025-12-31",
+          "resting_hr": "76",
+          "min_hr": "71",
+          "max_hr": "144",
+          "avg_hr": "94"
+        },
+        {
+          "id": "2026-01-01",
+          "user_id": "persona_027",
+          "date": "2026-01-01",
+          "resting_hr": "77",
+          "min_hr": "72",
+          "max_hr": "166",
+          "avg_hr": "91"
+        },
+        {
+          "id": "2026-01-02",
+          "user_id": "persona_027",
+          "date": "2026-01-02",
+          "resting_hr": "77",
+          "min_hr": "71",
+          "max_hr": "166",
+          "avg_hr": "96"
+        },
+        {
+          "id": "2026-01-03",
+          "user_id": "persona_027",
+          "date": "2026-01-03",
+          "resting_hr": "79",
+          "min_hr": "74",
+          "max_hr": "143",
+          "avg_hr": "97"
+        },
+        {
+          "id": "2026-01-04",
+          "user_id": "persona_027",
+          "date": "2026-01-04",
+          "resting_hr": "85",
+          "min_hr": "79",
+          "max_hr": "163",
+          "avg_hr": "101"
+        },
+        {
+          "id": "2026-01-05",
+          "user_id": "persona_027",
+          "date": "2026-01-05",
+          "resting_hr": "90",
+          "min_hr": "83",
+          "max_hr": "188",
+          "avg_hr": "105"
+        },
+        {
+          "id": "2026-01-06",
+          "user_id": "persona_027",
+          "date": "2026-01-06",
+          "resting_hr": "78",
+          "min_hr": "72",
+          "max_hr": "165",
+          "avg_hr": "96"
+        },
+        {
+          "id": "2026-01-07",
+          "user_id": "persona_027",
+          "date": "2026-01-07",
+          "resting_hr": "78",
+          "min_hr": "74",
+          "max_hr": "159",
+          "avg_hr": "88"
+        },
+        {
+          "id": "2026-01-08",
+          "user_id": "persona_027",
+          "date": "2026-01-08",
+          "resting_hr": "76",
+          "min_hr": "72",
+          "max_hr": "192",
+          "avg_hr": "86"
+        },
+        {
+          "id": "2026-01-09",
+          "user_id": "persona_027",
+          "date": "2026-01-09",
+          "resting_hr": "77",
+          "min_hr": "69",
+          "max_hr": "144",
+          "avg_hr": "93"
+        },
+        {
+          "id": "2026-01-10",
+          "user_id": "persona_027",
+          "date": "2026-01-10",
+          "resting_hr": "80",
+          "min_hr": "75",
+          "max_hr": "154",
+          "avg_hr": "92"
+        },
+        {
+          "id": "2026-01-11",
+          "user_id": "persona_027",
+          "date": "2026-01-11",
+          "resting_hr": "83",
+          "min_hr": "79",
+          "max_hr": "190",
+          "avg_hr": "101"
+        },
+        {
+          "id": "2026-01-12",
+          "user_id": "persona_027",
+          "date": "2026-01-12",
+          "resting_hr": "88",
+          "min_hr": "81",
+          "max_hr": "196",
+          "avg_hr": "100"
+        },
+        {
+          "id": "2026-01-13",
+          "user_id": "persona_027",
+          "date": "2026-01-13",
+          "resting_hr": "83",
+          "min_hr": "76",
+          "max_hr": "202",
+          "avg_hr": "102"
+        },
+        {
+          "id": "2026-01-14",
+          "user_id": "persona_027",
+          "date": "2026-01-14",
+          "resting_hr": "79",
+          "min_hr": "75",
+          "max_hr": "188",
+          "avg_hr": "91"
+        },
+        {
+          "id": "2026-01-15",
+          "user_id": "persona_027",
+          "date": "2026-01-15",
+          "resting_hr": "83",
+          "min_hr": "77",
+          "max_hr": "146",
+          "avg_hr": "98"
+        },
+        {
+          "id": "2026-01-16",
+          "user_id": "persona_027",
+          "date": "2026-01-16",
+          "resting_hr": "85",
+          "min_hr": "80",
+          "max_hr": "195",
+          "avg_hr": "102"
+        },
+        {
+          "id": "2026-01-17",
+          "user_id": "persona_027",
+          "date": "2026-01-17",
+          "resting_hr": "85",
+          "min_hr": "79",
+          "max_hr": "167",
+          "avg_hr": "95"
+        },
+        {
+          "id": "2026-01-18",
+          "user_id": "persona_027",
+          "date": "2026-01-18",
+          "resting_hr": "87",
+          "min_hr": "79",
+          "max_hr": "177",
+          "avg_hr": "103"
+        },
+        {
+          "id": "2026-01-19",
+          "user_id": "persona_027",
+          "date": "2026-01-19",
+          "resting_hr": "85",
+          "min_hr": "79",
+          "max_hr": "173",
+          "avg_hr": "95"
+        },
+        {
+          "id": "2026-01-20",
+          "user_id": "persona_027",
+          "date": "2026-01-20",
+          "resting_hr": "91",
+          "min_hr": "87",
+          "max_hr": "199",
+          "avg_hr": "103"
+        },
+        {
+          "id": "2026-01-21",
+          "user_id": "persona_027",
+          "date": "2026-01-21",
+          "resting_hr": "85",
+          "min_hr": "77",
+          "max_hr": "181",
+          "avg_hr": "105"
+        },
+        {
+          "id": "2026-01-22",
+          "user_id": "persona_027",
+          "date": "2026-01-22",
+          "resting_hr": "84",
+          "min_hr": "80",
+          "max_hr": "201",
+          "avg_hr": "100"
+        },
+        {
+          "id": "2026-01-23",
+          "user_id": "persona_027",
+          "date": "2026-01-23",
+          "resting_hr": "79",
+          "min_hr": "75",
+          "max_hr": "184",
+          "avg_hr": "97"
+        },
+        {
+          "id": "2026-01-24",
+          "user_id": "persona_027",
+          "date": "2026-01-24",
+          "resting_hr": "76",
+          "min_hr": "68",
+          "max_hr": "179",
+          "avg_hr": "86"
+        },
+        {
+          "id": "2026-01-25",
+          "user_id": "persona_027",
+          "date": "2026-01-25",
+          "resting_hr": "79",
+          "min_hr": "75",
+          "max_hr": "187",
+          "avg_hr": "91"
+        },
+        {
+          "id": "2026-01-26",
+          "user_id": "persona_027",
+          "date": "2026-01-26",
+          "resting_hr": "81",
+          "min_hr": "77",
+          "max_hr": "186",
+          "avg_hr": "94"
+        },
+        {
+          "id": "2026-01-27",
+          "user_id": "persona_027",
+          "date": "2026-01-27",
+          "resting_hr": "84",
+          "min_hr": "76",
+          "max_hr": "190",
+          "avg_hr": "103"
+        },
+        {
+          "id": "2026-01-28",
+          "user_id": "persona_027",
+          "date": "2026-01-28",
+          "resting_hr": "83",
+          "min_hr": "77",
+          "max_hr": "194",
+          "avg_hr": "97"
+        },
+        {
+          "id": "2026-01-29",
+          "user_id": "persona_027",
+          "date": "2026-01-29",
+          "resting_hr": "86",
+          "min_hr": "80",
+          "max_hr": "147",
+          "avg_hr": "97"
+        },
+        {
+          "id": "2026-01-30",
+          "user_id": "persona_027",
+          "date": "2026-01-30",
+          "resting_hr": "81",
+          "min_hr": "73",
+          "max_hr": "174",
+          "avg_hr": "94"
+        },
+        {
+          "id": "2026-01-31",
+          "user_id": "persona_027",
+          "date": "2026-01-31",
+          "resting_hr": "86",
+          "min_hr": "78",
+          "max_hr": "184",
+          "avg_hr": "104"
+        },
+        {
+          "id": "2026-02-01",
+          "user_id": "persona_027",
+          "date": "2026-02-01",
+          "resting_hr": "79",
+          "min_hr": "75",
+          "max_hr": "186",
+          "avg_hr": "99"
+        },
+        {
+          "id": "2026-02-02",
+          "user_id": "persona_027",
+          "date": "2026-02-02",
+          "resting_hr": "81",
+          "min_hr": "74",
+          "max_hr": "178",
+          "avg_hr": "95"
+        },
+        {
+          "id": "2026-02-03",
+          "user_id": "persona_027",
+          "date": "2026-02-03",
+          "resting_hr": "81",
+          "min_hr": "77",
+          "max_hr": "193",
+          "avg_hr": "95"
+        },
+        {
+          "id": "2026-02-04",
+          "user_id": "persona_027",
+          "date": "2026-02-04",
+          "resting_hr": "78",
+          "min_hr": "72",
+          "max_hr": "192",
+          "avg_hr": "93"
+        },
+        {
+          "id": "2026-02-05",
+          "user_id": "persona_027",
+          "date": "2026-02-05",
+          "resting_hr": "76",
+          "min_hr": "70",
+          "max_hr": "181",
+          "avg_hr": "90"
+        },
+        {
+          "id": "2026-02-06",
+          "user_id": "persona_027",
+          "date": "2026-02-06",
+          "resting_hr": "84",
+          "min_hr": "77",
+          "max_hr": "182",
+          "avg_hr": "98"
+        },
+        {
+          "id": "2026-02-07",
+          "user_id": "persona_027",
+          "date": "2026-02-07",
+          "resting_hr": "81",
+          "min_hr": "75",
+          "max_hr": "172",
+          "avg_hr": "97"
+        },
+        {
+          "id": "2026-02-08",
+          "user_id": "persona_027",
+          "date": "2026-02-08",
+          "resting_hr": "75",
+          "min_hr": "68",
+          "max_hr": "180",
+          "avg_hr": "85"
+        },
+        {
+          "id": "2026-02-09",
+          "user_id": "persona_027",
+          "date": "2026-02-09",
+          "resting_hr": "80",
+          "min_hr": "75",
+          "max_hr": "147",
+          "avg_hr": "95"
+        },
+        {
+          "id": "2026-02-10",
+          "user_id": "persona_027",
+          "date": "2026-02-10",
+          "resting_hr": "83",
+          "min_hr": "76",
+          "max_hr": "157",
+          "avg_hr": "93"
+        },
+        {
+          "id": "2026-02-11",
+          "user_id": "persona_027",
+          "date": "2026-02-11",
+          "resting_hr": "82",
+          "min_hr": "75",
+          "max_hr": "168",
+          "avg_hr": "95"
+        },
+        {
+          "id": "2026-02-12",
+          "user_id": "persona_027",
+          "date": "2026-02-12",
+          "resting_hr": "89",
+          "min_hr": "81",
+          "max_hr": "177",
+          "avg_hr": "107"
+        },
+        {
+          "id": "2026-02-13",
+          "user_id": "persona_027",
+          "date": "2026-02-13",
+          "resting_hr": "79",
+          "min_hr": "75",
+          "max_hr": "139",
+          "avg_hr": "97"
+        },
+        {
+          "id": "2026-02-14",
+          "user_id": "persona_027",
+          "date": "2026-02-14",
+          "resting_hr": "75",
+          "min_hr": "68",
+          "max_hr": "161",
+          "avg_hr": "93"
+        },
+        {
+          "id": "2026-02-15",
+          "user_id": "persona_027",
+          "date": "2026-02-15",
+          "resting_hr": "81",
+          "min_hr": "74",
+          "max_hr": "182",
+          "avg_hr": "92"
+        },
+        {
+          "id": "2026-02-16",
+          "user_id": "persona_027",
+          "date": "2026-02-16",
+          "resting_hr": "85",
+          "min_hr": "77",
+          "max_hr": "160",
+          "avg_hr": "101"
+        },
+        {
+          "id": "2026-02-17",
+          "user_id": "persona_027",
+          "date": "2026-02-17",
+          "resting_hr": "88",
+          "min_hr": "83",
+          "max_hr": "161",
+          "avg_hr": "102"
+        },
+        {
+          "id": "2026-02-18",
+          "user_id": "persona_027",
+          "date": "2026-02-18",
+          "resting_hr": "86",
+          "min_hr": "80",
+          "max_hr": "203",
+          "avg_hr": "96"
+        },
+        {
+          "id": "2026-02-19",
+          "user_id": "persona_027",
+          "date": "2026-02-19",
+          "resting_hr": "78",
+          "min_hr": "73",
+          "max_hr": "166",
+          "avg_hr": "96"
+        },
+        {
+          "id": "2026-02-20",
+          "user_id": "persona_027",
+          "date": "2026-02-20",
+          "resting_hr": "88",
+          "min_hr": "83",
+          "max_hr": "194",
+          "avg_hr": "107"
+        },
+        {
+          "id": "2026-02-21",
+          "user_id": "persona_027",
+          "date": "2026-02-21",
+          "resting_hr": "87",
+          "min_hr": "83",
+          "max_hr": "193",
+          "avg_hr": "105"
+        },
+        {
+          "id": "2026-02-22",
+          "user_id": "persona_027",
+          "date": "2026-02-22",
+          "resting_hr": "80",
+          "min_hr": "73",
+          "max_hr": "146",
+          "avg_hr": "92"
+        },
+        {
+          "id": "2026-02-23",
+          "user_id": "persona_027",
+          "date": "2026-02-23",
+          "resting_hr": "87",
+          "min_hr": "79",
+          "max_hr": "172",
+          "avg_hr": "103"
+        },
+        {
+          "id": "2026-02-24",
+          "user_id": "persona_027",
+          "date": "2026-02-24",
+          "resting_hr": "86",
+          "min_hr": "80",
+          "max_hr": "202",
+          "avg_hr": "105"
+        },
+        {
+          "id": "2026-02-25",
+          "user_id": "persona_027",
+          "date": "2026-02-25",
+          "resting_hr": "82",
+          "min_hr": "74",
+          "max_hr": "142",
+          "avg_hr": "100"
+        },
+        {
+          "id": "2026-02-26",
+          "user_id": "persona_027",
+          "date": "2026-02-26",
+          "resting_hr": "84",
+          "min_hr": "76",
+          "max_hr": "201",
+          "avg_hr": "101"
+        },
+        {
+          "id": "2026-02-27",
+          "user_id": "persona_027",
+          "date": "2026-02-27",
+          "resting_hr": "85",
+          "min_hr": "78",
+          "max_hr": "198",
+          "avg_hr": "101"
+        },
+        {
+          "id": "2026-02-28",
+          "user_id": "persona_027",
+          "date": "2026-02-28",
+          "resting_hr": "81",
+          "min_hr": "75",
+          "max_hr": "175",
+          "avg_hr": "98"
+        },
+        {
+          "id": "2026-03-01",
+          "user_id": "persona_027",
+          "date": "2026-03-01",
+          "resting_hr": "75",
+          "min_hr": "67",
+          "max_hr": "168",
+          "avg_hr": "94"
+        },
+        {
+          "id": "2026-03-02",
+          "user_id": "persona_027",
+          "date": "2026-03-02",
+          "resting_hr": "77",
+          "min_hr": "69",
+          "max_hr": "145",
+          "avg_hr": "93"
+        },
+        {
+          "id": "2026-03-03",
+          "user_id": "persona_027",
+          "date": "2026-03-03",
+          "resting_hr": "89",
+          "min_hr": "81",
+          "max_hr": "171",
+          "avg_hr": "100"
+        },
+        {
+          "id": "2026-03-04",
+          "user_id": "persona_027",
+          "date": "2026-03-04",
+          "resting_hr": "77",
+          "min_hr": "71",
+          "max_hr": "148",
+          "avg_hr": "93"
+        }
+      ]
+    },
+    {
+      "id": "hrv",
+      "name": "HRV",
+      "item_count": 90,
+      "items": [
+        {
+          "id": "2025-12-05",
+          "user_id": "persona_027",
+          "date": "2025-12-05",
+          "hrv_weekly_avg": "28.6",
+          "hrv_last_night": "24.9",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-06",
+          "user_id": "persona_027",
+          "date": "2025-12-06",
+          "hrv_weekly_avg": "28.2",
+          "hrv_last_night": "22.9",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-07",
+          "user_id": "persona_027",
+          "date": "2025-12-07",
+          "hrv_weekly_avg": "30.3",
+          "hrv_last_night": "37.3",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-08",
+          "user_id": "persona_027",
+          "date": "2025-12-08",
+          "hrv_weekly_avg": "31.9",
+          "hrv_last_night": "32.6",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-09",
+          "user_id": "persona_027",
+          "date": "2025-12-09",
+          "hrv_weekly_avg": "31.0",
+          "hrv_last_night": "18.3",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-10",
+          "user_id": "persona_027",
+          "date": "2025-12-10",
+          "hrv_weekly_avg": "29.8",
+          "hrv_last_night": "22.9",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-11",
+          "user_id": "persona_027",
+          "date": "2025-12-11",
+          "hrv_weekly_avg": "28.8",
+          "hrv_last_night": "41.2",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-12",
+          "user_id": "persona_027",
+          "date": "2025-12-12",
+          "hrv_weekly_avg": "28.2",
+          "hrv_last_night": "18.5",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-13",
+          "user_id": "persona_027",
+          "date": "2025-12-13",
+          "hrv_weekly_avg": "29.7",
+          "hrv_last_night": "43.0",
+          "hrv_status": "high",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-14",
+          "user_id": "persona_027",
+          "date": "2025-12-14",
+          "hrv_weekly_avg": "30.4",
+          "hrv_last_night": "16.8",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-15",
+          "user_id": "persona_027",
+          "date": "2025-12-15",
+          "hrv_weekly_avg": "30.8",
+          "hrv_last_night": "32.2",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-16",
+          "user_id": "persona_027",
+          "date": "2025-12-16",
+          "hrv_weekly_avg": "28.5",
+          "hrv_last_night": "29.9",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-17",
+          "user_id": "persona_027",
+          "date": "2025-12-17",
+          "hrv_weekly_avg": "28.2",
+          "hrv_last_night": "29.4",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-18",
+          "user_id": "persona_027",
+          "date": "2025-12-18",
+          "hrv_weekly_avg": "31.8",
+          "hrv_last_night": "25.4",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-19",
+          "user_id": "persona_027",
+          "date": "2025-12-19",
+          "hrv_weekly_avg": "30.0",
+          "hrv_last_night": "20.0",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-20",
+          "user_id": "persona_027",
+          "date": "2025-12-20",
+          "hrv_weekly_avg": "29.0",
+          "hrv_last_night": "34.9",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-21",
+          "user_id": "persona_027",
+          "date": "2025-12-21",
+          "hrv_weekly_avg": "31.3",
+          "hrv_last_night": "37.5",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-22",
+          "user_id": "persona_027",
+          "date": "2025-12-22",
+          "hrv_weekly_avg": "31.2",
+          "hrv_last_night": "32.6",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-23",
+          "user_id": "persona_027",
+          "date": "2025-12-23",
+          "hrv_weekly_avg": "29.0",
+          "hrv_last_night": "20.5",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-24",
+          "user_id": "persona_027",
+          "date": "2025-12-24",
+          "hrv_weekly_avg": "30.2",
+          "hrv_last_night": "25.0",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-25",
+          "user_id": "persona_027",
+          "date": "2025-12-25",
+          "hrv_weekly_avg": "30.5",
+          "hrv_last_night": "39.9",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-26",
+          "user_id": "persona_027",
+          "date": "2025-12-26",
+          "hrv_weekly_avg": "28.7",
+          "hrv_last_night": "18.7",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-27",
+          "user_id": "persona_027",
+          "date": "2025-12-27",
+          "hrv_weekly_avg": "30.6",
+          "hrv_last_night": "41.4",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-28",
+          "user_id": "persona_027",
+          "date": "2025-12-28",
+          "hrv_weekly_avg": "30.7",
+          "hrv_last_night": "29.6",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-29",
+          "user_id": "persona_027",
+          "date": "2025-12-29",
+          "hrv_weekly_avg": "30.1",
+          "hrv_last_night": "25.6",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-30",
+          "user_id": "persona_027",
+          "date": "2025-12-30",
+          "hrv_weekly_avg": "30.8",
+          "hrv_last_night": "34.3",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2025-12-31",
+          "user_id": "persona_027",
+          "date": "2025-12-31",
+          "hrv_weekly_avg": "30.0",
+          "hrv_last_night": "21.3",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-01",
+          "user_id": "persona_027",
+          "date": "2026-01-01",
+          "hrv_weekly_avg": "28.1",
+          "hrv_last_night": "24.9",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-02",
+          "user_id": "persona_027",
+          "date": "2026-01-02",
+          "hrv_weekly_avg": "31.2",
+          "hrv_last_night": "26.9",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-03",
+          "user_id": "persona_027",
+          "date": "2026-01-03",
+          "hrv_weekly_avg": "29.4",
+          "hrv_last_night": "45.0",
+          "hrv_status": "high",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-04",
+          "user_id": "persona_027",
+          "date": "2026-01-04",
+          "hrv_weekly_avg": "29.3",
+          "hrv_last_night": "25.6",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-05",
+          "user_id": "persona_027",
+          "date": "2026-01-05",
+          "hrv_weekly_avg": "29.0",
+          "hrv_last_night": "29.3",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-06",
+          "user_id": "persona_027",
+          "date": "2026-01-06",
+          "hrv_weekly_avg": "30.0",
+          "hrv_last_night": "39.1",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-07",
+          "user_id": "persona_027",
+          "date": "2026-01-07",
+          "hrv_weekly_avg": "29.5",
+          "hrv_last_night": "33.3",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-08",
+          "user_id": "persona_027",
+          "date": "2026-01-08",
+          "hrv_weekly_avg": "29.7",
+          "hrv_last_night": "26.6",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-09",
+          "user_id": "persona_027",
+          "date": "2026-01-09",
+          "hrv_weekly_avg": "30.3",
+          "hrv_last_night": "20.2",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-10",
+          "user_id": "persona_027",
+          "date": "2026-01-10",
+          "hrv_weekly_avg": "31.9",
+          "hrv_last_night": "41.3",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-11",
+          "user_id": "persona_027",
+          "date": "2026-01-11",
+          "hrv_weekly_avg": "31.2",
+          "hrv_last_night": "20.2",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-12",
+          "user_id": "persona_027",
+          "date": "2026-01-12",
+          "hrv_weekly_avg": "29.6",
+          "hrv_last_night": "27.2",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-13",
+          "user_id": "persona_027",
+          "date": "2026-01-13",
+          "hrv_weekly_avg": "30.2",
+          "hrv_last_night": "25.2",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-14",
+          "user_id": "persona_027",
+          "date": "2026-01-14",
+          "hrv_weekly_avg": "30.8",
+          "hrv_last_night": "20.6",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-15",
+          "user_id": "persona_027",
+          "date": "2026-01-15",
+          "hrv_weekly_avg": "32.0",
+          "hrv_last_night": "35.9",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-16",
+          "user_id": "persona_027",
+          "date": "2026-01-16",
+          "hrv_weekly_avg": "31.1",
+          "hrv_last_night": "15.8",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-17",
+          "user_id": "persona_027",
+          "date": "2026-01-17",
+          "hrv_weekly_avg": "28.1",
+          "hrv_last_night": "35.1",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-18",
+          "user_id": "persona_027",
+          "date": "2026-01-18",
+          "hrv_weekly_avg": "30.5",
+          "hrv_last_night": "28.1",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-19",
+          "user_id": "persona_027",
+          "date": "2026-01-19",
+          "hrv_weekly_avg": "30.0",
+          "hrv_last_night": "20.2",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-20",
+          "user_id": "persona_027",
+          "date": "2026-01-20",
+          "hrv_weekly_avg": "28.5",
+          "hrv_last_night": "19.4",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-21",
+          "user_id": "persona_027",
+          "date": "2026-01-21",
+          "hrv_weekly_avg": "30.7",
+          "hrv_last_night": "25.8",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-22",
+          "user_id": "persona_027",
+          "date": "2026-01-22",
+          "hrv_weekly_avg": "31.1",
+          "hrv_last_night": "38.5",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-23",
+          "user_id": "persona_027",
+          "date": "2026-01-23",
+          "hrv_weekly_avg": "29.6",
+          "hrv_last_night": "35.6",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-24",
+          "user_id": "persona_027",
+          "date": "2026-01-24",
+          "hrv_weekly_avg": "31.6",
+          "hrv_last_night": "25.2",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-25",
+          "user_id": "persona_027",
+          "date": "2026-01-25",
+          "hrv_weekly_avg": "30.9",
+          "hrv_last_night": "40.9",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-26",
+          "user_id": "persona_027",
+          "date": "2026-01-26",
+          "hrv_weekly_avg": "29.0",
+          "hrv_last_night": "36.1",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-27",
+          "user_id": "persona_027",
+          "date": "2026-01-27",
+          "hrv_weekly_avg": "28.0",
+          "hrv_last_night": "27.6",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-28",
+          "user_id": "persona_027",
+          "date": "2026-01-28",
+          "hrv_weekly_avg": "31.2",
+          "hrv_last_night": "42.5",
+          "hrv_status": "high",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-29",
+          "user_id": "persona_027",
+          "date": "2026-01-29",
+          "hrv_weekly_avg": "31.8",
+          "hrv_last_night": "15.5",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-30",
+          "user_id": "persona_027",
+          "date": "2026-01-30",
+          "hrv_weekly_avg": "31.9",
+          "hrv_last_night": "26.1",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-01-31",
+          "user_id": "persona_027",
+          "date": "2026-01-31",
+          "hrv_weekly_avg": "28.4",
+          "hrv_last_night": "40.1",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-01",
+          "user_id": "persona_027",
+          "date": "2026-02-01",
+          "hrv_weekly_avg": "28.4",
+          "hrv_last_night": "30.6",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-02",
+          "user_id": "persona_027",
+          "date": "2026-02-02",
+          "hrv_weekly_avg": "28.9",
+          "hrv_last_night": "43.9",
+          "hrv_status": "high",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-03",
+          "user_id": "persona_027",
+          "date": "2026-02-03",
+          "hrv_weekly_avg": "29.6",
+          "hrv_last_night": "16.7",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-04",
+          "user_id": "persona_027",
+          "date": "2026-02-04",
+          "hrv_weekly_avg": "29.7",
+          "hrv_last_night": "36.8",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-05",
+          "user_id": "persona_027",
+          "date": "2026-02-05",
+          "hrv_weekly_avg": "29.6",
+          "hrv_last_night": "43.9",
+          "hrv_status": "high",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-06",
+          "user_id": "persona_027",
+          "date": "2026-02-06",
+          "hrv_weekly_avg": "29.9",
+          "hrv_last_night": "29.8",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-07",
+          "user_id": "persona_027",
+          "date": "2026-02-07",
+          "hrv_weekly_avg": "31.4",
+          "hrv_last_night": "27.3",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-08",
+          "user_id": "persona_027",
+          "date": "2026-02-08",
+          "hrv_weekly_avg": "31.4",
+          "hrv_last_night": "20.2",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-09",
+          "user_id": "persona_027",
+          "date": "2026-02-09",
+          "hrv_weekly_avg": "31.2",
+          "hrv_last_night": "32.0",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-10",
+          "user_id": "persona_027",
+          "date": "2026-02-10",
+          "hrv_weekly_avg": "28.1",
+          "hrv_last_night": "21.1",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-11",
+          "user_id": "persona_027",
+          "date": "2026-02-11",
+          "hrv_weekly_avg": "28.8",
+          "hrv_last_night": "37.5",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-12",
+          "user_id": "persona_027",
+          "date": "2026-02-12",
+          "hrv_weekly_avg": "31.6",
+          "hrv_last_night": "25.8",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-13",
+          "user_id": "persona_027",
+          "date": "2026-02-13",
+          "hrv_weekly_avg": "30.8",
+          "hrv_last_night": "43.8",
+          "hrv_status": "high",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-14",
+          "user_id": "persona_027",
+          "date": "2026-02-14",
+          "hrv_weekly_avg": "28.2",
+          "hrv_last_night": "40.2",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-15",
+          "user_id": "persona_027",
+          "date": "2026-02-15",
+          "hrv_weekly_avg": "30.0",
+          "hrv_last_night": "28.3",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-16",
+          "user_id": "persona_027",
+          "date": "2026-02-16",
+          "hrv_weekly_avg": "28.8",
+          "hrv_last_night": "26.6",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-17",
+          "user_id": "persona_027",
+          "date": "2026-02-17",
+          "hrv_weekly_avg": "28.9",
+          "hrv_last_night": "37.0",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-18",
+          "user_id": "persona_027",
+          "date": "2026-02-18",
+          "hrv_weekly_avg": "29.2",
+          "hrv_last_night": "20.9",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-19",
+          "user_id": "persona_027",
+          "date": "2026-02-19",
+          "hrv_weekly_avg": "29.0",
+          "hrv_last_night": "41.7",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-20",
+          "user_id": "persona_027",
+          "date": "2026-02-20",
+          "hrv_weekly_avg": "30.5",
+          "hrv_last_night": "16.0",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-21",
+          "user_id": "persona_027",
+          "date": "2026-02-21",
+          "hrv_weekly_avg": "29.4",
+          "hrv_last_night": "42.3",
+          "hrv_status": "high",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-22",
+          "user_id": "persona_027",
+          "date": "2026-02-22",
+          "hrv_weekly_avg": "31.9",
+          "hrv_last_night": "17.1",
+          "hrv_status": "low",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-23",
+          "user_id": "persona_027",
+          "date": "2026-02-23",
+          "hrv_weekly_avg": "31.0",
+          "hrv_last_night": "44.1",
+          "hrv_status": "high",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-24",
+          "user_id": "persona_027",
+          "date": "2026-02-24",
+          "hrv_weekly_avg": "30.0",
+          "hrv_last_night": "31.9",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-25",
+          "user_id": "persona_027",
+          "date": "2026-02-25",
+          "hrv_weekly_avg": "29.4",
+          "hrv_last_night": "22.0",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-26",
+          "user_id": "persona_027",
+          "date": "2026-02-26",
+          "hrv_weekly_avg": "31.1",
+          "hrv_last_night": "39.1",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-27",
+          "user_id": "persona_027",
+          "date": "2026-02-27",
+          "hrv_weekly_avg": "29.6",
+          "hrv_last_night": "39.7",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-02-28",
+          "user_id": "persona_027",
+          "date": "2026-02-28",
+          "hrv_weekly_avg": "31.1",
+          "hrv_last_night": "27.3",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-03-01",
+          "user_id": "persona_027",
+          "date": "2026-03-01",
+          "hrv_weekly_avg": "29.3",
+          "hrv_last_night": "42.3",
+          "hrv_status": "high",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-03-02",
+          "user_id": "persona_027",
+          "date": "2026-03-02",
+          "hrv_weekly_avg": "30.0",
+          "hrv_last_night": "42.8",
+          "hrv_status": "high",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-03-03",
+          "user_id": "persona_027",
+          "date": "2026-03-03",
+          "hrv_weekly_avg": "28.1",
+          "hrv_last_night": "23.6",
+          "hrv_status": "balanced",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        },
+        {
+          "id": "2026-03-04",
+          "user_id": "persona_027",
+          "date": "2026-03-04",
+          "hrv_weekly_avg": "28.1",
+          "hrv_last_night": "43.2",
+          "hrv_status": "high",
+          "baseline_low": "22",
+          "baseline_high": "42"
+        }
+      ]
+    },
+    {
+      "id": "spo2",
+      "name": "SpO2",
+      "item_count": 90,
+      "items": [
+        {
+          "id": "2025-12-05",
+          "user_id": "persona_027",
+          "date": "2025-12-05",
+          "avg_spo2": "95.4",
+          "min_spo2": "93",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2025-12-06",
+          "user_id": "persona_027",
+          "date": "2025-12-06",
+          "avg_spo2": "95.6",
+          "min_spo2": "93",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2025-12-07",
+          "user_id": "persona_027",
+          "date": "2025-12-07",
+          "avg_spo2": "94.7",
+          "min_spo2": "90",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2025-12-08",
+          "user_id": "persona_027",
+          "date": "2025-12-08",
+          "avg_spo2": "95.9",
+          "min_spo2": "92",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2025-12-09",
+          "user_id": "persona_027",
+          "date": "2025-12-09",
+          "avg_spo2": "96.2",
+          "min_spo2": "90",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2025-12-10",
+          "user_id": "persona_027",
+          "date": "2025-12-10",
+          "avg_spo2": "95.2",
+          "min_spo2": "90",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2025-12-11",
+          "user_id": "persona_027",
+          "date": "2025-12-11",
+          "avg_spo2": "95.8",
+          "min_spo2": "91",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2025-12-12",
+          "user_id": "persona_027",
+          "date": "2025-12-12",
+          "avg_spo2": "94.8",
+          "min_spo2": "92",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2025-12-13",
+          "user_id": "persona_027",
+          "date": "2025-12-13",
+          "avg_spo2": "97.2",
+          "min_spo2": "94",
+          "max_spo2": "100"
+        },
+        {
+          "id": "2025-12-14",
+          "user_id": "persona_027",
+          "date": "2025-12-14",
+          "avg_spo2": "94.8",
+          "min_spo2": "92",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2025-12-15",
+          "user_id": "persona_027",
+          "date": "2025-12-15",
+          "avg_spo2": "95.5",
+          "min_spo2": "90",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2025-12-16",
+          "user_id": "persona_027",
+          "date": "2025-12-16",
+          "avg_spo2": "97.1",
+          "min_spo2": "92",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2025-12-17",
+          "user_id": "persona_027",
+          "date": "2025-12-17",
+          "avg_spo2": "96.1",
+          "min_spo2": "91",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2025-12-18",
+          "user_id": "persona_027",
+          "date": "2025-12-18",
+          "avg_spo2": "95.8",
+          "min_spo2": "93",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2025-12-19",
+          "user_id": "persona_027",
+          "date": "2025-12-19",
+          "avg_spo2": "96.7",
+          "min_spo2": "91",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2025-12-20",
+          "user_id": "persona_027",
+          "date": "2025-12-20",
+          "avg_spo2": "95.2",
+          "min_spo2": "90",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2025-12-21",
+          "user_id": "persona_027",
+          "date": "2025-12-21",
+          "avg_spo2": "96.0",
+          "min_spo2": "92",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2025-12-22",
+          "user_id": "persona_027",
+          "date": "2025-12-22",
+          "avg_spo2": "97.1",
+          "min_spo2": "91",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2025-12-23",
+          "user_id": "persona_027",
+          "date": "2025-12-23",
+          "avg_spo2": "95.8",
+          "min_spo2": "90",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2025-12-24",
+          "user_id": "persona_027",
+          "date": "2025-12-24",
+          "avg_spo2": "96.8",
+          "min_spo2": "91",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2025-12-25",
+          "user_id": "persona_027",
+          "date": "2025-12-25",
+          "avg_spo2": "94.9",
+          "min_spo2": "90",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2025-12-26",
+          "user_id": "persona_027",
+          "date": "2025-12-26",
+          "avg_spo2": "94.8",
+          "min_spo2": "91",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2025-12-27",
+          "user_id": "persona_027",
+          "date": "2025-12-27",
+          "avg_spo2": "97.4",
+          "min_spo2": "93",
+          "max_spo2": "100"
+        },
+        {
+          "id": "2025-12-28",
+          "user_id": "persona_027",
+          "date": "2025-12-28",
+          "avg_spo2": "96.9",
+          "min_spo2": "92",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2025-12-29",
+          "user_id": "persona_027",
+          "date": "2025-12-29",
+          "avg_spo2": "96.2",
+          "min_spo2": "93",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2025-12-30",
+          "user_id": "persona_027",
+          "date": "2025-12-30",
+          "avg_spo2": "95.4",
+          "min_spo2": "90",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2025-12-31",
+          "user_id": "persona_027",
+          "date": "2025-12-31",
+          "avg_spo2": "95.5",
+          "min_spo2": "93",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-01-01",
+          "user_id": "persona_027",
+          "date": "2026-01-01",
+          "avg_spo2": "94.9",
+          "min_spo2": "92",
+          "max_spo2": "95"
+        },
+        {
+          "id": "2026-01-02",
+          "user_id": "persona_027",
+          "date": "2026-01-02",
+          "avg_spo2": "96.4",
+          "min_spo2": "92",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-03",
+          "user_id": "persona_027",
+          "date": "2026-01-03",
+          "avg_spo2": "96.1",
+          "min_spo2": "93",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-04",
+          "user_id": "persona_027",
+          "date": "2026-01-04",
+          "avg_spo2": "95.8",
+          "min_spo2": "93",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-01-05",
+          "user_id": "persona_027",
+          "date": "2026-01-05",
+          "avg_spo2": "95.4",
+          "min_spo2": "90",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-01-06",
+          "user_id": "persona_027",
+          "date": "2026-01-06",
+          "avg_spo2": "97.0",
+          "min_spo2": "91",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-07",
+          "user_id": "persona_027",
+          "date": "2026-01-07",
+          "avg_spo2": "95.5",
+          "min_spo2": "90",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-01-08",
+          "user_id": "persona_027",
+          "date": "2026-01-08",
+          "avg_spo2": "95.4",
+          "min_spo2": "90",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-01-09",
+          "user_id": "persona_027",
+          "date": "2026-01-09",
+          "avg_spo2": "95.4",
+          "min_spo2": "91",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-10",
+          "user_id": "persona_027",
+          "date": "2026-01-10",
+          "avg_spo2": "94.6",
+          "min_spo2": "90",
+          "max_spo2": "95"
+        },
+        {
+          "id": "2026-01-11",
+          "user_id": "persona_027",
+          "date": "2026-01-11",
+          "avg_spo2": "95.1",
+          "min_spo2": "91",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-01-12",
+          "user_id": "persona_027",
+          "date": "2026-01-12",
+          "avg_spo2": "94.6",
+          "min_spo2": "90",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-01-13",
+          "user_id": "persona_027",
+          "date": "2026-01-13",
+          "avg_spo2": "97.1",
+          "min_spo2": "91",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-14",
+          "user_id": "persona_027",
+          "date": "2026-01-14",
+          "avg_spo2": "95.3",
+          "min_spo2": "90",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2026-01-15",
+          "user_id": "persona_027",
+          "date": "2026-01-15",
+          "avg_spo2": "94.6",
+          "min_spo2": "90",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2026-01-16",
+          "user_id": "persona_027",
+          "date": "2026-01-16",
+          "avg_spo2": "95.4",
+          "min_spo2": "92",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-17",
+          "user_id": "persona_027",
+          "date": "2026-01-17",
+          "avg_spo2": "96.5",
+          "min_spo2": "92",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2026-01-18",
+          "user_id": "persona_027",
+          "date": "2026-01-18",
+          "avg_spo2": "95.4",
+          "min_spo2": "90",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2026-01-19",
+          "user_id": "persona_027",
+          "date": "2026-01-19",
+          "avg_spo2": "97.3",
+          "min_spo2": "92",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-20",
+          "user_id": "persona_027",
+          "date": "2026-01-20",
+          "avg_spo2": "96.4",
+          "min_spo2": "90",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2026-01-21",
+          "user_id": "persona_027",
+          "date": "2026-01-21",
+          "avg_spo2": "95.4",
+          "min_spo2": "92",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-01-22",
+          "user_id": "persona_027",
+          "date": "2026-01-22",
+          "avg_spo2": "95.4",
+          "min_spo2": "90",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2026-01-23",
+          "user_id": "persona_027",
+          "date": "2026-01-23",
+          "avg_spo2": "97.2",
+          "min_spo2": "92",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-24",
+          "user_id": "persona_027",
+          "date": "2026-01-24",
+          "avg_spo2": "95.2",
+          "min_spo2": "90",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-25",
+          "user_id": "persona_027",
+          "date": "2026-01-25",
+          "avg_spo2": "94.8",
+          "min_spo2": "91",
+          "max_spo2": "95"
+        },
+        {
+          "id": "2026-01-26",
+          "user_id": "persona_027",
+          "date": "2026-01-26",
+          "avg_spo2": "97.0",
+          "min_spo2": "90",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-27",
+          "user_id": "persona_027",
+          "date": "2026-01-27",
+          "avg_spo2": "96.8",
+          "min_spo2": "94",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2026-01-28",
+          "user_id": "persona_027",
+          "date": "2026-01-28",
+          "avg_spo2": "96.7",
+          "min_spo2": "92",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-29",
+          "user_id": "persona_027",
+          "date": "2026-01-29",
+          "avg_spo2": "95.6",
+          "min_spo2": "90",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-30",
+          "user_id": "persona_027",
+          "date": "2026-01-30",
+          "avg_spo2": "96.6",
+          "min_spo2": "92",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-01-31",
+          "user_id": "persona_027",
+          "date": "2026-01-31",
+          "avg_spo2": "94.6",
+          "min_spo2": "90",
+          "max_spo2": "95"
+        },
+        {
+          "id": "2026-02-01",
+          "user_id": "persona_027",
+          "date": "2026-02-01",
+          "avg_spo2": "95.8",
+          "min_spo2": "90",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-02-02",
+          "user_id": "persona_027",
+          "date": "2026-02-02",
+          "avg_spo2": "96.2",
+          "min_spo2": "90",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-02-03",
+          "user_id": "persona_027",
+          "date": "2026-02-03",
+          "avg_spo2": "95.9",
+          "min_spo2": "91",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2026-02-04",
+          "user_id": "persona_027",
+          "date": "2026-02-04",
+          "avg_spo2": "95.9",
+          "min_spo2": "90",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-02-05",
+          "user_id": "persona_027",
+          "date": "2026-02-05",
+          "avg_spo2": "97.3",
+          "min_spo2": "94",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2026-02-06",
+          "user_id": "persona_027",
+          "date": "2026-02-06",
+          "avg_spo2": "97.1",
+          "min_spo2": "93",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2026-02-07",
+          "user_id": "persona_027",
+          "date": "2026-02-07",
+          "avg_spo2": "96.9",
+          "min_spo2": "91",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2026-02-08",
+          "user_id": "persona_027",
+          "date": "2026-02-08",
+          "avg_spo2": "97.0",
+          "min_spo2": "94",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-02-09",
+          "user_id": "persona_027",
+          "date": "2026-02-09",
+          "avg_spo2": "95.5",
+          "min_spo2": "90",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2026-02-10",
+          "user_id": "persona_027",
+          "date": "2026-02-10",
+          "avg_spo2": "95.5",
+          "min_spo2": "91",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-02-11",
+          "user_id": "persona_027",
+          "date": "2026-02-11",
+          "avg_spo2": "95.9",
+          "min_spo2": "91",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-02-12",
+          "user_id": "persona_027",
+          "date": "2026-02-12",
+          "avg_spo2": "97.3",
+          "min_spo2": "93",
+          "max_spo2": "100"
+        },
+        {
+          "id": "2026-02-13",
+          "user_id": "persona_027",
+          "date": "2026-02-13",
+          "avg_spo2": "96.4",
+          "min_spo2": "91",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2026-02-14",
+          "user_id": "persona_027",
+          "date": "2026-02-14",
+          "avg_spo2": "96.9",
+          "min_spo2": "92",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2026-02-15",
+          "user_id": "persona_027",
+          "date": "2026-02-15",
+          "avg_spo2": "95.9",
+          "min_spo2": "92",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-02-16",
+          "user_id": "persona_027",
+          "date": "2026-02-16",
+          "avg_spo2": "97.4",
+          "min_spo2": "92",
+          "max_spo2": "100"
+        },
+        {
+          "id": "2026-02-17",
+          "user_id": "persona_027",
+          "date": "2026-02-17",
+          "avg_spo2": "96.0",
+          "min_spo2": "92",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2026-02-18",
+          "user_id": "persona_027",
+          "date": "2026-02-18",
+          "avg_spo2": "96.3",
+          "min_spo2": "94",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-02-19",
+          "user_id": "persona_027",
+          "date": "2026-02-19",
+          "avg_spo2": "96.3",
+          "min_spo2": "93",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-02-20",
+          "user_id": "persona_027",
+          "date": "2026-02-20",
+          "avg_spo2": "95.0",
+          "min_spo2": "90",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2026-02-21",
+          "user_id": "persona_027",
+          "date": "2026-02-21",
+          "avg_spo2": "95.5",
+          "min_spo2": "93",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-02-22",
+          "user_id": "persona_027",
+          "date": "2026-02-22",
+          "avg_spo2": "94.6",
+          "min_spo2": "92",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-02-23",
+          "user_id": "persona_027",
+          "date": "2026-02-23",
+          "avg_spo2": "96.4",
+          "min_spo2": "90",
+          "max_spo2": "99"
+        },
+        {
+          "id": "2026-02-24",
+          "user_id": "persona_027",
+          "date": "2026-02-24",
+          "avg_spo2": "95.6",
+          "min_spo2": "92",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-02-25",
+          "user_id": "persona_027",
+          "date": "2026-02-25",
+          "avg_spo2": "97.4",
+          "min_spo2": "94",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-02-26",
+          "user_id": "persona_027",
+          "date": "2026-02-26",
+          "avg_spo2": "95.4",
+          "min_spo2": "93",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2026-02-27",
+          "user_id": "persona_027",
+          "date": "2026-02-27",
+          "avg_spo2": "96.7",
+          "min_spo2": "90",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-02-28",
+          "user_id": "persona_027",
+          "date": "2026-02-28",
+          "avg_spo2": "96.6",
+          "min_spo2": "94",
+          "max_spo2": "97"
+        },
+        {
+          "id": "2026-03-01",
+          "user_id": "persona_027",
+          "date": "2026-03-01",
+          "avg_spo2": "95.1",
+          "min_spo2": "90",
+          "max_spo2": "96"
+        },
+        {
+          "id": "2026-03-02",
+          "user_id": "persona_027",
+          "date": "2026-03-02",
+          "avg_spo2": "96.5",
+          "min_spo2": "92",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-03-03",
+          "user_id": "persona_027",
+          "date": "2026-03-03",
+          "avg_spo2": "97.3",
+          "min_spo2": "93",
+          "max_spo2": "98"
+        },
+        {
+          "id": "2026-03-04",
+          "user_id": "persona_027",
+          "date": "2026-03-04",
+          "avg_spo2": "96.6",
+          "min_spo2": "93",
+          "max_spo2": "98"
+        }
+      ]
+    },
+    {
+      "id": "body_composition",
+      "name": "Body Composition",
+      "item_count": 30,
+      "items": [
+        {
+          "id": "2025-12-05",
+          "user_id": "persona_027",
+          "date": "2025-12-05",
+          "weight_kg": "92.5",
+          "bmi": "29.2",
+          "body_fat_percent": "32.4",
+          "muscle_mass_kg": "33.9",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.8"
+        },
+        {
+          "id": "2025-12-08",
+          "user_id": "persona_027",
+          "date": "2025-12-08",
+          "weight_kg": "93.3",
+          "bmi": "29.4",
+          "body_fat_percent": "32.7",
+          "muscle_mass_kg": "34.3",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.1"
+        },
+        {
+          "id": "2025-12-11",
+          "user_id": "persona_027",
+          "date": "2025-12-11",
+          "weight_kg": "92.5",
+          "bmi": "29.2",
+          "body_fat_percent": "31.7",
+          "muscle_mass_kg": "33.9",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.4"
+        },
+        {
+          "id": "2025-12-14",
+          "user_id": "persona_027",
+          "date": "2025-12-14",
+          "weight_kg": "92.1",
+          "bmi": "29.1",
+          "body_fat_percent": "31.7",
+          "muscle_mass_kg": "34.0",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.3"
+        },
+        {
+          "id": "2025-12-17",
+          "user_id": "persona_027",
+          "date": "2025-12-17",
+          "weight_kg": "92.4",
+          "bmi": "29.2",
+          "body_fat_percent": "32.4",
+          "muscle_mass_kg": "33.7",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.0"
+        },
+        {
+          "id": "2025-12-20",
+          "user_id": "persona_027",
+          "date": "2025-12-20",
+          "weight_kg": "91.9",
+          "bmi": "29.0",
+          "body_fat_percent": "31.6",
+          "muscle_mass_kg": "34.1",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.6"
+        },
+        {
+          "id": "2025-12-23",
+          "user_id": "persona_027",
+          "date": "2025-12-23",
+          "weight_kg": "92.8",
+          "bmi": "29.3",
+          "body_fat_percent": "32.5",
+          "muscle_mass_kg": "33.9",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.7"
+        },
+        {
+          "id": "2025-12-26",
+          "user_id": "persona_027",
+          "date": "2025-12-26",
+          "weight_kg": "92.7",
+          "bmi": "29.3",
+          "body_fat_percent": "31.1",
+          "muscle_mass_kg": "33.8",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.7"
+        },
+        {
+          "id": "2025-12-29",
+          "user_id": "persona_027",
+          "date": "2025-12-29",
+          "weight_kg": "91.8",
+          "bmi": "29.0",
+          "body_fat_percent": "31.7",
+          "muscle_mass_kg": "34.1",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.2"
+        },
+        {
+          "id": "2026-01-01",
+          "user_id": "persona_027",
+          "date": "2026-01-01",
+          "weight_kg": "92.0",
+          "bmi": "29.1",
+          "body_fat_percent": "31.4",
+          "muscle_mass_kg": "34.0",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.6"
+        },
+        {
+          "id": "2026-01-04",
+          "user_id": "persona_027",
+          "date": "2026-01-04",
+          "weight_kg": "92.6",
+          "bmi": "29.2",
+          "body_fat_percent": "32.5",
+          "muscle_mass_kg": "34.3",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.3"
+        },
+        {
+          "id": "2026-01-07",
+          "user_id": "persona_027",
+          "date": "2026-01-07",
+          "weight_kg": "92.0",
+          "bmi": "29.0",
+          "body_fat_percent": "32.7",
+          "muscle_mass_kg": "34.1",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.0"
+        },
+        {
+          "id": "2026-01-10",
+          "user_id": "persona_027",
+          "date": "2026-01-10",
+          "weight_kg": "92.6",
+          "bmi": "29.2",
+          "body_fat_percent": "32.1",
+          "muscle_mass_kg": "33.8",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.3"
+        },
+        {
+          "id": "2026-01-13",
+          "user_id": "persona_027",
+          "date": "2026-01-13",
+          "weight_kg": "93.3",
+          "bmi": "29.4",
+          "body_fat_percent": "32.0",
+          "muscle_mass_kg": "34.1",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.0"
+        },
+        {
+          "id": "2026-01-16",
+          "user_id": "persona_027",
+          "date": "2026-01-16",
+          "weight_kg": "92.0",
+          "bmi": "29.0",
+          "body_fat_percent": "32.2",
+          "muscle_mass_kg": "34.3",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.8"
+        },
+        {
+          "id": "2026-01-19",
+          "user_id": "persona_027",
+          "date": "2026-01-19",
+          "weight_kg": "91.9",
+          "bmi": "29.0",
+          "body_fat_percent": "32.7",
+          "muscle_mass_kg": "34.2",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.1"
+        },
+        {
+          "id": "2026-01-22",
+          "user_id": "persona_027",
+          "date": "2026-01-22",
+          "weight_kg": "91.8",
+          "bmi": "29.0",
+          "body_fat_percent": "31.9",
+          "muscle_mass_kg": "34.0",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.1"
+        },
+        {
+          "id": "2026-01-25",
+          "user_id": "persona_027",
+          "date": "2026-01-25",
+          "weight_kg": "92.2",
+          "bmi": "29.1",
+          "body_fat_percent": "32.9",
+          "muscle_mass_kg": "33.7",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.6"
+        },
+        {
+          "id": "2026-01-28",
+          "user_id": "persona_027",
+          "date": "2026-01-28",
+          "weight_kg": "92.3",
+          "bmi": "29.1",
+          "body_fat_percent": "32.2",
+          "muscle_mass_kg": "33.9",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.8"
+        },
+        {
+          "id": "2026-01-31",
+          "user_id": "persona_027",
+          "date": "2026-01-31",
+          "weight_kg": "93.0",
+          "bmi": "29.4",
+          "body_fat_percent": "32.5",
+          "muscle_mass_kg": "34.1",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.6"
+        },
+        {
+          "id": "2026-02-03",
+          "user_id": "persona_027",
+          "date": "2026-02-03",
+          "weight_kg": "91.9",
+          "bmi": "29.0",
+          "body_fat_percent": "31.7",
+          "muscle_mass_kg": "33.9",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.9"
+        },
+        {
+          "id": "2026-02-06",
+          "user_id": "persona_027",
+          "date": "2026-02-06",
+          "weight_kg": "92.2",
+          "bmi": "29.1",
+          "body_fat_percent": "31.2",
+          "muscle_mass_kg": "33.7",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.9"
+        },
+        {
+          "id": "2026-02-09",
+          "user_id": "persona_027",
+          "date": "2026-02-09",
+          "weight_kg": "92.5",
+          "bmi": "29.2",
+          "body_fat_percent": "31.1",
+          "muscle_mass_kg": "34.2",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.3"
+        },
+        {
+          "id": "2026-02-12",
+          "user_id": "persona_027",
+          "date": "2026-02-12",
+          "weight_kg": "92.6",
+          "bmi": "29.2",
+          "body_fat_percent": "31.5",
+          "muscle_mass_kg": "33.9",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.4"
+        },
+        {
+          "id": "2026-02-15",
+          "user_id": "persona_027",
+          "date": "2026-02-15",
+          "weight_kg": "92.1",
+          "bmi": "29.1",
+          "body_fat_percent": "33.0",
+          "muscle_mass_kg": "34.1",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.1"
+        },
+        {
+          "id": "2026-02-18",
+          "user_id": "persona_027",
+          "date": "2026-02-18",
+          "weight_kg": "93.0",
+          "bmi": "29.4",
+          "body_fat_percent": "31.6",
+          "muscle_mass_kg": "33.8",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.5"
+        },
+        {
+          "id": "2026-02-21",
+          "user_id": "persona_027",
+          "date": "2026-02-21",
+          "weight_kg": "92.4",
+          "bmi": "29.2",
+          "body_fat_percent": "31.0",
+          "muscle_mass_kg": "34.0",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "47.8"
+        },
+        {
+          "id": "2026-02-24",
+          "user_id": "persona_027",
+          "date": "2026-02-24",
+          "weight_kg": "91.7",
+          "bmi": "28.9",
+          "body_fat_percent": "31.5",
+          "muscle_mass_kg": "33.9",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.9"
+        },
+        {
+          "id": "2026-02-27",
+          "user_id": "persona_027",
+          "date": "2026-02-27",
+          "weight_kg": "92.2",
+          "bmi": "29.1",
+          "body_fat_percent": "31.1",
+          "muscle_mass_kg": "33.8",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.3"
+        },
+        {
+          "id": "2026-03-02",
+          "user_id": "persona_027",
+          "date": "2026-03-02",
+          "weight_kg": "92.3",
+          "bmi": "29.1",
+          "body_fat_percent": "31.0",
+          "muscle_mass_kg": "33.8",
+          "bone_mass_kg": "3.1",
+          "body_water_percent": "48.7"
+        }
+      ]
+    }
+  ]
+}

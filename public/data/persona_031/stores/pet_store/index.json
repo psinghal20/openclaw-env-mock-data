@@ -1,0 +1,171 @@
+{
+  "persona_id": "persona_031",
+  "store_id": "pet_store",
+  "store_name": "Pet Store",
+  "transaction_type": "purchases",
+  "transaction_label": "purchases",
+  "has_cost": true,
+  "summary": {
+    "total_count": 13,
+    "total_spent": 388.9,
+    "first_date": "2025-11-09",
+    "last_date": "2026-03-01"
+  },
+  "items": [],
+  "categories": [
+    {
+      "id": "purchases",
+      "name": "Purchases",
+      "type": "purchases",
+      "label": "purchases",
+      "has_cost": true,
+      "summary": {
+        "total_count": 8,
+        "total_spent": 188.9,
+        "first_date": "2025-11-09",
+        "last_date": "2026-03-01"
+      },
+      "items": [
+        {
+          "order_id": "PUR-25",
+          "status": "completed",
+          "total": 14.99,
+          "item_count": 1,
+          "created_at": "2026-03-01T14:20:55",
+          "item_preview": "Playology Dual Layer Bone"
+        },
+        {
+          "order_id": "PUR-24",
+          "status": "completed",
+          "total": 53.98,
+          "item_count": 2,
+          "created_at": "2026-02-21T01:24:42",
+          "item_preview": "PetHonesty Allergy Relief Chews"
+        },
+        {
+          "order_id": "PUR-22",
+          "status": "completed",
+          "total": 9.99,
+          "item_count": 1,
+          "created_at": "2026-02-02T18:20:58",
+          "item_preview": "Bocce's Bakery Birthday Cake Biscuits"
+        },
+        {
+          "order_id": "PUR-23",
+          "status": "completed",
+          "total": 6.99,
+          "item_count": 1,
+          "created_at": "2026-01-31T22:05:35",
+          "item_preview": "Tetra Goldfish Flakes"
+        },
+        {
+          "order_id": "PUR-27",
+          "status": "completed",
+          "total": 24.99,
+          "item_count": 1,
+          "created_at": "2026-01-06T11:06:48",
+          "item_preview": "Greenies Dental Treats"
+        },
+        {
+          "order_id": "PUR-28",
+          "status": "completed",
+          "total": 24.99,
+          "item_count": 1,
+          "created_at": "2025-12-22T00:23:01",
+          "item_preview": "Tetra Pond Koi Vibrance"
+        },
+        {
+          "order_id": "PUR-26",
+          "status": "completed",
+          "total": 12.99,
+          "item_count": 1,
+          "created_at": "2025-12-09T02:37:27",
+          "item_preview": "Vet's Best Flea & Tick Spray"
+        },
+        {
+          "order_id": "PUR-21",
+          "status": "completed",
+          "total": 39.98,
+          "item_count": 2,
+          "created_at": "2025-11-09T09:43:33",
+          "item_preview": "API Pond Fish Food"
+        }
+      ]
+    },
+    {
+      "id": "grooming",
+      "name": "Grooming Appointments",
+      "type": "grooming",
+      "label": "appointments",
+      "has_cost": true,
+      "summary": {
+        "total_count": 3,
+        "total_spent": 200.0,
+        "first_date": "2026-01-04",
+        "last_date": "2026-02-25"
+      },
+      "items": [
+        {
+          "order_id": "GRM-7",
+          "display_name": "Skunk Odor Treatment",
+          "description": "2026-02-25 at 11:00",
+          "status": "completed",
+          "total": 80.0,
+          "item_count": 1,
+          "created_at": "2026-02-25T11:00:00"
+        },
+        {
+          "order_id": "GRM-8",
+          "display_name": "Creative Grooming Color",
+          "description": "2026-01-13 at 11:00",
+          "status": "scheduled",
+          "total": 75.0,
+          "item_count": 1,
+          "created_at": "2026-01-13T11:00:00"
+        },
+        {
+          "order_id": "GRM-6",
+          "display_name": "Basic Bath & Brush",
+          "description": "2026-01-04 at 10:00",
+          "status": "scheduled",
+          "total": 45.0,
+          "item_count": 1,
+          "created_at": "2026-01-04T10:00:00"
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "name": "Pet Profiles",
+      "type": "pets",
+      "label": "pets",
+      "has_cost": false,
+      "summary": {
+        "total_count": 2,
+        "total_spent": 0,
+        "first_date": "",
+        "last_date": ""
+      },
+      "items": [
+        {
+          "order_id": "PET-03104",
+          "display_name": "Buddy",
+          "description": "Golden Retriever (Dogs)",
+          "status": "active",
+          "total": 0,
+          "item_count": 1,
+          "created_at": ""
+        },
+        {
+          "order_id": "PET-03105",
+          "display_name": "Goldie",
+          "description": "Goldfish (Fish)",
+          "status": "active",
+          "total": 0,
+          "item_count": 1,
+          "created_at": ""
+        }
+      ]
+    }
+  ]
+}

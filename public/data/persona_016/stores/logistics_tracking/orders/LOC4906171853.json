@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC4906171853",
+  "persona_id": "persona_016",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC4906171853",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Louisville, KY",
+  "destination": "222 Tech Campus Way, Austin, TX 78701",
+  "estimated_delivery": "2025-12-01",
+  "actual_delivery": "2025-12-01",
+  "created_at": "2025-11-29T15:33:28",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Louisville, KY",
+      "timestamp": "2025-11-29T15:33:28"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Louisville, KY",
+      "timestamp": "2025-12-01T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2025-12-01T15:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

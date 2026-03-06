@@ -1,0 +1,54 @@
+{
+  "order_id": "FRD000040",
+  "persona_id": "persona_016",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-11-09T10:55:34",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "fd_882",
+      "name": "Quality First Organic Toilet Paper",
+      "category": "Household",
+      "quantity": 1,
+      "price": 17.68,
+      "subtotal": 17.68
+    },
+    {
+      "product_id": "fd_1679",
+      "name": "Organic Valley Purple Cauliflower",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 3.69,
+      "subtotal": 3.69
+    },
+    {
+      "product_id": "fd_1726",
+      "name": "Driscoll's Fresh Coconut",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.47,
+      "subtotal": 6.47
+    },
+    {
+      "product_id": "fd_060",
+      "name": "Mountain Fresh Organic Cantaloupe",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.39,
+      "subtotal": 4.39
+    },
+    {
+      "product_id": "fd_134",
+      "name": "Meadow Gold Organic Corn",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 1.09,
+      "subtotal": 1.09
+    }
+  ],
+  "total": 33.32,
+  "currency": "USD"
+}

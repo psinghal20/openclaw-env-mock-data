@@ -1,0 +1,573 @@
+{
+  "persona_id": "persona_002",
+  "store_id": "logistics_tracking",
+  "store_name": "Logistics Tracking",
+  "transaction_type": "shipments",
+  "transaction_label": "shipments",
+  "has_cost": false,
+  "summary": {
+    "total_count": 30,
+    "total_spent": 0,
+    "first_date": "2025-11-07",
+    "last_date": "2026-03-01"
+  },
+  "items": [
+    {
+      "order_id": "9475899590961658181331",
+      "display_name": "USPS - 9475899590961658",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-03-01T16:28:03"
+    },
+    {
+      "order_id": "TBA683478417594",
+      "display_name": "Amazon Logistics - TBA683478417594",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-02-19T03:46:43"
+    },
+    {
+      "order_id": "LOC1915395996",
+      "display_name": "Local Delivery - LOC1915395996",
+      "description": "Delivered | 3 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 3,
+      "created_at": "2026-02-11T07:44:08"
+    },
+    {
+      "order_id": "1ZDM0GF87776259668",
+      "display_name": "UPS - 1ZDM0GF877762596",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-02-09T16:48:50"
+    },
+    {
+      "order_id": "9496030125072989221510",
+      "display_name": "USPS - 9496030125072989",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-02-06T13:53:47"
+    },
+    {
+      "order_id": "TBA361952875202",
+      "display_name": "Amazon Logistics - TBA361952875202",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-02-06T01:00:04"
+    },
+    {
+      "order_id": "353630597808",
+      "display_name": "FedEx - 353630597808",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-02-05T04:05:14"
+    },
+    {
+      "order_id": "TBA432935842703",
+      "display_name": "Amazon Logistics - TBA432935842703",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-02-01T05:54:27"
+    },
+    {
+      "order_id": "TBA695475355652",
+      "display_name": "Amazon Logistics - TBA695475355652",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-01-30T20:52:54"
+    },
+    {
+      "order_id": "1Z013MIB4317570942",
+      "display_name": "UPS - 1Z013MIB43175709",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-01-28T22:56:39"
+    },
+    {
+      "order_id": "TBA222407046619",
+      "display_name": "Amazon Logistics - TBA222407046619",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-01-28T18:38:44"
+    },
+    {
+      "order_id": "1ZWFCEF57025849153",
+      "display_name": "UPS - 1ZWFCEF570258491",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-01-26T14:44:24"
+    },
+    {
+      "order_id": "LOC8701042435",
+      "display_name": "Local Delivery - LOC8701042435",
+      "description": "Delivered | 3 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 3,
+      "created_at": "2026-01-24T22:38:34"
+    },
+    {
+      "order_id": "958948424558",
+      "display_name": "FedEx - 958948424558",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-01-11T12:55:47"
+    },
+    {
+      "order_id": "1ZYZUBVM4533741578",
+      "display_name": "UPS - 1ZYZUBVM45337415",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-01-10T03:19:44"
+    },
+    {
+      "order_id": "LOC3592948674",
+      "display_name": "Local Delivery - LOC3592948674",
+      "description": "Delivered | 3 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 3,
+      "created_at": "2026-01-06T07:59:57"
+    },
+    {
+      "order_id": "1ZPTT2ZG0693899365",
+      "display_name": "UPS - 1ZPTT2ZG06938993",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2026-01-05T11:20:49"
+    },
+    {
+      "order_id": "324235444679",
+      "display_name": "FedEx - 324235444679",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2025-12-25T01:24:18"
+    },
+    {
+      "order_id": "9408931931215432650515",
+      "display_name": "USPS - 9408931931215432",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2025-12-24T02:12:27"
+    },
+    {
+      "order_id": "LOC0209562291",
+      "display_name": "Local Delivery - LOC0209562291",
+      "description": "Delivered | 3 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 3,
+      "created_at": "2025-12-19T04:54:52"
+    },
+    {
+      "order_id": "1Z42XZLF7224786058",
+      "display_name": "UPS - 1Z42XZLF72247860",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2025-12-14T06:41:17"
+    },
+    {
+      "order_id": "9445399955766220639342",
+      "display_name": "USPS - 9445399955766220",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2025-12-06T18:16:45"
+    },
+    {
+      "order_id": "9402494764524015985655",
+      "display_name": "USPS - 9402494764524015",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2025-12-03T21:45:26"
+    },
+    {
+      "order_id": "417838887399",
+      "display_name": "FedEx - 417838887399",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2025-12-03T15:58:28"
+    },
+    {
+      "order_id": "IC3581508338",
+      "display_name": "Instacart - IC3581508338",
+      "description": "Delivered | 3 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 3,
+      "created_at": "2025-12-02T04:11:43"
+    },
+    {
+      "order_id": "1Z6SPMHA9283481777",
+      "display_name": "UPS - 1Z6SPMHA92834817",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2025-12-01T07:56:03"
+    },
+    {
+      "order_id": "9448691515804866029736",
+      "display_name": "USPS - 9448691515804866",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2025-11-26T06:49:58"
+    },
+    {
+      "order_id": "439715802807",
+      "display_name": "FedEx - 439715802807",
+      "description": "Delivered | 5 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 5,
+      "created_at": "2025-11-18T06:30:57"
+    },
+    {
+      "order_id": "LOC5032122429",
+      "display_name": "Local Delivery - LOC5032122429",
+      "description": "Delivered | 3 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 3,
+      "created_at": "2025-11-13T02:22:18"
+    },
+    {
+      "order_id": "LOC6695184040",
+      "display_name": "Local Delivery - LOC6695184040",
+      "description": "Delivered | 3 events",
+      "status": "Delivered",
+      "total": 0,
+      "item_count": 3,
+      "created_at": "2025-11-07T23:38:57"
+    }
+  ],
+  "categories": [
+    {
+      "id": "shipments",
+      "name": "Shipments",
+      "type": "shipments",
+      "label": "shipments",
+      "has_cost": false,
+      "summary": {
+        "total_count": 30,
+        "total_spent": 0,
+        "first_date": "2025-11-07",
+        "last_date": "2026-03-01"
+      },
+      "items": [
+        {
+          "order_id": "9475899590961658181331",
+          "display_name": "USPS - 9475899590961658",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-03-01T16:28:03"
+        },
+        {
+          "order_id": "TBA683478417594",
+          "display_name": "Amazon Logistics - TBA683478417594",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-02-19T03:46:43"
+        },
+        {
+          "order_id": "LOC1915395996",
+          "display_name": "Local Delivery - LOC1915395996",
+          "description": "Delivered | 3 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 3,
+          "created_at": "2026-02-11T07:44:08"
+        },
+        {
+          "order_id": "1ZDM0GF87776259668",
+          "display_name": "UPS - 1ZDM0GF877762596",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-02-09T16:48:50"
+        },
+        {
+          "order_id": "9496030125072989221510",
+          "display_name": "USPS - 9496030125072989",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-02-06T13:53:47"
+        },
+        {
+          "order_id": "TBA361952875202",
+          "display_name": "Amazon Logistics - TBA361952875202",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-02-06T01:00:04"
+        },
+        {
+          "order_id": "353630597808",
+          "display_name": "FedEx - 353630597808",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-02-05T04:05:14"
+        },
+        {
+          "order_id": "TBA432935842703",
+          "display_name": "Amazon Logistics - TBA432935842703",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-02-01T05:54:27"
+        },
+        {
+          "order_id": "TBA695475355652",
+          "display_name": "Amazon Logistics - TBA695475355652",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-01-30T20:52:54"
+        },
+        {
+          "order_id": "1Z013MIB4317570942",
+          "display_name": "UPS - 1Z013MIB43175709",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-01-28T22:56:39"
+        },
+        {
+          "order_id": "TBA222407046619",
+          "display_name": "Amazon Logistics - TBA222407046619",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-01-28T18:38:44"
+        },
+        {
+          "order_id": "1ZWFCEF57025849153",
+          "display_name": "UPS - 1ZWFCEF570258491",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-01-26T14:44:24"
+        },
+        {
+          "order_id": "LOC8701042435",
+          "display_name": "Local Delivery - LOC8701042435",
+          "description": "Delivered | 3 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 3,
+          "created_at": "2026-01-24T22:38:34"
+        },
+        {
+          "order_id": "958948424558",
+          "display_name": "FedEx - 958948424558",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-01-11T12:55:47"
+        },
+        {
+          "order_id": "1ZYZUBVM4533741578",
+          "display_name": "UPS - 1ZYZUBVM45337415",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-01-10T03:19:44"
+        },
+        {
+          "order_id": "LOC3592948674",
+          "display_name": "Local Delivery - LOC3592948674",
+          "description": "Delivered | 3 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 3,
+          "created_at": "2026-01-06T07:59:57"
+        },
+        {
+          "order_id": "1ZPTT2ZG0693899365",
+          "display_name": "UPS - 1ZPTT2ZG06938993",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2026-01-05T11:20:49"
+        },
+        {
+          "order_id": "324235444679",
+          "display_name": "FedEx - 324235444679",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2025-12-25T01:24:18"
+        },
+        {
+          "order_id": "9408931931215432650515",
+          "display_name": "USPS - 9408931931215432",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2025-12-24T02:12:27"
+        },
+        {
+          "order_id": "LOC0209562291",
+          "display_name": "Local Delivery - LOC0209562291",
+          "description": "Delivered | 3 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 3,
+          "created_at": "2025-12-19T04:54:52"
+        },
+        {
+          "order_id": "1Z42XZLF7224786058",
+          "display_name": "UPS - 1Z42XZLF72247860",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2025-12-14T06:41:17"
+        },
+        {
+          "order_id": "9445399955766220639342",
+          "display_name": "USPS - 9445399955766220",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2025-12-06T18:16:45"
+        },
+        {
+          "order_id": "9402494764524015985655",
+          "display_name": "USPS - 9402494764524015",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2025-12-03T21:45:26"
+        },
+        {
+          "order_id": "417838887399",
+          "display_name": "FedEx - 417838887399",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2025-12-03T15:58:28"
+        },
+        {
+          "order_id": "IC3581508338",
+          "display_name": "Instacart - IC3581508338",
+          "description": "Delivered | 3 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 3,
+          "created_at": "2025-12-02T04:11:43"
+        },
+        {
+          "order_id": "1Z6SPMHA9283481777",
+          "display_name": "UPS - 1Z6SPMHA92834817",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2025-12-01T07:56:03"
+        },
+        {
+          "order_id": "9448691515804866029736",
+          "display_name": "USPS - 9448691515804866",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2025-11-26T06:49:58"
+        },
+        {
+          "order_id": "439715802807",
+          "display_name": "FedEx - 439715802807",
+          "description": "Delivered | 5 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 5,
+          "created_at": "2025-11-18T06:30:57"
+        },
+        {
+          "order_id": "LOC5032122429",
+          "display_name": "Local Delivery - LOC5032122429",
+          "description": "Delivered | 3 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 3,
+          "created_at": "2025-11-13T02:22:18"
+        },
+        {
+          "order_id": "LOC6695184040",
+          "display_name": "Local Delivery - LOC6695184040",
+          "description": "Delivered | 3 events",
+          "status": "Delivered",
+          "total": 0,
+          "item_count": 3,
+          "created_at": "2025-11-07T23:38:57"
+        }
+      ]
+    }
+  ]
+}

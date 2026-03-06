@@ -1,0 +1,282 @@
+{
+  "persona_id": "persona_031",
+  "store_id": "toy_store",
+  "store_name": "Toy Store",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 27,
+    "total_spent": 650.84,
+    "first_date": "2025-11-12",
+    "last_date": "2026-03-05"
+  },
+  "items": [],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 8,
+        "total_spent": 650.84,
+        "first_date": "2025-11-14",
+        "last_date": "2026-03-05"
+      },
+      "items": [
+        {
+          "order_id": "TOY000024",
+          "status": "shipped",
+          "total": 29.99,
+          "item_count": 1,
+          "created_at": "2026-03-05T07:34:20",
+          "item_preview": "Perler Beads Mega Kit"
+        },
+        {
+          "order_id": "TOY000021",
+          "status": "delivered",
+          "total": 69.98,
+          "item_count": 2,
+          "created_at": "2026-01-28T07:49:19",
+          "item_preview": "7 Wonders Board Game, Diamond Art Kit"
+        },
+        {
+          "order_id": "TOY000020",
+          "status": "delivered",
+          "total": 24.99,
+          "item_count": 1,
+          "created_at": "2026-01-21T20:37:49",
+          "item_preview": "Calico Critters Family Set"
+        },
+        {
+          "order_id": "TOY000027",
+          "status": "delivered",
+          "total": 55.97,
+          "item_count": 2,
+          "created_at": "2026-01-12T15:36:40",
+          "item_preview": "Alex Spa Hair Chalk Pens, Perler Beads Mega Kit"
+        },
+        {
+          "order_id": "TOY000026",
+          "status": "delivered",
+          "total": 254.97,
+          "item_count": 3,
+          "created_at": "2025-12-30T06:23:19",
+          "item_preview": "Nerf Rival Prometheus, Crayola Light Up Tracing Pad, ..."
+        },
+        {
+          "order_id": "TOY000023",
+          "status": "delivered",
+          "total": 99.98,
+          "item_count": 1,
+          "created_at": "2025-12-18T10:25:23",
+          "item_preview": "Crayola Inspiration Art Case"
+        },
+        {
+          "order_id": "TOY000025",
+          "status": "delivered",
+          "total": 59.98,
+          "item_count": 1,
+          "created_at": "2025-11-27T21:31:43",
+          "item_preview": "Minecraft Java & Bedrock Edition"
+        },
+        {
+          "order_id": "TOY000022",
+          "status": "delivered",
+          "total": 54.98,
+          "item_count": 2,
+          "created_at": "2025-11-14T22:42:29",
+          "item_preview": "Cards Against Humanity Family, Stomp Rocket"
+        }
+      ]
+    },
+    {
+      "id": "wishlists",
+      "name": "Wishlists",
+      "type": "wishlists",
+      "label": "wishlist items",
+      "has_cost": false,
+      "summary": {
+        "total_count": 19,
+        "total_spent": 0,
+        "first_date": "2025-11-12",
+        "last_date": "2026-02-25"
+      },
+      "items": [
+        {
+          "order_id": "WISH-43",
+          "display_name": "Pusheen Cat Plush",
+          "description": "For Isabella \u2022 Christmas",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-25T18:30:45"
+        },
+        {
+          "order_id": "WISH-37",
+          "display_name": "Melissa & Doug Shape Sorter",
+          "description": "For Miguel \u2022 Birthday",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-20T21:03:31"
+        },
+        {
+          "order_id": "WISH-34",
+          "display_name": "Nintendo Switch Pro Controller",
+          "description": "For Miguel \u2022 Christmas",
+          "status": "medium",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-13T14:23:34"
+        },
+        {
+          "order_id": "WISH-31",
+          "display_name": "Ken Doll Fashionista",
+          "description": "For Sophia \u2022 Birthday",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-02-05T17:16:41"
+        },
+        {
+          "order_id": "WISH-41",
+          "display_name": "Meccano Roadster",
+          "description": "For Miguel \u2022 Good Grades",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-31T22:50:33"
+        },
+        {
+          "order_id": "WISH-35",
+          "display_name": "Sphero Mini Robot Ball",
+          "description": "For Miguel \u2022 Birthday",
+          "status": "low",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-27T16:03:04"
+        },
+        {
+          "order_id": "WISH-29",
+          "display_name": "Webkinz Classic Pet",
+          "description": "For Sophia \u2022 Just Because",
+          "status": "medium",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-11T11:54:13"
+        },
+        {
+          "order_id": "WISH-36",
+          "display_name": "Snap Circuits Pro",
+          "description": "For Miguel \u2022 Just Because",
+          "status": "medium",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-08T11:08:48"
+        },
+        {
+          "order_id": "WISH-44",
+          "display_name": "Bluey Family Home Playset",
+          "description": "For Isabella \u2022 Good Grades",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-12-31T08:51:14"
+        },
+        {
+          "order_id": "WISH-27",
+          "display_name": "Nerf Ultra One",
+          "description": "For Sophia \u2022 Good Grades",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-12-29T05:32:56"
+        },
+        {
+          "order_id": "WISH-33",
+          "display_name": "Razor A Kick Scooter",
+          "description": "For Sophia \u2022 Christmas",
+          "status": "medium",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-12-28T20:11:14"
+        },
+        {
+          "order_id": "WISH-45",
+          "display_name": "LEGO Jurassic World T-Rex",
+          "description": "For Isabella \u2022 Just Because",
+          "status": "low",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-12-07T19:41:36"
+        },
+        {
+          "order_id": "WISH-39",
+          "display_name": "4M Green Science Weather Station",
+          "description": "For Miguel \u2022 Just Because",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-30T21:27:47"
+        },
+        {
+          "order_id": "WISH-38",
+          "display_name": "Papo Medieval Knights",
+          "description": "For Miguel \u2022 Just Because",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-29T09:08:20"
+        },
+        {
+          "order_id": "WISH-42",
+          "display_name": "Catan",
+          "description": "For Isabella \u2022 Good Grades",
+          "status": "low",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-29T00:15:18"
+        },
+        {
+          "order_id": "WISH-28",
+          "display_name": "Alex Spa Hair Chalk Pens",
+          "description": "For Sophia \u2022 Christmas",
+          "status": "low",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-26T21:59:30"
+        },
+        {
+          "order_id": "WISH-32",
+          "display_name": "WWE Championship Belt",
+          "description": "For Sophia \u2022 Just Because",
+          "status": "medium",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-18T12:43:29"
+        },
+        {
+          "order_id": "WISH-40",
+          "display_name": "Rainbow Loom",
+          "description": "For Miguel \u2022 Birthday",
+          "status": "low",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-16T14:24:59"
+        },
+        {
+          "order_id": "WISH-30",
+          "display_name": "Rainbow Loom Deluxe",
+          "description": "For Sophia \u2022 Just Because",
+          "status": "high",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-12T04:24:36"
+        }
+      ]
+    }
+  ]
+}

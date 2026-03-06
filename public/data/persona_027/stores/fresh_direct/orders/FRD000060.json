@@ -1,0 +1,38 @@
+{
+  "order_id": "FRD000060",
+  "persona_id": "persona_027",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2026-01-18T01:29:07",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "fd_765",
+      "name": "Green Valley Organic Cereal Frosted Flakes",
+      "category": "Breakfast",
+      "quantity": 1,
+      "price": 6.94,
+      "subtotal": 6.94
+    },
+    {
+      "product_id": "fd_1700",
+      "name": "Organic Valley Wax Beans",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 3.33,
+      "subtotal": 3.33
+    },
+    {
+      "product_id": "fd_844",
+      "name": "Mountain Fresh Organic Bay Leaves",
+      "category": "Condiments & Spices",
+      "quantity": 2,
+      "price": 6.9,
+      "subtotal": 13.8
+    }
+  ],
+  "total": 24.07,
+  "currency": "USD"
+}

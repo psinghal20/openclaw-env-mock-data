@@ -1,0 +1,38 @@
+{
+  "order_id": "AMF000016",
+  "persona_id": "persona_002",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-02-11T07:44:08",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "af_531",
+      "name": "Local Pride Organic Frozen Vegetables Mix",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 4.04,
+      "subtotal": 4.04
+    },
+    {
+      "product_id": "af_550",
+      "name": "Country Best Frozen Mixed Berries",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 7.39,
+      "subtotal": 7.39
+    },
+    {
+      "product_id": "af_590",
+      "name": "Fresh Farms Frozen Mac and Cheese",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 5.96,
+      "subtotal": 5.96
+    }
+  ],
+  "total": 17.39,
+  "currency": "USD"
+}

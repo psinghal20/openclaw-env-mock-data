@@ -1,0 +1,54 @@
+{
+  "order_id": "GRC000027",
+  "persona_id": "persona_016",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2025-11-28T06:05:39",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "prod_232",
+      "name": "Local Pride Organic NY Strip Steak",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 20.11,
+      "subtotal": 20.11
+    },
+    {
+      "product_id": "prod_937",
+      "name": "Golden Harvest Organic Baby Formula",
+      "category": "Baby",
+      "quantity": 1,
+      "price": 39.42,
+      "subtotal": 39.42
+    },
+    {
+      "product_id": "prod_040",
+      "name": "Green Valley Organic Blueberries",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.85,
+      "subtotal": 6.85
+    },
+    {
+      "product_id": "prod_836",
+      "name": "Organic Choice Thyme",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 3.91,
+      "subtotal": 3.91
+    },
+    {
+      "product_id": "prod_422",
+      "name": "Farm Fresh Organic Tomato Paste",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 2.57,
+      "subtotal": 2.57
+    }
+  ],
+  "total": 72.86,
+  "currency": "USD"
+}

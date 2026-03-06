@@ -1,0 +1,19 @@
+{
+  "order_id": "PUR-7",
+  "persona_id": "USR001",
+  "store_id": "pet_store",
+  "status": "completed",
+  "created_at": "2025-11-13T16:00:39",
+  "items": [
+    {
+      "product_id": "DOG013",
+      "name": "Nutramax Cosequin Joint Health",
+      "category": "Health",
+      "quantity": 2,
+      "price": 34.99,
+      "subtotal": 69.98
+    }
+  ],
+  "total": 69.98,
+  "currency": "USD"
+}

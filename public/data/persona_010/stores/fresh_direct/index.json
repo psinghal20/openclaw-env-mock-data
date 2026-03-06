@@ -1,0 +1,209 @@
+{
+  "persona_id": "persona_010",
+  "store_id": "fresh_direct",
+  "store_name": "FreshDirect",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 11,
+    "total_spent": 787.22,
+    "first_date": "2025-11-14",
+    "last_date": "2026-03-04"
+  },
+  "items": [
+    {
+      "order_id": "FRD000014",
+      "status": "shipped",
+      "total": 15.39,
+      "item_count": 3,
+      "created_at": "2026-03-04T09:15:04",
+      "item_preview": "Mountain Fresh Organic Yogurt, Fresh Farms Organic Bottled Water, ..."
+    },
+    {
+      "order_id": "FRD000018",
+      "status": "delivered",
+      "total": 128.95,
+      "item_count": 8,
+      "created_at": "2026-03-04T03:09:46",
+      "item_preview": "Farm Fresh Pound Cake, Home Style Organic Watermelon, ..."
+    },
+    {
+      "order_id": "FRD000015",
+      "status": "delivered",
+      "total": 15.77,
+      "item_count": 3,
+      "created_at": "2026-02-19T22:03:09",
+      "item_preview": "Driscoll's Celeriac, Market Fresh Mozzarella, ..."
+    },
+    {
+      "order_id": "FRD000020",
+      "status": "delivered",
+      "total": 62.43,
+      "item_count": 5,
+      "created_at": "2026-02-16T12:42:11",
+      "item_preview": "Trader Joe's Organic Peas, Mountain Fresh Lettuce, ..."
+    },
+    {
+      "order_id": "FRD000012",
+      "status": "delivered",
+      "total": 51.3,
+      "item_count": 5,
+      "created_at": "2026-01-28T23:43:30",
+      "item_preview": "Green Valley Organic Blueberries, Driscoll's Fresh Basil, ..."
+    },
+    {
+      "order_id": "FRD000019",
+      "status": "delivered",
+      "total": 235.93,
+      "item_count": 5,
+      "created_at": "2025-12-29T20:55:33",
+      "item_preview": "Organic Choice Tomatoes, Farm Fresh Tuna, ..."
+    },
+    {
+      "order_id": "FRD000013",
+      "status": "delivered",
+      "total": 77.01,
+      "item_count": 10,
+      "created_at": "2025-12-18T12:12:03",
+      "item_preview": "Simply Good Organic Eggplant, Premium Select Coconut Oil, ..."
+    },
+    {
+      "order_id": "FRD000011",
+      "status": "delivered",
+      "total": 56.04,
+      "item_count": 8,
+      "created_at": "2025-12-16T14:44:25",
+      "item_preview": "Premium Select Green Tea, Local Farm Elephant Garlic, ..."
+    },
+    {
+      "order_id": "FRD000010",
+      "status": "delivered",
+      "total": 62.85,
+      "item_count": 3,
+      "created_at": "2025-12-03T19:55:39",
+      "item_preview": "Premium Select Light Roast Coffee, Farm Fresh Pound Cake, ..."
+    },
+    {
+      "order_id": "FRD000016",
+      "status": "delivered",
+      "total": 29.07,
+      "item_count": 5,
+      "created_at": "2025-11-21T01:16:45",
+      "item_preview": "Plum Organics Mixed Veggie Puree, Farm Fresh Eggplant, ..."
+    },
+    {
+      "order_id": "FRD000017",
+      "status": "delivered",
+      "total": 52.48,
+      "item_count": 3,
+      "created_at": "2025-11-14T19:56:42",
+      "item_preview": "Fresh Farms Cheese Dip, Earthbound Farm Mangosteen, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 11,
+        "total_spent": 787.22,
+        "first_date": "2025-11-14",
+        "last_date": "2026-03-04"
+      },
+      "items": [
+        {
+          "order_id": "FRD000014",
+          "status": "shipped",
+          "total": 15.39,
+          "item_count": 3,
+          "created_at": "2026-03-04T09:15:04",
+          "item_preview": "Mountain Fresh Organic Yogurt, Fresh Farms Organic Bottled Water, ..."
+        },
+        {
+          "order_id": "FRD000018",
+          "status": "delivered",
+          "total": 128.95,
+          "item_count": 8,
+          "created_at": "2026-03-04T03:09:46",
+          "item_preview": "Farm Fresh Pound Cake, Home Style Organic Watermelon, ..."
+        },
+        {
+          "order_id": "FRD000015",
+          "status": "delivered",
+          "total": 15.77,
+          "item_count": 3,
+          "created_at": "2026-02-19T22:03:09",
+          "item_preview": "Driscoll's Celeriac, Market Fresh Mozzarella, ..."
+        },
+        {
+          "order_id": "FRD000020",
+          "status": "delivered",
+          "total": 62.43,
+          "item_count": 5,
+          "created_at": "2026-02-16T12:42:11",
+          "item_preview": "Trader Joe's Organic Peas, Mountain Fresh Lettuce, ..."
+        },
+        {
+          "order_id": "FRD000012",
+          "status": "delivered",
+          "total": 51.3,
+          "item_count": 5,
+          "created_at": "2026-01-28T23:43:30",
+          "item_preview": "Green Valley Organic Blueberries, Driscoll's Fresh Basil, ..."
+        },
+        {
+          "order_id": "FRD000019",
+          "status": "delivered",
+          "total": 235.93,
+          "item_count": 5,
+          "created_at": "2025-12-29T20:55:33",
+          "item_preview": "Organic Choice Tomatoes, Farm Fresh Tuna, ..."
+        },
+        {
+          "order_id": "FRD000013",
+          "status": "delivered",
+          "total": 77.01,
+          "item_count": 10,
+          "created_at": "2025-12-18T12:12:03",
+          "item_preview": "Simply Good Organic Eggplant, Premium Select Coconut Oil, ..."
+        },
+        {
+          "order_id": "FRD000011",
+          "status": "delivered",
+          "total": 56.04,
+          "item_count": 8,
+          "created_at": "2025-12-16T14:44:25",
+          "item_preview": "Premium Select Green Tea, Local Farm Elephant Garlic, ..."
+        },
+        {
+          "order_id": "FRD000010",
+          "status": "delivered",
+          "total": 62.85,
+          "item_count": 3,
+          "created_at": "2025-12-03T19:55:39",
+          "item_preview": "Premium Select Light Roast Coffee, Farm Fresh Pound Cake, ..."
+        },
+        {
+          "order_id": "FRD000016",
+          "status": "delivered",
+          "total": 29.07,
+          "item_count": 5,
+          "created_at": "2025-11-21T01:16:45",
+          "item_preview": "Plum Organics Mixed Veggie Puree, Farm Fresh Eggplant, ..."
+        },
+        {
+          "order_id": "FRD000017",
+          "status": "delivered",
+          "total": 52.48,
+          "item_count": 3,
+          "created_at": "2025-11-14T19:56:42",
+          "item_preview": "Fresh Farms Cheese Dip, Earthbound Farm Mangosteen, ..."
+        }
+      ]
+    }
+  ]
+}

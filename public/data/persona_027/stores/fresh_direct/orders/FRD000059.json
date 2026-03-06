@@ -1,0 +1,78 @@
+{
+  "order_id": "FRD000059",
+  "persona_id": "persona_027",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-11-15T11:27:00",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "fd_1123",
+      "name": "Omaha Steaks Lobster Tail",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 46.98,
+      "subtotal": 46.98
+    },
+    {
+      "product_id": "fd_0986",
+      "name": "Cal-Organic Cherimoya",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 3.41,
+      "subtotal": 3.41
+    },
+    {
+      "product_id": "fd_319",
+      "name": "Farm Fresh Organic Deli Turkey",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 39.48,
+      "subtotal": 39.48
+    },
+    {
+      "product_id": "fd_156",
+      "name": "Heritage Foods Cilantro",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 1.05,
+      "subtotal": 1.05
+    },
+    {
+      "product_id": "fd_1711",
+      "name": "Local Farm Sweet Potato Orange",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.08,
+      "subtotal": 5.08
+    },
+    {
+      "product_id": "fd_689",
+      "name": "Organic Choice Smoothie",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 6.0,
+      "subtotal": 6.0
+    },
+    {
+      "product_id": "fd_1030",
+      "name": "Fresh Express Oyster Mushrooms",
+      "category": "Produce",
+      "quantity": 3,
+      "price": 6.82,
+      "subtotal": 20.46
+    },
+    {
+      "product_id": "fd_1086",
+      "name": "Omaha Steaks Tri-Tip Roast",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 77.83,
+      "subtotal": 77.83
+    }
+  ],
+  "total": 200.29,
+  "currency": "USD"
+}

@@ -1,0 +1,30 @@
+{
+  "order_id": "ORDER-000043",
+  "persona_id": "persona_014",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-12T14:26:48",
+  "shipped_at": "2026-01-13T14:26:48",
+  "delivered_at": "2026-01-16T14:26:48",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "B0B6GHN56K",
+      "name": "The Creative Act by Rick Rubin",
+      "category": "Books",
+      "quantity": 1,
+      "price": 20.0,
+      "subtotal": 20.0
+    },
+    {
+      "product_id": "B0BCGHKS9K",
+      "name": "Benefit Precisely My Brow Pencil",
+      "category": "Beauty",
+      "quantity": 1,
+      "price": 26.0,
+      "subtotal": 26.0
+    }
+  ],
+  "total": 46.0,
+  "currency": "USD"
+}

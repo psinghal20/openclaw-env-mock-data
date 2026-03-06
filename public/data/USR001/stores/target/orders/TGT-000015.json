@@ -1,0 +1,22 @@
+{
+  "order_id": "TGT-000015",
+  "persona_id": "USR001",
+  "store_id": "target",
+  "status": "delivered",
+  "created_at": "2026-01-22T10:35:07",
+  "shipped_at": "2026-01-23T10:35:07",
+  "delivered_at": "2026-01-27T10:35:07",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "TGT00002939",
+      "name": "Product TGT00002939",
+      "category": "",
+      "quantity": 1,
+      "price": 146.93,
+      "subtotal": 146.93
+    }
+  ],
+  "total": 146.93,
+  "currency": "USD"
+}

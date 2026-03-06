@@ -1,0 +1,47 @@
+{
+  "order_id": "TBA108244064035",
+  "persona_id": "persona_016",
+  "store_id": "logistics_tracking",
+  "tracking_number": "TBA108244064035",
+  "carrier": "Amazon Logistics",
+  "status": "Delivered",
+  "origin": "Louisville, KY",
+  "destination": "222 Tech Campus Way, Austin, TX 78701",
+  "estimated_delivery": "2025-12-01T12:14:52",
+  "actual_delivery": "2025-12-01T12:14:52",
+  "created_at": "2025-11-25T12:14:52",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Louisville, KY",
+      "timestamp": "2025-11-25T12:14:52"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Louisville, KY",
+      "timestamp": "2025-11-27T12:14:52"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Denver, CO",
+      "location": "Denver, CO",
+      "timestamp": "2025-11-29T12:14:52"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2025-12-01T08:23:52"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2025-12-01T12:14:52"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

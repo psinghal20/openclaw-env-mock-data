@@ -1,0 +1,47 @@
+{
+  "order_id": "303375361422",
+  "persona_id": "persona_027",
+  "store_id": "logistics_tracking",
+  "tracking_number": "303375361422",
+  "carrier": "FedEx",
+  "status": "Delivered",
+  "origin": "Indianapolis, IN",
+  "destination": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "estimated_delivery": "2026-03-11T03:04:04",
+  "actual_delivery": "2026-03-11T03:04:04",
+  "created_at": "2026-03-05T03:04:04",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Indianapolis, IN",
+      "timestamp": "2026-03-05T03:04:04"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Indianapolis, IN",
+      "timestamp": "2026-03-08T03:04:04"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Phoenix, AZ",
+      "location": "Phoenix, AZ",
+      "timestamp": "2026-03-10T03:04:04"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "123 Jamaica Plain Rd, Boston, MA 02130",
+      "timestamp": "2026-03-11T08:03:04"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Jamaica Plain Rd, Boston, MA 02130",
+      "timestamp": "2026-03-11T03:04:04"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

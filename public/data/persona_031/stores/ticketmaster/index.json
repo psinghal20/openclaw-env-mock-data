@@ -1,0 +1,123 @@
+{
+  "persona_id": "persona_031",
+  "store_id": "ticketmaster",
+  "store_name": "Ticketmaster",
+  "transaction_type": "ticketmaster_orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 5,
+    "total_spent": 1749.75,
+    "first_date": "2026-01-08",
+    "last_date": "2026-02-18"
+  },
+  "items": [
+    {
+      "order_id": "ORD055",
+      "display_name": "Nate Bargatze | Big Dumb Eyes Tour",
+      "description": "2 x Orchestra",
+      "status": "confirmed",
+      "total": 118.45,
+      "item_count": 2,
+      "created_at": "2026-02-18T16:30:00"
+    },
+    {
+      "order_id": "ORD052",
+      "display_name": "The Lion King",
+      "description": "4 x Orchestra",
+      "status": "confirmed",
+      "total": 400.95,
+      "item_count": 4,
+      "created_at": "2026-02-12T09:00:00"
+    },
+    {
+      "order_id": "ORD053",
+      "display_name": "Wicked",
+      "description": "2 x Orchestra",
+      "status": "confirmed",
+      "total": 178.45,
+      "item_count": 2,
+      "created_at": "2026-02-05T14:15:00"
+    },
+    {
+      "order_id": "ORD054",
+      "display_name": "Cirque du Soleil | Kooza",
+      "description": "4 x Premium Reserved",
+      "status": "confirmed",
+      "total": 650.95,
+      "item_count": 4,
+      "created_at": "2026-01-18T11:00:00"
+    },
+    {
+      "order_id": "ORD051",
+      "display_name": "Disney On Ice | Frozen & Friends",
+      "description": "4 x Premium Reserved",
+      "status": "confirmed",
+      "total": 400.95,
+      "item_count": 4,
+      "created_at": "2026-01-08T10:30:00"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "ticketmaster_orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 5,
+        "total_spent": 1749.75,
+        "first_date": "2026-01-08",
+        "last_date": "2026-02-18"
+      },
+      "items": [
+        {
+          "order_id": "ORD055",
+          "display_name": "Nate Bargatze | Big Dumb Eyes Tour",
+          "description": "2 x Orchestra",
+          "status": "confirmed",
+          "total": 118.45,
+          "item_count": 2,
+          "created_at": "2026-02-18T16:30:00"
+        },
+        {
+          "order_id": "ORD052",
+          "display_name": "The Lion King",
+          "description": "4 x Orchestra",
+          "status": "confirmed",
+          "total": 400.95,
+          "item_count": 4,
+          "created_at": "2026-02-12T09:00:00"
+        },
+        {
+          "order_id": "ORD053",
+          "display_name": "Wicked",
+          "description": "2 x Orchestra",
+          "status": "confirmed",
+          "total": 178.45,
+          "item_count": 2,
+          "created_at": "2026-02-05T14:15:00"
+        },
+        {
+          "order_id": "ORD054",
+          "display_name": "Cirque du Soleil | Kooza",
+          "description": "4 x Premium Reserved",
+          "status": "confirmed",
+          "total": 650.95,
+          "item_count": 4,
+          "created_at": "2026-01-18T11:00:00"
+        },
+        {
+          "order_id": "ORD051",
+          "display_name": "Disney On Ice | Frozen & Friends",
+          "description": "4 x Premium Reserved",
+          "status": "confirmed",
+          "total": 400.95,
+          "item_count": 4,
+          "created_at": "2026-01-08T10:30:00"
+        }
+      ]
+    }
+  ]
+}

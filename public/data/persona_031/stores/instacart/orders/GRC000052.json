@@ -1,0 +1,78 @@
+{
+  "order_id": "GRC000052",
+  "persona_id": "persona_031",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2025-12-15T08:24:44",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "prod_557",
+      "name": "Fresh Farms Frozen Shrimp",
+      "category": "Frozen",
+      "quantity": 3,
+      "price": 13.39,
+      "subtotal": 40.17
+    },
+    {
+      "product_id": "prod_214",
+      "name": "Fresh Farms Mascarpone",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 7.58,
+      "subtotal": 7.58
+    },
+    {
+      "product_id": "prod_422",
+      "name": "Farm Fresh Organic Tomato Paste",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 2.57,
+      "subtotal": 2.57
+    },
+    {
+      "product_id": "prod_331",
+      "name": "Organic Choice Lasagna Noodles",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 2.63,
+      "subtotal": 2.63
+    },
+    {
+      "product_id": "GRO-1726",
+      "name": "Driscoll's Fresh Coconut",
+      "category": "Produce",
+      "quantity": 2,
+      "price": 6.19,
+      "subtotal": 12.38
+    },
+    {
+      "product_id": "prod_629",
+      "name": "Golden Harvest Organic Lemonade",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 5.68,
+      "subtotal": 5.68
+    },
+    {
+      "product_id": "prod_319",
+      "name": "Farm Fresh Organic Deli Turkey",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 15.37,
+      "subtotal": 15.37
+    },
+    {
+      "product_id": "prod_465",
+      "name": "Premium Select Organic Canned Pineapple",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 3.95,
+      "subtotal": 3.95
+    }
+  ],
+  "total": 90.33,
+  "currency": "USD"
+}

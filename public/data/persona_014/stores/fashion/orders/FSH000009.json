@@ -1,0 +1,22 @@
+{
+  "order_id": "FSH000009",
+  "persona_id": "persona_014",
+  "store_id": "fashion",
+  "status": "delivered",
+  "created_at": "2026-01-24T09:37:52",
+  "shipped_at": "2026-01-25T09:37:52",
+  "delivered_at": "2026-01-29T09:37:52",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "prod_090",
+      "name": "Modern Muse Jersey Crop Top",
+      "category": "Tops",
+      "quantity": 1,
+      "price": 45.57,
+      "subtotal": 45.57
+    }
+  ],
+  "total": 45.57,
+  "currency": "USD"
+}

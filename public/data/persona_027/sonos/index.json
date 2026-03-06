@@ -1,0 +1,355 @@
+{
+  "persona_id": "persona_027",
+  "speakers": [
+    {
+      "room": "Living Room",
+      "model": "Sonos Five",
+      "volume": 35,
+      "state": "PLAYING",
+      "now_playing": {
+        "title": "Whiskey in the Jar",
+        "artist": "The Dubliners",
+        "source": "Spotify"
+      }
+    },
+    {
+      "room": "Kitchen",
+      "model": "Era 100",
+      "volume": 35,
+      "state": "PLAYING",
+      "now_playing": {
+        "title": "Whiskey in the Jar",
+        "artist": "The Dubliners",
+        "source": "Spotify"
+      }
+    },
+    {
+      "room": "Den",
+      "model": "Era 100",
+      "volume": 20,
+      "state": "IDLE"
+    }
+  ],
+  "groups": [
+    {
+      "coordinator": "Living Room",
+      "members": [
+        "Living Room",
+        "Kitchen"
+      ]
+    }
+  ],
+  "favorites": [
+    {
+      "index": 1,
+      "title": "Irish Traditional",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Whiskey in the Jar",
+          "artist": "The Dubliners",
+          "album": "The Definitive Collection",
+          "duration_seconds": 204
+        },
+        {
+          "title": "The Rocky Road to Dublin",
+          "artist": "The Chieftains",
+          "album": "The Essential Chieftains",
+          "duration_seconds": 188
+        },
+        {
+          "title": "Ride On",
+          "artist": "Christy Moore",
+          "album": "Ride On",
+          "duration_seconds": 264
+        },
+        {
+          "title": "The Wild Rover",
+          "artist": "The Clancy Brothers",
+          "album": "In Person at Carnegie Hall",
+          "duration_seconds": 197
+        },
+        {
+          "title": "Danny Boy",
+          "artist": "Celtic Thunder",
+          "album": "Heritage",
+          "duration_seconds": 252
+        },
+        {
+          "title": "Molly Malone",
+          "artist": "The Dubliners",
+          "album": "The Definitive Collection",
+          "duration_seconds": 178
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Pub Session Music",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Galway Girl",
+          "artist": "Steve Earle",
+          "album": "Transcendental Blues",
+          "duration_seconds": 175
+        },
+        {
+          "title": "Black Velvet Band",
+          "artist": "The Dubliners",
+          "album": "The Definitive Collection",
+          "duration_seconds": 212
+        },
+        {
+          "title": "The Parting Glass",
+          "artist": "The Clancy Brothers",
+          "album": "In Person at Carnegie Hall",
+          "duration_seconds": 195
+        },
+        {
+          "title": "Dirty Old Town",
+          "artist": "The Pogues",
+          "album": "Rum Sodomy & the Lash",
+          "duration_seconds": 221
+        },
+        {
+          "title": "Fields of Athenry",
+          "artist": "Paddy Reilly",
+          "album": "Irish Favorites",
+          "duration_seconds": 247
+        },
+        {
+          "title": "Star of the County Down",
+          "artist": "The High Kings",
+          "album": "The High Kings",
+          "duration_seconds": 183
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "WEEI Sports Radio",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    },
+    {
+      "index": 4,
+      "title": "Celtic Rock",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "I'm Shipping Up to Boston",
+          "artist": "Dropkick Murphys",
+          "album": "The Warrior's Code",
+          "duration_seconds": 155
+        },
+        {
+          "title": "Rose Tattoo",
+          "artist": "Dropkick Murphys",
+          "album": "Signed and Sealed in Blood",
+          "duration_seconds": 234
+        },
+        {
+          "title": "Drunken Lullabies",
+          "artist": "Flogging Molly",
+          "album": "Drunken Lullabies",
+          "duration_seconds": 210
+        },
+        {
+          "title": "What's Left of the Flag",
+          "artist": "Flogging Molly",
+          "album": "Within a Mile of Home",
+          "duration_seconds": 227
+        },
+        {
+          "title": "Kiss Me I'm Shitfaced",
+          "artist": "Dropkick Murphys",
+          "album": "Sing Loud, Sing Proud",
+          "duration_seconds": 185
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Classic Rock Boston",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "More Than a Feeling",
+          "artist": "Boston",
+          "album": "Boston",
+          "duration_seconds": 288
+        },
+        {
+          "title": "Peace of Mind",
+          "artist": "Boston",
+          "album": "Boston",
+          "duration_seconds": 305
+        },
+        {
+          "title": "Don't Look Back",
+          "artist": "Boston",
+          "album": "Don't Look Back",
+          "duration_seconds": 305
+        },
+        {
+          "title": "Foreplay/Long Time",
+          "artist": "Boston",
+          "album": "Boston",
+          "duration_seconds": 478
+        },
+        {
+          "title": "Dream On",
+          "artist": "Aerosmith",
+          "album": "Aerosmith",
+          "duration_seconds": 268
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "Red Sox Radio",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    },
+    {
+      "index": 7,
+      "title": "Dropkick Murphys Radio",
+      "type": "radio",
+      "source": "Spotify",
+      "track_count": 0
+    },
+    {
+      "index": 8,
+      "title": "Irish Rebel Songs",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Come Out Ye Black and Tans",
+          "artist": "The Wolfe Tones",
+          "album": "A Nation Once Again",
+          "duration_seconds": 193
+        },
+        {
+          "title": "Go On Home British Soldiers",
+          "artist": "The Wolfe Tones",
+          "album": "Celtic Symphony",
+          "duration_seconds": 207
+        },
+        {
+          "title": "A Nation Once Again",
+          "artist": "The Wolfe Tones",
+          "album": "A Nation Once Again",
+          "duration_seconds": 182
+        },
+        {
+          "title": "The Foggy Dew",
+          "artist": "Sin\u00e9ad O'Connor & The Chieftains",
+          "album": "Long Journey Home",
+          "duration_seconds": 260
+        },
+        {
+          "title": "Grace",
+          "artist": "The Wolfe Tones",
+          "album": "The Troubles",
+          "duration_seconds": 245
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "title": "Boston College Fight Songs",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "For Boston",
+          "artist": "Boston College Band",
+          "album": "College Fight Songs",
+          "duration_seconds": 95
+        },
+        {
+          "title": "Sweet Caroline",
+          "artist": "Neil Diamond",
+          "album": "Brother Love's Travelling Salvation Show",
+          "duration_seconds": 201
+        },
+        {
+          "title": "Tessie",
+          "artist": "Dropkick Murphys",
+          "album": "Tessie",
+          "duration_seconds": 183
+        },
+        {
+          "title": "Dirty Water",
+          "artist": "The Standells",
+          "album": "Dirty Water",
+          "duration_seconds": 163
+        },
+        {
+          "title": "Shipping Up to Boston",
+          "artist": "Dropkick Murphys",
+          "album": "The Warrior's Code",
+          "duration_seconds": 155
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "title": "Van Morrison Essentials",
+      "type": "artist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Brown Eyed Girl",
+          "artist": "Van Morrison",
+          "album": "Blowin' Your Mind!",
+          "duration_seconds": 183
+        },
+        {
+          "title": "Moondance",
+          "artist": "Van Morrison",
+          "album": "Moondance",
+          "duration_seconds": 275
+        },
+        {
+          "title": "Into the Mystic",
+          "artist": "Van Morrison",
+          "album": "Moondance",
+          "duration_seconds": 212
+        },
+        {
+          "title": "Gloria",
+          "artist": "Van Morrison",
+          "album": "Them",
+          "duration_seconds": 142
+        },
+        {
+          "title": "Have I Told You Lately",
+          "artist": "Van Morrison",
+          "album": "Avalon Sunset",
+          "duration_seconds": 237
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "speaker_count": 3,
+    "favorite_count": 10,
+    "group_count": 1
+  }
+}

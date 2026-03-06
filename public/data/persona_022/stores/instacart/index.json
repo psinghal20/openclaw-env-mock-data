@@ -1,0 +1,177 @@
+{
+  "persona_id": "persona_022",
+  "store_id": "instacart",
+  "store_name": "Instacart",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 9,
+    "total_spent": 572.31,
+    "first_date": "2025-11-25",
+    "last_date": "2026-02-06"
+  },
+  "items": [
+    {
+      "order_id": "GRC000038",
+      "status": "delivered",
+      "total": 33.55,
+      "item_count": 3,
+      "created_at": "2026-02-06T18:41:41",
+      "item_preview": "Driscoll's Fresh Ginger Root, Simply Good Vegetable Oil, ..."
+    },
+    {
+      "order_id": "GRC000041",
+      "status": "delivered",
+      "total": 22.53,
+      "item_count": 3,
+      "created_at": "2026-02-04T08:09:09",
+      "item_preview": "Mountain Fresh Paprika, Premium Select Organic Apples, ..."
+    },
+    {
+      "order_id": "GRC000040",
+      "status": "delivered",
+      "total": 74.62,
+      "item_count": 5,
+      "created_at": "2026-01-27T02:18:21",
+      "item_preview": "Green Valley Organic Deli Roast Beef, Farm Fresh Quinoa, ..."
+    },
+    {
+      "order_id": "GRC000034",
+      "status": "delivered",
+      "total": 45.95,
+      "item_count": 5,
+      "created_at": "2026-01-20T08:50:31",
+      "item_preview": "Fresh Express Lotus Root, Organic Valley Purple Potato, ..."
+    },
+    {
+      "order_id": "GRC000035",
+      "status": "delivered",
+      "total": 24.92,
+      "item_count": 5,
+      "created_at": "2026-01-19T07:18:39",
+      "item_preview": "Local Farm Fresh Dill, Mountain Fresh Hot Sauce, ..."
+    },
+    {
+      "order_id": "GRC000039",
+      "status": "delivered",
+      "total": 103.55,
+      "item_count": 8,
+      "created_at": "2026-01-16T06:15:27",
+      "item_preview": "Organic Valley Eggs Large Dozen, Perdue Fresh Oysters, ..."
+    },
+    {
+      "order_id": "GRC000037",
+      "status": "cancelled",
+      "total": 129.52,
+      "item_count": 8,
+      "created_at": "2026-01-14T20:17:53",
+      "item_preview": "Golden Harvest Organic Ice Cream Strawberry, Mountain Fresh Paprika, ..."
+    },
+    {
+      "order_id": "GRC000036",
+      "status": "delivered",
+      "total": 25.35,
+      "item_count": 3,
+      "created_at": "2025-12-24T15:49:23",
+      "item_preview": "Meadow Gold Organic Ground Pork, Mountain Fresh Tortilla Chips, ..."
+    },
+    {
+      "order_id": "GRC000033",
+      "status": "cancelled",
+      "total": 112.32,
+      "item_count": 10,
+      "created_at": "2025-11-25T13:20:00",
+      "item_preview": "Organic Valley Almond Milk Unsweetened, Farm Fresh Popsicles, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 9,
+        "total_spent": 572.31,
+        "first_date": "2025-11-25",
+        "last_date": "2026-02-06"
+      },
+      "items": [
+        {
+          "order_id": "GRC000038",
+          "status": "delivered",
+          "total": 33.55,
+          "item_count": 3,
+          "created_at": "2026-02-06T18:41:41",
+          "item_preview": "Driscoll's Fresh Ginger Root, Simply Good Vegetable Oil, ..."
+        },
+        {
+          "order_id": "GRC000041",
+          "status": "delivered",
+          "total": 22.53,
+          "item_count": 3,
+          "created_at": "2026-02-04T08:09:09",
+          "item_preview": "Mountain Fresh Paprika, Premium Select Organic Apples, ..."
+        },
+        {
+          "order_id": "GRC000040",
+          "status": "delivered",
+          "total": 74.62,
+          "item_count": 5,
+          "created_at": "2026-01-27T02:18:21",
+          "item_preview": "Green Valley Organic Deli Roast Beef, Farm Fresh Quinoa, ..."
+        },
+        {
+          "order_id": "GRC000034",
+          "status": "delivered",
+          "total": 45.95,
+          "item_count": 5,
+          "created_at": "2026-01-20T08:50:31",
+          "item_preview": "Fresh Express Lotus Root, Organic Valley Purple Potato, ..."
+        },
+        {
+          "order_id": "GRC000035",
+          "status": "delivered",
+          "total": 24.92,
+          "item_count": 5,
+          "created_at": "2026-01-19T07:18:39",
+          "item_preview": "Local Farm Fresh Dill, Mountain Fresh Hot Sauce, ..."
+        },
+        {
+          "order_id": "GRC000039",
+          "status": "delivered",
+          "total": 103.55,
+          "item_count": 8,
+          "created_at": "2026-01-16T06:15:27",
+          "item_preview": "Organic Valley Eggs Large Dozen, Perdue Fresh Oysters, ..."
+        },
+        {
+          "order_id": "GRC000037",
+          "status": "cancelled",
+          "total": 129.52,
+          "item_count": 8,
+          "created_at": "2026-01-14T20:17:53",
+          "item_preview": "Golden Harvest Organic Ice Cream Strawberry, Mountain Fresh Paprika, ..."
+        },
+        {
+          "order_id": "GRC000036",
+          "status": "delivered",
+          "total": 25.35,
+          "item_count": 3,
+          "created_at": "2025-12-24T15:49:23",
+          "item_preview": "Meadow Gold Organic Ground Pork, Mountain Fresh Tortilla Chips, ..."
+        },
+        {
+          "order_id": "GRC000033",
+          "status": "cancelled",
+          "total": 112.32,
+          "item_count": 10,
+          "created_at": "2025-11-25T13:20:00",
+          "item_preview": "Organic Valley Almond Milk Unsweetened, Farm Fresh Popsicles, ..."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000035",
+  "persona_id": "persona_013",
+  "store_id": "amazon",
+  "status": "cancelled",
+  "created_at": "2026-01-05T05:56:04",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "555 Community Center Rd, Houston, TX 77001",
+  "items": [
+    {
+      "product_id": "B0AMZN1206",
+      "name": "Rogue Monster Bands Set",
+      "category": "Sports & Outdoors",
+      "quantity": 1,
+      "price": 95.0,
+      "subtotal": 95.0
+    }
+  ],
+  "total": 95.0,
+  "currency": "USD"
+}

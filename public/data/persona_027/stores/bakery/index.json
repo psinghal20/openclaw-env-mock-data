@@ -1,0 +1,111 @@
+{
+  "persona_id": "persona_027",
+  "store_id": "bakery",
+  "store_name": "Bakery",
+  "transaction_type": "purchases",
+  "transaction_label": "purchases",
+  "has_cost": true,
+  "summary": {
+    "total_count": 8,
+    "total_spent": 161.92,
+    "first_date": "2025-11-02",
+    "last_date": "2026-03-03"
+  },
+  "items": [],
+  "categories": [
+    {
+      "id": "purchases",
+      "name": "Purchases",
+      "type": "purchases",
+      "label": "purchases",
+      "has_cost": true,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 37.92,
+        "first_date": "2025-12-26",
+        "last_date": "2026-03-03"
+      },
+      "items": [
+        {
+          "order_id": "PUR-21",
+          "status": "completed",
+          "total": 5.99,
+          "item_count": 1,
+          "created_at": "2026-03-03T09:37:42",
+          "item_preview": "Coffee Cake"
+        },
+        {
+          "order_id": "PUR-25",
+          "status": "completed",
+          "total": 7.47,
+          "item_count": 3,
+          "created_at": "2026-02-08T14:41:02",
+          "item_preview": "Shortbread Cookie"
+        },
+        {
+          "order_id": "PUR-22",
+          "status": "completed",
+          "total": 7.99,
+          "item_count": 1,
+          "created_at": "2026-01-11T01:44:48",
+          "item_preview": "Challah"
+        },
+        {
+          "order_id": "PUR-24",
+          "status": "completed",
+          "total": 2.49,
+          "item_count": 1,
+          "created_at": "2026-01-10T13:17:24",
+          "item_preview": "Plain Bagel"
+        },
+        {
+          "order_id": "PUR-26",
+          "status": "completed",
+          "total": 7.99,
+          "item_count": 1,
+          "created_at": "2025-12-31T18:40:36",
+          "item_preview": "Challah"
+        },
+        {
+          "order_id": "PUR-23",
+          "status": "completed",
+          "total": 5.99,
+          "item_count": 1,
+          "created_at": "2025-12-26T10:21:29",
+          "item_preview": "Coffee Cake"
+        }
+      ]
+    },
+    {
+      "id": "preorders",
+      "name": "Custom Cake Preorders",
+      "type": "preorders",
+      "label": "preorders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 2,
+        "total_spent": 124.0,
+        "first_date": "2025-11-02",
+        "last_date": "2026-01-31"
+      },
+      "items": [
+        {
+          "order_id": "PRE-9",
+          "status": "ready",
+          "total": 63.0,
+          "item_count": 1,
+          "created_at": "2026-01-31T16:13:16",
+          "item_preview": "Custom carrot 6-inch Cake"
+        },
+        {
+          "order_id": "PRE-8",
+          "status": "pending",
+          "total": 61.0,
+          "item_count": 1,
+          "created_at": "2025-11-02T14:40:20",
+          "item_preview": "Custom chocolate 6-inch Cake"
+        }
+      ]
+    }
+  ]
+}

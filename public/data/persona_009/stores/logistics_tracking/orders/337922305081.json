@@ -1,0 +1,47 @@
+{
+  "order_id": "337922305081",
+  "persona_id": "persona_009",
+  "store_id": "logistics_tracking",
+  "tracking_number": "337922305081",
+  "carrier": "FedEx",
+  "status": "Delivered",
+  "origin": "Dallas, TX",
+  "destination": "789 Veterans Blvd, Tampa, FL 33602",
+  "estimated_delivery": "2026-01-10T22:27:53",
+  "actual_delivery": "2026-01-10T22:27:53",
+  "created_at": "2026-01-06T22:27:53",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Dallas, TX",
+      "timestamp": "2026-01-06T22:27:53"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Dallas, TX",
+      "timestamp": "2026-01-08T22:27:53"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Phoenix, AZ",
+      "location": "Phoenix, AZ",
+      "timestamp": "2026-01-10T22:27:53"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "789 Veterans Blvd, Tampa, FL 33602",
+      "timestamp": "2026-01-10T08:07:53"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "789 Veterans Blvd, Tampa, FL 33602",
+      "timestamp": "2026-01-10T22:27:53"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

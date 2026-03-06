@@ -1,0 +1,22 @@
+{
+  "order_id": "TGT-000034",
+  "persona_id": "persona_013",
+  "store_id": "target",
+  "status": "delivered",
+  "created_at": "2025-12-17T15:09:32",
+  "shipped_at": "2025-12-19T15:09:32",
+  "delivered_at": "2025-12-22T15:09:32",
+  "shipping_address": "555 Community Center Rd, Houston, TX 77001",
+  "items": [
+    {
+      "product_id": "TGT00000202",
+      "name": "Product TGT00000202",
+      "category": "",
+      "quantity": 1,
+      "price": 24.53,
+      "subtotal": 24.53
+    }
+  ],
+  "total": 24.53,
+  "currency": "USD"
+}

@@ -1,0 +1,38 @@
+{
+  "order_id": "AMF000048",
+  "persona_id": "persona_014",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-02-04T03:13:54",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "af_1020",
+      "name": "Organic Valley Fresh Rosemary",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.04,
+      "subtotal": 2.04
+    },
+    {
+      "product_id": "af_697",
+      "name": "Nature's Best Organic Pretzels",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 6.52,
+      "subtotal": 6.52
+    },
+    {
+      "product_id": "af_882",
+      "name": "Quality First Organic Toilet Paper",
+      "category": "Household",
+      "quantity": 1,
+      "price": 22.07,
+      "subtotal": 22.07
+    }
+  ],
+  "total": 30.63,
+  "currency": "USD"
+}

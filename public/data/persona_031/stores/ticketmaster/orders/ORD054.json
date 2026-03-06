@@ -1,0 +1,23 @@
+{
+  "order_id": "ORD054",
+  "persona_id": "persona_031",
+  "store_id": "ticketmaster",
+  "type": "ticketmaster_order",
+  "status": "confirmed",
+  "created_at": "2026-01-18T11:00:00",
+  "confirmation_code": "TM-JM04C7",
+  "items": [
+    {
+      "product_id": "EVT085",
+      "name": "Cirque du Soleil | Kooza",
+      "event_date": "",
+      "venue": "",
+      "ticket_type": "Premium Reserved",
+      "quantity": 4,
+      "price": 162.74,
+      "subtotal": 650.95
+    }
+  ],
+  "total": 650.95,
+  "currency": "USD"
+}

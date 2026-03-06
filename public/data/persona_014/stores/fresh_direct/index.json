@@ -1,0 +1,145 @@
+{
+  "persona_id": "persona_014",
+  "store_id": "fresh_direct",
+  "store_name": "FreshDirect",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 7,
+    "total_spent": 228.58,
+    "first_date": "2025-11-18",
+    "last_date": "2026-02-27"
+  },
+  "items": [
+    {
+      "order_id": "FRD000024",
+      "status": "cancelled",
+      "total": 38.24,
+      "item_count": 3,
+      "created_at": "2026-02-27T13:40:08",
+      "item_preview": "Fresh Farms Organic Instant Coffee, Organic Choice Ginger, ..."
+    },
+    {
+      "order_id": "FRD000025",
+      "status": "delivered",
+      "total": 8.47,
+      "item_count": 3,
+      "created_at": "2026-01-29T04:29:11",
+      "item_preview": "Fresh Farms Apples, Farm Fresh Celery, ..."
+    },
+    {
+      "order_id": "FRD000023",
+      "status": "cancelled",
+      "total": 30.93,
+      "item_count": 3,
+      "created_at": "2026-01-22T12:54:52",
+      "item_preview": "Fresh Express Chanterelle Mushrooms, Sunrise Farms Organic Cucumber, ..."
+    },
+    {
+      "order_id": "FRD000026",
+      "status": "delivered",
+      "total": 23.72,
+      "item_count": 3,
+      "created_at": "2025-12-12T05:39:46",
+      "item_preview": "Local Farm Fresh Green Beans, Organic Valley Ghost Pepper, ..."
+    },
+    {
+      "order_id": "FRD000021",
+      "status": "cancelled",
+      "total": 42.78,
+      "item_count": 5,
+      "created_at": "2025-12-06T02:40:59",
+      "item_preview": "Driscoll's Fresh Leek, Fresh Farms Organic Pomegranate, ..."
+    },
+    {
+      "order_id": "FRD000027",
+      "status": "delivered",
+      "total": 52.29,
+      "item_count": 5,
+      "created_at": "2025-11-20T22:35:18",
+      "item_preview": "Fresh Express Chanterelle Mushrooms, Classic Kitchen Organic Papaya, ..."
+    },
+    {
+      "order_id": "FRD000022",
+      "status": "delivered",
+      "total": 32.15,
+      "item_count": 3,
+      "created_at": "2025-11-18T07:47:38",
+      "item_preview": "Farm Fresh Peaches, Local Farm Endive, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 7,
+        "total_spent": 228.58,
+        "first_date": "2025-11-18",
+        "last_date": "2026-02-27"
+      },
+      "items": [
+        {
+          "order_id": "FRD000024",
+          "status": "cancelled",
+          "total": 38.24,
+          "item_count": 3,
+          "created_at": "2026-02-27T13:40:08",
+          "item_preview": "Fresh Farms Organic Instant Coffee, Organic Choice Ginger, ..."
+        },
+        {
+          "order_id": "FRD000025",
+          "status": "delivered",
+          "total": 8.47,
+          "item_count": 3,
+          "created_at": "2026-01-29T04:29:11",
+          "item_preview": "Fresh Farms Apples, Farm Fresh Celery, ..."
+        },
+        {
+          "order_id": "FRD000023",
+          "status": "cancelled",
+          "total": 30.93,
+          "item_count": 3,
+          "created_at": "2026-01-22T12:54:52",
+          "item_preview": "Fresh Express Chanterelle Mushrooms, Sunrise Farms Organic Cucumber, ..."
+        },
+        {
+          "order_id": "FRD000026",
+          "status": "delivered",
+          "total": 23.72,
+          "item_count": 3,
+          "created_at": "2025-12-12T05:39:46",
+          "item_preview": "Local Farm Fresh Green Beans, Organic Valley Ghost Pepper, ..."
+        },
+        {
+          "order_id": "FRD000021",
+          "status": "cancelled",
+          "total": 42.78,
+          "item_count": 5,
+          "created_at": "2025-12-06T02:40:59",
+          "item_preview": "Driscoll's Fresh Leek, Fresh Farms Organic Pomegranate, ..."
+        },
+        {
+          "order_id": "FRD000027",
+          "status": "delivered",
+          "total": 52.29,
+          "item_count": 5,
+          "created_at": "2025-11-20T22:35:18",
+          "item_preview": "Fresh Express Chanterelle Mushrooms, Classic Kitchen Organic Papaya, ..."
+        },
+        {
+          "order_id": "FRD000022",
+          "status": "delivered",
+          "total": 32.15,
+          "item_count": 3,
+          "created_at": "2025-11-18T07:47:38",
+          "item_preview": "Farm Fresh Peaches, Local Farm Endive, ..."
+        }
+      ]
+    }
+  ]
+}

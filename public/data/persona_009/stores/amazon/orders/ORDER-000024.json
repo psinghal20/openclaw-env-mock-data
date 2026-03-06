@@ -1,0 +1,30 @@
+{
+  "order_id": "ORDER-000024",
+  "persona_id": "persona_009",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-02-03T11:53:11",
+  "shipped_at": "2026-02-05T11:53:11",
+  "delivered_at": "2026-02-09T11:53:11",
+  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+  "items": [
+    {
+      "product_id": "B0C7GJ346K",
+      "name": "Weber iGrill 2 Thermometer",
+      "category": "Patio Lawn Garden",
+      "quantity": 1,
+      "price": 79.99,
+      "subtotal": 79.99
+    },
+    {
+      "product_id": "B0BCGJ180K",
+      "name": "Rachio 3 Smart Sprinkler Controller 8-Zone",
+      "category": "Patio Lawn Garden",
+      "quantity": 1,
+      "price": 229.99,
+      "subtotal": 229.99
+    }
+  ],
+  "total": 309.98,
+  "currency": "USD"
+}

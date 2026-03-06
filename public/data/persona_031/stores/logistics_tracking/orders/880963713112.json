@@ -1,0 +1,47 @@
+{
+  "order_id": "880963713112",
+  "persona_id": "persona_031",
+  "store_id": "logistics_tracking",
+  "tracking_number": "880963713112",
+  "carrier": "FedEx",
+  "status": "Delivered",
+  "origin": "Louisville, KY",
+  "destination": "999 Suburban Lane, Phoenix, AZ 85001",
+  "estimated_delivery": "2026-01-09T05:13:20",
+  "actual_delivery": "2026-01-09T05:13:20",
+  "created_at": "2026-01-01T05:13:20",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Louisville, KY",
+      "timestamp": "2026-01-01T05:13:20"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Louisville, KY",
+      "timestamp": "2026-01-04T05:13:20"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Columbus, OH",
+      "location": "Columbus, OH",
+      "timestamp": "2026-01-05T05:13:20"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "999 Suburban Lane, Phoenix, AZ 85001",
+      "timestamp": "2026-01-09T08:30:20"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "999 Suburban Lane, Phoenix, AZ 85001",
+      "timestamp": "2026-01-09T05:13:20"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

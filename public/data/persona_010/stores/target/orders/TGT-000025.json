@@ -1,0 +1,30 @@
+{
+  "order_id": "TGT-000025",
+  "persona_id": "persona_010",
+  "store_id": "target",
+  "status": "shipped",
+  "created_at": "2026-03-06T02:41:12",
+  "shipped_at": "2026-03-09T02:41:12",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "TGT00002717",
+      "name": "Product TGT00002717",
+      "category": "",
+      "quantity": 1,
+      "price": 4.95,
+      "subtotal": 4.95
+    },
+    {
+      "product_id": "TGT00002857",
+      "name": "Product TGT00002857",
+      "category": "",
+      "quantity": 1,
+      "price": 6.01,
+      "subtotal": 6.01
+    }
+  ],
+  "total": 10.96,
+  "currency": "USD"
+}

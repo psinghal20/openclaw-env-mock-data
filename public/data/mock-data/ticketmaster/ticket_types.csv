@@ -1,0 +1,340 @@
+id,event_id,name,price,quantity_total,quantity_available,section
+TKT001,EVT001,General Admission,89.50,5000,1250,Floor GA
+TKT002,EVT001,Reserved Seating,179.00,8000,3200,Lower Bowl
+TKT003,EVT001,Premium Reserved,299.00,4000,1100,Club Level
+TKT004,EVT001,VIP Package,449.50,1500,320,VIP Suite
+TKT005,EVT002,General Admission,89.50,5000,850,Floor GA
+TKT006,EVT002,Reserved Seating,179.00,8000,2100,Lower Bowl
+TKT007,EVT002,Premium Reserved,299.00,4000,600,Club Level
+TKT008,EVT002,VIP Package,449.50,1500,180,VIP Suite
+TKT009,EVT003,General Admission,75.00,3000,1500,Floor GA
+TKT010,EVT003,Reserved Seating,149.00,6000,3200,Lower Level
+TKT011,EVT003,Premium Reserved,275.00,3500,1800,Club Level
+TKT012,EVT003,VIP Package,399.00,1200,450,VIP Suite
+TKT013,EVT004,General Admission,75.00,3000,320,Floor GA
+TKT014,EVT004,Reserved Seating,149.00,6000,680,Lower Level
+TKT015,EVT004,Premium Reserved,275.00,3500,210,Club Level
+TKT016,EVT004,VIP Package,399.00,1200,45,VIP Suite
+TKT017,EVT005,General Admission,65.00,2500,1400,Floor GA
+TKT018,EVT005,Reserved Seating,135.00,5000,2800,Lower Bowl
+TKT019,EVT005,Premium Reserved,199.00,2500,1200,Club Level
+TKT020,EVT005,VIP Package,275.00,800,350,VIP Suite
+TKT021,EVT006,General Admission,65.00,3000,1800,Floor GA
+TKT022,EVT006,Reserved Seating,135.00,6000,3500,Lower Bowl
+TKT023,EVT006,Premium Reserved,199.00,3000,1600,Club Level
+TKT024,EVT006,VIP Package,275.00,1000,480,VIP Suite
+TKT025,EVT007,General Admission,59.50,3000,1200,Floor GA
+TKT026,EVT007,Reserved Seating,129.00,6000,3000,Lower Level
+TKT027,EVT007,Premium Reserved,179.00,3500,1800,Club Level
+TKT028,EVT007,VIP Package,225.00,1200,500,VIP Suite
+TKT029,EVT008,General Admission,59.50,3000,350,Floor GA
+TKT030,EVT008,Reserved Seating,129.00,6000,800,Lower Level
+TKT031,EVT008,Premium Reserved,179.00,3500,250,Club Level
+TKT032,EVT008,VIP Package,225.00,1200,60,VIP Suite
+TKT033,EVT009,General Admission,69.00,2800,1600,Floor GA
+TKT034,EVT009,Reserved Seating,145.00,5500,3200,Lower Bowl
+TKT035,EVT009,Premium Reserved,249.00,3000,1800,Club Level
+TKT036,EVT009,VIP Package,350.00,1000,520,VIP Suite
+TKT037,EVT010,General Admission,79.00,3000,3000,Floor GA
+TKT038,EVT010,Reserved Seating,165.00,6000,6000,Lower Bowl
+TKT039,EVT010,Premium Reserved,245.00,3000,3000,Club Level
+TKT040,EVT010,VIP Package,325.00,1000,1000,VIP Suite
+TKT041,EVT011,General Admission,85.00,2500,1200,Floor GA
+TKT042,EVT011,Reserved Seating,195.00,5500,2800,Lower Level
+TKT043,EVT011,Premium Reserved,325.00,3000,1500,Club Level
+TKT044,EVT011,VIP Package,450.00,1000,380,VIP Suite
+TKT045,EVT012,General Admission,55.00,3000,1800,Floor GA
+TKT046,EVT012,Reserved Seating,135.00,6000,3600,Lower Bowl
+TKT047,EVT012,Premium Reserved,215.00,3000,1700,Club Level
+TKT048,EVT012,VIP Package,295.00,1000,520,VIP Suite
+TKT049,EVT013,General Admission,45.00,400,220,Floor GA
+TKT050,EVT013,Reserved Seating,95.00,800,450,Orchestra
+TKT051,EVT013,Premium Reserved,149.00,500,280,Mezzanine
+TKT052,EVT013,VIP Package,199.00,200,85,VIP Box
+TKT053,EVT014,General Admission,55.00,2000,1200,Amphitheater GA
+TKT054,EVT014,Reserved Seating,105.00,3500,2100,Reserved Rows
+TKT055,EVT014,Premium Reserved,145.00,2000,1100,Premium Rows
+TKT056,EVT014,VIP Package,175.00,500,250,VIP Terrace
+TKT057,EVT015,General Admission,49.50,2000,0,Amphitheater GA
+TKT058,EVT015,Reserved Seating,99.00,3500,0,Reserved Rows
+TKT059,EVT015,Premium Reserved,145.00,2000,0,Premium Rows
+TKT060,EVT015,VIP Package,185.00,500,0,VIP Terrace
+TKT061,EVT016,General Admission,49.50,4000,2200,Amphitheater GA
+TKT062,EVT016,Reserved Seating,99.00,8000,4800,Reserved Rows
+TKT063,EVT016,Premium Reserved,145.00,4000,2100,Premium Rows
+TKT064,EVT016,VIP Package,185.00,1000,520,VIP Terrace
+TKT065,EVT017,General Admission,59.00,3000,1700,Floor GA
+TKT066,EVT017,Reserved Seating,129.00,6000,3500,Lower Bowl
+TKT067,EVT017,Premium Reserved,189.00,3000,1600,Club Level
+TKT068,EVT017,VIP Package,249.00,1000,450,VIP Suite
+TKT069,EVT018,General Admission,65.00,3000,3000,Floor GA
+TKT070,EVT018,Reserved Seating,145.00,6000,6000,Lower Level
+TKT071,EVT018,Premium Reserved,225.00,3500,3500,Club Level
+TKT072,EVT018,VIP Package,295.00,1200,1200,VIP Suite
+TKT073,EVT019,General Admission,55.00,1000,580,Floor GA
+TKT074,EVT019,Reserved Seating,115.00,2000,1200,Orchestra
+TKT075,EVT019,Premium Reserved,159.00,1200,650,Mezzanine
+TKT076,EVT019,VIP Package,195.00,400,180,VIP Lounge
+TKT077,EVT020,General Admission,49.50,1000,0,Floor Standing
+TKT078,EVT020,Reserved Seating,109.00,2000,0,Orchestra
+TKT079,EVT020,Premium Reserved,159.00,1200,0,Mezzanine
+TKT080,EVT020,VIP Package,199.00,500,0,VIP Suite
+TKT081,EVT021,General Admission,49.50,800,450,Floor GA
+TKT082,EVT021,Reserved Seating,109.00,1500,850,Orchestra
+TKT083,EVT021,Premium Reserved,159.00,1000,520,Mezzanine
+TKT084,EVT021,VIP Package,199.00,400,180,VIP Box
+TKT085,EVT022,General Admission,45.00,400,0,Floor Standing
+TKT086,EVT022,Reserved Seating,89.00,600,0,Balcony
+TKT087,EVT022,VIP Package,149.00,200,0,VIP Lounge
+TKT088,EVT023,General Admission,45.00,1000,580,Floor GA
+TKT089,EVT023,Reserved Seating,89.00,2000,1200,Orchestra
+TKT090,EVT023,VIP Package,149.00,400,200,VIP Lounge
+TKT091,EVT024,General Admission,59.50,2000,1200,Amphitheater GA
+TKT092,EVT024,Reserved Seating,119.00,3500,2100,Reserved Rows
+TKT093,EVT024,Premium Reserved,179.00,2000,1100,Premium Rows
+TKT094,EVT024,VIP Package,225.00,500,250,VIP Terrace
+TKT095,EVT025,General Admission,59.50,4000,2500,Amphitheater GA
+TKT096,EVT025,Reserved Seating,119.00,8000,5200,Reserved Rows
+TKT097,EVT025,Premium Reserved,179.00,4000,2400,Premium Rows
+TKT098,EVT025,VIP Package,225.00,1000,580,VIP Terrace
+TKT099,EVT026,General Admission,75.00,1000,1000,Floor Standing
+TKT100,EVT026,Reserved Seating,149.00,2000,2000,Orchestra
+TKT101,EVT026,Premium Reserved,199.00,1200,1200,Mezzanine
+TKT102,EVT026,VIP Package,250.00,500,500,VIP Suite
+TKT103,EVT027,General Admission,65.00,5000,2800,Floor GA
+TKT104,EVT027,Reserved Seating,139.00,8000,4500,Lower Bowl
+TKT105,EVT027,Premium Reserved,215.00,4000,2200,Club Level
+TKT106,EVT027,VIP Package,275.00,1500,750,VIP Suite
+TKT107,EVT028,General Admission,55.00,5000,2800,Bleachers
+TKT108,EVT028,Reserved Seating,125.00,10000,5500,Grandstand
+TKT109,EVT028,Premium Reserved,189.00,5000,2600,Pavilion Box
+TKT110,EVT028,VIP Package,249.00,2000,950,Monster Seats
+TKT111,EVT029,General Admission,49.50,2000,1200,Floor GA
+TKT112,EVT029,Reserved Seating,99.00,4000,2500,Lower Bowl
+TKT113,EVT029,Premium Reserved,149.00,2500,1500,Club Level
+TKT114,EVT029,VIP Package,189.00,800,400,VIP Suite
+TKT115,EVT030,General Admission,89.50,5000,2500,Floor GA
+TKT116,EVT030,Reserved Seating,175.00,8000,4000,Lower Bowl
+TKT117,EVT030,Premium Reserved,265.00,4000,1800,Club Level
+TKT118,EVT030,VIP Package,350.00,1500,650,VIP Suite
+TKT119,EVT031,General Admission,45.00,2000,1200,Floor GA
+TKT120,EVT031,Reserved Seating,99.00,4000,2600,Lower Bowl
+TKT121,EVT031,Premium Reserved,149.00,2500,1500,Club Level
+TKT122,EVT031,VIP Package,195.00,800,400,VIP Suite
+TKT123,EVT032,General Admission,99.50,3000,3000,Floor GA
+TKT124,EVT032,Reserved Seating,225.00,6000,6000,Lower Level
+TKT125,EVT032,Premium Reserved,375.00,3500,3500,Club Level
+TKT126,EVT032,VIP Package,500.00,1200,1200,VIP Suite
+TKT127,EVT033,Reserved Seating,45.00,4000,2200,Upper Level
+TKT128,EVT033,Reserved Seating,125.00,5000,2800,Lower Level
+TKT129,EVT033,Premium Reserved,225.00,2500,1200,Premier Seats
+TKT130,EVT033,VIP Package,350.00,800,350,Courtside Club
+TKT131,EVT034,Reserved Seating,55.00,4000,2000,Upper Level
+TKT132,EVT034,Reserved Seating,145.00,5000,2500,Lower Level
+TKT133,EVT034,Premium Reserved,275.00,2500,1100,Premier Seats
+TKT134,EVT034,VIP Package,425.00,800,300,Courtside Club
+TKT135,EVT035,Reserved Seating,40.00,4000,2500,Upper Level
+TKT136,EVT035,Reserved Seating,115.00,5000,3000,Lower Level
+TKT137,EVT035,Premium Reserved,195.00,2500,1400,Premier Seats
+TKT138,EVT035,VIP Package,295.00,800,400,Courtside Club
+TKT139,EVT036,Reserved Seating,35.00,4000,2500,Upper Level
+TKT140,EVT036,Reserved Seating,105.00,5000,3200,Lower Level
+TKT141,EVT036,Premium Reserved,185.00,2500,1500,Premier Seats
+TKT142,EVT036,VIP Package,275.00,800,400,Courtside Club
+TKT143,EVT037,Reserved Seating,50.00,3000,1800,Upper Level
+TKT144,EVT037,Reserved Seating,135.00,4500,2500,Lower Level
+TKT145,EVT037,Premium Reserved,245.00,2000,1000,Premier Seats
+TKT146,EVT037,VIP Package,375.00,600,280,Courtside Club
+TKT147,EVT038,Reserved Seating,30.00,3500,2200,Upper Level
+TKT148,EVT038,Reserved Seating,95.00,5000,3200,Lower Level
+TKT149,EVT038,Premium Reserved,165.00,2500,1500,Premier Seats
+TKT150,EVT038,VIP Package,225.00,800,420,Courtside Club
+TKT151,EVT039,Reserved Seating,35.00,4000,2200,Upper Deck
+TKT152,EVT039,Reserved Seating,110.00,5000,2800,Field Level
+TKT153,EVT039,Premium Reserved,185.00,2500,1400,Champions Suite
+TKT154,EVT039,VIP Package,250.00,1000,520,Legends Seats
+TKT155,EVT040,Reserved Seating,35.00,4000,2400,Upper Deck
+TKT156,EVT040,Reserved Seating,110.00,5000,3000,Field Level
+TKT157,EVT040,Premium Reserved,185.00,2500,1500,Champions Suite
+TKT158,EVT040,VIP Package,250.00,1000,550,Legends Seats
+TKT159,EVT041,Reserved Seating,30.00,5000,3000,Upper Deck
+TKT160,EVT041,Reserved Seating,95.00,8000,4800,Grandstand
+TKT161,EVT041,Premium Reserved,165.00,3000,1800,Pavilion Box
+TKT162,EVT041,VIP Package,225.00,1500,850,Monster Seats
+TKT163,EVT042,Reserved Seating,30.00,5000,3200,Upper Deck
+TKT164,EVT042,Reserved Seating,95.00,8000,5000,Grandstand
+TKT165,EVT042,Premium Reserved,165.00,3000,1900,Pavilion Box
+TKT166,EVT042,VIP Package,225.00,1500,900,Monster Seats
+TKT167,EVT043,Reserved Seating,25.00,6000,3800,Upper Deck
+TKT168,EVT043,Reserved Seating,85.00,10000,6200,Lower Level
+TKT169,EVT043,Premium Reserved,145.00,4000,2500,Terrace Reserved
+TKT170,EVT043,VIP Package,195.00,1500,900,Wrigley Suite
+TKT171,EVT044,Reserved Seating,28.00,3000,1800,Upper Deck
+TKT172,EVT044,Reserved Seating,95.00,5000,3000,Lower Level
+TKT173,EVT044,Premium Reserved,155.00,2500,1500,Club Level
+TKT174,EVT044,VIP Package,210.00,1000,580,Crawford Boxes
+TKT175,EVT045,Reserved Seating,95.00,8000,4200,Upper Level
+TKT176,EVT045,Reserved Seating,225.00,12000,6000,Lower Level
+TKT177,EVT045,Premium Reserved,375.00,5000,2200,Club Level
+TKT178,EVT045,VIP Package,550.00,2000,800,Suite Level
+TKT179,EVT046,Reserved Seating,75.00,6000,3500,Upper Deck
+TKT180,EVT046,Reserved Seating,195.00,10000,5800,Lower Level
+TKT181,EVT046,Premium Reserved,325.00,4000,2100,Terrace Reserved
+TKT182,EVT046,VIP Package,425.00,1500,700,Wrigley Suite
+TKT183,EVT047,Reserved Seating,85.00,4000,4000,Upper Deck
+TKT184,EVT047,Reserved Seating,215.00,5000,5000,Field Level
+TKT185,EVT047,Premium Reserved,345.00,2500,2500,Champions Suite
+TKT186,EVT047,VIP Package,475.00,1000,1000,Legends Seats
+TKT187,EVT048,Reserved Seating,125.00,4000,4000,Upper Level
+TKT188,EVT048,Reserved Seating,285.00,5000,5000,Lower Level
+TKT189,EVT048,Premium Reserved,450.00,2500,2500,Premier Seats
+TKT190,EVT048,VIP Package,650.00,800,800,Courtside Club
+TKT191,EVT049,Reserved Seating,55.00,3000,1800,Upper Level
+TKT192,EVT049,Reserved Seating,135.00,4500,2500,Lower Level
+TKT193,EVT049,Premium Reserved,235.00,2000,1100,Premier Seats
+TKT194,EVT049,VIP Package,350.00,600,300,Courtside Club
+TKT195,EVT050,Reserved Seating,45.00,4000,0,Upper Deck
+TKT196,EVT050,Reserved Seating,130.00,5000,0,Field Level
+TKT197,EVT050,Premium Reserved,210.00,2500,0,Champions Suite
+TKT198,EVT050,VIP Package,300.00,1000,0,Legends Seats
+TKT199,EVT051,Reserved Seating,40.00,5000,380,Upper Deck
+TKT200,EVT051,Reserved Seating,110.00,8000,520,Grandstand
+TKT201,EVT051,Premium Reserved,195.00,3000,150,Pavilion Box
+TKT202,EVT051,VIP Package,275.00,1500,60,Monster Seats
+TKT203,EVT052,Reserved Seating,22.00,3000,2000,Upper Deck
+TKT204,EVT052,Reserved Seating,75.00,5000,3500,Lower Level
+TKT205,EVT052,Premium Reserved,125.00,2500,1800,Club Level
+TKT206,EVT052,VIP Package,175.00,1000,680,Crawford Boxes
+TKT207,EVT053,Reserved Seating,110.00,8000,4500,Upper Level
+TKT208,EVT053,Reserved Seating,250.00,12000,6800,Lower Level
+TKT209,EVT053,Premium Reserved,400.00,5000,2600,Club Level
+TKT210,EVT053,VIP Package,575.00,2000,950,Suite Level
+TKT211,EVT054,Reserved Seating,80.00,8000,8000,Upper Level
+TKT212,EVT054,Reserved Seating,185.00,12000,12000,Lower Level
+TKT213,EVT054,Premium Reserved,300.00,5000,5000,Club Level
+TKT214,EVT054,VIP Package,400.00,2000,2000,Suite Level
+TKT215,EVT055,Reserved Seating,45.00,3500,3500,Upper Level
+TKT216,EVT055,Reserved Seating,125.00,5000,5000,Lower Level
+TKT217,EVT055,Premium Reserved,225.00,2500,2500,Premier Seats
+TKT218,EVT055,VIP Package,325.00,800,800,Courtside Club
+TKT219,EVT056,Orchestra,149.00,1200,650,Orchestra
+TKT220,EVT056,Mezzanine,199.00,1000,520,Front Mezzanine
+TKT221,EVT056,Premium Reserved,299.00,800,380,Rear Mezzanine
+TKT222,EVT056,VIP Package,399.00,400,150,VIP Box
+TKT223,EVT057,Orchestra,149.00,1200,580,Orchestra
+TKT224,EVT057,Mezzanine,199.00,1000,450,Front Mezzanine
+TKT225,EVT057,Premium Reserved,299.00,800,350,Rear Mezzanine
+TKT226,EVT057,VIP Package,399.00,400,120,VIP Box
+TKT227,EVT058,Orchestra,149.00,1200,700,Orchestra
+TKT228,EVT058,Mezzanine,199.00,1000,580,Front Mezzanine
+TKT229,EVT058,Premium Reserved,299.00,800,420,Rear Mezzanine
+TKT230,EVT058,VIP Package,399.00,400,180,VIP Box
+TKT231,EVT059,Orchestra,149.00,1200,180,Orchestra
+TKT232,EVT059,Mezzanine,199.00,1000,120,Front Mezzanine
+TKT233,EVT059,Premium Reserved,299.00,800,65,Rear Mezzanine
+TKT234,EVT059,VIP Package,399.00,400,20,VIP Box
+TKT235,EVT060,Orchestra,69.00,800,450,Orchestra
+TKT236,EVT060,Mezzanine,129.00,700,400,Front Mezzanine
+TKT237,EVT060,Premium Reserved,219.00,500,280,Rear Mezzanine
+TKT238,EVT060,VIP Package,299.00,250,120,VIP Box
+TKT239,EVT061,Orchestra,69.00,800,420,Orchestra
+TKT240,EVT061,Mezzanine,129.00,700,380,Front Mezzanine
+TKT241,EVT061,Premium Reserved,219.00,500,260,Rear Mezzanine
+TKT242,EVT061,VIP Package,299.00,250,100,VIP Box
+TKT243,EVT062,Orchestra,79.00,1200,680,Orchestra
+TKT244,EVT062,Mezzanine,149.00,1000,580,Front Mezzanine
+TKT245,EVT062,Premium Reserved,249.00,800,450,Rear Mezzanine
+TKT246,EVT062,VIP Package,349.00,400,200,VIP Box
+TKT247,EVT063,Orchestra,79.00,1200,700,Orchestra
+TKT248,EVT063,Mezzanine,149.00,1000,600,Front Mezzanine
+TKT249,EVT063,Premium Reserved,245.00,800,450,Rear Mezzanine
+TKT250,EVT063,VIP Package,325.00,400,200,VIP Box
+TKT251,EVT064,Orchestra,79.00,1200,650,Orchestra
+TKT252,EVT064,Mezzanine,149.00,1000,550,Front Mezzanine
+TKT253,EVT064,Premium Reserved,245.00,800,420,Rear Mezzanine
+TKT254,EVT064,VIP Package,325.00,400,180,VIP Box
+TKT255,EVT065,Orchestra,69.00,800,480,Orchestra
+TKT256,EVT065,Mezzanine,129.00,700,420,Front Mezzanine
+TKT257,EVT065,Premium Reserved,219.00,500,300,Rear Mezzanine
+TKT258,EVT065,VIP Package,299.00,250,130,VIP Box
+TKT259,EVT066,Orchestra,49.00,500,280,Orchestra
+TKT260,EVT066,Mezzanine,89.00,400,220,Balcony
+TKT261,EVT066,VIP Package,175.00,200,90,VIP Box
+TKT262,EVT067,Orchestra,49.00,500,250,Orchestra
+TKT263,EVT067,Mezzanine,89.00,400,200,Balcony
+TKT264,EVT067,VIP Package,175.00,200,80,VIP Box
+TKT265,EVT068,Orchestra,55.00,1000,600,Orchestra
+TKT266,EVT068,Mezzanine,99.00,800,480,Mezzanine
+TKT267,EVT068,VIP Package,189.00,400,200,VIP Lounge
+TKT268,EVT069,Orchestra,89.00,500,500,Orchestra
+TKT269,EVT069,Mezzanine,169.00,400,400,Balcony
+TKT270,EVT069,VIP Package,375.00,200,200,VIP Box
+TKT271,EVT070,Orchestra,65.00,500,500,Orchestra
+TKT272,EVT070,Mezzanine,129.00,400,400,Balcony
+TKT273,EVT070,VIP Package,279.00,200,200,VIP Box
+TKT274,EVT071,Orchestra,55.00,1200,680,Orchestra
+TKT275,EVT071,Mezzanine,99.00,1000,550,Mezzanine
+TKT276,EVT071,VIP Package,149.00,500,250,VIP Suite
+TKT277,EVT072,Orchestra,55.00,1200,0,Orchestra
+TKT278,EVT072,Mezzanine,99.00,1000,0,Mezzanine
+TKT279,EVT072,VIP Package,149.00,500,0,VIP Suite
+TKT280,EVT073,General Admission,49.50,1000,580,Floor GA
+TKT281,EVT073,Reserved Seating,89.00,2000,1200,Orchestra
+TKT282,EVT073,VIP Package,135.00,400,200,VIP Lounge
+TKT283,EVT074,Orchestra,45.00,500,300,Orchestra
+TKT284,EVT074,Mezzanine,79.00,400,250,Balcony
+TKT285,EVT074,VIP Package,125.00,200,100,VIP Box
+TKT286,EVT075,Orchestra,45.00,800,500,Orchestra
+TKT287,EVT075,Mezzanine,79.00,700,420,Mezzanine
+TKT288,EVT075,VIP Package,125.00,350,180,VIP Box
+TKT289,EVT076,General Admission,49.50,2000,1200,Floor GA
+TKT290,EVT076,Reserved Seating,99.00,4000,2500,Lower Bowl
+TKT291,EVT076,VIP Package,175.00,800,400,VIP Suite
+TKT292,EVT077,General Admission,59.00,400,220,Floor Standing
+TKT293,EVT077,Reserved Seating,115.00,600,350,Balcony
+TKT294,EVT077,VIP Package,185.00,200,100,VIP Lounge
+TKT295,EVT078,General Admission,45.00,1000,600,Floor GA
+TKT296,EVT078,Reserved Seating,85.00,2000,1300,Orchestra
+TKT297,EVT078,VIP Package,125.00,400,220,VIP Lounge
+TKT298,EVT079,General Admission,55.00,3000,1800,Floor GA
+TKT299,EVT079,Reserved Seating,99.00,6000,3800,Lower Bowl
+TKT300,EVT079,VIP Package,149.00,1000,550,VIP Suite
+TKT301,EVT080,General Admission,49.50,800,800,Floor GA
+TKT302,EVT080,Reserved Seating,89.00,1500,1500,Orchestra
+TKT303,EVT080,VIP Package,135.00,400,400,VIP Box
+TKT304,EVT081,General Admission,25.00,3000,1800,General Seating
+TKT305,EVT081,Reserved Seating,55.00,6000,3500,Lower Level
+TKT306,EVT081,Premium Reserved,79.00,2000,1100,Floor Seats
+TKT307,EVT081,VIP Package,95.00,800,400,VIP Experience
+TKT308,EVT082,General Admission,25.00,3000,1600,General Seating
+TKT309,EVT082,Reserved Seating,55.00,6000,3200,Lower Level
+TKT310,EVT082,Premium Reserved,79.00,2000,1000,Floor Seats
+TKT311,EVT082,VIP Package,95.00,800,350,VIP Experience
+TKT312,EVT083,General Admission,25.00,3000,2000,General Seating
+TKT313,EVT083,Reserved Seating,55.00,6000,3800,Lower Level
+TKT314,EVT083,Premium Reserved,79.00,2000,1200,Floor Seats
+TKT315,EVT083,VIP Package,95.00,800,450,VIP Experience
+TKT316,EVT084,Reserved Seating,69.00,3000,1800,Standard
+TKT317,EVT084,Premium Reserved,129.00,2000,1100,Premium
+TKT318,EVT084,VIP Package,195.00,800,400,VIP Experience
+TKT319,EVT085,Reserved Seating,69.00,3000,2000,Standard
+TKT320,EVT085,Premium Reserved,129.00,2000,1200,Premium
+TKT321,EVT085,VIP Package,195.00,800,450,VIP Experience
+TKT322,EVT086,General Admission,25.00,3000,1800,General Seating
+TKT323,EVT086,Reserved Seating,49.00,5000,3000,Lower Level
+TKT324,EVT086,Premium Reserved,69.00,2000,1200,Floor Seats
+TKT325,EVT086,VIP Package,89.00,800,420,VIP Experience
+TKT326,EVT087,General Admission,25.00,3000,450,General Seating
+TKT327,EVT087,Reserved Seating,49.00,5000,620,Lower Level
+TKT328,EVT087,Premium Reserved,69.00,2000,180,Floor Seats
+TKT329,EVT087,VIP Package,89.00,800,55,VIP Experience
+TKT330,EVT088,Reserved Seating,75.00,1200,700,Orchestra
+TKT331,EVT088,Premium Reserved,145.00,1000,580,Front Mezzanine
+TKT332,EVT088,VIP Package,225.00,500,280,VIP Suite
+TKT333,EVT089,Reserved Seating,75.00,1200,750,Orchestra
+TKT334,EVT089,Premium Reserved,145.00,1000,620,Front Mezzanine
+TKT335,EVT089,VIP Package,225.00,500,300,VIP Suite
+TKT336,EVT090,General Admission,25.00,3000,3000,General Seating
+TKT337,EVT090,Reserved Seating,49.00,5000,5000,Lower Level
+TKT338,EVT090,Premium Reserved,69.00,2000,2000,Floor Seats
+TKT339,EVT090,VIP Package,89.00,800,800,VIP Experience

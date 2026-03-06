@@ -1,0 +1,80 @@
+{
+  "persona_id": "USR001",
+  "store_id": "florist",
+  "store_name": "Florist",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 4,
+    "total_spent": 442.92,
+    "first_date": "2025-11-10",
+    "last_date": "2026-02-12"
+  },
+  "items": [],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 3,
+        "total_spent": 372.93,
+        "first_date": "2025-11-10",
+        "last_date": "2026-02-12"
+      },
+      "items": [
+        {
+          "order_id": "1",
+          "status": "delivered",
+          "total": 169.98,
+          "item_count": 1,
+          "created_at": "2026-02-12T05:06:43",
+          "item_preview": "Sympathy Wreath Mixed"
+        },
+        {
+          "order_id": "2",
+          "status": "delivered",
+          "total": 122.97,
+          "item_count": 3,
+          "created_at": "2026-01-14T13:36:04",
+          "item_preview": "Modern Minimalist, Wine - Pinot Noir, ..."
+        },
+        {
+          "order_id": "3",
+          "status": "delivered",
+          "total": 79.98,
+          "item_count": 1,
+          "created_at": "2025-11-10T21:49:13",
+          "item_preview": "Mixed Flower Basket"
+        }
+      ]
+    },
+    {
+      "id": "subscriptions",
+      "name": "Subscriptions",
+      "type": "subscriptions",
+      "label": "subscriptions",
+      "has_cost": true,
+      "summary": {
+        "total_count": 1,
+        "total_spent": 69.99,
+        "first_date": "2026-01-05",
+        "last_date": "2026-01-05"
+      },
+      "items": [
+        {
+          "order_id": "SUB-1",
+          "display_name": "Weekly Premium",
+          "description": "Weekly \u00b7 Roses Only",
+          "status": "paused",
+          "total": 69.99,
+          "item_count": 1,
+          "created_at": "2026-01-05T18:39:11"
+        }
+      ]
+    }
+  ]
+}

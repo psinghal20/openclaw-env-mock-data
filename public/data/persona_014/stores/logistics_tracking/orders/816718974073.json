@@ -1,0 +1,47 @@
+{
+  "order_id": "816718974073",
+  "persona_id": "persona_014",
+  "store_id": "logistics_tracking",
+  "tracking_number": "816718974073",
+  "carrier": "FedEx",
+  "status": "Delivered",
+  "origin": "Indianapolis, IN",
+  "destination": "888 Design District Ln, San Francisco, CA 94102",
+  "estimated_delivery": "2025-12-16T17:29:59",
+  "actual_delivery": "2025-12-16T17:29:59",
+  "created_at": "2025-12-08T17:29:59",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Indianapolis, IN",
+      "timestamp": "2025-12-08T17:29:59"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Indianapolis, IN",
+      "timestamp": "2025-12-11T17:29:59"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Columbus, OH",
+      "location": "Columbus, OH",
+      "timestamp": "2025-12-12T17:29:59"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "888 Design District Ln, San Francisco, CA 94102",
+      "timestamp": "2025-12-16T08:06:59"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "888 Design District Ln, San Francisco, CA 94102",
+      "timestamp": "2025-12-16T17:29:59"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

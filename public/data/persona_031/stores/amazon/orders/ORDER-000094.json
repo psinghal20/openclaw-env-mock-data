@@ -1,0 +1,30 @@
+{
+  "order_id": "ORDER-000094",
+  "persona_id": "persona_031",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-02-01T14:19:09",
+  "shipped_at": "2026-02-02T14:19:09",
+  "delivered_at": "2026-02-07T14:19:09",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "B0TOYS0057",
+      "name": "Smart Games Smart Games Castle Logix",
+      "category": "Toys & Games",
+      "quantity": 1,
+      "price": 34.57,
+      "subtotal": 34.57
+    },
+    {
+      "product_id": "B075056916",
+      "name": "Hamilton Beach Stack & Snap Food Processor",
+      "category": "Home & Kitchen",
+      "quantity": 1,
+      "price": 48.2,
+      "subtotal": 48.2
+    }
+  ],
+  "total": 82.77,
+  "currency": "USD"
+}

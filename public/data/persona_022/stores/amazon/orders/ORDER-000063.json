@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000063",
+  "persona_id": "persona_022",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-12-06T18:55:39",
+  "shipped_at": "2025-12-08T18:55:39",
+  "delivered_at": "2025-12-12T18:55:39",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "B0BOOK0107",
+      "name": "Gardens of the Moon by Steven Erikson",
+      "category": "Books",
+      "quantity": 1,
+      "price": 17.59,
+      "subtotal": 17.59
+    }
+  ],
+  "total": 17.59,
+  "currency": "USD"
+}

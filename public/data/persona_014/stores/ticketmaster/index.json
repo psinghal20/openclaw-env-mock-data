@@ -1,0 +1,105 @@
+{
+  "persona_id": "persona_014",
+  "store_id": "ticketmaster",
+  "store_name": "Ticketmaster",
+  "transaction_type": "ticketmaster_orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 4,
+    "total_spent": 2128.8,
+    "first_date": "2026-01-18",
+    "last_date": "2026-02-05"
+  },
+  "items": [
+    {
+      "order_id": "ORD033",
+      "display_name": "Beyonce | Renaissance World Tour",
+      "description": "2 x Premium Reserved",
+      "status": "confirmed",
+      "total": 693.45,
+      "item_count": 2,
+      "created_at": "2026-02-05T11:15:00"
+    },
+    {
+      "order_id": "ORD032",
+      "display_name": "Six The Musical",
+      "description": "2 x Mezzanine",
+      "status": "confirmed",
+      "total": 228.45,
+      "item_count": 2,
+      "created_at": "2026-01-25T14:00:00"
+    },
+    {
+      "order_id": "ORD031",
+      "display_name": "Billie Eilish | Hit Me Hard and Soft Tour",
+      "description": "2 x Premium Reserved",
+      "status": "confirmed",
+      "total": 453.45,
+      "item_count": 2,
+      "created_at": "2026-01-22T10:30:00"
+    },
+    {
+      "order_id": "ORD030",
+      "display_name": "Taylor Swift | The Eras Tour",
+      "description": "2 x Premium Reserved",
+      "status": "confirmed",
+      "total": 753.45,
+      "item_count": 2,
+      "created_at": "2026-01-18T09:00:00"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "ticketmaster_orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 4,
+        "total_spent": 2128.8,
+        "first_date": "2026-01-18",
+        "last_date": "2026-02-05"
+      },
+      "items": [
+        {
+          "order_id": "ORD033",
+          "display_name": "Beyonce | Renaissance World Tour",
+          "description": "2 x Premium Reserved",
+          "status": "confirmed",
+          "total": 693.45,
+          "item_count": 2,
+          "created_at": "2026-02-05T11:15:00"
+        },
+        {
+          "order_id": "ORD032",
+          "display_name": "Six The Musical",
+          "description": "2 x Mezzanine",
+          "status": "confirmed",
+          "total": 228.45,
+          "item_count": 2,
+          "created_at": "2026-01-25T14:00:00"
+        },
+        {
+          "order_id": "ORD031",
+          "display_name": "Billie Eilish | Hit Me Hard and Soft Tour",
+          "description": "2 x Premium Reserved",
+          "status": "confirmed",
+          "total": 453.45,
+          "item_count": 2,
+          "created_at": "2026-01-22T10:30:00"
+        },
+        {
+          "order_id": "ORD030",
+          "display_name": "Taylor Swift | The Eras Tour",
+          "description": "2 x Premium Reserved",
+          "status": "confirmed",
+          "total": 753.45,
+          "item_count": 2,
+          "created_at": "2026-01-18T09:00:00"
+        }
+      ]
+    }
+  ]
+}

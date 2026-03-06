@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC5766618738",
+  "persona_id": "persona_022",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC5766618738",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Indianapolis, IN",
+  "destination": "444 Polish Hill St, Philadelphia, PA 19123",
+  "estimated_delivery": "2026-02-05",
+  "actual_delivery": "2026-02-05",
+  "created_at": "2026-02-04T08:09:09",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Indianapolis, IN",
+      "timestamp": "2026-02-04T08:09:09"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Indianapolis, IN",
+      "timestamp": "2026-02-05T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "444 Polish Hill St, Philadelphia, PA 19123",
+      "timestamp": "2026-02-05T16:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

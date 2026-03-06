@@ -1,0 +1,78 @@
+{
+  "order_id": "AMF000011",
+  "persona_id": "USR001",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-12-13T23:44:15",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "af_742",
+      "name": "Fresh Farms Salsa",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 4.45,
+      "subtotal": 4.45
+    },
+    {
+      "product_id": "af_099",
+      "name": "Organic Choice Celery",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.34,
+      "subtotal": 2.34
+    },
+    {
+      "product_id": "af_963",
+      "name": "Fresh Farms Dog Treats",
+      "category": "Pet",
+      "quantity": 1,
+      "price": 9.97,
+      "subtotal": 9.97
+    },
+    {
+      "product_id": "af_1723",
+      "name": "Organic Valley Fresh Pineapple",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.99,
+      "subtotal": 2.99
+    },
+    {
+      "product_id": "af_1650",
+      "name": "Organic Valley White Onion",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 9.74,
+      "subtotal": 9.74
+    },
+    {
+      "product_id": "af_485",
+      "name": "Sunrise Farms Organic English Muffins",
+      "category": "Bakery",
+      "quantity": 1,
+      "price": 3.91,
+      "subtotal": 3.91
+    },
+    {
+      "product_id": "af_453",
+      "name": "Farm Fresh Lentils",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 2.3,
+      "subtotal": 2.3
+    },
+    {
+      "product_id": "af_894",
+      "name": "Quality First Organic Dishwasher Pods",
+      "category": "Household",
+      "quantity": 1,
+      "price": 13.87,
+      "subtotal": 13.87
+    }
+  ],
+  "total": 49.57,
+  "currency": "USD"
+}

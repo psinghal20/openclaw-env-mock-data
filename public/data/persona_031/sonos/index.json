@@ -1,0 +1,379 @@
+{
+  "persona_id": "persona_031",
+  "speakers": [
+    {
+      "room": "Kitchen",
+      "model": "Era 100",
+      "volume": 30,
+      "state": "PLAYING",
+      "now_playing": {
+        "title": "Flowers",
+        "artist": "Miley Cyrus",
+        "source": "Spotify"
+      }
+    },
+    {
+      "room": "Living Room",
+      "model": "Sonos Beam",
+      "volume": 15,
+      "state": "STOPPED"
+    },
+    {
+      "room": "Kids Room",
+      "model": "Era 100",
+      "volume": 25,
+      "state": "PLAYING",
+      "now_playing": {
+        "title": "Let It Go",
+        "artist": "Idina Menzel",
+        "source": "Spotify"
+      }
+    }
+  ],
+  "groups": [],
+  "favorites": [
+    {
+      "index": 1,
+      "title": "Top 40 Pop",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Flowers",
+          "artist": "Miley Cyrus",
+          "album": "Endless Summer Vacation",
+          "duration_seconds": 200
+        },
+        {
+          "title": "Anti-Hero",
+          "artist": "Taylor Swift",
+          "album": "Midnights",
+          "duration_seconds": 200
+        },
+        {
+          "title": "As It Was",
+          "artist": "Harry Styles",
+          "album": "Harry's House",
+          "duration_seconds": 167
+        },
+        {
+          "title": "Levitating",
+          "artist": "Dua Lipa",
+          "album": "Future Nostalgia",
+          "duration_seconds": 203
+        },
+        {
+          "title": "Good 4 U",
+          "artist": "Olivia Rodrigo",
+          "album": "SOUR",
+          "duration_seconds": 178
+        },
+        {
+          "title": "Blinding Lights",
+          "artist": "The Weeknd",
+          "album": "After Hours",
+          "duration_seconds": 200
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Disney Hits",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Let It Go",
+          "artist": "Idina Menzel",
+          "album": "Frozen Soundtrack",
+          "duration_seconds": 224
+        },
+        {
+          "title": "How Far I'll Go",
+          "artist": "Auli'i Cravalho",
+          "album": "Moana Soundtrack",
+          "duration_seconds": 175
+        },
+        {
+          "title": "A Whole New World",
+          "artist": "Peabo Bryson & Regina Belle",
+          "album": "Aladdin Soundtrack",
+          "duration_seconds": 232
+        },
+        {
+          "title": "Under the Sea",
+          "artist": "Samuel E. Wright",
+          "album": "The Little Mermaid Soundtrack",
+          "duration_seconds": 193
+        },
+        {
+          "title": "You're Welcome",
+          "artist": "Dwayne Johnson",
+          "album": "Moana Soundtrack",
+          "duration_seconds": 170
+        },
+        {
+          "title": "We Don't Talk About Bruno",
+          "artist": "Encanto Cast",
+          "album": "Encanto Soundtrack",
+          "duration_seconds": 216
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Kids' Favorites",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Baby Shark",
+          "artist": "Pinkfong",
+          "album": "Baby Shark",
+          "duration_seconds": 120
+        },
+        {
+          "title": "Old MacDonald Had a Farm",
+          "artist": "Super Simple Songs",
+          "album": "Kids' Songs",
+          "duration_seconds": 150
+        },
+        {
+          "title": "The Wheels on the Bus",
+          "artist": "Super Simple Songs",
+          "album": "Kids' Songs",
+          "duration_seconds": 168
+        },
+        {
+          "title": "If You're Happy and You Know It",
+          "artist": "Super Simple Songs",
+          "album": "Kids' Songs",
+          "duration_seconds": 135
+        },
+        {
+          "title": "Twinkle Twinkle Little Star",
+          "artist": "Super Simple Songs",
+          "album": "Kids' Songs",
+          "duration_seconds": 142
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Parenting Podcasts",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    },
+    {
+      "index": 5,
+      "title": "True Crime Podcasts",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    },
+    {
+      "index": 6,
+      "title": "Relaxing Evening",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Clair de Lune",
+          "artist": "Claude Debussy",
+          "album": "Suite bergamasque",
+          "duration_seconds": 303
+        },
+        {
+          "title": "River Flows in You",
+          "artist": "Yiruma",
+          "album": "First Love",
+          "duration_seconds": 194
+        },
+        {
+          "title": "Nuvole Bianche",
+          "artist": "Ludovico Einaudi",
+          "album": "Una Mattina",
+          "duration_seconds": 348
+        },
+        {
+          "title": "Comptine d'un autre \u00e9t\u00e9",
+          "artist": "Yann Tiersen",
+          "album": "Am\u00e9lie OST",
+          "duration_seconds": 133
+        },
+        {
+          "title": "Experience",
+          "artist": "Ludovico Einaudi",
+          "album": "In a Time Lapse",
+          "duration_seconds": 315
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Morning Energy",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Walking on Sunshine",
+          "artist": "Katrina and the Waves",
+          "album": "Walking on Sunshine",
+          "duration_seconds": 239
+        },
+        {
+          "title": "Happy",
+          "artist": "Pharrell Williams",
+          "album": "G I R L",
+          "duration_seconds": 233
+        },
+        {
+          "title": "Good as Hell",
+          "artist": "Lizzo",
+          "album": "Cuz I Love You",
+          "duration_seconds": 161
+        },
+        {
+          "title": "Uptown Funk",
+          "artist": "Bruno Mars",
+          "album": "Uptown Special",
+          "duration_seconds": 270
+        },
+        {
+          "title": "September",
+          "artist": "Earth, Wind & Fire",
+          "album": "The Best of Earth, Wind & Fire",
+          "duration_seconds": 215
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "title": "Family Dance Party",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Shake It Off",
+          "artist": "Taylor Swift",
+          "album": "1989",
+          "duration_seconds": 219
+        },
+        {
+          "title": "Can't Stop the Feeling!",
+          "artist": "Justin Timberlake",
+          "album": "Trolls OST",
+          "duration_seconds": 236
+        },
+        {
+          "title": "Happy",
+          "artist": "Pharrell Williams",
+          "album": "G I R L",
+          "duration_seconds": 233
+        },
+        {
+          "title": "Dance Monkey",
+          "artist": "Tones and I",
+          "album": "The Kids Are Coming",
+          "duration_seconds": 210
+        },
+        {
+          "title": "I Gotta Feeling",
+          "artist": "The Black Eyed Peas",
+          "album": "The E.N.D.",
+          "duration_seconds": 289
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "title": "Lullabies for Bedtime",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Twinkle Twinkle Little Star (Lullaby)",
+          "artist": "Rockabye Baby!",
+          "album": "Lullaby Renditions",
+          "duration_seconds": 180
+        },
+        {
+          "title": "Brahms' Lullaby",
+          "artist": "Rockabye Baby!",
+          "album": "Lullaby Renditions",
+          "duration_seconds": 195
+        },
+        {
+          "title": "Somewhere Over the Rainbow",
+          "artist": "Israel Kamakawiwo'ole",
+          "album": "Facing Future",
+          "duration_seconds": 302
+        },
+        {
+          "title": "You Are My Sunshine",
+          "artist": "Music Box",
+          "album": "Sweet Dreams",
+          "duration_seconds": 165
+        },
+        {
+          "title": "Hush Little Baby",
+          "artist": "Rockabye Baby!",
+          "album": "Lullaby Renditions",
+          "duration_seconds": 175
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "title": "90s Throwback",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Wannabe",
+          "artist": "Spice Girls",
+          "album": "Spice",
+          "duration_seconds": 173
+        },
+        {
+          "title": "No Scrubs",
+          "artist": "TLC",
+          "album": "FanMail",
+          "duration_seconds": 214
+        },
+        {
+          "title": "...Baby One More Time",
+          "artist": "Britney Spears",
+          "album": "...Baby One More Time",
+          "duration_seconds": 210
+        },
+        {
+          "title": "Waterfalls",
+          "artist": "TLC",
+          "album": "CrazySexyCool",
+          "duration_seconds": 270
+        },
+        {
+          "title": "MMMBop",
+          "artist": "Hanson",
+          "album": "Middle of Nowhere",
+          "duration_seconds": 258
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "speaker_count": 3,
+    "favorite_count": 10,
+    "group_count": 0
+  }
+}

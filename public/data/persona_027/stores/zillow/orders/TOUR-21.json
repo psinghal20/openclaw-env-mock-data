@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-21",
+  "persona_id": "persona_027",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "completed",
+  "scheduled_time": "2026-02-01T9:00:00",
+  "notes": "Checking the neighborhood",
+  "items": [
+    {
+      "product_id": "8183",
+      "name": "7401 Cypress Court",
+      "address": "7401 Cypress Court",
+      "city": "",
+      "price": 3610382.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

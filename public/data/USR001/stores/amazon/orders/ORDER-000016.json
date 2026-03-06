@@ -1,0 +1,38 @@
+{
+  "order_id": "ORDER-000016",
+  "persona_id": "USR001",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-02T11:54:02",
+  "shipped_at": "2026-01-04T11:54:02",
+  "delivered_at": "2026-01-06T11:54:02",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "B088714010",
+      "name": "KitchenAid K400 Variable Speed Blender",
+      "category": "Home & Kitchen",
+      "quantity": 1,
+      "price": 239.18,
+      "subtotal": 239.18
+    },
+    {
+      "product_id": "B0BCGL346K",
+      "name": "Bonavita Connoisseur 8-Cup Coffee Maker",
+      "category": "Home & Kitchen",
+      "quantity": 1,
+      "price": 194.99,
+      "subtotal": 194.99
+    },
+    {
+      "product_id": "B0AMZN1286",
+      "name": "HON Ignition 2.0",
+      "category": "Home & Kitchen",
+      "quantity": 1,
+      "price": 499.0,
+      "subtotal": 499.0
+    }
+  ],
+  "total": 933.17,
+  "currency": "USD"
+}

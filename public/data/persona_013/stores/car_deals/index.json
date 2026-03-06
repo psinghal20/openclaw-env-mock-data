@@ -1,0 +1,74 @@
+{
+  "persona_id": "persona_013",
+  "store_id": "car_deals",
+  "store_name": "Car Deals",
+  "transaction_type": "inquiries",
+  "transaction_label": "inquiries",
+  "has_cost": false,
+  "summary": {
+    "total_count": 3,
+    "total_spent": 0,
+    "first_date": "2025-11-22",
+    "last_date": "2026-01-28"
+  },
+  "items": [],
+  "categories": [
+    {
+      "id": "inquiries",
+      "name": "Inquiries",
+      "type": "inquiries",
+      "label": "inquiries",
+      "has_cost": false,
+      "summary": {
+        "total_count": 2,
+        "total_spent": 0,
+        "first_date": "2025-11-22",
+        "last_date": "2026-01-28"
+      },
+      "items": [
+        {
+          "order_id": "INQ-6",
+          "display_name": "AMG C-Class",
+          "description": "$98,900",
+          "status": "pending",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-28T05:39:40"
+        },
+        {
+          "order_id": "INQ-7",
+          "display_name": "Range Rover",
+          "description": "$232,500",
+          "status": "responded",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2025-11-22T01:17:37"
+        }
+      ]
+    },
+    {
+      "id": "test_drives",
+      "name": "Test Drives",
+      "type": "test_drives",
+      "label": "test drives",
+      "has_cost": false,
+      "summary": {
+        "total_count": 1,
+        "total_spent": 0,
+        "first_date": "2026-01-10",
+        "last_date": "2026-01-10"
+      },
+      "items": [
+        {
+          "order_id": "TD-6",
+          "display_name": "QX50",
+          "description": "$52,900",
+          "status": "pending",
+          "total": 0,
+          "item_count": 1,
+          "created_at": "2026-01-10"
+        }
+      ]
+    }
+  ]
+}

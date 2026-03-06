@@ -1,0 +1,297 @@
+{
+  "persona_id": "persona_022",
+  "speakers": [
+    {
+      "room": "Living Room",
+      "model": "Sonos Beam",
+      "volume": 0,
+      "state": "PAUSED",
+      "now_playing": {
+        "title": "SportsRadio 94.1 WIP",
+        "artist": "WIP",
+        "source": "TuneIn"
+      }
+    },
+    {
+      "room": "Kitchen",
+      "model": "Era 100",
+      "volume": 30,
+      "state": "STOPPED"
+    }
+  ],
+  "groups": [],
+  "favorites": [
+    {
+      "index": 1,
+      "title": "Classic Rock Drive",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Hotel California",
+          "artist": "Eagles",
+          "album": "Hotel California",
+          "duration_seconds": 391
+        },
+        {
+          "title": "Bohemian Rhapsody",
+          "artist": "Queen",
+          "album": "A Night at the Opera",
+          "duration_seconds": 355
+        },
+        {
+          "title": "Don't Stop Believin'",
+          "artist": "Journey",
+          "album": "Escape",
+          "duration_seconds": 250
+        },
+        {
+          "title": "Back in Black",
+          "artist": "AC/DC",
+          "album": "Back in Black",
+          "duration_seconds": 255
+        },
+        {
+          "title": "Sweet Child O' Mine",
+          "artist": "Guns N' Roses",
+          "album": "Appetite for Destruction",
+          "duration_seconds": 356
+        },
+        {
+          "title": "Livin' on a Prayer",
+          "artist": "Bon Jovi",
+          "album": "Slippery When Wet",
+          "duration_seconds": 250
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Polish Folk Music",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Hej Soko\u0142y",
+          "artist": "Mazowsze",
+          "album": "Polish Folk Songs",
+          "duration_seconds": 224
+        },
+        {
+          "title": "Sz\u0142a dzieweczka",
+          "artist": "\u015al\u0105sk",
+          "album": "Polish Favorites",
+          "duration_seconds": 198
+        },
+        {
+          "title": "G\u00f3ralu, czy ci nie \u017cal",
+          "artist": "Mazowsze",
+          "album": "Polish Folk Songs",
+          "duration_seconds": 210
+        },
+        {
+          "title": "Krakowiak",
+          "artist": "\u015al\u0105sk",
+          "album": "Polish Dances",
+          "duration_seconds": 186
+        },
+        {
+          "title": "Polka Dziadek",
+          "artist": "Kapela Ludowa",
+          "album": "Polish Polkas",
+          "duration_seconds": 172
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "SportsRadio 94.1 WIP",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    },
+    {
+      "index": 4,
+      "title": "80s Pop Hits",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Take On Me",
+          "artist": "a-ha",
+          "album": "Hunting High and Low",
+          "duration_seconds": 225
+        },
+        {
+          "title": "Girls Just Want to Have Fun",
+          "artist": "Cyndi Lauper",
+          "album": "She's So Unusual",
+          "duration_seconds": 238
+        },
+        {
+          "title": "Like a Prayer",
+          "artist": "Madonna",
+          "album": "Like a Prayer",
+          "duration_seconds": 340
+        },
+        {
+          "title": "Every Breath You Take",
+          "artist": "The Police",
+          "album": "Synchronicity",
+          "duration_seconds": 253
+        },
+        {
+          "title": "Don't You (Forget About Me)",
+          "artist": "Simple Minds",
+          "album": "The Breakfast Club OST",
+          "duration_seconds": 262
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Cooking Playlist",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Dreams",
+          "artist": "Fleetwood Mac",
+          "album": "Rumours",
+          "duration_seconds": 257
+        },
+        {
+          "title": "Landslide",
+          "artist": "Fleetwood Mac",
+          "album": "Fleetwood Mac",
+          "duration_seconds": 199
+        },
+        {
+          "title": "Go Your Own Way",
+          "artist": "Fleetwood Mac",
+          "album": "Rumours",
+          "duration_seconds": 218
+        },
+        {
+          "title": "Rhiannon",
+          "artist": "Fleetwood Mac",
+          "album": "Fleetwood Mac",
+          "duration_seconds": 271
+        },
+        {
+          "title": "Everywhere",
+          "artist": "Fleetwood Mac",
+          "album": "Tango in the Night",
+          "duration_seconds": 224
+        },
+        {
+          "title": "The Chain",
+          "artist": "Fleetwood Mac",
+          "album": "Rumours",
+          "duration_seconds": 271
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "Eagles Game Day",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Fly Eagles Fly",
+          "artist": "Philadelphia Eagles",
+          "album": "Fight Songs",
+          "duration_seconds": 95
+        },
+        {
+          "title": "Eye of the Tiger",
+          "artist": "Survivor",
+          "album": "Eye of the Tiger",
+          "duration_seconds": 245
+        },
+        {
+          "title": "We Will Rock You",
+          "artist": "Queen",
+          "album": "News of the World",
+          "duration_seconds": 122
+        },
+        {
+          "title": "Thunderstruck",
+          "artist": "AC/DC",
+          "album": "The Razors Edge",
+          "duration_seconds": 292
+        },
+        {
+          "title": "Welcome to the Jungle",
+          "artist": "Guns N' Roses",
+          "album": "Appetite for Destruction",
+          "duration_seconds": 275
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Relaxing After Work",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Clair de Lune",
+          "artist": "Claude Debussy",
+          "album": "Suite bergamasque",
+          "duration_seconds": 303
+        },
+        {
+          "title": "River Flows in You",
+          "artist": "Yiruma",
+          "album": "First Love",
+          "duration_seconds": 194
+        },
+        {
+          "title": "Comptine d'un autre \u00e9t\u00e9",
+          "artist": "Yann Tiersen",
+          "album": "Am\u00e9lie OST",
+          "duration_seconds": 133
+        },
+        {
+          "title": "Nuvole Bianche",
+          "artist": "Ludovico Einaudi",
+          "album": "Una Mattina",
+          "duration_seconds": 348
+        },
+        {
+          "title": "Experience",
+          "artist": "Ludovico Einaudi",
+          "album": "In a Time Lapse",
+          "duration_seconds": 315
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "title": "Fleetwood Mac Radio",
+      "type": "radio",
+      "source": "Spotify",
+      "track_count": 0
+    },
+    {
+      "index": 9,
+      "title": "NPR Philadelphia",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    }
+  ],
+  "summary": {
+    "speaker_count": 2,
+    "favorite_count": 9,
+    "group_count": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "order_id": "ORDER-000054",
+  "persona_id": "persona_016",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-11-08T15:04:48",
+  "shipped_at": "2025-11-10T15:04:48",
+  "delivered_at": "2025-11-14T15:04:48",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "B0TOYS0098",
+      "name": "VTech VTech KidiBeats Drum Set",
+      "category": "Toys & Games",
+      "quantity": 2,
+      "price": 30.81,
+      "subtotal": 61.62
+    },
+    {
+      "product_id": "B0AMZN1778",
+      "name": "Ergotron LX Desk Monitor Arm",
+      "category": "Office Products",
+      "quantity": 1,
+      "price": 179.0,
+      "subtotal": 179.0
+    },
+    {
+      "product_id": "B0PETS0164",
+      "name": "PetSafe PetSafe Healthy Pet Automatic Feeder",
+      "category": "Pet Supplies",
+      "quantity": 1,
+      "price": 105.32,
+      "subtotal": 105.32
+    }
+  ],
+  "total": 345.94,
+  "currency": "USD"
+}

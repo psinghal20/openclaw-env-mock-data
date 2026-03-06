@@ -1,0 +1,30 @@
+{
+  "order_id": "ORD-000011",
+  "persona_id": "persona_002",
+  "store_id": "pc_parts",
+  "status": "delivered",
+  "created_at": "2026-02-03T07:55:01",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "SSD060",
+      "name": "P41 Plus",
+      "category": "ssds",
+      "quantity": 1,
+      "price": 89.99,
+      "subtotal": 89.99
+    },
+    {
+      "product_id": "SSD033",
+      "name": "Rocket 4 Plus",
+      "category": "ssds",
+      "quantity": 1,
+      "price": 279.99,
+      "subtotal": 279.99
+    }
+  ],
+  "total": 369.98,
+  "currency": "USD"
+}

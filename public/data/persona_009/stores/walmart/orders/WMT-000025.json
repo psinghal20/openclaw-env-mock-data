@@ -1,0 +1,22 @@
+{
+  "order_id": "WMT-000025",
+  "persona_id": "persona_009",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2025-11-11T10:35:22",
+  "shipped_at": "2025-11-14T10:35:22",
+  "delivered_at": "2025-11-18T10:35:22",
+  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+  "items": [
+    {
+      "product_id": "WMT00001294",
+      "name": "Geomag Geomag Classic Set",
+      "category": "Toys",
+      "quantity": 1,
+      "price": 34.0,
+      "subtotal": 34.0
+    }
+  ],
+  "total": 34.0,
+  "currency": "USD"
+}

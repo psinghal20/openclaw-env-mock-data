@@ -1,0 +1,22 @@
+{
+  "order_id": "FRN000002",
+  "persona_id": "USR001",
+  "store_id": "furniture_store",
+  "status": "delivered",
+  "created_at": "2026-02-07T23:45:27",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "OF022",
+      "name": "Struer Desk Lamp",
+      "category": "Lighting",
+      "quantity": 1,
+      "price": 79.99,
+      "subtotal": 79.99
+    }
+  ],
+  "total": 79.99,
+  "currency": "USD"
+}

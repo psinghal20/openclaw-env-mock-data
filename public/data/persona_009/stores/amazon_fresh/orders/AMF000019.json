@@ -1,0 +1,78 @@
+{
+  "order_id": "AMF000019",
+  "persona_id": "persona_009",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-12-07T07:25:43",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+  "items": [
+    {
+      "product_id": "af_622",
+      "name": "Sunrise Farms Cranberry Juice",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 4.81,
+      "subtotal": 4.81
+    },
+    {
+      "product_id": "af_219",
+      "name": "Pure & Simple Organic Almond Milk",
+      "category": "Dairy",
+      "quantity": 2,
+      "price": 7.98,
+      "subtotal": 15.96
+    },
+    {
+      "product_id": "af_165",
+      "name": "Fresh Farms Ginger",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.59,
+      "subtotal": 5.59
+    },
+    {
+      "product_id": "af_217",
+      "name": "Mountain Fresh Organic Yogurt",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 1.45,
+      "subtotal": 1.45
+    },
+    {
+      "product_id": "af_431",
+      "name": "Pure & Simple Beef Broth",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 2.6,
+      "subtotal": 2.6
+    },
+    {
+      "product_id": "af_2084",
+      "name": "Gatorade Orange Juice Half Gallon",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 7.74,
+      "subtotal": 7.74
+    },
+    {
+      "product_id": "af_544",
+      "name": "Mountain Fresh Frozen Spinach",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 2.99,
+      "subtotal": 2.99
+    },
+    {
+      "product_id": "af_526",
+      "name": "Fresh Farms Apple Pie",
+      "category": "Bakery",
+      "quantity": 1,
+      "price": 9.92,
+      "subtotal": 9.92
+    }
+  ],
+  "total": 51.06,
+  "currency": "USD"
+}

@@ -1,0 +1,54 @@
+{
+  "order_id": "AMF000067",
+  "persona_id": "persona_031",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-11-21T00:56:57",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "af_421",
+      "name": "Sunrise Farms Organic Tomato Paste",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 1.64,
+      "subtotal": 1.64
+    },
+    {
+      "product_id": "af_190",
+      "name": "Farm Fresh Mozzarella",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 7.73,
+      "subtotal": 7.73
+    },
+    {
+      "product_id": "af_2180",
+      "name": "Tostitos Crackers Ritz",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 2.17,
+      "subtotal": 2.17
+    },
+    {
+      "product_id": "af_624",
+      "name": "Mountain Fresh Cranberry Juice",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 5.31,
+      "subtotal": 5.31
+    },
+    {
+      "product_id": "af_741",
+      "name": "Mountain Fresh Salsa",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 5.74,
+      "subtotal": 5.74
+    }
+  ],
+  "total": 22.59,
+  "currency": "USD"
+}

@@ -1,0 +1,78 @@
+{
+  "order_id": "FRD000011",
+  "persona_id": "persona_010",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-12-16T14:44:25",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "fd_635",
+      "name": "Premium Select Green Tea",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 4.17,
+      "subtotal": 4.17
+    },
+    {
+      "product_id": "fd_1738",
+      "name": "Local Farm Elephant Garlic",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 8.08,
+      "subtotal": 8.08
+    },
+    {
+      "product_id": "fd_560",
+      "name": "Organic Choice Frozen Shrimp",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 13.99,
+      "subtotal": 13.99
+    },
+    {
+      "product_id": "fd_1711",
+      "name": "Local Farm Sweet Potato Orange",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.08,
+      "subtotal": 5.08
+    },
+    {
+      "product_id": "fd_378",
+      "name": "Premium Select Coconut Oil",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 6.49,
+      "subtotal": 6.49
+    },
+    {
+      "product_id": "fd_039",
+      "name": "Mountain Fresh Blueberries",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.08,
+      "subtotal": 6.08
+    },
+    {
+      "product_id": "fd_067",
+      "name": "Simply Good Organic Cherries",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 8.35,
+      "subtotal": 8.35
+    },
+    {
+      "product_id": "fd_436",
+      "name": "Heritage Foods Organic Sardines",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 3.8,
+      "subtotal": 3.8
+    }
+  ],
+  "total": 56.04,
+  "currency": "USD"
+}

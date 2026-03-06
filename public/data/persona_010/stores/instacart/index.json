@@ -1,0 +1,161 @@
+{
+  "persona_id": "persona_010",
+  "store_id": "instacart",
+  "store_name": "Instacart",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 8,
+    "total_spent": 446.42,
+    "first_date": "2025-11-12",
+    "last_date": "2026-03-06"
+  },
+  "items": [
+    {
+      "order_id": "GRC000010",
+      "status": "shipped",
+      "total": 29.07,
+      "item_count": 3,
+      "created_at": "2026-03-06T10:06:09",
+      "item_preview": "Local Farm Fresh Parsley, Organic Valley Green Onion Bunch, ..."
+    },
+    {
+      "order_id": "GRC000009",
+      "status": "delivered",
+      "total": 160.34,
+      "item_count": 10,
+      "created_at": "2026-02-24T01:29:43",
+      "item_preview": "Organic Valley Muenster Cheese, Fresh Farms Frozen Mac and Cheese, ..."
+    },
+    {
+      "order_id": "GRC000011",
+      "status": "delivered",
+      "total": 24.41,
+      "item_count": 5,
+      "created_at": "2026-02-14T10:39:43",
+      "item_preview": "Farm Fresh BBQ Sauce, Del Monte White Wine Vinegar, ..."
+    },
+    {
+      "order_id": "GRC000015",
+      "status": "delivered",
+      "total": 60.37,
+      "item_count": 8,
+      "created_at": "2026-02-02T10:59:51",
+      "item_preview": "Local Pride Goat Cheese, Chiquita Fresh Raspberries, ..."
+    },
+    {
+      "order_id": "GRC000012",
+      "status": "delivered",
+      "total": 32.94,
+      "item_count": 5,
+      "created_at": "2025-12-26T19:56:00",
+      "item_preview": "Organic Choice Steel Cut Oats, Fresh Farms Organic Frozen Waffles, ..."
+    },
+    {
+      "order_id": "GRC000014",
+      "status": "delivered",
+      "total": 68.19,
+      "item_count": 8,
+      "created_at": "2025-12-01T21:29:30",
+      "item_preview": "Mountain Fresh Organic Beef Jerky, Golden Harvest Organic Lettuce, ..."
+    },
+    {
+      "order_id": "GRC000008",
+      "status": "delivered",
+      "total": 39.1,
+      "item_count": 5,
+      "created_at": "2025-11-28T14:35:08",
+      "item_preview": "Driscoll's Fresh Coconut, Fresh Farms Instant Coffee, ..."
+    },
+    {
+      "order_id": "GRC000013",
+      "status": "delivered",
+      "total": 32.0,
+      "item_count": 3,
+      "created_at": "2025-11-12T04:23:54",
+      "item_preview": "Lee Kum Kee Red Wine Vinegar, Home Style Organic Beef Broth, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 8,
+        "total_spent": 446.42,
+        "first_date": "2025-11-12",
+        "last_date": "2026-03-06"
+      },
+      "items": [
+        {
+          "order_id": "GRC000010",
+          "status": "shipped",
+          "total": 29.07,
+          "item_count": 3,
+          "created_at": "2026-03-06T10:06:09",
+          "item_preview": "Local Farm Fresh Parsley, Organic Valley Green Onion Bunch, ..."
+        },
+        {
+          "order_id": "GRC000009",
+          "status": "delivered",
+          "total": 160.34,
+          "item_count": 10,
+          "created_at": "2026-02-24T01:29:43",
+          "item_preview": "Organic Valley Muenster Cheese, Fresh Farms Frozen Mac and Cheese, ..."
+        },
+        {
+          "order_id": "GRC000011",
+          "status": "delivered",
+          "total": 24.41,
+          "item_count": 5,
+          "created_at": "2026-02-14T10:39:43",
+          "item_preview": "Farm Fresh BBQ Sauce, Del Monte White Wine Vinegar, ..."
+        },
+        {
+          "order_id": "GRC000015",
+          "status": "delivered",
+          "total": 60.37,
+          "item_count": 8,
+          "created_at": "2026-02-02T10:59:51",
+          "item_preview": "Local Pride Goat Cheese, Chiquita Fresh Raspberries, ..."
+        },
+        {
+          "order_id": "GRC000012",
+          "status": "delivered",
+          "total": 32.94,
+          "item_count": 5,
+          "created_at": "2025-12-26T19:56:00",
+          "item_preview": "Organic Choice Steel Cut Oats, Fresh Farms Organic Frozen Waffles, ..."
+        },
+        {
+          "order_id": "GRC000014",
+          "status": "delivered",
+          "total": 68.19,
+          "item_count": 8,
+          "created_at": "2025-12-01T21:29:30",
+          "item_preview": "Mountain Fresh Organic Beef Jerky, Golden Harvest Organic Lettuce, ..."
+        },
+        {
+          "order_id": "GRC000008",
+          "status": "delivered",
+          "total": 39.1,
+          "item_count": 5,
+          "created_at": "2025-11-28T14:35:08",
+          "item_preview": "Driscoll's Fresh Coconut, Fresh Farms Instant Coffee, ..."
+        },
+        {
+          "order_id": "GRC000013",
+          "status": "delivered",
+          "total": 32.0,
+          "item_count": 3,
+          "created_at": "2025-11-12T04:23:54",
+          "item_preview": "Lee Kum Kee Red Wine Vinegar, Home Style Organic Beef Broth, ..."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "order_id": "GRC000023",
+  "persona_id": "persona_016",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2025-11-19T09:49:54",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "GRO-1490",
+      "name": "La Tortilla Factory Rice Paper",
+      "category": "International",
+      "quantity": 1,
+      "price": 6.53,
+      "subtotal": 6.53
+    },
+    {
+      "product_id": "prod_067",
+      "name": "Simply Good Organic Cherries",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.96,
+      "subtotal": 7.96
+    },
+    {
+      "product_id": "prod_340",
+      "name": "Meadow Gold Brown Rice",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 4.6,
+      "subtotal": 4.6
+    },
+    {
+      "product_id": "prod_289",
+      "name": "Sunrise Farms Tuna Steak",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 46.58,
+      "subtotal": 46.58
+    },
+    {
+      "product_id": "prod_471",
+      "name": "Golden Harvest Organic Applesauce",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 5.49,
+      "subtotal": 5.49
+    }
+  ],
+  "total": 71.16,
+  "currency": "USD"
+}

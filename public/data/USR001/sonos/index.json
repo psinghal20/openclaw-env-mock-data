@@ -1,0 +1,368 @@
+{
+  "persona_id": "USR001",
+  "speakers": [
+    {
+      "room": "Living Room",
+      "model": "Sonos Beam",
+      "volume": 35,
+      "state": "PAUSED",
+      "now_playing": {
+        "title": "Hotel California",
+        "artist": "Eagles",
+        "source": "Spotify"
+      }
+    },
+    {
+      "room": "Bedroom",
+      "model": "Era 100",
+      "volume": 20,
+      "state": "IDLE"
+    },
+    {
+      "room": "Kitchen",
+      "model": "Era 100",
+      "volume": 30,
+      "state": "IDLE"
+    }
+  ],
+  "groups": [],
+  "favorites": [
+    {
+      "index": 1,
+      "title": "Classic Rock Essentials",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Hotel California",
+          "artist": "Eagles",
+          "album": "Hotel California",
+          "duration_seconds": 391
+        },
+        {
+          "title": "Bohemian Rhapsody",
+          "artist": "Queen",
+          "album": "A Night at the Opera",
+          "duration_seconds": 354
+        },
+        {
+          "title": "Stairway to Heaven",
+          "artist": "Led Zeppelin",
+          "album": "Led Zeppelin IV",
+          "duration_seconds": 482
+        },
+        {
+          "title": "Comfortably Numb",
+          "artist": "Pink Floyd",
+          "album": "The Wall",
+          "duration_seconds": 382
+        },
+        {
+          "title": "Sweet Child O' Mine",
+          "artist": "Guns N' Roses",
+          "album": "Appetite for Destruction",
+          "duration_seconds": 356
+        },
+        {
+          "title": "Free Bird",
+          "artist": "Lynyrd Skynyrd",
+          "album": "Pronounced Leh-Nerd Skin-Nerd",
+          "duration_seconds": 545
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Morning Coffee",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Sunday Morning",
+          "artist": "Maroon 5",
+          "album": "Songs About Jane",
+          "duration_seconds": 295
+        },
+        {
+          "title": "Put Your Records On",
+          "artist": "Corinne Bailey Rae",
+          "album": "Corinne Bailey Rae",
+          "duration_seconds": 217
+        },
+        {
+          "title": "Banana Pancakes",
+          "artist": "Jack Johnson",
+          "album": "In Between Dreams",
+          "duration_seconds": 191
+        },
+        {
+          "title": "Better Together",
+          "artist": "Jack Johnson",
+          "album": "In Between Dreams",
+          "duration_seconds": 207
+        },
+        {
+          "title": "Here Comes the Sun",
+          "artist": "The Beatles",
+          "album": "Abbey Road",
+          "duration_seconds": 185
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Today's Top Hits",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Blinding Lights",
+          "artist": "The Weeknd",
+          "album": "After Hours",
+          "duration_seconds": 200
+        },
+        {
+          "title": "Levitating",
+          "artist": "Dua Lipa",
+          "album": "Future Nostalgia",
+          "duration_seconds": 203
+        },
+        {
+          "title": "As It Was",
+          "artist": "Harry Styles",
+          "album": "Harry's House",
+          "duration_seconds": 167
+        },
+        {
+          "title": "Anti-Hero",
+          "artist": "Taylor Swift",
+          "album": "Midnights",
+          "duration_seconds": 200
+        },
+        {
+          "title": "Flowers",
+          "artist": "Miley Cyrus",
+          "album": "Endless Summer Vacation",
+          "duration_seconds": 200
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Chill Acoustic",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Hallelujah",
+          "artist": "Jeff Buckley",
+          "album": "Grace",
+          "duration_seconds": 412
+        },
+        {
+          "title": "Fast Car",
+          "artist": "Tracy Chapman",
+          "album": "Tracy Chapman",
+          "duration_seconds": 296
+        },
+        {
+          "title": "Skinny Love",
+          "artist": "Bon Iver",
+          "album": "For Emma, Forever Ago",
+          "duration_seconds": 228
+        },
+        {
+          "title": "The Night We Met",
+          "artist": "Lord Huron",
+          "album": "Strange Trails",
+          "duration_seconds": 207
+        },
+        {
+          "title": "Wish You Were Here",
+          "artist": "Pink Floyd",
+          "album": "Wish You Were Here",
+          "duration_seconds": 334
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Workout Power",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Lose Yourself",
+          "artist": "Eminem",
+          "album": "8 Mile OST",
+          "duration_seconds": 326
+        },
+        {
+          "title": "Stronger",
+          "artist": "Kanye West",
+          "album": "Graduation",
+          "duration_seconds": 312
+        },
+        {
+          "title": "Eye of the Tiger",
+          "artist": "Survivor",
+          "album": "Eye of the Tiger",
+          "duration_seconds": 245
+        },
+        {
+          "title": "Can't Hold Us",
+          "artist": "Macklemore & Ryan Lewis",
+          "album": "The Heist",
+          "duration_seconds": 258
+        },
+        {
+          "title": "Till I Collapse",
+          "artist": "Eminem",
+          "album": "The Eminem Show",
+          "duration_seconds": 297
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "Jazz Vibes",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "So What",
+          "artist": "Miles Davis",
+          "album": "Kind of Blue",
+          "duration_seconds": 562
+        },
+        {
+          "title": "Take Five",
+          "artist": "Dave Brubeck",
+          "album": "Time Out",
+          "duration_seconds": 324
+        },
+        {
+          "title": "My Favorite Things",
+          "artist": "John Coltrane",
+          "album": "My Favorite Things",
+          "duration_seconds": 818
+        },
+        {
+          "title": "Fly Me to the Moon",
+          "artist": "Frank Sinatra",
+          "album": "It Might as Well Be Swing",
+          "duration_seconds": 148
+        },
+        {
+          "title": "Autumn Leaves",
+          "artist": "Chet Baker",
+          "album": "Chet Baker Sings",
+          "duration_seconds": 192
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Dinner Party",
+      "type": "playlist",
+      "source": "Apple Music",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Come Away with Me",
+          "artist": "Norah Jones",
+          "album": "Come Away with Me",
+          "duration_seconds": 198
+        },
+        {
+          "title": "Feeling Good",
+          "artist": "Nina Simone",
+          "album": "I Put a Spell on You",
+          "duration_seconds": 176
+        },
+        {
+          "title": "L-O-V-E",
+          "artist": "Nat King Cole",
+          "album": "L-O-V-E",
+          "duration_seconds": 154
+        },
+        {
+          "title": "Moon River",
+          "artist": "Andy Williams",
+          "album": "Moon River and Other Great Movie Themes",
+          "duration_seconds": 170
+        },
+        {
+          "title": "The Girl from Ipanema",
+          "artist": "Stan Getz & Jo\u00e3o Gilberto",
+          "album": "Getz/Gilberto",
+          "duration_seconds": 320
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "title": "90s Throwback",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Smells Like Teen Spirit",
+          "artist": "Nirvana",
+          "album": "Nevermind",
+          "duration_seconds": 301
+        },
+        {
+          "title": "Wonderwall",
+          "artist": "Oasis",
+          "album": "(What's the Story) Morning Glory?",
+          "duration_seconds": 258
+        },
+        {
+          "title": "Creep",
+          "artist": "Radiohead",
+          "album": "Pablo Honey",
+          "duration_seconds": 236
+        },
+        {
+          "title": "Under the Bridge",
+          "artist": "Red Hot Chili Peppers",
+          "album": "Blood Sugar Sex Magik",
+          "duration_seconds": 264
+        },
+        {
+          "title": "Losing My Religion",
+          "artist": "R.E.M.",
+          "album": "Out of Time",
+          "duration_seconds": 271
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "title": "KQED FM",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    },
+    {
+      "index": 10,
+      "title": "NPR News",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    }
+  ],
+  "summary": {
+    "speaker_count": 3,
+    "favorite_count": 10,
+    "group_count": 0
+  }
+}

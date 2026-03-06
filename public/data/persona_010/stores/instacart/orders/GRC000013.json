@@ -1,0 +1,38 @@
+{
+  "order_id": "GRC000013",
+  "persona_id": "persona_010",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2025-11-12T04:23:54",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "GRO-1173",
+      "name": "Lee Kum Kee Red Wine Vinegar",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 16.89,
+      "subtotal": 16.89
+    },
+    {
+      "product_id": "prod_428",
+      "name": "Home Style Organic Beef Broth",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 3.96,
+      "subtotal": 3.96
+    },
+    {
+      "product_id": "prod_249",
+      "name": "Meadow Gold Organic Turkey Breast",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 11.15,
+      "subtotal": 11.15
+    }
+  ],
+  "total": 32.0,
+  "currency": "USD"
+}

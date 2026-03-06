@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-12",
+  "persona_id": "persona_014",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "scheduled",
+  "scheduled_time": "2025-12-04T15:00:00",
+  "notes": "",
+  "items": [
+    {
+      "product_id": "83",
+      "name": "890 Tribeca Lofts",
+      "address": "890 Tribeca Lofts",
+      "city": "",
+      "price": 3850000.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

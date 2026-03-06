@@ -1,0 +1,54 @@
+{
+  "order_id": "FRD000045",
+  "persona_id": "persona_027",
+  "store_id": "fresh_direct",
+  "status": "pending",
+  "created_at": "2026-03-06T05:23:59",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "fd_1475",
+      "name": "Roland Fresh Pasta Sheets",
+      "category": "International",
+      "quantity": 1,
+      "price": 3.32,
+      "subtotal": 3.32
+    },
+    {
+      "product_id": "fd_322",
+      "name": "Green Valley Organic Deli Roast Beef",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 16.46,
+      "subtotal": 16.46
+    },
+    {
+      "product_id": "fd_1546",
+      "name": "Seventh Generation Organic Formula",
+      "category": "Baby",
+      "quantity": 1,
+      "price": 28.67,
+      "subtotal": 28.67
+    },
+    {
+      "product_id": "fd_829",
+      "name": "Market Fresh Organic Oregano",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 6.73,
+      "subtotal": 6.73
+    },
+    {
+      "product_id": "fd_134",
+      "name": "Meadow Gold Organic Corn",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 1.09,
+      "subtotal": 1.09
+    }
+  ],
+  "total": 56.27,
+  "currency": "USD"
+}

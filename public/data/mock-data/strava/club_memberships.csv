@@ -1,0 +1,10 @@
+user_id,club_id,membership,admin,owner,joined_at
+USR001,5001,member,0,0,2024-11-27T00:00:00Z
+USR001,5002,member,0,0,2024-05-29T00:00:00Z
+USR001,5009,member,0,0,2025-04-23T00:00:00Z
+persona_002,5002,member,0,0,2025-01-04T00:00:00Z
+persona_013,5004,member,0,0,2024-05-10T00:00:00Z
+persona_016,5003,member,0,0,2025-02-13T00:00:00Z
+persona_016,5004,member,0,0,2025-08-02T00:00:00Z
+persona_022,5006,member,0,0,2025-07-25T00:00:00Z
+persona_023,5007,member,0,0,2024-07-07T00:00:00Z

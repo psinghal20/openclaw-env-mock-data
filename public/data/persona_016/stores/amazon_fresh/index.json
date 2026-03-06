@@ -1,0 +1,177 @@
+{
+  "persona_id": "persona_016",
+  "store_id": "amazon_fresh",
+  "store_name": "Amazon Fresh",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 9,
+    "total_spent": 415.08,
+    "first_date": "2025-11-14",
+    "last_date": "2026-02-22"
+  },
+  "items": [
+    {
+      "order_id": "AMF000059",
+      "status": "cancelled",
+      "total": 69.45,
+      "item_count": 8,
+      "created_at": "2026-02-22T14:20:18",
+      "item_preview": "Market Fresh All Purpose Flour, Heritage Foods Organic Frozen Lasagna, ..."
+    },
+    {
+      "order_id": "AMF000060",
+      "status": "delivered",
+      "total": 95.07,
+      "item_count": 8,
+      "created_at": "2026-02-08T18:45:55",
+      "item_preview": "Premium Select Organic Canned Pineapple, Pure & Simple Organic Ribeye Steak, ..."
+    },
+    {
+      "order_id": "AMF000054",
+      "status": "delivered",
+      "total": 61.22,
+      "item_count": 8,
+      "created_at": "2026-02-04T18:14:59",
+      "item_preview": "Fresh Farms Soda Ginger Ale, Mountain Fresh Whole Wheat Bread, ..."
+    },
+    {
+      "order_id": "AMF000053",
+      "status": "delivered",
+      "total": 16.07,
+      "item_count": 3,
+      "created_at": "2025-12-30T03:11:14",
+      "item_preview": "Local Pride Organic Saltine Crackers, Heritage Foods Organic Sardines, ..."
+    },
+    {
+      "order_id": "AMF000055",
+      "status": "delivered",
+      "total": 53.46,
+      "item_count": 8,
+      "created_at": "2025-12-16T14:51:50",
+      "item_preview": "Mountain Fresh Frozen Spinach, Farm Fresh Herbal Tea, ..."
+    },
+    {
+      "order_id": "AMF000057",
+      "status": "delivered",
+      "total": 19.29,
+      "item_count": 3,
+      "created_at": "2025-12-08T11:59:25",
+      "item_preview": "Mountain Fresh Italian Dressing, Golden Harvest Organic Bratwurst, ..."
+    },
+    {
+      "order_id": "AMF000061",
+      "status": "delivered",
+      "total": 6.28,
+      "item_count": 3,
+      "created_at": "2025-11-28T04:39:56",
+      "item_preview": "Daily Delight Organic Whole Chicken, Heritage Foods Organic Sardines, ..."
+    },
+    {
+      "order_id": "AMF000058",
+      "status": "delivered",
+      "total": 55.05,
+      "item_count": 5,
+      "created_at": "2025-11-18T00:39:43",
+      "item_preview": "Country Best Organic Apple Juice, Mountain Fresh Organic Beef Jerky, ..."
+    },
+    {
+      "order_id": "AMF000056",
+      "status": "delivered",
+      "total": 39.19,
+      "item_count": 5,
+      "created_at": "2025-11-14T18:16:22",
+      "item_preview": "Local Pride Organic Saltine Crackers, Fresh Farms Blue Cheese, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 9,
+        "total_spent": 415.08,
+        "first_date": "2025-11-14",
+        "last_date": "2026-02-22"
+      },
+      "items": [
+        {
+          "order_id": "AMF000059",
+          "status": "cancelled",
+          "total": 69.45,
+          "item_count": 8,
+          "created_at": "2026-02-22T14:20:18",
+          "item_preview": "Market Fresh All Purpose Flour, Heritage Foods Organic Frozen Lasagna, ..."
+        },
+        {
+          "order_id": "AMF000060",
+          "status": "delivered",
+          "total": 95.07,
+          "item_count": 8,
+          "created_at": "2026-02-08T18:45:55",
+          "item_preview": "Premium Select Organic Canned Pineapple, Pure & Simple Organic Ribeye Steak, ..."
+        },
+        {
+          "order_id": "AMF000054",
+          "status": "delivered",
+          "total": 61.22,
+          "item_count": 8,
+          "created_at": "2026-02-04T18:14:59",
+          "item_preview": "Fresh Farms Soda Ginger Ale, Mountain Fresh Whole Wheat Bread, ..."
+        },
+        {
+          "order_id": "AMF000053",
+          "status": "delivered",
+          "total": 16.07,
+          "item_count": 3,
+          "created_at": "2025-12-30T03:11:14",
+          "item_preview": "Local Pride Organic Saltine Crackers, Heritage Foods Organic Sardines, ..."
+        },
+        {
+          "order_id": "AMF000055",
+          "status": "delivered",
+          "total": 53.46,
+          "item_count": 8,
+          "created_at": "2025-12-16T14:51:50",
+          "item_preview": "Mountain Fresh Frozen Spinach, Farm Fresh Herbal Tea, ..."
+        },
+        {
+          "order_id": "AMF000057",
+          "status": "delivered",
+          "total": 19.29,
+          "item_count": 3,
+          "created_at": "2025-12-08T11:59:25",
+          "item_preview": "Mountain Fresh Italian Dressing, Golden Harvest Organic Bratwurst, ..."
+        },
+        {
+          "order_id": "AMF000061",
+          "status": "delivered",
+          "total": 6.28,
+          "item_count": 3,
+          "created_at": "2025-11-28T04:39:56",
+          "item_preview": "Daily Delight Organic Whole Chicken, Heritage Foods Organic Sardines, ..."
+        },
+        {
+          "order_id": "AMF000058",
+          "status": "delivered",
+          "total": 55.05,
+          "item_count": 5,
+          "created_at": "2025-11-18T00:39:43",
+          "item_preview": "Country Best Organic Apple Juice, Mountain Fresh Organic Beef Jerky, ..."
+        },
+        {
+          "order_id": "AMF000056",
+          "status": "delivered",
+          "total": 39.19,
+          "item_count": 5,
+          "created_at": "2025-11-14T18:16:22",
+          "item_preview": "Local Pride Organic Saltine Crackers, Fresh Farms Blue Cheese, ..."
+        }
+      ]
+    }
+  ]
+}

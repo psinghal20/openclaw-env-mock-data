@@ -1,0 +1,78 @@
+{
+  "order_id": "AMF000043",
+  "persona_id": "persona_013",
+  "store_id": "amazon_fresh",
+  "status": "cancelled",
+  "created_at": "2025-12-10T13:09:58",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "555 Community Center Rd, Houston, TX 77001",
+  "items": [
+    {
+      "product_id": "af_525",
+      "name": "Market Fresh Apple Pie",
+      "category": "Bakery",
+      "quantity": 1,
+      "price": 23.56,
+      "subtotal": 23.56
+    },
+    {
+      "product_id": "af_231",
+      "name": "Mountain Fresh Ribeye Steak",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 50.64,
+      "subtotal": 50.64
+    },
+    {
+      "product_id": "af_473",
+      "name": "Farm Fresh Applesauce",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 4.07,
+      "subtotal": 4.07
+    },
+    {
+      "product_id": "af_913",
+      "name": "Green Valley Disinfecting Wipes",
+      "category": "Household",
+      "quantity": 1,
+      "price": 8.32,
+      "subtotal": 8.32
+    },
+    {
+      "product_id": "af_083",
+      "name": "Fresh Farms Organic Pomegranate",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.92,
+      "subtotal": 7.92
+    },
+    {
+      "product_id": "af_653",
+      "name": "Fresh Farms Instant Coffee",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 10.83,
+      "subtotal": 10.83
+    },
+    {
+      "product_id": "af_814",
+      "name": "Market Fresh Onion Powder",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 4.4,
+      "subtotal": 4.4
+    },
+    {
+      "product_id": "af_685",
+      "name": "Classic Kitchen Protein Shake",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 3.42,
+      "subtotal": 3.42
+    }
+  ],
+  "total": 113.16,
+  "currency": "USD"
+}

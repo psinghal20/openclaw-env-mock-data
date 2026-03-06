@@ -1,0 +1,38 @@
+{
+  "order_id": "FRD000010",
+  "persona_id": "persona_010",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-12-03T19:55:39",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "fd_645",
+      "name": "Premium Select Light Roast Coffee",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 9.69,
+      "subtotal": 9.69
+    },
+    {
+      "product_id": "fd_521",
+      "name": "Farm Fresh Pound Cake",
+      "category": "Bakery",
+      "quantity": 3,
+      "price": 16.33,
+      "subtotal": 48.99
+    },
+    {
+      "product_id": "fd_489",
+      "name": "Local Pride Organic Tortillas",
+      "category": "Bakery",
+      "quantity": 1,
+      "price": 4.17,
+      "subtotal": 4.17
+    }
+  ],
+  "total": 62.85,
+  "currency": "USD"
+}

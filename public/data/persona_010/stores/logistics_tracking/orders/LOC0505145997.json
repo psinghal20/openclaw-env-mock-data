@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC0505145997",
+  "persona_id": "persona_010",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC0505145997",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Indianapolis, IN",
+  "destination": "321 French Quarter Ave, New Orleans, LA 70116",
+  "estimated_delivery": "2026-02-20",
+  "actual_delivery": "2026-02-20",
+  "created_at": "2026-02-19T22:03:09",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Indianapolis, IN",
+      "timestamp": "2026-02-19T22:03:09"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Indianapolis, IN",
+      "timestamp": "2026-02-20T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2026-02-20T14:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,1559 @@
+id,tracking_number,status,description,location,timestamp
+1,9418355315621906858980,InfoReceived,Shipping information received,"Dallas, TX",2026-02-05T03:59:54
+2,9418355315621906858980,InTransit,Package picked up,"Dallas, TX",2026-02-08T03:59:54
+3,9418355315621906858980,InTransit,"In transit through Portland, OR","Portland, OR",2026-02-10T03:59:54
+4,9418355315621906858980,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-02-11T08:13:54
+5,9418355315621906858980,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-02-11T03:59:54
+6,1ZPAURK09147168573,InfoReceived,Shipping information received,"Atlanta, GA",2026-03-01T05:34:42
+7,1ZPAURK09147168573,InTransit,Package picked up,"Atlanta, GA",2026-03-03T05:34:42
+8,1ZPAURK09147168573,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-03-05T05:34:42
+9,1ZPAURK09147168573,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-03-06T08:12:42
+10,1ZPAURK09147168573,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-03-06T05:34:42
+11,9480388611280044863975,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-09T08:36:46
+12,9480388611280044863975,InTransit,Package picked up,"Indianapolis, IN",2025-12-10T08:36:46
+13,9480388611280044863975,InTransit,"In transit through Portland, OR","Portland, OR",2025-12-11T08:36:46
+14,9480388611280044863975,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-13T08:15:46
+15,9480388611280044863975,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-13T08:36:46
+16,TBA324303370964,InfoReceived,Shipping information received,"Dallas, TX",2026-01-07T11:40:47
+17,TBA324303370964,InTransit,Package picked up,"Dallas, TX",2026-01-09T11:40:47
+18,TBA324303370964,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-01-10T11:40:47
+19,TBA324303370964,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-13T08:19:47
+20,TBA324303370964,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-13T11:40:47
+21,9490095212963486818695,InfoReceived,Shipping information received,"Memphis, TN",2025-11-08T17:33:27
+22,9490095212963486818695,InTransit,Package picked up,"Memphis, TN",2025-11-09T17:33:27
+23,9490095212963486818695,InTransit,"In transit through Portland, OR","Portland, OR",2025-11-11T17:33:27
+24,9490095212963486818695,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-11-12T08:29:27
+25,9490095212963486818695,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-11-12T17:33:27
+26,TBA573207620958,InfoReceived,Shipping information received,"Dallas, TX",2026-02-02T16:24:37
+27,TBA573207620958,InTransit,Package picked up,"Dallas, TX",2026-02-05T16:24:37
+28,TBA573207620958,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-02-06T16:24:37
+29,TBA573207620958,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-02-08T08:30:37
+30,TBA573207620958,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-02-08T16:24:37
+31,TBA745859130523,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-14T00:02:35
+32,TBA745859130523,InTransit,Package picked up,"Atlanta, GA",2026-01-17T00:02:35
+33,TBA745859130523,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-18T00:02:35
+34,TBA745859130523,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-20T08:21:35
+35,TBA745859130523,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-20T00:02:35
+36,9448691515804866029736,InfoReceived,Shipping information received,"Atlanta, GA",2025-11-26T06:49:58
+37,9448691515804866029736,InTransit,Package picked up,"Atlanta, GA",2025-11-29T06:49:58
+38,9448691515804866029736,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-11-30T06:49:58
+39,9448691515804866029736,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2025-12-04T08:22:58
+40,9448691515804866029736,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-12-04T06:49:58
+41,TBA695475355652,InfoReceived,Shipping information received,"Louisville, KY",2026-01-30T20:52:54
+42,TBA695475355652,InTransit,Package picked up,"Louisville, KY",2026-02-01T20:52:54
+43,TBA695475355652,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-02-03T20:52:54
+44,TBA695475355652,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-02-06T08:10:54
+45,TBA695475355652,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-02-06T20:52:54
+46,TBA432935842703,InfoReceived,Shipping information received,"Louisville, KY",2026-02-01T05:54:27
+47,TBA432935842703,InTransit,Package picked up,"Louisville, KY",2026-02-02T05:54:27
+48,TBA432935842703,InTransit,"In transit through Denver, CO","Denver, CO",2026-02-03T05:54:27
+49,TBA432935842703,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-02-07T08:08:27
+50,TBA432935842703,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-02-07T05:54:27
+51,TBA683478417594,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-19T03:46:43
+52,TBA683478417594,InTransit,Package picked up,"Atlanta, GA",2026-02-21T03:46:43
+53,TBA683478417594,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-02-22T03:46:43
+54,TBA683478417594,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-02-23T08:05:43
+55,TBA683478417594,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-02-23T03:46:43
+56,1ZYZUBVM4533741578,InfoReceived,Shipping information received,"Memphis, TN",2026-01-10T03:19:44
+57,1ZYZUBVM4533741578,InTransit,Package picked up,"Memphis, TN",2026-01-11T03:19:44
+58,1ZYZUBVM4533741578,InTransit,"In transit through Denver, CO","Denver, CO",2026-01-13T03:19:44
+59,1ZYZUBVM4533741578,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-01-15T08:28:44
+60,1ZYZUBVM4533741578,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-01-15T03:19:44
+61,TBA361952875202,InfoReceived,Shipping information received,"Dallas, TX",2026-02-06T01:00:04
+62,TBA361952875202,InTransit,Package picked up,"Dallas, TX",2026-02-08T01:00:04
+63,TBA361952875202,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-02-09T01:00:04
+64,TBA361952875202,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-02-12T08:13:04
+65,TBA361952875202,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-02-12T01:00:04
+66,1ZWFCEF57025849153,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-26T14:44:24
+67,1ZWFCEF57025849153,InTransit,Package picked up,"Indianapolis, IN",2026-01-27T14:44:24
+68,1ZWFCEF57025849153,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-01-28T14:44:24
+69,1ZWFCEF57025849153,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-01-31T08:30:24
+70,1ZWFCEF57025849153,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-01-31T14:44:24
+71,TBA222407046619,InfoReceived,Shipping information received,"Dallas, TX",2026-01-28T18:38:44
+72,TBA222407046619,InTransit,Package picked up,"Dallas, TX",2026-01-29T18:38:44
+73,TBA222407046619,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-01-30T18:38:44
+74,TBA222407046619,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-02-02T08:09:44
+75,TBA222407046619,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-02-02T18:38:44
+76,1Z42XZLF7224786058,InfoReceived,Shipping information received,"Chicago, IL",2025-12-14T06:41:17
+77,1Z42XZLF7224786058,InTransit,Package picked up,"Chicago, IL",2025-12-16T06:41:17
+78,1Z42XZLF7224786058,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2025-12-17T06:41:17
+79,1Z42XZLF7224786058,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2025-12-18T08:28:17
+80,1Z42XZLF7224786058,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-12-18T06:41:17
+81,1ZPTT2ZG0693899365,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-05T11:20:49
+82,1ZPTT2ZG0693899365,InTransit,Package picked up,"Atlanta, GA",2026-01-06T11:20:49
+83,1ZPTT2ZG0693899365,InTransit,"In transit through Denver, CO","Denver, CO",2026-01-08T11:20:49
+84,1ZPTT2ZG0693899365,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-01-08T08:25:49
+85,1ZPTT2ZG0693899365,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-01-08T11:20:49
+86,9475899590961658181331,InfoReceived,Shipping information received,"Indianapolis, IN",2026-03-01T16:28:03
+87,9475899590961658181331,InTransit,Package picked up,"Indianapolis, IN",2026-03-04T16:28:03
+88,9475899590961658181331,InTransit,"In transit through Denver, CO","Denver, CO",2026-03-05T16:28:03
+89,9475899590961658181331,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-03-07T08:12:03
+90,9475899590961658181331,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-03-07T16:28:03
+91,TBA576442846770,InfoReceived,Shipping information received,"Dallas, TX",2025-12-27T18:19:46
+92,TBA576442846770,InTransit,Package picked up,"Dallas, TX",2025-12-29T18:19:46
+93,TBA576442846770,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-30T18:19:46
+94,TBA576442846770,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2025-12-31T08:15:46
+95,TBA576442846770,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-12-31T18:19:46
+96,TBA751746785904,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-11T17:26:16
+97,TBA751746785904,InTransit,Package picked up,"Indianapolis, IN",2026-02-13T17:26:16
+98,TBA751746785904,InTransit,"In transit through Denver, CO","Denver, CO",2026-02-14T17:26:16
+99,TBA751746785904,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2026-02-17T08:14:16
+100,TBA751746785904,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-02-17T17:26:16
+101,9489882840753966443265,InfoReceived,Shipping information received,"Dallas, TX",2026-01-10T03:36:17
+102,9489882840753966443265,InTransit,Package picked up,"Dallas, TX",2026-01-12T03:36:17
+103,9489882840753966443265,InTransit,"In transit through Denver, CO","Denver, CO",2026-01-13T03:36:17
+104,9489882840753966443265,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2026-01-14T08:08:17
+105,9489882840753966443265,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-01-14T03:36:17
+106,9420171095239624725814,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-13T07:46:34
+107,9420171095239624725814,InTransit,Package picked up,"Atlanta, GA",2026-02-16T07:46:34
+108,9420171095239624725814,InTransit,"In transit through Portland, OR","Portland, OR",2026-02-17T07:46:34
+109,9420171095239624725814,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2026-02-20T08:21:34
+110,9420171095239624725814,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-02-20T07:46:34
+111,1ZRJ60KC5177239907,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-03T11:53:11
+112,1ZRJ60KC5177239907,InTransit,Package picked up,"Atlanta, GA",2026-02-05T11:53:11
+113,1ZRJ60KC5177239907,InTransit,"In transit through Portland, OR","Portland, OR",2026-02-07T11:53:11
+114,1ZRJ60KC5177239907,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2026-02-09T08:07:11
+115,1ZRJ60KC5177239907,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-02-09T11:53:11
+116,TBA313748166562,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-08T00:09:57
+117,TBA313748166562,InTransit,Package picked up,"Atlanta, GA",2026-02-09T00:09:57
+118,TBA313748166562,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-02-10T00:09:57
+119,TBA313748166562,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2026-02-11T08:23:57
+120,TBA313748166562,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-02-11T00:09:57
+121,9498023995019433814254,InfoReceived,Shipping information received,"Chicago, IL",2026-01-11T15:52:51
+122,9498023995019433814254,InTransit,Package picked up,"Chicago, IL",2026-01-13T15:52:51
+123,9498023995019433814254,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-14T15:52:51
+124,9498023995019433814254,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2026-01-18T08:16:51
+125,9498023995019433814254,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-01-18T15:52:51
+126,TBA642177725558,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-06T06:29:24
+127,TBA642177725558,InTransit,Package picked up,"Atlanta, GA",2026-01-07T06:29:24
+128,TBA642177725558,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-01-09T06:29:24
+129,TBA642177725558,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2026-01-10T08:11:24
+130,TBA642177725558,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-01-10T06:29:24
+131,9434369665052209694144,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-04T10:41:05
+132,9434369665052209694144,InTransit,Package picked up,"Indianapolis, IN",2026-02-06T10:41:05
+133,9434369665052209694144,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-02-07T10:41:05
+134,9434369665052209694144,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2026-02-08T08:03:05
+135,9434369665052209694144,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-02-08T10:41:05
+136,1ZWUJEO93857007673,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-14T16:26:53
+137,1ZWUJEO93857007673,InTransit,Package picked up,"Atlanta, GA",2026-02-17T16:26:53
+138,1ZWUJEO93857007673,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-02-18T16:26:53
+139,1ZWUJEO93857007673,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2026-02-22T08:17:53
+140,1ZWUJEO93857007673,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-02-22T16:26:53
+141,1Z2PZHQR3906992750,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-19T23:31:32
+142,1Z2PZHQR3906992750,InTransit,Package picked up,"Indianapolis, IN",2025-12-20T23:31:32
+143,1Z2PZHQR3906992750,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-21T23:31:32
+144,1Z2PZHQR3906992750,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-22T08:24:32
+145,1Z2PZHQR3906992750,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-22T23:31:32
+146,TBA062926288035,InfoReceived,Shipping information received,"Dallas, TX",2026-03-02T06:27:26
+147,TBA062926288035,InTransit,Package picked up,"Dallas, TX",2026-03-05T06:27:26
+148,TBA062926288035,InTransit,"In transit through Denver, CO","Denver, CO",2026-03-07T06:27:26
+149,TBA062926288035,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2026-03-07T08:09:26
+150,TBA062926288035,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-03-07T06:27:26
+151,TBA894837209324,InfoReceived,Shipping information received,"Louisville, KY",2025-12-17T09:51:34
+152,TBA894837209324,InTransit,Package picked up,"Louisville, KY",2025-12-20T09:51:34
+153,TBA894837209324,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2025-12-21T09:51:34
+154,TBA894837209324,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-23T08:19:34
+155,TBA894837209324,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-23T09:51:34
+156,TBA279270179490,InfoReceived,Shipping information received,"Dallas, TX",2025-12-05T11:47:27
+157,TBA279270179490,InTransit,Package picked up,"Dallas, TX",2025-12-08T11:47:27
+158,TBA279270179490,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2025-12-10T11:47:27
+159,TBA279270179490,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2025-12-11T08:10:27
+160,TBA279270179490,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-12-11T11:47:27
+161,TBA105905484719,InfoReceived,Shipping information received,"Memphis, TN",2026-01-27T09:02:19
+162,TBA105905484719,InTransit,Package picked up,"Memphis, TN",2026-01-29T09:02:19
+163,TBA105905484719,InTransit,"In transit through Portland, OR","Portland, OR",2026-01-30T09:02:19
+164,TBA105905484719,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2026-02-02T08:01:19
+165,TBA105905484719,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-02-02T09:02:19
+166,TBA067027021876,InfoReceived,Shipping information received,"Louisville, KY",2025-12-03T01:40:06
+167,TBA067027021876,InTransit,Package picked up,"Louisville, KY",2025-12-05T01:40:06
+168,TBA067027021876,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-12-06T01:40:06
+169,TBA067027021876,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2025-12-07T08:09:06
+170,TBA067027021876,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-12-07T01:40:06
+171,TBA731090046651,InfoReceived,Shipping information received,"Louisville, KY",2025-12-24T17:28:34
+172,TBA731090046651,InTransit,Package picked up,"Louisville, KY",2025-12-26T17:28:34
+173,TBA731090046651,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-28T17:28:34
+174,TBA731090046651,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2025-12-29T08:10:34
+175,TBA731090046651,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-12-29T17:28:34
+176,TBA330273410706,InfoReceived,Shipping information received,"Dallas, TX",2025-12-11T07:01:05
+177,TBA330273410706,InTransit,Package picked up,"Dallas, TX",2025-12-12T07:01:05
+178,TBA330273410706,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-14T07:01:05
+179,TBA330273410706,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2025-12-15T08:26:05
+180,TBA330273410706,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2025-12-15T07:01:05
+181,9425151713898882033352,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-09T13:21:03
+182,9425151713898882033352,InTransit,Package picked up,"Atlanta, GA",2026-02-10T13:21:03
+183,9425151713898882033352,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-02-11T13:21:03
+184,9425151713898882033352,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-02-12T08:30:03
+185,9425151713898882033352,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-02-12T13:21:03
+186,TBA629496863712,InfoReceived,Shipping information received,"Memphis, TN",2026-02-28T21:03:13
+187,TBA629496863712,InTransit,Package picked up,"Memphis, TN",2026-03-03T21:03:13
+188,TBA629496863712,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-03-04T21:03:13
+189,TBA629496863712,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-03-06T08:13:13
+190,TBA629496863712,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-03-06T21:03:13
+191,TBA803042604083,InfoReceived,Shipping information received,"Atlanta, GA",2025-11-08T19:37:45
+192,TBA803042604083,InTransit,Package picked up,"Atlanta, GA",2025-11-11T19:37:45
+193,TBA803042604083,InTransit,"In transit through Denver, CO","Denver, CO",2025-11-13T19:37:45
+194,TBA803042604083,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2025-11-15T08:04:45
+195,TBA803042604083,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2025-11-15T19:37:45
+196,TBA952773925221,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-12T14:26:48
+197,TBA952773925221,InTransit,Package picked up,"Indianapolis, IN",2026-01-13T14:26:48
+198,TBA952773925221,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-01-14T14:26:48
+199,TBA952773925221,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-01-16T08:10:48
+200,TBA952773925221,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-01-16T14:26:48
+201,1ZZB52R68641330599,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-13T05:06:51
+202,1ZZB52R68641330599,InTransit,Package picked up,"Indianapolis, IN",2025-11-16T05:06:51
+203,1ZZB52R68641330599,InTransit,"In transit through Portland, OR","Portland, OR",2025-11-17T05:06:51
+204,1ZZB52R68641330599,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2025-11-18T08:10:51
+205,1ZZB52R68641330599,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2025-11-18T05:06:51
+206,1Z1SASH68303358728,InfoReceived,Shipping information received,"Dallas, TX",2025-11-20T00:28:45
+207,1Z1SASH68303358728,InTransit,Package picked up,"Dallas, TX",2025-11-22T00:28:45
+208,1Z1SASH68303358728,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-11-23T00:28:45
+209,1Z1SASH68303358728,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2025-11-25T08:16:45
+210,1Z1SASH68303358728,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2025-11-25T00:28:45
+211,1Z7W4ZW17058626307,InfoReceived,Shipping information received,"Chicago, IL",2026-01-18T13:27:40
+212,1Z7W4ZW17058626307,InTransit,Package picked up,"Chicago, IL",2026-01-21T13:27:40
+213,1Z7W4ZW17058626307,InTransit,"In transit through Portland, OR","Portland, OR",2026-01-23T13:27:40
+214,1Z7W4ZW17058626307,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-01-24T08:04:40
+215,1Z7W4ZW17058626307,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-01-24T13:27:40
+216,TBA293784647815,InfoReceived,Shipping information received,"Dallas, TX",2026-01-04T07:38:05
+217,TBA293784647815,InTransit,Package picked up,"Dallas, TX",2026-01-05T07:38:05
+218,TBA293784647815,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-01-07T07:38:05
+219,TBA293784647815,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-01-10T08:26:05
+220,TBA293784647815,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-01-10T07:38:05
+221,TBA108244064035,InfoReceived,Shipping information received,"Louisville, KY",2025-11-25T12:14:52
+222,TBA108244064035,InTransit,Package picked up,"Louisville, KY",2025-11-27T12:14:52
+223,TBA108244064035,InTransit,"In transit through Denver, CO","Denver, CO",2025-11-29T12:14:52
+224,TBA108244064035,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2025-12-01T08:23:52
+225,TBA108244064035,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-12-01T12:14:52
+226,1ZOI7BQV9671366123,InfoReceived,Shipping information received,"Memphis, TN",2026-02-06T14:27:28
+227,1ZOI7BQV9671366123,InTransit,Package picked up,"Memphis, TN",2026-02-08T14:27:28
+228,1ZOI7BQV9671366123,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-02-09T14:27:28
+229,1ZOI7BQV9671366123,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2026-02-13T08:18:28
+230,1ZOI7BQV9671366123,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-02-13T14:27:28
+231,TBA768595524957,InfoReceived,Shipping information received,"Memphis, TN",2026-02-16T23:37:27
+232,TBA768595524957,InTransit,Package picked up,"Memphis, TN",2026-02-17T23:37:27
+233,TBA768595524957,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-02-18T23:37:27
+234,TBA768595524957,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2026-02-21T08:15:27
+235,TBA768595524957,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-02-21T23:37:27
+236,TBA994577289742,InfoReceived,Shipping information received,"Louisville, KY",2025-11-20T00:03:35
+237,TBA994577289742,InTransit,Package picked up,"Louisville, KY",2025-11-21T00:03:35
+238,TBA994577289742,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2025-11-22T00:03:35
+239,TBA994577289742,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2025-11-25T08:30:35
+240,TBA994577289742,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-25T00:03:35
+241,TBA972708758340,InfoReceived,Shipping information received,"Chicago, IL",2026-02-13T10:34:09
+242,TBA972708758340,InTransit,Package picked up,"Chicago, IL",2026-02-14T10:34:09
+243,TBA972708758340,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-02-16T10:34:09
+244,TBA972708758340,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2026-02-16T08:06:09
+245,TBA972708758340,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-02-16T10:34:09
+246,TBA556536397547,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-14T11:03:10
+247,TBA556536397547,InTransit,Package picked up,"Atlanta, GA",2026-01-15T11:03:10
+248,TBA556536397547,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-01-16T11:03:10
+249,TBA556536397547,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2026-01-19T08:16:10
+250,TBA556536397547,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-01-19T11:03:10
+251,TBA387031175091,InfoReceived,Shipping information received,"Memphis, TN",2025-11-08T15:04:48
+252,TBA387031175091,InTransit,Package picked up,"Memphis, TN",2025-11-10T15:04:48
+253,TBA387031175091,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2025-11-11T15:04:48
+254,TBA387031175091,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2025-11-14T08:30:48
+255,TBA387031175091,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-14T15:04:48
+256,TBA494252075962,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-03T01:37:13
+257,TBA494252075962,InTransit,Package picked up,"Atlanta, GA",2026-02-06T01:37:13
+258,TBA494252075962,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-02-07T01:37:13
+259,TBA494252075962,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2026-02-10T08:09:13
+260,TBA494252075962,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-02-10T01:37:13
+261,TBA723535281817,InfoReceived,Shipping information received,"Memphis, TN",2025-11-15T00:21:38
+262,TBA723535281817,InTransit,Package picked up,"Memphis, TN",2025-11-17T00:21:38
+263,TBA723535281817,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-11-18T00:21:38
+264,TBA723535281817,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2025-11-20T08:17:38
+265,TBA723535281817,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-11-20T00:21:38
+266,1ZYBVJQA1003718352,InfoReceived,Shipping information received,"Louisville, KY",2026-01-03T02:54:25
+267,1ZYBVJQA1003718352,InTransit,Package picked up,"Louisville, KY",2026-01-05T02:54:25
+268,1ZYBVJQA1003718352,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-06T02:54:25
+269,1ZYBVJQA1003718352,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-07T08:20:25
+270,1ZYBVJQA1003718352,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-07T02:54:25
+271,1ZW5O1NV9858475284,InfoReceived,Shipping information received,"Dallas, TX",2026-01-14T15:30:42
+272,1ZW5O1NV9858475284,InTransit,Package picked up,"Dallas, TX",2026-01-16T15:30:42
+273,1ZW5O1NV9858475284,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-17T15:30:42
+274,1ZW5O1NV9858475284,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-19T08:10:42
+275,1ZW5O1NV9858475284,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-19T15:30:42
+276,9430051429261009256306,InfoReceived,Shipping information received,"Memphis, TN",2025-11-26T04:49:35
+277,9430051429261009256306,InTransit,Package picked up,"Memphis, TN",2025-11-28T04:49:35
+278,9430051429261009256306,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-11-29T04:49:35
+279,9430051429261009256306,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-03T08:12:35
+280,9430051429261009256306,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-03T04:49:35
+281,TBA622662438567,InfoReceived,Shipping information received,"Louisville, KY",2025-12-20T14:33:28
+282,TBA622662438567,InTransit,Package picked up,"Louisville, KY",2025-12-21T14:33:28
+283,TBA622662438567,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-12-23T14:33:28
+284,TBA622662438567,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-24T08:30:28
+285,TBA622662438567,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-24T14:33:28
+286,TBA293491367082,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-22T09:19:55
+287,TBA293491367082,InTransit,Package picked up,"Indianapolis, IN",2026-02-25T09:19:55
+288,TBA293491367082,InTransit,"In transit through Portland, OR","Portland, OR",2026-02-26T09:19:55
+289,TBA293491367082,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2026-02-27T08:26:55
+290,TBA293491367082,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-02-27T09:19:55
+291,TBA129030727155,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-06T18:55:39
+292,TBA129030727155,InTransit,Package picked up,"Indianapolis, IN",2025-12-08T18:55:39
+293,TBA129030727155,InTransit,"In transit through Portland, OR","Portland, OR",2025-12-10T18:55:39
+294,TBA129030727155,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-12T08:18:39
+295,TBA129030727155,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-12T18:55:39
+296,TBA199875766147,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-22T07:46:45
+297,TBA199875766147,InTransit,Package picked up,"Atlanta, GA",2026-01-23T07:46:45
+298,TBA199875766147,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-01-24T07:46:45
+299,TBA199875766147,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-28T08:15:45
+300,TBA199875766147,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-28T07:46:45
+301,TBA632170227316,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-07T14:23:00
+302,TBA632170227316,InTransit,Package picked up,"Indianapolis, IN",2026-01-08T14:23:00
+303,TBA632170227316,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-01-09T14:23:00
+304,TBA632170227316,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-13T08:26:00
+305,TBA632170227316,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-13T14:23:00
+306,TBA651082447536,InfoReceived,Shipping information received,"Memphis, TN",2025-12-04T14:06:13
+307,TBA651082447536,InTransit,Package picked up,"Memphis, TN",2025-12-07T14:06:13
+308,TBA651082447536,InTransit,"In transit through Denver, CO","Denver, CO",2025-12-08T14:06:13
+309,TBA651082447536,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-10T08:05:13
+310,TBA651082447536,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-10T14:06:13
+311,TBA650276099964,InfoReceived,Shipping information received,"Louisville, KY",2026-02-27T21:43:55
+312,TBA650276099964,InTransit,Package picked up,"Louisville, KY",2026-03-01T21:43:55
+313,TBA650276099964,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-03-03T21:43:55
+314,TBA650276099964,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2026-03-06T08:03:55
+315,TBA650276099964,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-03-06T21:43:55
+316,TBA895489139882,InfoReceived,Shipping information received,"Louisville, KY",2025-11-06T23:48:09
+317,TBA895489139882,InTransit,Package picked up,"Louisville, KY",2025-11-07T23:48:09
+318,TBA895489139882,InTransit,"In transit through Portland, OR","Portland, OR",2025-11-09T23:48:09
+319,TBA895489139882,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2025-11-12T08:23:09
+320,TBA895489139882,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-11-12T23:48:09
+321,TBA456580961485,InfoReceived,Shipping information received,"Louisville, KY",2026-02-22T02:49:22
+322,TBA456580961485,InTransit,Package picked up,"Louisville, KY",2026-02-24T02:49:22
+323,TBA456580961485,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-02-25T02:49:22
+324,TBA456580961485,OutForDelivery,Out for delivery,"777 East Side Ave, Cleveland, OH 44114",2026-02-26T08:10:22
+325,TBA456580961485,Delivered,Delivered,"777 East Side Ave, Cleveland, OH 44114",2026-02-26T02:49:22
+326,TBA945369187498,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-12T04:17:40
+327,TBA945369187498,InTransit,Package picked up,"Indianapolis, IN",2026-01-13T04:17:40
+328,TBA945369187498,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-01-14T04:17:40
+329,TBA945369187498,OutForDelivery,Out for delivery,"777 East Side Ave, Cleveland, OH 44114",2026-01-15T08:00:40
+330,TBA945369187498,Delivered,Delivered,"777 East Side Ave, Cleveland, OH 44114",2026-01-15T04:17:40
+331,1ZALCS9P9464353399,InfoReceived,Shipping information received,"Chicago, IL",2026-02-06T15:59:16
+332,1ZALCS9P9464353399,InTransit,Package picked up,"Chicago, IL",2026-02-08T15:59:16
+333,1ZALCS9P9464353399,InTransit,"In transit through Portland, OR","Portland, OR",2026-02-09T15:59:16
+334,1ZALCS9P9464353399,OutForDelivery,Out for delivery,"777 East Side Ave, Cleveland, OH 44114",2026-02-11T08:10:16
+335,1ZALCS9P9464353399,Delivered,Delivered,"777 East Side Ave, Cleveland, OH 44114",2026-02-11T15:59:16
+336,9449077316147177257158,InfoReceived,Shipping information received,"Dallas, TX",2025-12-05T15:18:20
+337,9449077316147177257158,InTransit,Package picked up,"Dallas, TX",2025-12-08T15:18:20
+338,9449077316147177257158,InTransit,"In transit through Portland, OR","Portland, OR",2025-12-10T15:18:20
+339,9449077316147177257158,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-12T08:14:20
+340,9449077316147177257158,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-12T15:18:20
+341,TBA788539435820,InfoReceived,Shipping information received,"Dallas, TX",2025-11-26T01:25:51
+342,TBA788539435820,InTransit,Package picked up,"Dallas, TX",2025-11-29T01:25:51
+343,TBA788539435820,InTransit,"In transit through Denver, CO","Denver, CO",2025-11-30T01:25:51
+344,TBA788539435820,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-02T08:12:51
+345,TBA788539435820,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-02T01:25:51
+346,9488715232446384174269,InfoReceived,Shipping information received,"Memphis, TN",2026-01-06T17:31:29
+347,9488715232446384174269,InTransit,Package picked up,"Memphis, TN",2026-01-08T17:31:29
+348,9488715232446384174269,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-01-10T17:31:29
+349,9488715232446384174269,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-11T08:30:29
+350,9488715232446384174269,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-11T17:31:29
+351,1ZEC10G55277293865,InfoReceived,Shipping information received,"Louisville, KY",2025-12-17T19:25:50
+352,1ZEC10G55277293865,InTransit,Package picked up,"Louisville, KY",2025-12-18T19:25:50
+353,1ZEC10G55277293865,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-12-19T19:25:50
+354,1ZEC10G55277293865,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-20T08:05:50
+355,1ZEC10G55277293865,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-20T19:25:50
+356,1ZKHDO4O9768007565,InfoReceived,Shipping information received,"Dallas, TX",2026-01-25T06:27:03
+357,1ZKHDO4O9768007565,InTransit,Package picked up,"Dallas, TX",2026-01-26T06:27:03
+358,1ZKHDO4O9768007565,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-01-27T06:27:03
+359,1ZKHDO4O9768007565,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-31T08:20:03
+360,1ZKHDO4O9768007565,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-31T06:27:03
+361,TBA457177906752,InfoReceived,Shipping information received,"Dallas, TX",2026-01-01T13:06:51
+362,TBA457177906752,InTransit,Package picked up,"Dallas, TX",2026-01-04T13:06:51
+363,TBA457177906752,InTransit,"In transit through Denver, CO","Denver, CO",2026-01-06T13:06:51
+364,TBA457177906752,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-07T08:09:51
+365,TBA457177906752,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-07T13:06:51
+366,TBA598337192506,InfoReceived,Shipping information received,"Dallas, TX",2025-11-23T20:42:08
+367,TBA598337192506,InTransit,Package picked up,"Dallas, TX",2025-11-24T20:42:08
+368,TBA598337192506,InTransit,"In transit through Denver, CO","Denver, CO",2025-11-25T20:42:08
+369,TBA598337192506,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2025-11-27T08:07:08
+370,TBA598337192506,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-11-27T20:42:08
+371,TBA177132708965,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-24T10:49:46
+372,TBA177132708965,InTransit,Package picked up,"Indianapolis, IN",2026-02-27T10:49:46
+373,TBA177132708965,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-03-01T10:49:46
+374,TBA177132708965,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-03-04T08:09:46
+375,TBA177132708965,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-03-04T10:49:46
+376,TBA412484356450,InfoReceived,Shipping information received,"Dallas, TX",2025-12-14T11:27:57
+377,TBA412484356450,InTransit,Package picked up,"Dallas, TX",2025-12-15T11:27:57
+378,TBA412484356450,InTransit,"In transit through Denver, CO","Denver, CO",2025-12-17T11:27:57
+379,TBA412484356450,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-20T08:21:57
+380,TBA412484356450,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-20T11:27:57
+381,TBA581243510218,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-30T03:45:54
+382,TBA581243510218,InTransit,Package picked up,"Indianapolis, IN",2025-12-02T03:45:54
+383,TBA581243510218,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-03T03:45:54
+384,TBA581243510218,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-04T08:08:54
+385,TBA581243510218,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-04T03:45:54
+386,1ZPP89O32743289387,InfoReceived,Shipping information received,"Chicago, IL",2025-11-24T07:16:52
+387,1ZPP89O32743289387,InTransit,Package picked up,"Chicago, IL",2025-11-27T07:16:52
+388,1ZPP89O32743289387,InTransit,"In transit through Portland, OR","Portland, OR",2025-11-28T07:16:52
+389,1ZPP89O32743289387,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-29T08:25:52
+390,1ZPP89O32743289387,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-29T07:16:52
+391,TBA149664875613,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-30T07:56:32
+392,TBA149664875613,InTransit,Package picked up,"Indianapolis, IN",2026-01-02T07:56:32
+393,TBA149664875613,InTransit,"In transit through Portland, OR","Portland, OR",2026-01-04T07:56:32
+394,TBA149664875613,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2026-01-07T08:25:32
+395,TBA149664875613,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-01-07T07:56:32
+396,9447340460485201024604,InfoReceived,Shipping information received,"Dallas, TX",2026-02-09T20:23:39
+397,9447340460485201024604,InTransit,Package picked up,"Dallas, TX",2026-02-10T20:23:39
+398,9447340460485201024604,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-02-11T20:23:39
+399,9447340460485201024604,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-13T08:29:39
+400,9447340460485201024604,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-13T20:23:39
+401,1ZAHMON07562390040,InfoReceived,Shipping information received,"Chicago, IL",2026-02-14T19:15:52
+402,1ZAHMON07562390040,InTransit,Package picked up,"Chicago, IL",2026-02-15T19:15:52
+403,1ZAHMON07562390040,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-02-17T19:15:52
+404,1ZAHMON07562390040,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-19T08:05:52
+405,1ZAHMON07562390040,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-19T19:15:52
+406,TBA330545068530,InfoReceived,Shipping information received,"Chicago, IL",2025-12-09T20:48:02
+407,TBA330545068530,InTransit,Package picked up,"Chicago, IL",2025-12-12T20:48:02
+408,TBA330545068530,InTransit,"In transit through Portland, OR","Portland, OR",2025-12-13T20:48:02
+409,TBA330545068530,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-17T08:12:02
+410,TBA330545068530,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-17T20:48:02
+411,TBA813068679991,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-06T05:13:28
+412,TBA813068679991,InTransit,Package picked up,"Indianapolis, IN",2025-12-09T05:13:28
+413,TBA813068679991,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-12-10T05:13:28
+414,TBA813068679991,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-13T08:15:28
+415,TBA813068679991,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-13T05:13:28
+416,TBA917264397504,InfoReceived,Shipping information received,"Louisville, KY",2026-03-02T00:26:45
+417,TBA917264397504,InTransit,Package picked up,"Louisville, KY",2026-03-03T00:26:45
+418,TBA917264397504,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-03-05T00:26:45
+419,1Z30GVD59304696577,InfoReceived,Shipping information received,"Louisville, KY",2026-02-01T14:19:09
+420,1Z30GVD59304696577,InTransit,Package picked up,"Louisville, KY",2026-02-02T14:19:09
+421,1Z30GVD59304696577,InTransit,"In transit through Portland, OR","Portland, OR",2026-02-03T14:19:09
+422,1Z30GVD59304696577,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-07T08:29:09
+423,1Z30GVD59304696577,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-07T14:19:09
+424,TBA940784849888,InfoReceived,Shipping information received,"Memphis, TN",2025-12-10T04:53:25
+425,TBA940784849888,InTransit,Package picked up,"Memphis, TN",2025-12-12T04:53:25
+426,TBA940784849888,InTransit,"In transit through Portland, OR","Portland, OR",2025-12-14T04:53:25
+427,TBA940784849888,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-16T08:26:25
+428,TBA940784849888,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-16T04:53:25
+429,TBA440496358816,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-21T13:42:10
+430,TBA440496358816,InTransit,Package picked up,"Indianapolis, IN",2025-12-24T13:42:10
+431,TBA440496358816,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-25T13:42:10
+432,TBA440496358816,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-29T08:14:10
+433,TBA440496358816,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-29T13:42:10
+434,565966387305,InfoReceived,Shipping information received,"Memphis, TN",2025-11-17T06:41:11
+435,565966387305,InTransit,Package picked up,"Memphis, TN",2025-11-19T06:41:11
+436,565966387305,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-11-21T06:41:11
+437,565966387305,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-11-24T08:02:11
+438,565966387305,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-11-24T06:41:11
+439,9484912850121496919029,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-21T04:44:53
+440,9484912850121496919029,InTransit,Package picked up,"Atlanta, GA",2026-01-22T04:44:53
+441,9484912850121496919029,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-01-24T04:44:53
+442,9484912850121496919029,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-26T08:01:53
+443,9484912850121496919029,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-26T04:44:53
+444,9461240471624550165266,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-22T08:18:59
+445,9461240471624550165266,InTransit,Package picked up,"Atlanta, GA",2026-02-25T08:18:59
+446,9461240471624550165266,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-02-27T08:18:59
+447,9461240471624550165266,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-03-01T08:10:59
+448,9461240471624550165266,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-03-01T08:18:59
+449,1ZLQQMMR8317907579,InfoReceived,Shipping information received,"Memphis, TN",2025-12-20T12:07:50
+450,1ZLQQMMR8317907579,InTransit,Package picked up,"Memphis, TN",2025-12-23T12:07:50
+451,1ZLQQMMR8317907579,InTransit,"In transit through Portland, OR","Portland, OR",2025-12-24T12:07:50
+452,1ZLQQMMR8317907579,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-28T08:05:50
+453,1ZLQQMMR8317907579,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-28T12:07:50
+454,087591666912,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-20T13:35:52
+455,087591666912,InTransit,Package picked up,"Atlanta, GA",2025-12-22T13:35:52
+456,087591666912,InTransit,"In transit through Portland, OR","Portland, OR",2025-12-24T13:35:52
+457,087591666912,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-25T08:24:52
+458,087591666912,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-25T13:35:52
+459,1ZDM0GF87776259668,InfoReceived,Shipping information received,"Dallas, TX",2026-02-09T16:48:50
+460,1ZDM0GF87776259668,InTransit,Package picked up,"Dallas, TX",2026-02-10T16:48:50
+461,1ZDM0GF87776259668,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-02-12T16:48:50
+462,1ZDM0GF87776259668,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-02-13T08:24:50
+463,1ZDM0GF87776259668,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-02-13T16:48:50
+464,958948424558,InfoReceived,Shipping information received,"Dallas, TX",2026-01-11T12:55:47
+465,958948424558,InTransit,Package picked up,"Dallas, TX",2026-01-13T12:55:47
+466,958948424558,InTransit,"In transit through Portland, OR","Portland, OR",2026-01-15T12:55:47
+467,958948424558,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-01-16T08:06:47
+468,958948424558,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-01-16T12:55:47
+469,324235444679,InfoReceived,Shipping information received,"Dallas, TX",2025-12-25T01:24:18
+470,324235444679,InTransit,Package picked up,"Dallas, TX",2025-12-27T01:24:18
+471,324235444679,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-12-29T01:24:18
+472,324235444679,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2025-12-29T08:08:18
+473,324235444679,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-12-29T01:24:18
+474,439715802807,InfoReceived,Shipping information received,"Louisville, KY",2025-11-18T06:30:57
+475,439715802807,InTransit,Package picked up,"Louisville, KY",2025-11-20T06:30:57
+476,439715802807,InTransit,"In transit through Denver, CO","Denver, CO",2025-11-21T06:30:57
+477,439715802807,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2025-11-25T08:00:57
+478,439715802807,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-11-25T06:30:57
+479,9445399955766220639342,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-06T18:16:45
+480,9445399955766220639342,InTransit,Package picked up,"Indianapolis, IN",2025-12-08T18:16:45
+481,9445399955766220639342,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-10T18:16:45
+482,9445399955766220639342,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2025-12-11T08:13:45
+483,9445399955766220639342,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-12-11T18:16:45
+484,9496030125072989221510,InfoReceived,Shipping information received,"Louisville, KY",2026-02-06T13:53:47
+485,9496030125072989221510,InTransit,Package picked up,"Louisville, KY",2026-02-09T13:53:47
+486,9496030125072989221510,InTransit,"In transit through Portland, OR","Portland, OR",2026-02-11T13:53:47
+487,9496030125072989221510,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-02-14T08:25:47
+488,9496030125072989221510,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-02-14T13:53:47
+489,1ZO55SY16833824054,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-20T17:44:57
+490,1ZO55SY16833824054,InTransit,Package picked up,"Indianapolis, IN",2026-02-23T17:44:57
+491,1ZO55SY16833824054,InTransit,"In transit through Denver, CO","Denver, CO",2026-02-25T17:44:57
+492,1ZO55SY16833824054,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2026-02-28T08:01:57
+493,1ZO55SY16833824054,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-02-28T17:44:57
+494,319798322454,InfoReceived,Shipping information received,"Memphis, TN",2025-12-20T06:12:41
+495,319798322454,InTransit,Package picked up,"Memphis, TN",2025-12-23T06:12:41
+496,319798322454,InTransit,"In transit through Denver, CO","Denver, CO",2025-12-25T06:12:41
+497,319798322454,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2025-12-27T08:27:41
+498,319798322454,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-12-27T06:12:41
+499,1Z8ARHB10340106673,InfoReceived,Shipping information received,"Memphis, TN",2026-03-04T13:52:15
+500,1Z8ARHB10340106673,InTransit,Package picked up,"Memphis, TN",2026-03-07T13:52:15
+501,1Z8ARHB10340106673,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-03-09T13:52:15
+502,1Z8ARHB10340106673,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2026-03-09T08:30:15
+503,1Z8ARHB10340106673,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-03-09T13:52:15
+504,1Z2ROEXV6297037617,InfoReceived,Shipping information received,"Chicago, IL",2025-12-17T23:27:27
+505,1Z2ROEXV6297037617,InTransit,Package picked up,"Chicago, IL",2025-12-20T23:27:27
+506,1Z2ROEXV6297037617,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2025-12-21T23:27:27
+507,1Z2ROEXV6297037617,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2025-12-23T08:10:27
+508,1Z2ROEXV6297037617,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-12-23T23:27:27
+509,9487700115223030618649,InfoReceived,Shipping information received,"Louisville, KY",2026-01-31T12:55:34
+510,9487700115223030618649,InTransit,Package picked up,"Louisville, KY",2026-02-02T12:55:34
+511,9487700115223030618649,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-02-04T12:55:34
+512,9487700115223030618649,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2026-02-05T08:06:34
+513,9487700115223030618649,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-02-05T12:55:34
+514,9412775350317389576579,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-16T11:28:25
+515,9412775350317389576579,InTransit,Package picked up,"Indianapolis, IN",2025-11-19T11:28:25
+516,9412775350317389576579,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2025-11-21T11:28:25
+517,9412775350317389576579,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2025-11-24T08:16:25
+518,9412775350317389576579,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-11-24T11:28:25
+519,1ZSN7JZ06877545359,InfoReceived,Shipping information received,"Louisville, KY",2025-12-23T12:26:47
+520,1ZSN7JZ06877545359,InTransit,Package picked up,"Louisville, KY",2025-12-25T12:26:47
+521,1ZSN7JZ06877545359,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2025-12-27T12:26:47
+522,1ZSN7JZ06877545359,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-30T08:23:47
+523,1ZSN7JZ06877545359,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-30T12:26:47
+524,1ZTN25FE9922665059,InfoReceived,Shipping information received,"Chicago, IL",2026-02-20T09:45:32
+525,1ZTN25FE9922665059,InTransit,Package picked up,"Chicago, IL",2026-02-22T09:45:32
+526,1ZTN25FE9922665059,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-02-23T09:45:32
+527,1ZTN25FE9922665059,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2026-02-24T08:19:32
+528,1ZTN25FE9922665059,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-02-24T09:45:32
+529,9491087399613918295056,InfoReceived,Shipping information received,"Dallas, TX",2026-01-24T11:48:34
+530,9491087399613918295056,InTransit,Package picked up,"Dallas, TX",2026-01-25T11:48:34
+531,9491087399613918295056,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-01-26T11:48:34
+532,9491087399613918295056,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-30T08:24:34
+533,9491087399613918295056,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-30T11:48:34
+534,9491963179682581971263,InfoReceived,Shipping information received,"Memphis, TN",2025-11-15T05:06:54
+535,9491963179682581971263,InTransit,Package picked up,"Memphis, TN",2025-11-17T05:06:54
+536,9491963179682581971263,InTransit,"In transit through Portland, OR","Portland, OR",2025-11-18T05:06:54
+537,9491963179682581971263,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2025-11-20T08:18:54
+538,9491963179682581971263,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-11-20T05:06:54
+539,313992444703,InfoReceived,Shipping information received,"Louisville, KY",2025-12-23T05:40:19
+540,313992444703,InTransit,Package picked up,"Louisville, KY",2025-12-26T05:40:19
+541,313992444703,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-28T05:40:19
+542,313992444703,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-31T08:19:19
+543,313992444703,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-31T05:40:19
+544,9445269773545581987891,InfoReceived,Shipping information received,"Dallas, TX",2025-12-31T04:30:37
+545,9445269773545581987891,InTransit,Package picked up,"Dallas, TX",2026-01-02T04:30:37
+546,9445269773545581987891,InTransit,"In transit through Portland, OR","Portland, OR",2026-01-03T04:30:37
+547,9445269773545581987891,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-04T08:16:37
+548,9445269773545581987891,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-04T04:30:37
+549,488667937717,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-24T19:17:26
+550,488667937717,InTransit,Package picked up,"Indianapolis, IN",2025-12-27T19:17:26
+551,488667937717,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-29T19:17:26
+552,488667937717,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-29T08:03:26
+553,488667937717,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-29T19:17:26
+554,1Z5EDCLG5773651588,InfoReceived,Shipping information received,"Memphis, TN",2025-12-31T01:09:47
+555,1Z5EDCLG5773651588,InTransit,Package picked up,"Memphis, TN",2026-01-03T01:09:47
+556,1Z5EDCLG5773651588,InTransit,"In transit through Portland, OR","Portland, OR",2026-01-05T01:09:47
+557,1Z5EDCLG5773651588,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-05T08:12:47
+558,1Z5EDCLG5773651588,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-05T01:09:47
+559,703863418126,InfoReceived,Shipping information received,"Chicago, IL",2025-11-23T02:00:25
+560,703863418126,InTransit,Package picked up,"Chicago, IL",2025-11-25T02:00:25
+561,703863418126,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2025-11-26T02:00:25
+562,703863418126,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2025-11-28T08:30:25
+563,703863418126,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-11-28T02:00:25
+564,143834724456,InfoReceived,Shipping information received,"Memphis, TN",2026-01-07T14:05:44
+565,143834724456,InTransit,Package picked up,"Memphis, TN",2026-01-09T14:05:44
+566,143834724456,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-10T14:05:44
+567,143834724456,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2026-01-11T08:29:44
+568,143834724456,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-01-11T14:05:44
+569,9491743883423043969905,InfoReceived,Shipping information received,"Louisville, KY",2026-02-20T01:14:14
+570,9491743883423043969905,InTransit,Package picked up,"Louisville, KY",2026-02-23T01:14:14
+571,9491743883423043969905,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-02-25T01:14:14
+572,9491743883423043969905,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2026-02-26T08:00:14
+573,9491743883423043969905,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-02-26T01:14:14
+574,9492611808125099151620,InfoReceived,Shipping information received,"Dallas, TX",2026-01-10T17:33:43
+575,9492611808125099151620,InTransit,Package picked up,"Dallas, TX",2026-01-12T17:33:43
+576,9492611808125099151620,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-01-13T17:33:43
+577,9492611808125099151620,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2026-01-17T08:06:43
+578,9492611808125099151620,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-01-17T17:33:43
+579,9487262576709456470407,InfoReceived,Shipping information received,"Memphis, TN",2025-12-06T05:01:27
+580,9487262576709456470407,InTransit,Package picked up,"Memphis, TN",2025-12-07T05:01:27
+581,9487262576709456470407,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2025-12-09T05:01:27
+582,9487262576709456470407,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2025-12-09T08:18:27
+583,9487262576709456470407,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-12-09T05:01:27
+584,1Z9HKB641404127972,InfoReceived,Shipping information received,"Chicago, IL",2025-12-26T00:13:30
+585,1Z9HKB641404127972,InTransit,Package picked up,"Chicago, IL",2025-12-28T00:13:30
+586,1Z9HKB641404127972,InTransit,"In transit through Portland, OR","Portland, OR",2025-12-30T00:13:30
+587,1Z9HKB641404127972,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2026-01-01T08:22:30
+588,1Z9HKB641404127972,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-01-01T00:13:30
+589,9413880372726119861173,InfoReceived,Shipping information received,"Dallas, TX",2026-02-15T00:57:37
+590,9413880372726119861173,InTransit,Package picked up,"Dallas, TX",2026-02-17T00:57:37
+591,9413880372726119861173,InTransit,"In transit through Denver, CO","Denver, CO",2026-02-18T00:57:37
+592,9413880372726119861173,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2026-02-20T08:23:37
+593,9413880372726119861173,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-02-20T00:57:37
+594,186635137741,InfoReceived,Shipping information received,"Dallas, TX",2026-01-15T18:06:38
+595,186635137741,InTransit,Package picked up,"Dallas, TX",2026-01-18T18:06:38
+596,186635137741,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-01-20T18:06:38
+597,186635137741,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-01-21T08:13:38
+598,186635137741,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-01-21T18:06:38
+599,1ZGEDGT73091500845,InfoReceived,Shipping information received,"Memphis, TN",2026-01-04T05:53:06
+600,1ZGEDGT73091500845,InTransit,Package picked up,"Memphis, TN",2026-01-05T05:53:06
+601,1ZGEDGT73091500845,InTransit,"In transit through Portland, OR","Portland, OR",2026-01-06T05:53:06
+602,1ZGEDGT73091500845,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-01-10T08:11:06
+603,1ZGEDGT73091500845,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-01-10T05:53:06
+604,1ZPH6WQK4689809858,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-02T22:28:09
+605,1ZPH6WQK4689809858,InTransit,Package picked up,"Atlanta, GA",2026-02-04T22:28:09
+606,1ZPH6WQK4689809858,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-02-06T22:28:09
+607,1ZPH6WQK4689809858,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-02-09T08:24:09
+608,1ZPH6WQK4689809858,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-02-09T22:28:09
+609,1ZW93V1T9781309312,InfoReceived,Shipping information received,"Louisville, KY",2026-02-15T00:52:48
+610,1ZW93V1T9781309312,InTransit,Package picked up,"Louisville, KY",2026-02-16T00:52:48
+611,1ZW93V1T9781309312,InTransit,"In transit through Portland, OR","Portland, OR",2026-02-17T00:52:48
+612,1ZW93V1T9781309312,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-02-19T08:28:48
+613,1ZW93V1T9781309312,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-02-19T00:52:48
+614,9470337257813841647929,InfoReceived,Shipping information received,"Memphis, TN",2025-11-26T07:47:35
+615,9470337257813841647929,InTransit,Package picked up,"Memphis, TN",2025-11-27T07:47:35
+616,9470337257813841647929,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2025-11-28T07:47:35
+617,9470337257813841647929,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2025-11-30T08:27:35
+618,9470337257813841647929,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2025-11-30T07:47:35
+619,9475886044200277911696,InfoReceived,Shipping information received,"Dallas, TX",2025-12-07T19:30:11
+620,9475886044200277911696,InTransit,Package picked up,"Dallas, TX",2025-12-08T19:30:11
+621,9475886044200277911696,InTransit,"In transit through Portland, OR","Portland, OR",2025-12-10T19:30:11
+622,9475886044200277911696,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2025-12-12T08:30:11
+623,9475886044200277911696,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2025-12-12T19:30:11
+624,1ZXLB1BE1583188905,InfoReceived,Shipping information received,"Dallas, TX",2025-12-04T15:28:12
+625,1ZXLB1BE1583188905,InTransit,Package picked up,"Dallas, TX",2025-12-07T15:28:12
+626,1ZXLB1BE1583188905,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-08T15:28:12
+627,1ZXLB1BE1583188905,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2025-12-10T08:11:12
+628,1ZXLB1BE1583188905,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2025-12-10T15:28:12
+629,9442620222048927772484,InfoReceived,Shipping information received,"Chicago, IL",2026-02-19T17:32:40
+630,9442620222048927772484,InTransit,Package picked up,"Chicago, IL",2026-02-22T17:32:40
+631,9442620222048927772484,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-02-24T17:32:40
+632,9442620222048927772484,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-02-25T08:06:40
+633,9442620222048927772484,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-02-25T17:32:40
+634,360330237284,InfoReceived,Shipping information received,"Memphis, TN",2026-01-19T03:29:26
+635,360330237284,InTransit,Package picked up,"Memphis, TN",2026-01-20T03:29:26
+636,360330237284,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-22T03:29:26
+637,360330237284,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2026-01-24T08:03:26
+638,360330237284,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-01-24T03:29:26
+639,9437369807622856336321,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-09T11:56:38
+640,9437369807622856336321,InTransit,Package picked up,"Indianapolis, IN",2026-02-11T11:56:38
+641,9437369807622856336321,InTransit,"In transit through Denver, CO","Denver, CO",2026-02-12T11:56:38
+642,9437369807622856336321,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2026-02-16T08:14:38
+643,9437369807622856336321,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-02-16T11:56:38
+644,1ZDGYT5D6878027508,InfoReceived,Shipping information received,"Chicago, IL",2025-12-13T09:16:12
+645,1ZDGYT5D6878027508,InTransit,Package picked up,"Chicago, IL",2025-12-15T09:16:12
+646,1ZDGYT5D6878027508,InTransit,"In transit through Denver, CO","Denver, CO",2025-12-17T09:16:12
+647,1ZDGYT5D6878027508,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2025-12-19T08:07:12
+648,1ZDGYT5D6878027508,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-12-19T09:16:12
+649,571527000447,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-15T23:54:20
+650,571527000447,InTransit,Package picked up,"Indianapolis, IN",2025-11-17T23:54:20
+651,571527000447,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-11-18T23:54:20
+652,571527000447,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2025-11-22T08:00:20
+653,571527000447,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-22T23:54:20
+654,9499895766416286978327,InfoReceived,Shipping information received,"Louisville, KY",2025-12-07T06:08:40
+655,9499895766416286978327,InTransit,Package picked up,"Louisville, KY",2025-12-08T06:08:40
+656,9499895766416286978327,InTransit,"In transit through Portland, OR","Portland, OR",2025-12-09T06:08:40
+657,9499895766416286978327,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2025-12-10T08:24:40
+658,9499895766416286978327,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-12-10T06:08:40
+659,1ZQRDKLP1956626712,InfoReceived,Shipping information received,"Louisville, KY",2026-01-10T22:46:34
+660,1ZQRDKLP1956626712,InTransit,Package picked up,"Louisville, KY",2026-01-11T22:46:34
+661,1ZQRDKLP1956626712,InTransit,"In transit through Portland, OR","Portland, OR",2026-01-13T22:46:34
+662,1ZQRDKLP1956626712,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2026-01-14T08:06:34
+663,1ZQRDKLP1956626712,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-01-14T22:46:34
+664,501269343972,InfoReceived,Shipping information received,"Chicago, IL",2025-11-19T19:30:37
+665,501269343972,InTransit,Package picked up,"Chicago, IL",2025-11-20T19:30:37
+666,501269343972,InTransit,"In transit through Denver, CO","Denver, CO",2025-11-22T19:30:37
+667,501269343972,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2025-11-25T08:03:37
+668,501269343972,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-11-25T19:30:37
+669,226614346119,InfoReceived,Shipping information received,"Chicago, IL",2026-02-20T22:43:14
+670,226614346119,InTransit,Package picked up,"Chicago, IL",2026-02-21T22:43:14
+671,226614346119,InTransit,"In transit through Denver, CO","Denver, CO",2026-02-22T22:43:14
+672,226614346119,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2026-02-23T08:09:14
+673,226614346119,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-02-23T22:43:14
+674,1ZUZADA10971616362,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-01T18:45:59
+675,1ZUZADA10971616362,InTransit,Package picked up,"Atlanta, GA",2026-01-03T18:45:59
+676,1ZUZADA10971616362,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-04T18:45:59
+677,1ZUZADA10971616362,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-07T08:19:59
+678,1ZUZADA10971616362,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-07T18:45:59
+679,9468764422491360758238,InfoReceived,Shipping information received,"Dallas, TX",2025-11-25T15:24:10
+680,9468764422491360758238,InTransit,Package picked up,"Dallas, TX",2025-11-28T15:24:10
+681,9468764422491360758238,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2025-11-29T15:24:10
+682,9468764422491360758238,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2025-11-30T08:08:10
+683,9468764422491360758238,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-11-30T15:24:10
+684,417060915666,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-08T01:23:42
+685,417060915666,InTransit,Package picked up,"Atlanta, GA",2026-01-09T01:23:42
+686,417060915666,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-01-10T01:23:42
+687,417060915666,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-11T08:12:42
+688,417060915666,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-11T01:23:42
+689,293343749469,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-21T16:52:52
+690,293343749469,InTransit,Package picked up,"Atlanta, GA",2025-12-22T16:52:52
+691,293343749469,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2025-12-24T16:52:52
+692,293343749469,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-24T08:07:52
+693,293343749469,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-24T16:52:52
+694,9493956590706679254578,InfoReceived,Shipping information received,"Dallas, TX",2026-01-05T07:32:07
+695,9493956590706679254578,InTransit,Package picked up,"Dallas, TX",2026-01-07T07:32:07
+696,9493956590706679254578,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-01-09T07:32:07
+697,9493956590706679254578,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-09T08:03:07
+698,9493956590706679254578,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-09T07:32:07
+699,789720290104,InfoReceived,Shipping information received,"Chicago, IL",2026-02-13T23:59:21
+700,789720290104,InTransit,Package picked up,"Chicago, IL",2026-02-16T23:59:21
+701,789720290104,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-02-17T23:59:21
+702,789720290104,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2026-02-18T08:08:21
+703,789720290104,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-02-18T23:59:21
+704,765668662416,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-28T06:27:15
+705,765668662416,InTransit,Package picked up,"Atlanta, GA",2026-01-31T06:27:15
+706,765668662416,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-02-02T06:27:15
+707,765668662416,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2026-02-03T08:17:15
+708,765668662416,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-02-03T06:27:15
+709,773499461622,InfoReceived,Shipping information received,"Chicago, IL",2026-02-26T10:27:23
+710,773499461622,InTransit,Package picked up,"Chicago, IL",2026-02-27T10:27:23
+711,773499461622,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-02-28T10:27:23
+712,773499461622,OutForDelivery,Out for delivery,"777 East Side Ave, Cleveland, OH 44114",2026-03-04T08:19:23
+713,773499461622,Delivered,Delivered,"777 East Side Ave, Cleveland, OH 44114",2026-03-04T10:27:23
+714,186358471234,InfoReceived,Shipping information received,"Louisville, KY",2026-02-10T17:15:55
+715,186358471234,InTransit,Package picked up,"Louisville, KY",2026-02-12T17:15:55
+716,186358471234,InTransit,"In transit through Denver, CO","Denver, CO",2026-02-14T17:15:55
+717,186358471234,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-15T08:20:55
+718,186358471234,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-15T17:15:55
+719,1Z975OH98756534810,InfoReceived,Shipping information received,"Chicago, IL",2026-03-06T06:50:41
+720,1Z975OH98756534810,InTransit,Package picked up,"Chicago, IL",2026-03-08T06:50:41
+721,1Z975OH98756534810,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-03-09T06:50:41
+722,1Z975OH98756534810,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-03-11T08:17:41
+723,1Z975OH98756534810,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-03-11T06:50:41
+724,1ZBLXMV57962911830,InfoReceived,Shipping information received,"Louisville, KY",2025-12-19T20:03:59
+725,1ZBLXMV57962911830,InTransit,Package picked up,"Louisville, KY",2025-12-22T20:03:59
+726,1ZBLXMV57962911830,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2025-12-23T20:03:59
+727,1ZBLXMV57962911830,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-25T08:05:59
+728,1ZBLXMV57962911830,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-25T20:03:59
+729,9428694418233012552586,InfoReceived,Shipping information received,"Chicago, IL",2026-01-31T07:31:39
+730,9428694418233012552586,InTransit,Package picked up,"Chicago, IL",2026-02-03T07:31:39
+731,9428694418233012552586,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-02-04T07:31:39
+732,9428694418233012552586,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-08T08:01:39
+733,9428694418233012552586,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-08T07:31:39
+734,1Z6MY8W65365831334,InfoReceived,Shipping information received,"Atlanta, GA",2026-03-05T20:31:13
+735,1Z6MY8W65365831334,InTransit,Package picked up,"Atlanta, GA",2026-03-07T20:31:13
+736,1Z6MY8W65365831334,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-03-08T20:31:13
+737,1Z6MY8W65365831334,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-03-11T08:29:13
+738,1Z6MY8W65365831334,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-03-11T20:31:13
+739,1Z86T7QJ0145629915,InfoReceived,Shipping information received,"Dallas, TX",2026-01-09T16:19:08
+740,1Z86T7QJ0145629915,InTransit,Package picked up,"Dallas, TX",2026-01-10T16:19:08
+741,1Z86T7QJ0145629915,InTransit,"In transit through Denver, CO","Denver, CO",2026-01-11T16:19:08
+742,1Z86T7QJ0145629915,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-12T08:08:08
+743,1Z86T7QJ0145629915,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-12T16:19:08
+744,9402638654269037207639,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-01T20:38:06
+745,9402638654269037207639,InTransit,Package picked up,"Indianapolis, IN",2026-02-04T20:38:06
+746,9402638654269037207639,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-02-05T20:38:06
+747,9402638654269037207639,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-07T08:10:06
+748,9402638654269037207639,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-07T20:38:06
+749,9473503836266753813121,InfoReceived,Shipping information received,"Chicago, IL",2025-12-12T19:27:53
+750,9473503836266753813121,InTransit,Package picked up,"Chicago, IL",2025-12-13T19:27:53
+751,9473503836266753813121,InTransit,"In transit through Denver, CO","Denver, CO",2025-12-15T19:27:53
+752,9473503836266753813121,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-17T08:06:53
+753,9473503836266753813121,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-17T19:27:53
+754,1Z8RNB8R3874416893,InfoReceived,Shipping information received,"Louisville, KY",2026-01-24T20:22:05
+755,1Z8RNB8R3874416893,InTransit,Package picked up,"Louisville, KY",2026-01-26T20:22:05
+756,1Z8RNB8R3874416893,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-01-27T20:22:05
+757,1Z8RNB8R3874416893,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-30T08:30:05
+758,1Z8RNB8R3874416893,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-30T20:22:05
+759,303375361422,InfoReceived,Shipping information received,"Indianapolis, IN",2026-03-05T03:04:04
+760,303375361422,InTransit,Package picked up,"Indianapolis, IN",2026-03-08T03:04:04
+761,303375361422,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-03-10T03:04:04
+762,303375361422,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-03-11T08:03:04
+763,303375361422,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-03-11T03:04:04
+764,932994969600,InfoReceived,Shipping information received,"Louisville, KY",2026-01-25T06:52:16
+765,932994969600,InTransit,Package picked up,"Louisville, KY",2026-01-27T06:52:16
+766,932994969600,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-01-29T06:52:16
+767,932994969600,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-01T08:11:16
+768,932994969600,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-01T06:52:16
+769,9436893873880059119061,InfoReceived,Shipping information received,"Memphis, TN",2026-01-27T18:32:25
+770,9436893873880059119061,InTransit,Package picked up,"Memphis, TN",2026-01-30T18:32:25
+771,9436893873880059119061,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-02-01T18:32:25
+772,9436893873880059119061,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-01T08:22:25
+773,9436893873880059119061,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-01T18:32:25
+774,9467069583473731133021,InfoReceived,Shipping information received,"Dallas, TX",2025-11-14T15:29:31
+775,9467069583473731133021,InTransit,Package picked up,"Dallas, TX",2025-11-17T15:29:31
+776,9467069583473731133021,InTransit,"In transit through Portland, OR","Portland, OR",2025-11-18T15:29:31
+777,9467069583473731133021,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-20T08:13:31
+778,9467069583473731133021,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-20T15:29:31
+779,9404151827091436119155,InfoReceived,Shipping information received,"Chicago, IL",2026-02-04T17:49:46
+780,9404151827091436119155,InTransit,Package picked up,"Chicago, IL",2026-02-07T17:49:46
+781,9404151827091436119155,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-02-08T17:49:46
+782,9404151827091436119155,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-10T08:01:46
+783,9404151827091436119155,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-10T17:49:46
+784,1ZLFUST09639700796,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-23T04:28:52
+785,1ZLFUST09639700796,InTransit,Package picked up,"Indianapolis, IN",2025-12-25T04:28:52
+786,1ZLFUST09639700796,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-12-27T04:28:52
+787,1ZLFUST09639700796,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-29T08:19:52
+788,1ZLFUST09639700796,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-29T04:28:52
+789,9499380266451264512990,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-30T19:46:59
+790,9499380266451264512990,InTransit,Package picked up,"Indianapolis, IN",2026-02-01T19:46:59
+791,9499380266451264512990,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-02-02T19:46:59
+792,9499380266451264512990,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-03T08:20:59
+793,9499380266451264512990,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-03T19:46:59
+794,9445971356661649985936,InfoReceived,Shipping information received,"Louisville, KY",2026-01-25T07:05:34
+795,9445971356661649985936,InTransit,Package picked up,"Louisville, KY",2026-01-27T07:05:34
+796,9445971356661649985936,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-28T07:05:34
+797,9445971356661649985936,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2026-01-30T08:11:34
+798,9445971356661649985936,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-01-30T07:05:34
+799,1ZU3YVQY9390848692,InfoReceived,Shipping information received,"Louisville, KY",2025-12-27T23:19:28
+800,1ZU3YVQY9390848692,InTransit,Package picked up,"Louisville, KY",2025-12-30T23:19:28
+801,1ZU3YVQY9390848692,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-01-01T23:19:28
+802,1ZU3YVQY9390848692,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2026-01-03T08:02:28
+803,1ZU3YVQY9390848692,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-01-03T23:19:28
+804,644192916955,InfoReceived,Shipping information received,"Dallas, TX",2026-02-27T05:53:15
+805,644192916955,InTransit,Package picked up,"Dallas, TX",2026-03-02T05:53:15
+806,644192916955,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-03-04T05:53:15
+807,644192916955,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-03-05T08:03:15
+808,644192916955,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-03-05T05:53:15
+809,353795664374,InfoReceived,Shipping information received,"Memphis, TN",2026-02-15T03:23:21
+810,353795664374,InTransit,Package picked up,"Memphis, TN",2026-02-16T03:23:21
+811,353795664374,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-02-18T03:23:21
+812,353795664374,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-02-19T08:11:21
+813,353795664374,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-02-19T03:23:21
+814,220165046577,InfoReceived,Shipping information received,"Memphis, TN",2025-12-22T20:41:51
+815,220165046577,InTransit,Package picked up,"Memphis, TN",2025-12-24T20:41:51
+816,220165046577,InTransit,"In transit through Denver, CO","Denver, CO",2025-12-26T20:41:51
+817,220165046577,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-27T08:10:51
+818,220165046577,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-27T20:41:51
+819,396232749235,InfoReceived,Shipping information received,"Dallas, TX",2026-02-03T15:19:47
+820,396232749235,InTransit,Package picked up,"Dallas, TX",2026-02-06T15:19:47
+821,396232749235,InTransit,"In transit through Portland, OR","Portland, OR",2026-02-08T15:19:47
+822,396232749235,OutForDelivery,Out for delivery,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-02-09T08:21:47
+823,396232749235,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-02-09T15:19:47
+824,1Z013MIB4317570942,InfoReceived,Shipping information received,"Dallas, TX",2026-01-28T22:56:39
+825,1Z013MIB4317570942,InTransit,Package picked up,"Dallas, TX",2026-01-30T22:56:39
+826,1Z013MIB4317570942,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-31T22:56:39
+827,1Z013MIB4317570942,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-02-02T08:00:39
+828,1Z013MIB4317570942,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-02-02T22:56:39
+829,1Z6SPMHA9283481777,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-01T07:56:03
+830,1Z6SPMHA9283481777,InTransit,Package picked up,"Atlanta, GA",2025-12-02T07:56:03
+831,1Z6SPMHA9283481777,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-03T07:56:03
+832,1Z6SPMHA9283481777,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2025-12-07T08:18:03
+833,1Z6SPMHA9283481777,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-12-07T07:56:03
+834,353630597808,InfoReceived,Shipping information received,"Louisville, KY",2026-02-05T04:05:14
+835,353630597808,InTransit,Package picked up,"Louisville, KY",2026-02-07T04:05:14
+836,353630597808,InTransit,"In transit through Portland, OR","Portland, OR",2026-02-09T04:05:14
+837,353630597808,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2026-02-11T08:18:14
+838,353630597808,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-02-11T04:05:14
+839,417838887399,InfoReceived,Shipping information received,"Memphis, TN",2025-12-03T15:58:28
+840,417838887399,InTransit,Package picked up,"Memphis, TN",2025-12-05T15:58:28
+841,417838887399,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-12-06T15:58:28
+842,417838887399,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2025-12-08T08:12:28
+843,417838887399,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-12-08T15:58:28
+844,9402494764524015985655,InfoReceived,Shipping information received,"Louisville, KY",2025-12-03T21:45:26
+845,9402494764524015985655,InTransit,Package picked up,"Louisville, KY",2025-12-06T21:45:26
+846,9402494764524015985655,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-07T21:45:26
+847,9402494764524015985655,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2025-12-08T08:01:26
+848,9402494764524015985655,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-12-08T21:45:26
+849,9408931931215432650515,InfoReceived,Shipping information received,"Memphis, TN",2025-12-24T02:12:27
+850,9408931931215432650515,InTransit,Package picked up,"Memphis, TN",2025-12-26T02:12:27
+851,9408931931215432650515,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2025-12-28T02:12:27
+852,9408931931215432650515,OutForDelivery,Out for delivery,"456 Tech Park Drive, San Jose, CA 95110",2025-12-31T08:22:27
+853,9408931931215432650515,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-12-31T02:12:27
+854,1ZH6GFQP3653327460,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-10T22:02:37
+855,1ZH6GFQP3653327460,InTransit,Package picked up,"Atlanta, GA",2025-12-12T22:02:37
+856,1ZH6GFQP3653327460,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-14T22:02:37
+857,1ZH6GFQP3653327460,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2025-12-17T08:20:37
+858,1ZH6GFQP3653327460,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-12-17T22:02:37
+859,337922305081,InfoReceived,Shipping information received,"Dallas, TX",2026-01-06T22:27:53
+860,337922305081,InTransit,Package picked up,"Dallas, TX",2026-01-08T22:27:53
+861,337922305081,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-01-10T22:27:53
+862,337922305081,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2026-01-10T08:07:53
+863,337922305081,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-01-10T22:27:53
+864,1ZNF87ZK6174147983,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-27T03:16:58
+865,1ZNF87ZK6174147983,InTransit,Package picked up,"Indianapolis, IN",2025-11-28T03:16:58
+866,1ZNF87ZK6174147983,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2025-11-29T03:16:58
+867,1ZNF87ZK6174147983,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2025-12-03T08:03:58
+868,1ZNF87ZK6174147983,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-12-03T03:16:58
+869,1ZSWR5HT0871389259,InfoReceived,Shipping information received,"Louisville, KY",2025-11-19T07:17:28
+870,1ZSWR5HT0871389259,InTransit,Package picked up,"Louisville, KY",2025-11-20T07:17:28
+871,1ZSWR5HT0871389259,InTransit,"In transit through Portland, OR","Portland, OR",2025-11-21T07:17:28
+872,1ZSWR5HT0871389259,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2025-11-24T08:01:28
+873,1ZSWR5HT0871389259,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-11-24T07:17:28
+874,9433553030293084355517,InfoReceived,Shipping information received,"Chicago, IL",2025-11-10T01:55:00
+875,9433553030293084355517,InTransit,Package picked up,"Chicago, IL",2025-11-13T01:55:00
+876,9433553030293084355517,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-11-14T01:55:00
+877,9433553030293084355517,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2025-11-15T08:09:00
+878,9433553030293084355517,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-11-15T01:55:00
+879,507409839222,InfoReceived,Shipping information received,"Dallas, TX",2026-01-06T02:08:11
+880,507409839222,InTransit,Package picked up,"Dallas, TX",2026-01-08T02:08:11
+881,507409839222,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-09T02:08:11
+882,507409839222,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2026-01-10T08:03:11
+883,507409839222,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-01-10T02:08:11
+884,9460039730468133922459,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-05T02:57:49
+885,9460039730468133922459,InTransit,Package picked up,"Atlanta, GA",2025-12-06T02:57:49
+886,9460039730468133922459,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-12-07T02:57:49
+887,9460039730468133922459,OutForDelivery,Out for delivery,"789 Veterans Blvd, Tampa, FL 33602",2025-12-08T08:13:49
+888,9460039730468133922459,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-12-08T02:57:49
+889,222000744435,InfoReceived,Shipping information received,"Indianapolis, IN",2026-03-03T03:55:08
+890,222000744435,InTransit,Package picked up,"Indianapolis, IN",2026-03-04T03:55:08
+891,222000744435,InTransit,"In transit through Portland, OR","Portland, OR",2026-03-06T03:55:08
+892,1Z9TR9NL1787777741,InfoReceived,Shipping information received,"Louisville, KY",2025-12-24T23:48:12
+893,1Z9TR9NL1787777741,InTransit,Package picked up,"Louisville, KY",2025-12-26T23:48:12
+894,1Z9TR9NL1787777741,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-12-27T23:48:12
+895,1Z9TR9NL1787777741,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-31T08:02:12
+896,1Z9TR9NL1787777741,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-31T23:48:12
+897,9459149842980150913587,InfoReceived,Shipping information received,"Dallas, TX",2026-03-06T02:41:12
+898,9459149842980150913587,InTransit,Package picked up,"Dallas, TX",2026-03-09T02:41:12
+899,9459149842980150913587,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-03-10T02:41:12
+900,9490320529441949770585,InfoReceived,Shipping information received,"Dallas, TX",2025-11-26T03:23:39
+901,9490320529441949770585,InTransit,Package picked up,"Dallas, TX",2025-11-28T03:23:39
+902,9490320529441949770585,InTransit,"In transit through Denver, CO","Denver, CO",2025-11-29T03:23:39
+903,9490320529441949770585,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-03T08:16:39
+904,9490320529441949770585,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-03T03:23:39
+905,1ZQJSXYP4561926062,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-10T07:44:03
+906,1ZQJSXYP4561926062,InTransit,Package picked up,"Atlanta, GA",2026-01-13T07:44:03
+907,1ZQJSXYP4561926062,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-15T07:44:03
+908,1ZQJSXYP4561926062,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-15T08:13:03
+909,1ZQJSXYP4561926062,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-15T07:44:03
+910,829925570619,InfoReceived,Shipping information received,"Atlanta, GA",2025-11-17T19:56:59
+911,829925570619,InTransit,Package picked up,"Atlanta, GA",2025-11-18T19:56:59
+912,829925570619,InTransit,"In transit through Denver, CO","Denver, CO",2025-11-19T19:56:59
+913,829925570619,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2025-11-22T08:24:59
+914,829925570619,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-11-22T19:56:59
+915,1ZGY354T9979168827,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-18T03:21:26
+916,1ZGY354T9979168827,InTransit,Package picked up,"Indianapolis, IN",2026-01-21T03:21:26
+917,1ZGY354T9979168827,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-23T03:21:26
+918,1ZGY354T9979168827,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-23T08:10:26
+919,1ZGY354T9979168827,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-23T03:21:26
+920,1ZIJLQ4H1385699400,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-14T00:08:56
+921,1ZIJLQ4H1385699400,InTransit,Package picked up,"Atlanta, GA",2025-12-15T00:08:56
+922,1ZIJLQ4H1385699400,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-16T00:08:56
+923,1ZIJLQ4H1385699400,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-18T08:01:56
+924,1ZIJLQ4H1385699400,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-18T00:08:56
+925,288812609042,InfoReceived,Shipping information received,"Chicago, IL",2025-12-26T11:37:39
+926,288812609042,InTransit,Package picked up,"Chicago, IL",2025-12-27T11:37:39
+927,288812609042,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2025-12-28T11:37:39
+928,288812609042,OutForDelivery,Out for delivery,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-31T08:19:39
+929,288812609042,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-31T11:37:39
+930,011469481757,InfoReceived,Shipping information received,"Memphis, TN",2025-11-17T19:55:42
+931,011469481757,InTransit,Package picked up,"Memphis, TN",2025-11-20T19:55:42
+932,011469481757,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2025-11-22T19:55:42
+933,011469481757,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2025-11-22T08:23:42
+934,011469481757,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-11-22T19:55:42
+935,808890627149,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-17T15:09:32
+936,808890627149,InTransit,Package picked up,"Indianapolis, IN",2025-12-19T15:09:32
+937,808890627149,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-12-21T15:09:32
+938,808890627149,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2025-12-22T08:15:32
+939,808890627149,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-12-22T15:09:32
+940,937052075111,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-07T12:43:31
+941,937052075111,InTransit,Package picked up,"Indianapolis, IN",2025-11-09T12:43:31
+942,937052075111,InTransit,"In transit through Denver, CO","Denver, CO",2025-11-10T12:43:31
+943,937052075111,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2025-11-14T08:24:31
+944,937052075111,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-11-14T12:43:31
+945,706597403023,InfoReceived,Shipping information received,"Chicago, IL",2026-01-01T13:01:58
+946,706597403023,InTransit,Package picked up,"Chicago, IL",2026-01-02T13:01:58
+947,706597403023,InTransit,"In transit through Portland, OR","Portland, OR",2026-01-03T13:01:58
+948,706597403023,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2026-01-04T08:12:58
+949,706597403023,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-01-04T13:01:58
+950,1Z27XG231509888762,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-19T19:50:03
+951,1Z27XG231509888762,InTransit,Package picked up,"Indianapolis, IN",2025-11-21T19:50:03
+952,1Z27XG231509888762,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-11-22T19:50:03
+953,1Z27XG231509888762,OutForDelivery,Out for delivery,"555 Community Center Rd, Houston, TX 77001",2025-11-26T08:04:03
+954,1Z27XG231509888762,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-11-26T19:50:03
+955,100984306620,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-17T12:22:20
+956,100984306620,InTransit,Package picked up,"Indianapolis, IN",2026-01-18T12:22:20
+957,100984306620,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-01-20T12:22:20
+958,100984306620,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-01-23T08:08:20
+959,100984306620,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-01-23T12:22:20
+960,816718974073,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-08T17:29:59
+961,816718974073,InTransit,Package picked up,"Indianapolis, IN",2025-12-11T17:29:59
+962,816718974073,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-12-12T17:29:59
+963,816718974073,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2025-12-16T08:06:59
+964,816718974073,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2025-12-16T17:29:59
+965,9422363221873616616246,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-23T13:06:38
+966,9422363221873616616246,InTransit,Package picked up,"Atlanta, GA",2026-01-26T13:06:38
+967,9422363221873616616246,InTransit,"In transit through Denver, CO","Denver, CO",2026-01-28T13:06:38
+968,9422363221873616616246,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-01-30T08:16:38
+969,9422363221873616616246,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-01-30T13:06:38
+970,9492672176653279126638,InfoReceived,Shipping information received,"Memphis, TN",2026-02-05T16:33:38
+971,9492672176653279126638,InTransit,Package picked up,"Memphis, TN",2026-02-06T16:33:38
+972,9492672176653279126638,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-02-07T16:33:38
+973,9492672176653279126638,OutForDelivery,Out for delivery,"888 Design District Ln, San Francisco, CA 94102",2026-02-10T08:07:38
+974,9492672176653279126638,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-02-10T16:33:38
+975,1ZS23CMI6409030291,InfoReceived,Shipping information received,"Dallas, TX",2025-11-22T08:40:00
+976,1ZS23CMI6409030291,InTransit,Package picked up,"Dallas, TX",2025-11-25T08:40:00
+977,1ZS23CMI6409030291,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-11-26T08:40:00
+978,1ZS23CMI6409030291,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2025-11-28T08:20:00
+979,1ZS23CMI6409030291,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-28T08:40:00
+980,868149235083,InfoReceived,Shipping information received,"Indianapolis, IN",2026-03-04T11:40:35
+981,868149235083,InTransit,Package picked up,"Indianapolis, IN",2026-03-07T11:40:35
+982,868149235083,InTransit,"In transit through Portland, OR","Portland, OR",2026-03-09T11:40:35
+983,868149235083,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2026-03-10T08:24:35
+984,868149235083,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-03-10T11:40:35
+985,1Z8MQ3DZ1552687897,InfoReceived,Shipping information received,"Memphis, TN",2026-02-04T00:07:27
+986,1Z8MQ3DZ1552687897,InTransit,Package picked up,"Memphis, TN",2026-02-05T00:07:27
+987,1Z8MQ3DZ1552687897,InTransit,"In transit through Portland, OR","Portland, OR",2026-02-07T00:07:27
+988,1Z8MQ3DZ1552687897,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2026-02-10T08:28:27
+989,1Z8MQ3DZ1552687897,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-02-10T00:07:27
+990,9492806642997105838410,InfoReceived,Shipping information received,"Louisville, KY",2026-02-16T18:54:46
+991,9492806642997105838410,InTransit,Package picked up,"Louisville, KY",2026-02-19T18:54:46
+992,9492806642997105838410,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-02-21T18:54:46
+993,9492806642997105838410,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2026-02-23T08:09:46
+994,9492806642997105838410,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-02-23T18:54:46
+995,1Z5RQ1L36655501708,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-25T10:01:58
+996,1Z5RQ1L36655501708,InTransit,Package picked up,"Indianapolis, IN",2026-02-28T10:01:58
+997,1Z5RQ1L36655501708,InTransit,"In transit through Portland, OR","Portland, OR",2026-03-01T10:01:58
+998,1ZIB0YRZ4807253351,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-06T22:24:18
+999,1ZIB0YRZ4807253351,InTransit,Package picked up,"Atlanta, GA",2026-01-08T22:24:18
+1000,1ZIB0YRZ4807253351,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-01-09T22:24:18
+1001,1ZIB0YRZ4807253351,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2026-01-11T08:08:18
+1002,1ZIB0YRZ4807253351,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-01-11T22:24:18
+1003,217269127966,InfoReceived,Shipping information received,"Chicago, IL",2025-12-15T20:20:00
+1004,217269127966,InTransit,Package picked up,"Chicago, IL",2025-12-16T20:20:00
+1005,217269127966,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-12-18T20:20:00
+1006,217269127966,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2025-12-20T08:06:00
+1007,217269127966,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-12-20T20:20:00
+1008,9452373100148328179873,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-10T20:04:23
+1009,9452373100148328179873,InTransit,Package picked up,"Indianapolis, IN",2025-11-11T20:04:23
+1010,9452373100148328179873,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2025-11-13T20:04:23
+1011,9452373100148328179873,OutForDelivery,Out for delivery,"222 Tech Campus Way, Austin, TX 78701",2025-11-14T08:22:23
+1012,9452373100148328179873,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-14T20:04:23
+1013,1Z4AW2TO2084809800,InfoReceived,Shipping information received,"Memphis, TN",2026-03-06T14:21:05
+1014,1Z4AW2TO2084809800,InTransit,Package picked up,"Memphis, TN",2026-03-08T14:21:05
+1015,1Z4AW2TO2084809800,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-03-10T14:21:05
+1016,9445145503171855317575,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-17T08:25:45
+1017,9445145503171855317575,InTransit,Package picked up,"Atlanta, GA",2025-12-18T08:25:45
+1018,9445145503171855317575,InTransit,"In transit through Portland, OR","Portland, OR",2025-12-20T08:25:45
+1019,9445145503171855317575,OutForDelivery,Out for delivery,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-20T08:03:45
+1020,9445145503171855317575,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-20T08:25:45
+1021,9427019744186436791603,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-23T15:19:14
+1022,9427019744186436791603,InTransit,Package picked up,"Atlanta, GA",2026-02-25T15:19:14
+1023,9427019744186436791603,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-02-27T15:19:14
+1024,1ZQ8WAFO3803262944,InfoReceived,Shipping information received,"Chicago, IL",2026-01-02T17:31:18
+1025,1ZQ8WAFO3803262944,InTransit,Package picked up,"Chicago, IL",2026-01-03T17:31:18
+1026,1ZQ8WAFO3803262944,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2026-01-04T17:31:18
+1027,1ZQ8WAFO3803262944,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-05T08:27:18
+1028,1ZQ8WAFO3803262944,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-05T17:31:18
+1029,280543651949,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-20T03:33:43
+1030,280543651949,InTransit,Package picked up,"Indianapolis, IN",2025-11-21T03:33:43
+1031,280543651949,InTransit,"In transit through Columbus, OH","Columbus, OH",2025-11-23T03:33:43
+1032,280543651949,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2025-11-26T08:09:43
+1033,280543651949,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-11-26T03:33:43
+1034,9485686021270861904982,InfoReceived,Shipping information received,"Chicago, IL",2025-12-06T13:42:21
+1035,9485686021270861904982,InTransit,Package picked up,"Chicago, IL",2025-12-07T13:42:21
+1036,9485686021270861904982,InTransit,"In transit through Denver, CO","Denver, CO",2025-12-08T13:42:21
+1037,9485686021270861904982,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-10T08:12:21
+1038,9485686021270861904982,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-10T13:42:21
+1039,9432595431856688075647,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-22T22:20:34
+1040,9432595431856688075647,InTransit,Package picked up,"Indianapolis, IN",2025-12-23T22:20:34
+1041,9432595431856688075647,InTransit,"In transit through Nashville, TN","Nashville, TN",2025-12-24T22:20:34
+1042,9432595431856688075647,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-27T08:15:34
+1043,9432595431856688075647,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-27T22:20:34
+1044,210310278377,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-20T02:35:21
+1045,210310278377,InTransit,Package picked up,"Indianapolis, IN",2026-01-23T02:35:21
+1046,210310278377,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2026-01-25T02:35:21
+1047,210310278377,OutForDelivery,Out for delivery,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-25T08:18:21
+1048,210310278377,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-25T02:35:21
+1049,644642449567,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-23T18:54:31
+1050,644642449567,InTransit,Package picked up,"Atlanta, GA",2026-02-26T18:54:31
+1051,644642449567,InTransit,"In transit through Nashville, TN","Nashville, TN",2026-02-27T18:54:31
+1052,880963713112,InfoReceived,Shipping information received,"Louisville, KY",2026-01-01T05:13:20
+1053,880963713112,InTransit,Package picked up,"Louisville, KY",2026-01-04T05:13:20
+1054,880963713112,InTransit,"In transit through Columbus, OH","Columbus, OH",2026-01-05T05:13:20
+1055,880963713112,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2026-01-09T08:30:20
+1056,880963713112,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-01-09T05:13:20
+1057,9476446773957157529971,InfoReceived,Shipping information received,"Atlanta, GA",2025-11-17T00:11:50
+1058,9476446773957157529971,InTransit,Package picked up,"Atlanta, GA",2025-11-19T00:11:50
+1059,9476446773957157529971,InTransit,"In transit through Phoenix, AZ","Phoenix, AZ",2025-11-20T00:11:50
+1060,9476446773957157529971,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-21T08:22:50
+1061,9476446773957157529971,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-21T00:11:50
+1062,218087909431,InfoReceived,Shipping information received,"Memphis, TN",2025-11-11T14:11:16
+1063,218087909431,InTransit,Package picked up,"Memphis, TN",2025-11-13T14:11:16
+1064,218087909431,InTransit,"In transit through Charlotte, NC","Charlotte, NC",2025-11-15T14:11:16
+1065,218087909431,OutForDelivery,Out for delivery,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-15T08:29:16
+1066,218087909431,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-15T14:11:16
+1067,LOC5490161024,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-12T14:39:46
+1068,LOC5490161024,InTransit,Out from local warehouse,"Indianapolis, IN",2026-01-12T07:00:00
+1069,LOC5490161024,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-12T13:00:00
+1070,LOC8560225754,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-08T03:52:51
+1071,LOC8560225754,InTransit,Out from local warehouse,"Atlanta, GA",2025-12-08T07:00:00
+1072,LOC8560225754,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-08T14:00:00
+1073,IC7612808270,InfoReceived,Shipping information received,"Dallas, TX",2026-01-01T15:23:08
+1074,IC7612808270,InTransit,Out from local warehouse,"Dallas, TX",2026-01-04T07:00:00
+1075,IC7612808270,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-04T14:00:00
+1076,LOC0932471103,InfoReceived,Shipping information received,"Memphis, TN",2025-12-12T18:18:23
+1077,LOC0932471103,InTransit,Out from local warehouse,"Memphis, TN",2025-12-13T07:00:00
+1078,LOC0932471103,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-13T17:00:00
+1079,LOC5012865367,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-19T16:04:25
+1080,LOC5012865367,InTransit,Out from local warehouse,"Indianapolis, IN",2026-01-22T07:00:00
+1081,LOC5012865367,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-22T12:00:00
+1082,LOC9252042603,InfoReceived,Shipping information received,"Chicago, IL",2026-02-18T07:31:03
+1083,LOC9252042603,InTransit,Out from local warehouse,"Chicago, IL",2026-02-18T07:00:00
+1084,LOC9252042603,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-02-18T12:00:00
+1085,LOC0905401883,InfoReceived,Shipping information received,"Louisville, KY",2025-11-28T14:35:08
+1086,LOC0905401883,InTransit,Out from local warehouse,"Louisville, KY",2025-11-29T07:00:00
+1087,LOC0905401883,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-11-29T15:00:00
+1088,LOC5057661215,InfoReceived,Shipping information received,"Memphis, TN",2026-02-24T01:29:43
+1089,LOC5057661215,InTransit,Out from local warehouse,"Memphis, TN",2026-02-24T07:00:00
+1090,LOC5057661215,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-02-24T14:00:00
+1091,LOC8685678333,InfoReceived,Shipping information received,"Memphis, TN",2026-03-06T10:06:09
+1092,LOC8685678333,InTransit,Out from local warehouse,"Memphis, TN",2026-03-09T07:00:00
+1093,LOC9138132997,InfoReceived,Shipping information received,"Louisville, KY",2026-02-14T10:39:43
+1094,LOC9138132997,InTransit,Out from local warehouse,"Louisville, KY",2026-02-17T07:00:00
+1095,LOC9138132997,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-02-17T18:00:00
+1096,LOC5564296974,InfoReceived,Shipping information received,"Memphis, TN",2025-12-26T19:56:00
+1097,LOC5564296974,InTransit,Out from local warehouse,"Memphis, TN",2025-12-28T07:00:00
+1098,LOC5564296974,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-28T15:00:00
+1099,LOC1151340693,InfoReceived,Shipping information received,"Louisville, KY",2025-11-12T04:23:54
+1100,LOC1151340693,InTransit,Out from local warehouse,"Louisville, KY",2025-11-15T07:00:00
+1101,LOC1151340693,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-11-15T10:00:00
+1102,LOC1467668773,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-01T21:29:30
+1103,LOC1467668773,InTransit,Out from local warehouse,"Atlanta, GA",2025-12-03T07:00:00
+1104,LOC1467668773,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-03T13:00:00
+1105,LOC9422154243,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-02T10:59:51
+1106,LOC9422154243,InTransit,Out from local warehouse,"Indianapolis, IN",2026-02-02T07:00:00
+1107,LOC9422154243,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-02-02T09:00:00
+1108,IC3383749086,InfoReceived,Shipping information received,"Chicago, IL",2025-11-12T12:26:11
+1109,IC3383749086,InTransit,Out from local warehouse,"Chicago, IL",2025-11-12T07:00:00
+1110,IC3383749086,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-11-12T13:00:00
+1111,LOC1342951678,InfoReceived,Shipping information received,"Chicago, IL",2026-01-20T03:47:40
+1112,LOC1342951678,InTransit,Out from local warehouse,"Chicago, IL",2026-01-23T07:00:00
+1113,LOC1342951678,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-01-23T15:00:00
+1114,LOC9906651061,InfoReceived,Shipping information received,"Chicago, IL",2026-01-01T05:36:48
+1115,LOC9906651061,InTransit,Out from local warehouse,"Chicago, IL",2026-01-02T07:00:00
+1116,LOC9906651061,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-01-02T10:00:00
+1117,LOC4856292672,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-31T14:05:18
+1118,LOC4856292672,InTransit,Out from local warehouse,"Atlanta, GA",2026-01-01T07:00:00
+1119,LOC4856292672,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-01-01T16:00:00
+1120,LOC4102973505,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-10T02:13:38
+1121,LOC4102973505,InTransit,Out from local warehouse,"Atlanta, GA",2026-02-11T07:00:00
+1122,LOC4102973505,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-02-11T10:00:00
+1123,IC7636597940,InfoReceived,Shipping information received,"Memphis, TN",2026-01-24T15:31:55
+1124,IC7636597940,InTransit,Out from local warehouse,"Memphis, TN",2026-01-26T07:00:00
+1125,IC7636597940,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-01-26T10:00:00
+1126,LOC2330281538,InfoReceived,Shipping information received,"Dallas, TX",2025-11-19T09:49:54
+1127,LOC2330281538,InTransit,Out from local warehouse,"Dallas, TX",2025-11-21T07:00:00
+1128,LOC2330281538,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-21T14:00:00
+1129,IC1659988990,InfoReceived,Shipping information received,"Dallas, TX",2025-11-28T21:35:12
+1130,IC1659988990,InTransit,Out from local warehouse,"Dallas, TX",2025-11-30T07:00:00
+1131,IC1659988990,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-30T16:00:00
+1132,LOC4906171853,InfoReceived,Shipping information received,"Louisville, KY",2025-11-29T15:33:28
+1133,LOC4906171853,InTransit,Out from local warehouse,"Louisville, KY",2025-12-01T07:00:00
+1134,LOC4906171853,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-12-01T15:00:00
+1135,IC8390106875,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-09T11:05:25
+1136,IC8390106875,InTransit,Out from local warehouse,"Indianapolis, IN",2025-11-09T07:00:00
+1137,IC8390106875,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-09T13:00:00
+1138,LOC5704020485,InfoReceived,Shipping information received,"Dallas, TX",2025-11-28T06:05:39
+1139,LOC5704020485,InTransit,Out from local warehouse,"Dallas, TX",2025-11-29T07:00:00
+1140,LOC5704020485,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-29T12:00:00
+1141,IC3349096737,InfoReceived,Shipping information received,"Memphis, TN",2025-12-29T22:45:16
+1142,IC3349096737,InTransit,Out from local warehouse,"Memphis, TN",2025-12-31T07:00:00
+1143,IC3349096737,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-12-31T14:00:00
+1144,LOC8906155338,InfoReceived,Shipping information received,"Dallas, TX",2026-02-28T06:28:46
+1145,LOC8906155338,InTransit,Out from local warehouse,"Dallas, TX",2026-03-03T07:00:00
+1146,LOC8906155338,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-03-03T13:00:00
+1147,IC5717233769,InfoReceived,Shipping information received,"Chicago, IL",2026-02-05T15:53:09
+1148,IC5717233769,InTransit,Out from local warehouse,"Chicago, IL",2026-02-07T07:00:00
+1149,IC5717233769,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-02-07T12:00:00
+1150,LOC4915444308,InfoReceived,Shipping information received,"Chicago, IL",2025-11-20T13:23:32
+1151,LOC4915444308,InTransit,Out from local warehouse,"Chicago, IL",2025-11-22T07:00:00
+1152,LOC4915444308,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-22T18:00:00
+1153,LOC9370663712,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-28T20:27:42
+1154,LOC9370663712,InTransit,Out from local warehouse,"Indianapolis, IN",2026-01-28T07:00:00
+1155,LOC9370663712,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-01-28T14:00:00
+1156,IC7461549084,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-20T08:50:31
+1157,IC7461549084,InTransit,Out from local warehouse,"Atlanta, GA",2026-01-22T07:00:00
+1158,IC7461549084,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-22T14:00:00
+1159,LOC9748876061,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-19T07:18:39
+1160,LOC9748876061,InTransit,Out from local warehouse,"Indianapolis, IN",2026-01-19T07:00:00
+1161,LOC9748876061,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-19T11:00:00
+1162,LOC2505996270,InfoReceived,Shipping information received,"Chicago, IL",2025-12-24T15:49:23
+1163,LOC2505996270,InTransit,Out from local warehouse,"Chicago, IL",2025-12-25T07:00:00
+1164,LOC2505996270,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-25T12:00:00
+1165,LOC9585524125,InfoReceived,Shipping information received,"Memphis, TN",2026-02-06T18:41:41
+1166,LOC9585524125,InTransit,Out from local warehouse,"Memphis, TN",2026-02-09T07:00:00
+1167,LOC9585524125,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-02-09T09:00:00
+1168,LOC3959729313,InfoReceived,Shipping information received,"Memphis, TN",2026-01-16T06:15:27
+1169,LOC3959729313,InTransit,Out from local warehouse,"Memphis, TN",2026-01-16T07:00:00
+1170,LOC3959729313,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-16T10:00:00
+1171,LOC8570602226,InfoReceived,Shipping information received,"Dallas, TX",2026-01-27T02:18:21
+1172,LOC8570602226,InTransit,Out from local warehouse,"Dallas, TX",2026-01-28T07:00:00
+1173,LOC8570602226,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-28T09:00:00
+1174,LOC5766618738,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-04T08:09:09
+1175,LOC5766618738,InTransit,Out from local warehouse,"Indianapolis, IN",2026-02-05T07:00:00
+1176,LOC5766618738,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-02-05T16:00:00
+1177,LOC6919106939,InfoReceived,Shipping information received,"Dallas, TX",2025-11-24T03:45:46
+1178,LOC6919106939,InTransit,Out from local warehouse,"Dallas, TX",2025-11-26T07:00:00
+1179,LOC6919106939,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-11-26T18:00:00
+1180,LOC3845779259,InfoReceived,Shipping information received,"Louisville, KY",2026-01-25T17:36:16
+1181,LOC3845779259,InTransit,Out from local warehouse,"Louisville, KY",2026-01-26T07:00:00
+1182,LOC3845779259,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-01-26T13:00:00
+1183,LOC3520115260,InfoReceived,Shipping information received,"Louisville, KY",2025-12-14T02:54:48
+1184,LOC3520115260,InTransit,Out from local warehouse,"Louisville, KY",2025-12-16T07:00:00
+1185,LOC3520115260,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-16T10:00:00
+1186,IC0360134357,InfoReceived,Shipping information received,"Memphis, TN",2025-12-22T20:04:04
+1187,IC0360134357,InTransit,Out from local warehouse,"Memphis, TN",2025-12-22T07:00:00
+1188,IC0360134357,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-22T09:00:00
+1189,LOC0187448370,InfoReceived,Shipping information received,"Chicago, IL",2026-02-02T15:35:03
+1190,LOC0187448370,InTransit,Out from local warehouse,"Chicago, IL",2026-02-03T07:00:00
+1191,LOC0187448370,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-03T14:00:00
+1192,LOC4235664808,InfoReceived,Shipping information received,"Memphis, TN",2025-11-15T04:54:35
+1193,LOC4235664808,InTransit,Out from local warehouse,"Memphis, TN",2025-11-15T07:00:00
+1194,LOC4235664808,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-11-15T18:00:00
+1195,IC2152033997,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-09T07:48:20
+1196,IC2152033997,InTransit,Out from local warehouse,"Indianapolis, IN",2025-11-09T07:00:00
+1197,IC2152033997,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-09T12:00:00
+1198,IC9137431378,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-15T13:43:43
+1199,IC9137431378,InTransit,Out from local warehouse,"Indianapolis, IN",2026-02-18T07:00:00
+1200,IC9137431378,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-18T09:00:00
+1201,IC2397469253,InfoReceived,Shipping information received,"Dallas, TX",2026-01-03T22:13:29
+1202,IC2397469253,InTransit,Out from local warehouse,"Dallas, TX",2026-01-05T07:00:00
+1203,IC2397469253,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-01-05T12:00:00
+1204,LOC4602226201,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-16T17:46:23
+1205,LOC4602226201,InTransit,Out from local warehouse,"Atlanta, GA",2026-02-16T07:00:00
+1206,LOC4602226201,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-16T12:00:00
+1207,LOC8873791529,InfoReceived,Shipping information received,"Chicago, IL",2025-12-15T08:24:44
+1208,LOC8873791529,InTransit,Out from local warehouse,"Chicago, IL",2025-12-16T07:00:00
+1209,LOC8873791529,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-16T12:00:00
+1210,LOC2438608665,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-30T18:58:51
+1211,LOC2438608665,InTransit,Out from local warehouse,"Indianapolis, IN",2026-01-30T07:00:00
+1212,LOC2438608665,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-01-30T17:00:00
+1213,IC5823040716,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-21T07:22:52
+1214,IC5823040716,InTransit,Out from local warehouse,"Indianapolis, IN",2025-12-23T07:00:00
+1215,IC5823040716,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-23T10:00:00
+1216,IC8718979207,InfoReceived,Shipping information received,"Memphis, TN",2026-02-09T07:09:20
+1217,IC8718979207,InTransit,Out from local warehouse,"Memphis, TN",2026-02-09T07:00:00
+1218,IC8718979207,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-09T15:00:00
+1219,LOC8737110266,InfoReceived,Shipping information received,"Chicago, IL",2026-01-08T01:43:29
+1220,LOC8737110266,InTransit,Out from local warehouse,"Chicago, IL",2026-01-08T07:00:00
+1221,LOC8737110266,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-08T16:00:00
+1222,LOC9673669559,InfoReceived,Shipping information received,"Louisville, KY",2025-12-05T12:03:05
+1223,LOC9673669559,InTransit,Out from local warehouse,"Louisville, KY",2025-12-05T07:00:00
+1224,LOC9673669559,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-05T16:00:00
+1225,LOC8879420777,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-19T21:19:27
+1226,LOC8879420777,InTransit,Out from local warehouse,"Atlanta, GA",2026-02-20T07:00:00
+1227,LOC8879420777,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-02-20T15:00:00
+1228,LOC3336180936,InfoReceived,Shipping information received,"Dallas, TX",2025-11-29T05:24:28
+1229,LOC3336180936,InTransit,Out from local warehouse,"Dallas, TX",2025-11-29T07:00:00
+1230,LOC3336180936,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-11-29T13:00:00
+1231,IC7829364767,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-13T07:16:04
+1232,IC7829364767,InTransit,Out from local warehouse,"Atlanta, GA",2025-12-13T07:00:00
+1233,IC7829364767,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-13T17:00:00
+1234,LOC4840541766,InfoReceived,Shipping information received,"Memphis, TN",2025-12-08T04:59:30
+1235,LOC4840541766,InTransit,Out from local warehouse,"Memphis, TN",2025-12-10T07:00:00
+1236,LOC4840541766,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-10T12:00:00
+1237,LOC2191355972,InfoReceived,Shipping information received,"Chicago, IL",2025-12-20T20:33:12
+1238,LOC2191355972,InTransit,Out from local warehouse,"Chicago, IL",2025-12-20T07:00:00
+1239,LOC2191355972,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-20T15:00:00
+1240,LOC3755961722,InfoReceived,Shipping information received,"Memphis, TN",2025-12-16T11:57:03
+1241,LOC3755961722,InTransit,Out from local warehouse,"Memphis, TN",2025-12-16T07:00:00
+1242,LOC3755961722,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-16T13:00:00
+1243,IC9847104556,InfoReceived,Shipping information received,"Memphis, TN",2026-01-08T21:24:32
+1244,IC9847104556,InTransit,Out from local warehouse,"Memphis, TN",2026-01-08T07:00:00
+1245,IC9847104556,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-08T14:00:00
+1246,LOC0145362521,InfoReceived,Shipping information received,"Chicago, IL",2025-12-03T19:55:39
+1247,LOC0145362521,InTransit,Out from local warehouse,"Chicago, IL",2025-12-06T07:00:00
+1248,LOC0145362521,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-06T15:00:00
+1249,LOC2202605602,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-16T14:44:25
+1250,LOC2202605602,InTransit,Out from local warehouse,"Indianapolis, IN",2025-12-19T07:00:00
+1251,LOC2202605602,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-19T13:00:00
+1252,IC6628107253,InfoReceived,Shipping information received,"Chicago, IL",2026-01-28T23:43:30
+1253,IC6628107253,InTransit,Out from local warehouse,"Chicago, IL",2026-01-28T07:00:00
+1254,IC6628107253,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-28T17:00:00
+1255,LOC6427886759,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-18T12:12:03
+1256,LOC6427886759,InTransit,Out from local warehouse,"Atlanta, GA",2025-12-20T07:00:00
+1257,LOC6427886759,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-20T09:00:00
+1258,LOC5509008732,InfoReceived,Shipping information received,"Dallas, TX",2026-03-04T09:15:04
+1259,LOC5509008732,InTransit,Out from local warehouse,"Dallas, TX",2026-03-05T07:00:00
+1260,LOC0505145997,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-19T22:03:09
+1261,LOC0505145997,InTransit,Out from local warehouse,"Indianapolis, IN",2026-02-20T07:00:00
+1262,LOC0505145997,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-02-20T14:00:00
+1263,LOC4378741271,InfoReceived,Shipping information received,"Memphis, TN",2025-11-21T01:16:45
+1264,LOC4378741271,InTransit,Out from local warehouse,"Memphis, TN",2025-11-22T07:00:00
+1265,LOC4378741271,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-11-22T16:00:00
+1266,IC5310927372,InfoReceived,Shipping information received,"Memphis, TN",2025-11-14T19:56:42
+1267,IC5310927372,InTransit,Out from local warehouse,"Memphis, TN",2025-11-14T07:00:00
+1268,IC5310927372,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-11-14T12:00:00
+1269,LOC3901960339,InfoReceived,Shipping information received,"Indianapolis, IN",2026-03-04T03:09:46
+1270,LOC3901960339,InTransit,Out from local warehouse,"Indianapolis, IN",2026-03-07T07:00:00
+1271,LOC3901960339,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-03-07T14:00:00
+1272,LOC0975575221,InfoReceived,Shipping information received,"Memphis, TN",2025-12-29T20:55:33
+1273,LOC0975575221,InTransit,Out from local warehouse,"Memphis, TN",2025-12-31T07:00:00
+1274,LOC0975575221,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-31T13:00:00
+1275,LOC6291304010,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-16T12:42:11
+1276,LOC6291304010,InTransit,Out from local warehouse,"Indianapolis, IN",2026-02-17T07:00:00
+1277,LOC6291304010,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-02-17T14:00:00
+1278,IC5279868094,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-18T07:47:38
+1279,IC5279868094,InTransit,Out from local warehouse,"Indianapolis, IN",2025-11-20T07:00:00
+1280,IC5279868094,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2025-11-20T16:00:00
+1281,LOC0927261240,InfoReceived,Shipping information received,"Dallas, TX",2026-01-29T04:29:11
+1282,LOC0927261240,InTransit,Out from local warehouse,"Dallas, TX",2026-02-01T07:00:00
+1283,LOC0927261240,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-02-01T14:00:00
+1284,LOC1385144794,InfoReceived,Shipping information received,"Dallas, TX",2025-12-12T05:39:46
+1285,LOC1385144794,InTransit,Out from local warehouse,"Dallas, TX",2025-12-12T07:00:00
+1286,LOC1385144794,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2025-12-12T15:00:00
+1287,LOC0561577966,InfoReceived,Shipping information received,"Memphis, TN",2025-11-20T22:35:18
+1288,LOC0561577966,InTransit,Out from local warehouse,"Memphis, TN",2025-11-20T07:00:00
+1289,LOC0561577966,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2025-11-20T09:00:00
+1290,LOC2405017351,InfoReceived,Shipping information received,"Chicago, IL",2025-12-08T18:59:11
+1291,LOC2405017351,InTransit,Out from local warehouse,"Chicago, IL",2025-12-09T07:00:00
+1292,LOC2405017351,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-12-09T15:00:00
+1293,IC6499497226,InfoReceived,Shipping information received,"Louisville, KY",2026-01-20T23:00:07
+1294,IC6499497226,InTransit,Out from local warehouse,"Louisville, KY",2026-01-22T07:00:00
+1295,IC6499497226,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-01-22T09:00:00
+1296,LOC5924811304,InfoReceived,Shipping information received,"Indianapolis, IN",2026-01-03T15:43:22
+1297,LOC5924811304,InTransit,Out from local warehouse,"Indianapolis, IN",2026-01-03T07:00:00
+1298,LOC5924811304,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-01-03T18:00:00
+1299,LOC8553849672,InfoReceived,Shipping information received,"Memphis, TN",2025-11-21T23:33:52
+1300,LOC8553849672,InTransit,Out from local warehouse,"Memphis, TN",2025-11-21T07:00:00
+1301,LOC8553849672,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-21T13:00:00
+1302,IC0570310390,InfoReceived,Shipping information received,"Louisville, KY",2026-02-13T14:15:14
+1303,IC0570310390,InTransit,Out from local warehouse,"Louisville, KY",2026-02-15T07:00:00
+1304,IC0570310390,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-02-15T18:00:00
+1305,LOC2488070535,InfoReceived,Shipping information received,"Atlanta, GA",2025-11-18T13:47:50
+1306,LOC2488070535,InTransit,Out from local warehouse,"Atlanta, GA",2025-11-21T07:00:00
+1307,LOC2488070535,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-21T14:00:00
+1308,LOC7715949293,InfoReceived,Shipping information received,"Chicago, IL",2026-01-13T13:53:40
+1309,LOC7715949293,InTransit,Out from local warehouse,"Chicago, IL",2026-01-14T07:00:00
+1310,LOC7715949293,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-01-14T18:00:00
+1311,IC4177114444,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-26T14:36:38
+1312,IC4177114444,InTransit,Out from local warehouse,"Atlanta, GA",2026-01-29T07:00:00
+1313,IC4177114444,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-29T10:00:00
+1314,LOC9795440779,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-26T12:52:26
+1315,LOC9795440779,InTransit,Out from local warehouse,"Atlanta, GA",2026-01-26T07:00:00
+1316,LOC9795440779,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-26T15:00:00
+1317,LOC0615300178,InfoReceived,Shipping information received,"Chicago, IL",2026-01-20T05:07:14
+1318,LOC0615300178,InTransit,Out from local warehouse,"Chicago, IL",2026-01-23T07:00:00
+1319,LOC0615300178,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-23T12:00:00
+1320,LOC2503611811,InfoReceived,Shipping information received,"Dallas, TX",2025-11-11T01:10:57
+1321,LOC2503611811,InTransit,Out from local warehouse,"Dallas, TX",2025-11-14T07:00:00
+1322,LOC2503611811,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-11-14T17:00:00
+1323,LOC8509060985,InfoReceived,Shipping information received,"Dallas, TX",2025-12-14T19:22:07
+1324,LOC8509060985,InTransit,Out from local warehouse,"Dallas, TX",2025-12-16T07:00:00
+1325,LOC8509060985,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2025-12-16T18:00:00
+1326,LOC3459756516,InfoReceived,Shipping information received,"Memphis, TN",2026-01-03T11:22:25
+1327,LOC3459756516,InTransit,Out from local warehouse,"Memphis, TN",2026-01-05T07:00:00
+1328,LOC3459756516,Delivered,Delivered,"444 Polish Hill St, Philadelphia, PA 19123",2026-01-05T13:00:00
+1329,LOC7649950238,InfoReceived,Shipping information received,"Dallas, TX",2026-02-04T21:35:34
+1330,LOC7649950238,InTransit,Out from local warehouse,"Dallas, TX",2026-02-07T07:00:00
+1331,LOC7649950238,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-07T18:00:00
+1332,IC1881400051,InfoReceived,Shipping information received,"Dallas, TX",2025-11-25T17:07:38
+1333,IC1881400051,InTransit,Out from local warehouse,"Dallas, TX",2025-11-27T07:00:00
+1334,IC1881400051,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-11-27T11:00:00
+1335,LOC4450499443,InfoReceived,Shipping information received,"Dallas, TX",2025-11-27T14:16:03
+1336,LOC4450499443,InTransit,Out from local warehouse,"Dallas, TX",2025-11-29T07:00:00
+1337,LOC4450499443,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-11-29T15:00:00
+1338,LOC9020877800,InfoReceived,Shipping information received,"Atlanta, GA",2025-11-27T17:11:35
+1339,LOC9020877800,InTransit,Out from local warehouse,"Atlanta, GA",2025-11-29T07:00:00
+1340,LOC9020877800,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-11-29T16:00:00
+1341,LOC7194618354,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-02T00:18:31
+1342,LOC7194618354,InTransit,Out from local warehouse,"Atlanta, GA",2026-02-02T07:00:00
+1343,LOC7194618354,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-02T18:00:00
+1344,LOC4740801332,InfoReceived,Shipping information received,"Memphis, TN",2026-02-22T00:17:12
+1345,LOC4740801332,InTransit,Out from local warehouse,"Memphis, TN",2026-02-23T07:00:00
+1346,LOC4740801332,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-23T11:00:00
+1347,LOC4785040536,InfoReceived,Shipping information received,"Memphis, TN",2026-02-08T08:20:23
+1348,LOC4785040536,InTransit,Out from local warehouse,"Memphis, TN",2026-02-10T07:00:00
+1349,LOC4785040536,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2026-02-10T12:00:00
+1350,LOC0974615970,InfoReceived,Shipping information received,"Chicago, IL",2025-12-03T00:32:58
+1351,LOC0974615970,InTransit,Out from local warehouse,"Chicago, IL",2025-12-06T07:00:00
+1352,LOC0974615970,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-06T15:00:00
+1353,LOC8519294916,InfoReceived,Shipping information received,"Louisville, KY",2025-12-16T16:58:15
+1354,LOC8519294916,InTransit,Out from local warehouse,"Louisville, KY",2025-12-18T07:00:00
+1355,LOC8519294916,Delivered,Delivered,"123 Jamaica Plain Rd, Boston, MA 02130",2025-12-18T17:00:00
+1356,LOC0603231002,InfoReceived,Shipping information received,"Memphis, TN",2026-03-01T23:45:05
+1357,LOC0603231002,InTransit,Out from local warehouse,"Memphis, TN",2026-03-03T07:00:00
+1358,LOC0603231002,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-03-03T14:00:00
+1359,LOC6888677222,InfoReceived,Shipping information received,"Memphis, TN",2026-01-28T13:17:07
+1360,LOC6888677222,InTransit,Out from local warehouse,"Memphis, TN",2026-01-29T07:00:00
+1361,LOC6888677222,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-29T13:00:00
+1362,LOC7335956511,InfoReceived,Shipping information received,"Chicago, IL",2026-01-22T19:27:38
+1363,LOC7335956511,InTransit,Out from local warehouse,"Chicago, IL",2026-01-23T07:00:00
+1364,LOC7335956511,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-23T10:00:00
+1365,LOC9635647743,InfoReceived,Shipping information received,"Memphis, TN",2026-01-16T14:00:16
+1366,LOC9635647743,InTransit,Out from local warehouse,"Memphis, TN",2026-01-19T07:00:00
+1367,LOC9635647743,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-19T09:00:00
+1368,LOC1922607980,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-10T17:01:16
+1369,LOC1922607980,InTransit,Out from local warehouse,"Atlanta, GA",2025-12-10T07:00:00
+1370,LOC1922607980,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-10T18:00:00
+1371,IC9510968589,InfoReceived,Shipping information received,"Memphis, TN",2026-01-06T00:58:20
+1372,IC9510968589,InTransit,Out from local warehouse,"Memphis, TN",2026-01-06T07:00:00
+1373,IC9510968589,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-06T17:00:00
+1374,LOC4983180852,InfoReceived,Shipping information received,"Dallas, TX",2025-12-09T23:51:37
+1375,LOC4983180852,InTransit,Out from local warehouse,"Dallas, TX",2025-12-11T07:00:00
+1376,LOC4983180852,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2025-12-11T13:00:00
+1377,LOC3663300891,InfoReceived,Shipping information received,"Dallas, TX",2026-01-08T16:42:57
+1378,LOC3663300891,InTransit,Out from local warehouse,"Dallas, TX",2026-01-09T07:00:00
+1379,LOC3663300891,Delivered,Delivered,"123 Main Street, Apt 4B, San Francisco, CA 94102",2026-01-09T16:00:00
+1380,LOC8701042435,InfoReceived,Shipping information received,"Louisville, KY",2026-01-24T22:38:34
+1381,LOC8701042435,InTransit,Out from local warehouse,"Louisville, KY",2026-01-26T07:00:00
+1382,LOC8701042435,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-01-26T14:00:00
+1383,LOC0209562291,InfoReceived,Shipping information received,"Chicago, IL",2025-12-19T04:54:52
+1384,LOC0209562291,InTransit,Out from local warehouse,"Chicago, IL",2025-12-21T07:00:00
+1385,LOC0209562291,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-12-21T16:00:00
+1386,LOC5032122429,InfoReceived,Shipping information received,"Chicago, IL",2025-11-13T02:22:18
+1387,LOC5032122429,InTransit,Out from local warehouse,"Chicago, IL",2025-11-13T07:00:00
+1388,LOC5032122429,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-11-13T09:00:00
+1389,IC3581508338,InfoReceived,Shipping information received,"Chicago, IL",2025-12-02T04:11:43
+1390,IC3581508338,InTransit,Out from local warehouse,"Chicago, IL",2025-12-05T07:00:00
+1391,IC3581508338,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-12-05T09:00:00
+1392,LOC3592948674,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-06T07:59:57
+1393,LOC3592948674,InTransit,Out from local warehouse,"Atlanta, GA",2026-01-08T07:00:00
+1394,LOC3592948674,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-01-08T10:00:00
+1395,LOC6695184040,InfoReceived,Shipping information received,"Memphis, TN",2025-11-07T23:38:57
+1396,LOC6695184040,InTransit,Out from local warehouse,"Memphis, TN",2025-11-10T07:00:00
+1397,LOC6695184040,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2025-11-10T12:00:00
+1398,LOC1915395996,InfoReceived,Shipping information received,"Chicago, IL",2026-02-11T07:44:08
+1399,LOC1915395996,InTransit,Out from local warehouse,"Chicago, IL",2026-02-11T07:00:00
+1400,LOC1915395996,Delivered,Delivered,"456 Tech Park Drive, San Jose, CA 95110",2026-02-11T12:00:00
+1401,IC3873759213,InfoReceived,Shipping information received,"Louisville, KY",2026-02-16T09:18:45
+1402,IC3873759213,InTransit,Out from local warehouse,"Louisville, KY",2026-02-16T07:00:00
+1403,IC3873759213,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-02-16T16:00:00
+1404,LOC5351960808,InfoReceived,Shipping information received,"Louisville, KY",2025-11-21T15:22:59
+1405,LOC5351960808,InTransit,Out from local warehouse,"Louisville, KY",2025-11-23T07:00:00
+1406,LOC5351960808,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-11-23T09:00:00
+1407,LOC8299094110,InfoReceived,Shipping information received,"Dallas, TX",2025-12-07T07:25:43
+1408,LOC8299094110,InTransit,Out from local warehouse,"Dallas, TX",2025-12-08T07:00:00
+1409,LOC8299094110,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-12-08T11:00:00
+1410,LOC9747832454,InfoReceived,Shipping information received,"Memphis, TN",2026-02-22T14:13:07
+1411,LOC9747832454,InTransit,Out from local warehouse,"Memphis, TN",2026-02-25T07:00:00
+1412,LOC9747832454,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-02-25T18:00:00
+1413,LOC9406968735,InfoReceived,Shipping information received,"Chicago, IL",2025-12-17T16:20:08
+1414,LOC9406968735,InTransit,Out from local warehouse,"Chicago, IL",2025-12-18T07:00:00
+1415,LOC9406968735,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-12-18T13:00:00
+1416,IC7150071507,InfoReceived,Shipping information received,"Chicago, IL",2026-02-23T09:40:52
+1417,IC7150071507,InTransit,Out from local warehouse,"Chicago, IL",2026-02-24T07:00:00
+1418,IC7150071507,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-02-24T09:00:00
+1419,LOC8772288037,InfoReceived,Shipping information received,"Memphis, TN",2026-02-12T04:51:40
+1420,LOC8772288037,InTransit,Out from local warehouse,"Memphis, TN",2026-02-12T07:00:00
+1421,LOC8772288037,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2026-02-12T18:00:00
+1422,LOC3714693521,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-16T09:25:29
+1423,LOC3714693521,InTransit,Out from local warehouse,"Atlanta, GA",2025-12-19T07:00:00
+1424,LOC3714693521,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-12-19T13:00:00
+1425,LOC6763780665,InfoReceived,Shipping information received,"Louisville, KY",2025-11-22T16:33:58
+1426,LOC6763780665,InTransit,Out from local warehouse,"Louisville, KY",2025-11-22T07:00:00
+1427,LOC6763780665,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-11-22T17:00:00
+1428,IC6523399009,InfoReceived,Shipping information received,"Louisville, KY",2025-12-22T14:46:55
+1429,IC6523399009,InTransit,Out from local warehouse,"Louisville, KY",2025-12-23T07:00:00
+1430,IC6523399009,Delivered,Delivered,"789 Veterans Blvd, Tampa, FL 33602",2025-12-23T15:00:00
+1431,IC7286869214,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-22T10:53:44
+1432,IC7286869214,InTransit,Out from local warehouse,"Atlanta, GA",2026-02-24T07:00:00
+1433,IC7286869214,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-02-24T14:00:00
+1434,IC8043539430,InfoReceived,Shipping information received,"Dallas, TX",2025-12-05T16:06:22
+1435,IC8043539430,InTransit,Out from local warehouse,"Dallas, TX",2025-12-07T07:00:00
+1436,IC8043539430,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-07T17:00:00
+1437,LOC4506476113,InfoReceived,Shipping information received,"Indianapolis, IN",2026-02-21T09:09:38
+1438,LOC4506476113,InTransit,Out from local warehouse,"Indianapolis, IN",2026-02-22T07:00:00
+1439,IC3662959318,InfoReceived,Shipping information received,"Dallas, TX",2025-12-05T03:03:03
+1440,IC3662959318,InTransit,Out from local warehouse,"Dallas, TX",2025-12-05T07:00:00
+1441,IC3662959318,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-05T13:00:00
+1442,LOC5058306713,InfoReceived,Shipping information received,"Atlanta, GA",2026-01-11T02:39:51
+1443,LOC5058306713,InTransit,Out from local warehouse,"Atlanta, GA",2026-01-14T07:00:00
+1444,LOC5058306713,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-14T12:00:00
+1445,IC2587040791,InfoReceived,Shipping information received,"Memphis, TN",2026-01-25T05:44:16
+1446,IC2587040791,InTransit,Out from local warehouse,"Memphis, TN",2026-01-28T07:00:00
+1447,IC2587040791,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2026-01-28T09:00:00
+1448,IC7753945416,InfoReceived,Shipping information received,"Louisville, KY",2025-12-20T14:08:00
+1449,IC7753945416,InTransit,Out from local warehouse,"Louisville, KY",2025-12-21T07:00:00
+1450,IC7753945416,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-21T09:00:00
+1451,LOC3518789977,InfoReceived,Shipping information received,"Memphis, TN",2025-12-11T08:44:27
+1452,LOC3518789977,InTransit,Out from local warehouse,"Memphis, TN",2025-12-12T07:00:00
+1453,LOC3518789977,Delivered,Delivered,"321 French Quarter Ave, New Orleans, LA 70116",2025-12-12T18:00:00
+1454,IC3745284537,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-29T21:06:48
+1455,IC3745284537,InTransit,Out from local warehouse,"Atlanta, GA",2026-01-01T07:00:00
+1456,IC3745284537,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-01-01T17:00:00
+1457,LOC5504827877,InfoReceived,Shipping information received,"Louisville, KY",2026-01-18T20:32:56
+1458,LOC5504827877,InTransit,Out from local warehouse,"Louisville, KY",2026-01-21T07:00:00
+1459,LOC5504827877,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-01-21T17:00:00
+1460,LOC2961439734,InfoReceived,Shipping information received,"Atlanta, GA",2025-11-22T05:34:05
+1461,LOC2961439734,InTransit,Out from local warehouse,"Atlanta, GA",2025-11-25T07:00:00
+1462,LOC2961439734,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-11-25T09:00:00
+1463,LOC4820922393,InfoReceived,Shipping information received,"Dallas, TX",2025-11-26T21:34:08
+1464,LOC4820922393,InTransit,Out from local warehouse,"Dallas, TX",2025-11-26T07:00:00
+1465,LOC4820922393,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-11-26T17:00:00
+1466,IC3861834981,InfoReceived,Shipping information received,"Dallas, TX",2026-02-28T10:22:40
+1467,IC3861834981,InTransit,Out from local warehouse,"Dallas, TX",2026-03-03T07:00:00
+1468,IC3861834981,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-03-03T11:00:00
+1469,IC5619405152,InfoReceived,Shipping information received,"Louisville, KY",2026-02-01T06:08:08
+1470,IC5619405152,InTransit,Out from local warehouse,"Louisville, KY",2026-02-04T07:00:00
+1471,IC5619405152,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2026-02-04T15:00:00
+1472,LOC9508638175,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-22T03:32:54
+1473,LOC9508638175,InTransit,Out from local warehouse,"Indianapolis, IN",2025-12-24T07:00:00
+1474,LOC9508638175,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-12-24T13:00:00
+1475,IC4655309117,InfoReceived,Shipping information received,"Dallas, TX",2025-12-21T19:38:10
+1476,IC4655309117,InTransit,Out from local warehouse,"Dallas, TX",2025-12-23T07:00:00
+1477,IC4655309117,Delivered,Delivered,"555 Community Center Rd, Houston, TX 77001",2025-12-23T10:00:00
+1478,LOC8851212777,InfoReceived,Shipping information received,"Chicago, IL",2026-02-04T03:13:54
+1479,LOC8851212777,InTransit,Out from local warehouse,"Chicago, IL",2026-02-07T07:00:00
+1480,LOC8851212777,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-02-07T13:00:00
+1481,IC8616225304,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-17T14:46:13
+1482,IC8616225304,InTransit,Out from local warehouse,"Atlanta, GA",2026-02-18T07:00:00
+1483,IC8616225304,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-02-18T18:00:00
+1484,LOC2485377031,InfoReceived,Shipping information received,"Dallas, TX",2025-11-17T00:48:09
+1485,LOC2485377031,InTransit,Out from local warehouse,"Dallas, TX",2025-11-17T07:00:00
+1486,LOC2485377031,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2025-11-17T13:00:00
+1487,LOC9212574297,InfoReceived,Shipping information received,"Chicago, IL",2025-12-29T08:18:19
+1488,LOC9212574297,InTransit,Out from local warehouse,"Chicago, IL",2026-01-01T07:00:00
+1489,LOC9212574297,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-01-01T15:00:00
+1490,LOC9761452833,InfoReceived,Shipping information received,"Chicago, IL",2026-02-07T20:39:22
+1491,LOC9761452833,InTransit,Out from local warehouse,"Chicago, IL",2026-02-09T07:00:00
+1492,LOC9761452833,Delivered,Delivered,"888 Design District Ln, San Francisco, CA 94102",2026-02-09T18:00:00
+1493,IC7622489557,InfoReceived,Shipping information received,"Atlanta, GA",2025-12-30T03:11:14
+1494,IC7622489557,InTransit,Out from local warehouse,"Atlanta, GA",2025-12-30T07:00:00
+1495,IC7622489557,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-12-30T14:00:00
+1496,LOC5151764200,InfoReceived,Shipping information received,"Memphis, TN",2026-02-04T18:14:59
+1497,LOC5151764200,InTransit,Out from local warehouse,"Memphis, TN",2026-02-05T07:00:00
+1498,LOC5151764200,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-02-05T13:00:00
+1499,IC1398402871,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-16T14:51:50
+1500,IC1398402871,InTransit,Out from local warehouse,"Indianapolis, IN",2025-12-16T07:00:00
+1501,IC1398402871,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-12-16T10:00:00
+1502,LOC7707332030,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-14T18:16:22
+1503,LOC7707332030,InTransit,Out from local warehouse,"Indianapolis, IN",2025-11-14T07:00:00
+1504,LOC7707332030,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-14T16:00:00
+1505,LOC5626776716,InfoReceived,Shipping information received,"Dallas, TX",2025-12-08T11:59:25
+1506,LOC5626776716,InTransit,Out from local warehouse,"Dallas, TX",2025-12-09T07:00:00
+1507,LOC5626776716,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-12-09T14:00:00
+1508,IC2480948827,InfoReceived,Shipping information received,"Memphis, TN",2025-11-18T00:39:43
+1509,IC2480948827,InTransit,Out from local warehouse,"Memphis, TN",2025-11-20T07:00:00
+1510,IC2480948827,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-20T14:00:00
+1511,LOC3558351416,InfoReceived,Shipping information received,"Dallas, TX",2026-02-08T18:45:55
+1512,LOC3558351416,InTransit,Out from local warehouse,"Dallas, TX",2026-02-09T07:00:00
+1513,LOC3558351416,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2026-02-09T13:00:00
+1514,LOC7972591126,InfoReceived,Shipping information received,"Memphis, TN",2025-11-28T04:39:56
+1515,LOC7972591126,InTransit,Out from local warehouse,"Memphis, TN",2025-11-30T07:00:00
+1516,LOC7972591126,Delivered,Delivered,"222 Tech Campus Way, Austin, TX 78701",2025-11-30T13:00:00
+1517,IC3725001827,InfoReceived,Shipping information received,"Chicago, IL",2026-02-07T13:17:52
+1518,IC3725001827,InTransit,Out from local warehouse,"Chicago, IL",2026-02-08T07:00:00
+1519,IC3725001827,Delivered,Delivered,"777 East Side Ave, Cleveland, OH 44114",2026-02-08T12:00:00
+1520,LOC3766825819,InfoReceived,Shipping information received,"Louisville, KY",2026-02-03T22:29:48
+1521,LOC3766825819,InTransit,Out from local warehouse,"Louisville, KY",2026-02-04T07:00:00
+1522,LOC3766825819,Delivered,Delivered,"777 East Side Ave, Cleveland, OH 44114",2026-02-04T16:00:00
+1523,LOC4619895428,InfoReceived,Shipping information received,"Louisville, KY",2026-01-05T14:49:37
+1524,LOC4619895428,InTransit,Out from local warehouse,"Louisville, KY",2026-01-06T07:00:00
+1525,LOC4619895428,Delivered,Delivered,"777 East Side Ave, Cleveland, OH 44114",2026-01-06T15:00:00
+1526,LOC8091096597,InfoReceived,Shipping information received,"Chicago, IL",2025-12-18T10:14:44
+1527,LOC8091096597,InTransit,Out from local warehouse,"Chicago, IL",2025-12-18T07:00:00
+1528,LOC8091096597,Delivered,Delivered,"777 East Side Ave, Cleveland, OH 44114",2025-12-18T11:00:00
+1529,IC8643964142,InfoReceived,Shipping information received,"Dallas, TX",2025-11-14T20:12:30
+1530,IC8643964142,InTransit,Out from local warehouse,"Dallas, TX",2025-11-14T07:00:00
+1531,IC8643964142,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-14T15:00:00
+1532,IC2569570835,InfoReceived,Shipping information received,"Atlanta, GA",2025-11-21T00:56:57
+1533,IC2569570835,InTransit,Out from local warehouse,"Atlanta, GA",2025-11-24T07:00:00
+1534,IC2569570835,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-24T11:00:00
+1535,LOC2522440168,InfoReceived,Shipping information received,"Louisville, KY",2025-11-16T01:14:02
+1536,LOC2522440168,InTransit,Out from local warehouse,"Louisville, KY",2025-11-19T07:00:00
+1537,LOC2522440168,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-19T14:00:00
+1538,LOC5576455969,InfoReceived,Shipping information received,"Dallas, TX",2025-12-30T18:27:52
+1539,LOC5576455969,InTransit,Out from local warehouse,"Dallas, TX",2026-01-02T07:00:00
+1540,LOC5576455969,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-01-02T14:00:00
+1541,LOC1324936858,InfoReceived,Shipping information received,"Indianapolis, IN",2025-11-21T09:50:41
+1542,LOC1324936858,InTransit,Out from local warehouse,"Indianapolis, IN",2025-11-21T07:00:00
+1543,LOC1324936858,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-11-21T15:00:00
+1544,LOC5444515122,InfoReceived,Shipping information received,"Memphis, TN",2025-12-23T03:47:57
+1545,LOC5444515122,InTransit,Out from local warehouse,"Memphis, TN",2025-12-25T07:00:00
+1546,LOC5444515122,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-25T18:00:00
+1547,IC9430059079,InfoReceived,Shipping information received,"Atlanta, GA",2026-02-21T09:45:30
+1548,IC9430059079,InTransit,Out from local warehouse,"Atlanta, GA",2026-02-24T07:00:00
+1549,IC9430059079,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2026-02-24T14:00:00
+1550,IC7414509713,InfoReceived,Shipping information received,"Memphis, TN",2025-12-08T20:18:56
+1551,IC7414509713,InTransit,Out from local warehouse,"Memphis, TN",2025-12-09T07:00:00
+1552,IC7414509713,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-09T11:00:00
+1553,LOC3988490039,InfoReceived,Shipping information received,"Louisville, KY",2025-12-20T22:11:05
+1554,LOC3988490039,InTransit,Out from local warehouse,"Louisville, KY",2025-12-22T07:00:00
+1555,LOC3988490039,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-22T16:00:00
+1556,IC7104205286,InfoReceived,Shipping information received,"Indianapolis, IN",2025-12-04T04:28:04
+1557,IC7104205286,InTransit,Out from local warehouse,"Indianapolis, IN",2025-12-07T07:00:00
+1558,IC7104205286,Delivered,Delivered,"999 Suburban Lane, Phoenix, AZ 85001",2025-12-07T10:00:00

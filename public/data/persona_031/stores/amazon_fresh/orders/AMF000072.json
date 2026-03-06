@@ -1,0 +1,94 @@
+{
+  "order_id": "AMF000072",
+  "persona_id": "persona_031",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-02-21T09:45:30",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "af_2208",
+      "name": "Planters Chocolate Covered Raisins",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 3.53,
+      "subtotal": 3.53
+    },
+    {
+      "product_id": "af_1019",
+      "name": "Taylor Farms Fresh Thyme",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.42,
+      "subtotal": 7.42
+    },
+    {
+      "product_id": "af_136",
+      "name": "Mountain Fresh Lettuce",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.52,
+      "subtotal": 2.52
+    },
+    {
+      "product_id": "af_198",
+      "name": "Fresh Farms Swiss Cheese",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 6.36,
+      "subtotal": 6.36
+    },
+    {
+      "product_id": "af_1350",
+      "name": "Kettle Brand Pecans",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 3.49,
+      "subtotal": 3.49
+    },
+    {
+      "product_id": "af_421",
+      "name": "Sunrise Farms Organic Tomato Paste",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 1.64,
+      "subtotal": 1.64
+    },
+    {
+      "product_id": "af_143",
+      "name": "Market Fresh Cauliflower",
+      "category": "Produce",
+      "quantity": 2,
+      "price": 4.05,
+      "subtotal": 8.1
+    },
+    {
+      "product_id": "af_522",
+      "name": "Farm Fresh Pound Cake",
+      "category": "Bakery",
+      "quantity": 1,
+      "price": 21.03,
+      "subtotal": 21.03
+    },
+    {
+      "product_id": "af_734",
+      "name": "Mountain Fresh Organic Beef Jerky",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 10.19,
+      "subtotal": 10.19
+    },
+    {
+      "product_id": "af_083",
+      "name": "Fresh Farms Organic Pomegranate",
+      "category": "Produce",
+      "quantity": 2,
+      "price": 7.92,
+      "subtotal": 15.84
+    }
+  ],
+  "total": 80.12,
+  "currency": "USD"
+}

@@ -1,0 +1,46 @@
+id,name,type,genre,segment,description
+ATT001,Taylor Swift,artist,Pop,Music,Grammy-winning pop superstar known for her songwriting and stadium tours
+ATT002,Beyonce,artist,R&B,Music,Iconic performer and cultural icon with record-breaking world tours
+ATT003,Kendrick Lamar,artist,Hip-Hop,Music,Pulitzer Prize-winning rapper and lyrical mastermind
+ATT004,Billie Eilish,artist,Pop,Music,Gen-Z pop phenomenon known for her unique style and vocals
+ATT005,Bad Bunny,artist,Pop,Music,Global reggaeton and Latin pop superstar
+ATT006,Drake,artist,Hip-Hop,Music,Multi-platinum artist blending hip-hop and R&B
+ATT007,Adele,artist,Pop,Music,Powerhouse vocalist with record-setting albums
+ATT008,The Weeknd,artist,R&B,Music,Chart-topping R&B artist known for atmospheric productions
+ATT009,Morgan Wallen,artist,Country,Music,Country music chart-topper with massive crossover appeal
+ATT010,Zach Bryan,artist,Country,Music,Singer-songwriter leading the new wave of country music
+ATT011,SZA,artist,R&B,Music,Grammy-winning R&B artist with genre-defying sound
+ATT012,Dua Lipa,artist,Pop,Music,International pop star known for dance-pop anthems
+ATT013,Tyler The Creator,artist,Hip-Hop,Music,Visionary rapper-producer and fashion icon
+ATT014,Sabrina Carpenter,artist,Pop,Music,Rising pop star with platinum singles
+ATT015,Chappell Roan,artist,Pop,Music,Breakout queer pop artist with theatrical performances
+ATT016,Foo Fighters,band,Rock,Music,Legendary rock band led by Dave Grohl
+ATT017,Radiohead,band,Rock,Music,Pioneering art-rock band with experimental sound
+ATT018,Red Hot Chili Peppers,band,Rock,Music,Funk-rock legends with decades of hits
+ATT019,Coldplay,band,Rock,Music,Stadium-filling rock band known for anthemic songs
+ATT020,Green Day,band,Rock,Music,Punk rock icons with multi-generational appeal
+ATT021,Metallica,band,Rock,Music,Thrash metal pioneers and stadium headliners
+ATT022,Imagine Dragons,band,Rock,Music,Pop-rock band with chart-topping anthems
+ATT023,The Rolling Stones,band,Rock,Music,The greatest rock and roll band in the world
+ATT024,Los Angeles Lakers,team,NBA,Sports,Iconic NBA franchise based in Los Angeles
+ATT025,New York Yankees,team,MLB,Sports,Storied MLB franchise with 27 World Series titles
+ATT026,Chicago Bulls,team,NBA,Sports,Legendary NBA team based in Chicago
+ATT027,Green Bay Packers,team,NFL,Sports,Historic NFL franchise with passionate fanbase
+ATT028,Boston Red Sox,team,MLB,Sports,Historic MLB franchise based in Boston
+ATT029,Golden State Warriors,team,NBA,Sports,Dynasty NBA team based in San Francisco
+ATT030,Miami Heat,team,NBA,Sports,Championship NBA franchise in Miami
+ATT031,Dallas Cowboys,team,NFL,Sports,Americas Team based in Dallas
+ATT032,Houston Astros,team,MLB,Sports,AL powerhouse based in Houston
+ATT033,Chicago Cubs,team,MLB,Sports,Beloved NL franchise at Wrigley Field
+ATT034,John Mulaney,comedian,Stand-Up,Comedy,Emmy-winning comedian and former SNL writer
+ATT035,Trevor Noah,comedian,Stand-Up,Comedy,International comedian and former Daily Show host
+ATT036,Nate Bargatze,comedian,Stand-Up,Comedy,The nicest man in stand-up comedy
+ATT037,Matt Rife,comedian,Stand-Up,Comedy,Social media sensation turned arena comedian
+ATT038,Ali Wong,comedian,Stand-Up,Comedy,Actress and comedian known for Netflix specials
+ATT039,Shane Gillis,comedian,Stand-Up,Comedy,Stand-up comedian and sketch comedy creator
+ATT040,Hamilton,company,Musical,Arts & Theater,Lin-Manuel Mirandas hip-hop musical phenomenon
+ATT041,Wicked,company,Musical,Arts & Theater,The untold story of the witches of Oz
+ATT042,The Lion King,company,Musical,Arts & Theater,Disneys spectacular Broadway musical
+ATT043,Six The Musical,company,Musical,Arts & Theater,Pop concert meets history lesson about Henry VIIIs wives
+ATT044,Disney On Ice,company,Show,Family,Disneys beloved characters perform on ice
+ATT045,Cirque du Soleil,company,Show,Family,World-renowned acrobatic and artistic entertainment

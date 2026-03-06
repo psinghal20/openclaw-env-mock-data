@@ -1,0 +1,161 @@
+{
+  "persona_id": "persona_031",
+  "store_id": "instacart",
+  "store_name": "Instacart",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 8,
+    "total_spent": 382.89,
+    "first_date": "2025-11-09",
+    "last_date": "2026-02-16"
+  },
+  "items": [
+    {
+      "order_id": "GRC000051",
+      "status": "delivered",
+      "total": 31.92,
+      "item_count": 3,
+      "created_at": "2026-02-16T17:46:23",
+      "item_preview": "Country Best Organic Tortillas, Quality First Organic Toilet Paper, ..."
+    },
+    {
+      "order_id": "GRC000049",
+      "status": "delivered",
+      "total": 27.08,
+      "item_count": 5,
+      "created_at": "2026-02-15T13:43:43",
+      "item_preview": "Fresh Express Fresh Oregano, Market Fresh Peaches, ..."
+    },
+    {
+      "order_id": "GRC000055",
+      "status": "delivered",
+      "total": 41.5,
+      "item_count": 3,
+      "created_at": "2026-02-09T07:09:20",
+      "item_preview": "Fresh Farms Tilapia, Sunrise Farms Organic Mozzarella, ..."
+    },
+    {
+      "order_id": "GRC000053",
+      "status": "delivered",
+      "total": 50.73,
+      "item_count": 5,
+      "created_at": "2026-01-30T18:58:51",
+      "item_preview": "Farm Fresh Organic Tomato Paste, Fresh Farms Cheese Dip, ..."
+    },
+    {
+      "order_id": "GRC000050",
+      "status": "delivered",
+      "total": 45.76,
+      "item_count": 5,
+      "created_at": "2026-01-03T22:13:29",
+      "item_preview": "Organic Choice Chili Powder, Market Fresh Cauliflower, ..."
+    },
+    {
+      "order_id": "GRC000054",
+      "status": "delivered",
+      "total": 57.69,
+      "item_count": 8,
+      "created_at": "2025-12-21T07:22:52",
+      "item_preview": "Farm Fresh Aluminum Foil, Bananas, ..."
+    },
+    {
+      "order_id": "GRC000052",
+      "status": "delivered",
+      "total": 90.33,
+      "item_count": 8,
+      "created_at": "2025-12-15T08:24:44",
+      "item_preview": "Fresh Farms Frozen Shrimp, Fresh Farms Mascarpone, ..."
+    },
+    {
+      "order_id": "GRC000048",
+      "status": "delivered",
+      "total": 37.88,
+      "item_count": 3,
+      "created_at": "2025-11-09T07:48:20",
+      "item_preview": "Home Style Organic Coconut Milk, Heritage Foods Organic Crab Legs, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 8,
+        "total_spent": 382.89,
+        "first_date": "2025-11-09",
+        "last_date": "2026-02-16"
+      },
+      "items": [
+        {
+          "order_id": "GRC000051",
+          "status": "delivered",
+          "total": 31.92,
+          "item_count": 3,
+          "created_at": "2026-02-16T17:46:23",
+          "item_preview": "Country Best Organic Tortillas, Quality First Organic Toilet Paper, ..."
+        },
+        {
+          "order_id": "GRC000049",
+          "status": "delivered",
+          "total": 27.08,
+          "item_count": 5,
+          "created_at": "2026-02-15T13:43:43",
+          "item_preview": "Fresh Express Fresh Oregano, Market Fresh Peaches, ..."
+        },
+        {
+          "order_id": "GRC000055",
+          "status": "delivered",
+          "total": 41.5,
+          "item_count": 3,
+          "created_at": "2026-02-09T07:09:20",
+          "item_preview": "Fresh Farms Tilapia, Sunrise Farms Organic Mozzarella, ..."
+        },
+        {
+          "order_id": "GRC000053",
+          "status": "delivered",
+          "total": 50.73,
+          "item_count": 5,
+          "created_at": "2026-01-30T18:58:51",
+          "item_preview": "Farm Fresh Organic Tomato Paste, Fresh Farms Cheese Dip, ..."
+        },
+        {
+          "order_id": "GRC000050",
+          "status": "delivered",
+          "total": 45.76,
+          "item_count": 5,
+          "created_at": "2026-01-03T22:13:29",
+          "item_preview": "Organic Choice Chili Powder, Market Fresh Cauliflower, ..."
+        },
+        {
+          "order_id": "GRC000054",
+          "status": "delivered",
+          "total": 57.69,
+          "item_count": 8,
+          "created_at": "2025-12-21T07:22:52",
+          "item_preview": "Farm Fresh Aluminum Foil, Bananas, ..."
+        },
+        {
+          "order_id": "GRC000052",
+          "status": "delivered",
+          "total": 90.33,
+          "item_count": 8,
+          "created_at": "2025-12-15T08:24:44",
+          "item_preview": "Fresh Farms Frozen Shrimp, Fresh Farms Mascarpone, ..."
+        },
+        {
+          "order_id": "GRC000048",
+          "status": "delivered",
+          "total": 37.88,
+          "item_count": 3,
+          "created_at": "2025-11-09T07:48:20",
+          "item_preview": "Home Style Organic Coconut Milk, Heritage Foods Organic Crab Legs, ..."
+        }
+      ]
+    }
+  ]
+}

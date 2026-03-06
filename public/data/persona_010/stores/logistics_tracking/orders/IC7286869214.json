@@ -1,0 +1,35 @@
+{
+  "order_id": "IC7286869214",
+  "persona_id": "persona_010",
+  "store_id": "logistics_tracking",
+  "tracking_number": "IC7286869214",
+  "carrier": "Instacart",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "321 French Quarter Ave, New Orleans, LA 70116",
+  "estimated_delivery": "2026-02-24",
+  "actual_delivery": "2026-02-24",
+  "created_at": "2026-02-22T10:53:44",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-22T10:53:44"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-24T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2026-02-24T14:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

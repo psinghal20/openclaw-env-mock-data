@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-10",
+  "persona_id": "persona_014",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "scheduled",
+  "scheduled_time": "2026-03-01T13:00:00",
+  "notes": "Want to see the garage",
+  "items": [
+    {
+      "product_id": "29",
+      "name": "890 Knox Henderson Lofts",
+      "address": "890 Knox Henderson Lofts",
+      "city": "",
+      "price": 485000.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,30 @@
+{
+  "order_id": "ORDER-000078",
+  "persona_id": "persona_022",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-04T02:00:38",
+  "shipped_at": "2026-01-05T02:00:38",
+  "delivered_at": "2026-01-08T02:00:38",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "B0PETS0050",
+      "name": "AmazonBasics AmazonBasics Cat Scratching Post",
+      "category": "Pet Supplies",
+      "quantity": 1,
+      "price": 29.26,
+      "subtotal": 29.26
+    },
+    {
+      "product_id": "B0BOOK0185",
+      "name": "Harry Potter and the Prisoner of Azkaban by J.K. Rowling",
+      "category": "Books",
+      "quantity": 1,
+      "price": 13.01,
+      "subtotal": 13.01
+    }
+  ],
+  "total": 42.27,
+  "currency": "USD"
+}

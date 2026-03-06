@@ -1,0 +1,65 @@
+{
+  "persona_id": "USR001",
+  "store_id": "furniture_store",
+  "store_name": "Furniture Store",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 2,
+    "total_spent": 829.97,
+    "first_date": "2025-12-09",
+    "last_date": "2026-02-07"
+  },
+  "items": [
+    {
+      "order_id": "FRN000002",
+      "status": "delivered",
+      "total": 79.99,
+      "item_count": 1,
+      "created_at": "2026-02-07T23:45:27",
+      "item_preview": "Struer Desk Lamp"
+    },
+    {
+      "order_id": "FRN000001",
+      "status": "delivered",
+      "total": 749.98,
+      "item_count": 2,
+      "created_at": "2025-12-09T17:12:36",
+      "item_preview": "Naestved Computer Desk, Lucite Desk Chair"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 2,
+        "total_spent": 829.97,
+        "first_date": "2025-12-09",
+        "last_date": "2026-02-07"
+      },
+      "items": [
+        {
+          "order_id": "FRN000002",
+          "status": "delivered",
+          "total": 79.99,
+          "item_count": 1,
+          "created_at": "2026-02-07T23:45:27",
+          "item_preview": "Struer Desk Lamp"
+        },
+        {
+          "order_id": "FRN000001",
+          "status": "delivered",
+          "total": 749.98,
+          "item_count": 2,
+          "created_at": "2025-12-09T17:12:36",
+          "item_preview": "Naestved Computer Desk, Lucite Desk Chair"
+        }
+      ]
+    }
+  ]
+}

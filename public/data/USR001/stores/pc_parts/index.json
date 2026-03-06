@@ -1,0 +1,129 @@
+{
+  "persona_id": "USR001",
+  "store_id": "pc_parts",
+  "store_name": "PC Parts",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 6,
+    "total_spent": 1439.88,
+    "first_date": "2025-11-11",
+    "last_date": "2026-03-05"
+  },
+  "items": [
+    {
+      "order_id": "ORD-000002",
+      "status": "pending",
+      "total": 424.97,
+      "item_count": 3,
+      "created_at": "2026-03-05T08:23:06",
+      "item_preview": "Redline VORTEX, AORUS Gen4 7300, ..."
+    },
+    {
+      "order_id": "ORD-000005",
+      "status": "delivered",
+      "total": 339.98,
+      "item_count": 2,
+      "created_at": "2026-01-30T08:20:44",
+      "item_preview": "990 Pro, AORUS Gen4 7300"
+    },
+    {
+      "order_id": "ORD-000001",
+      "status": "delivered",
+      "total": 149.99,
+      "item_count": 1,
+      "created_at": "2026-01-23T09:31:35",
+      "item_preview": "MP700"
+    },
+    {
+      "order_id": "ORD-000006",
+      "status": "delivered",
+      "total": 254.97,
+      "item_count": 3,
+      "created_at": "2025-12-23T06:15:37",
+      "item_preview": "Black SN770, P3 Plus, ..."
+    },
+    {
+      "order_id": "ORD-000004",
+      "status": "delivered",
+      "total": 49.99,
+      "item_count": 1,
+      "created_at": "2025-12-19T06:12:33",
+      "item_preview": "870 EVO"
+    },
+    {
+      "order_id": "ORD-000003",
+      "status": "delivered",
+      "total": 219.98,
+      "item_count": 2,
+      "created_at": "2025-11-11T16:14:26",
+      "item_preview": "MP33 PRO, KC3000"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 1439.88,
+        "first_date": "2025-11-11",
+        "last_date": "2026-03-05"
+      },
+      "items": [
+        {
+          "order_id": "ORD-000002",
+          "status": "pending",
+          "total": 424.97,
+          "item_count": 3,
+          "created_at": "2026-03-05T08:23:06",
+          "item_preview": "Redline VORTEX, AORUS Gen4 7300, ..."
+        },
+        {
+          "order_id": "ORD-000005",
+          "status": "delivered",
+          "total": 339.98,
+          "item_count": 2,
+          "created_at": "2026-01-30T08:20:44",
+          "item_preview": "990 Pro, AORUS Gen4 7300"
+        },
+        {
+          "order_id": "ORD-000001",
+          "status": "delivered",
+          "total": 149.99,
+          "item_count": 1,
+          "created_at": "2026-01-23T09:31:35",
+          "item_preview": "MP700"
+        },
+        {
+          "order_id": "ORD-000006",
+          "status": "delivered",
+          "total": 254.97,
+          "item_count": 3,
+          "created_at": "2025-12-23T06:15:37",
+          "item_preview": "Black SN770, P3 Plus, ..."
+        },
+        {
+          "order_id": "ORD-000004",
+          "status": "delivered",
+          "total": 49.99,
+          "item_count": 1,
+          "created_at": "2025-12-19T06:12:33",
+          "item_preview": "870 EVO"
+        },
+        {
+          "order_id": "ORD-000003",
+          "status": "delivered",
+          "total": 219.98,
+          "item_count": 2,
+          "created_at": "2025-11-11T16:14:26",
+          "item_preview": "MP33 PRO, KC3000"
+        }
+      ]
+    }
+  ]
+}

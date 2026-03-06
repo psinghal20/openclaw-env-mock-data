@@ -1,0 +1,24 @@
+{
+  "order_id": "PET-00101",
+  "persona_id": "USR001",
+  "store_id": "pet_store",
+  "type": "pet_profile",
+  "status": "active",
+  "items": [
+    {
+      "product_id": "PET-00101",
+      "name": "Pet",
+      "pet_type": "Dogs",
+      "breed": "Mixed",
+      "age_years": "3",
+      "weight_lbs": "30",
+      "dietary_restrictions": "",
+      "notes": "Beloved pet of John Doe",
+      "quantity": 1,
+      "price": 0,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

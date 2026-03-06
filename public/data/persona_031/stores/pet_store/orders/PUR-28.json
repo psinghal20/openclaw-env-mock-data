@@ -1,0 +1,19 @@
+{
+  "order_id": "PUR-28",
+  "persona_id": "persona_031",
+  "store_id": "pet_store",
+  "status": "completed",
+  "created_at": "2025-12-22T00:23:01",
+  "items": [
+    {
+      "product_id": "FSH035",
+      "name": "Tetra Pond Koi Vibrance",
+      "category": "Food",
+      "quantity": 1,
+      "price": 24.99,
+      "subtotal": 24.99
+    }
+  ],
+  "total": 24.99,
+  "currency": "USD"
+}

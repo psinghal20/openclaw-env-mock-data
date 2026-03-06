@@ -1,0 +1,23 @@
+{
+  "order_id": "ORD007",
+  "persona_id": "USR001",
+  "store_id": "ticketmaster",
+  "type": "ticketmaster_order",
+  "status": "confirmed",
+  "created_at": "2026-02-05T13:45:00",
+  "confirmation_code": "TM-T6U2V8",
+  "items": [
+    {
+      "product_id": "EVT013",
+      "name": "Morgan Wallen | One Night At A Time Tour",
+      "event_date": "",
+      "venue": "",
+      "ticket_type": "Reserved Seating",
+      "quantity": 2,
+      "price": 121.72,
+      "subtotal": 243.45
+    }
+  ],
+  "total": 243.45,
+  "currency": "USD"
+}

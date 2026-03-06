@@ -1,0 +1,30 @@
+{
+  "order_id": "TGT-000043",
+  "persona_id": "persona_016",
+  "store_id": "target",
+  "status": "cancelled",
+  "created_at": "2026-02-11T20:34:03",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "TGT00003065",
+      "name": "Product TGT00003065",
+      "category": "",
+      "quantity": 1,
+      "price": 2.15,
+      "subtotal": 2.15
+    },
+    {
+      "product_id": "TGT00003460",
+      "name": "Product TGT00003460",
+      "category": "",
+      "quantity": 1,
+      "price": 29.24,
+      "subtotal": 29.24
+    }
+  ],
+  "total": 31.39,
+  "currency": "USD"
+}

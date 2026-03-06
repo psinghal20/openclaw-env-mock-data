@@ -1,0 +1,54 @@
+{
+  "order_id": "FRD000004",
+  "persona_id": "USR001",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-11-29T05:24:28",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "fd_0996",
+      "name": "Dole Yuca",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 8.07,
+      "subtotal": 8.07
+    },
+    {
+      "product_id": "fd_238",
+      "name": "Local Pride Filet Mignon",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 67.96,
+      "subtotal": 67.96
+    },
+    {
+      "product_id": "fd_1558",
+      "name": "Plum Organics Teething Wafers",
+      "category": "Baby",
+      "quantity": 1,
+      "price": 48.25,
+      "subtotal": 48.25
+    },
+    {
+      "product_id": "fd_271",
+      "name": "Organic Choice Chicken Wings",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 6.58,
+      "subtotal": 6.58
+    },
+    {
+      "product_id": "fd_155",
+      "name": "Fresh Farms Jalapenos",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 1.98,
+      "subtotal": 1.98
+    }
+  ],
+  "total": 132.84,
+  "currency": "USD"
+}

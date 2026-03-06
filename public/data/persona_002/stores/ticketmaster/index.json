@@ -1,0 +1,105 @@
+{
+  "persona_id": "persona_002",
+  "store_id": "ticketmaster",
+  "store_name": "Ticketmaster",
+  "transaction_type": "ticketmaster_orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 4,
+    "total_spent": 1393.8,
+    "first_date": "2026-01-12",
+    "last_date": "2026-02-18"
+  },
+  "items": [
+    {
+      "order_id": "ORD014",
+      "display_name": "Imagine Dragons | Loom World Tour",
+      "description": "2 x Reserved Seating",
+      "status": "confirmed",
+      "total": 253.45,
+      "item_count": 2,
+      "created_at": "2026-02-18T14:00:00"
+    },
+    {
+      "order_id": "ORD013",
+      "display_name": "Kendrick Lamar | Grand National Tour",
+      "description": "2 x Premium Reserved",
+      "status": "confirmed",
+      "total": 503.45,
+      "item_count": 2,
+      "created_at": "2026-02-12T10:30:00"
+    },
+    {
+      "order_id": "ORD016",
+      "display_name": "Tyler The Creator | Chromakopia Tour",
+      "description": "2 x Reserved Seating",
+      "status": "confirmed",
+      "total": 293.45,
+      "item_count": 2,
+      "created_at": "2026-01-28T16:45:00"
+    },
+    {
+      "order_id": "ORD015",
+      "display_name": "Warriors vs Lakers",
+      "description": "2 x Reserved Seating",
+      "status": "confirmed",
+      "total": 343.45,
+      "item_count": 2,
+      "created_at": "2026-01-12T09:15:00"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "ticketmaster_orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 4,
+        "total_spent": 1393.8,
+        "first_date": "2026-01-12",
+        "last_date": "2026-02-18"
+      },
+      "items": [
+        {
+          "order_id": "ORD014",
+          "display_name": "Imagine Dragons | Loom World Tour",
+          "description": "2 x Reserved Seating",
+          "status": "confirmed",
+          "total": 253.45,
+          "item_count": 2,
+          "created_at": "2026-02-18T14:00:00"
+        },
+        {
+          "order_id": "ORD013",
+          "display_name": "Kendrick Lamar | Grand National Tour",
+          "description": "2 x Premium Reserved",
+          "status": "confirmed",
+          "total": 503.45,
+          "item_count": 2,
+          "created_at": "2026-02-12T10:30:00"
+        },
+        {
+          "order_id": "ORD016",
+          "display_name": "Tyler The Creator | Chromakopia Tour",
+          "description": "2 x Reserved Seating",
+          "status": "confirmed",
+          "total": 293.45,
+          "item_count": 2,
+          "created_at": "2026-01-28T16:45:00"
+        },
+        {
+          "order_id": "ORD015",
+          "display_name": "Warriors vs Lakers",
+          "description": "2 x Reserved Seating",
+          "status": "confirmed",
+          "total": 343.45,
+          "item_count": 2,
+          "created_at": "2026-01-12T09:15:00"
+        }
+      ]
+    }
+  ]
+}

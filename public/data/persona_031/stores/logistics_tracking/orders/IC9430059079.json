@@ -1,0 +1,35 @@
+{
+  "order_id": "IC9430059079",
+  "persona_id": "persona_031",
+  "store_id": "logistics_tracking",
+  "tracking_number": "IC9430059079",
+  "carrier": "Instacart",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "999 Suburban Lane, Phoenix, AZ 85001",
+  "estimated_delivery": "2026-02-24",
+  "actual_delivery": "2026-02-24",
+  "created_at": "2026-02-21T09:45:30",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-21T09:45:30"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-24T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "999 Suburban Lane, Phoenix, AZ 85001",
+      "timestamp": "2026-02-24T14:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

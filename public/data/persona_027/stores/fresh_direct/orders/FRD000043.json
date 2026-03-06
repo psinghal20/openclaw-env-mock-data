@@ -1,0 +1,54 @@
+{
+  "order_id": "FRD000043",
+  "persona_id": "persona_027",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2026-02-04T21:35:34",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "fd_1096",
+      "name": "Applegate Bone-In Pork Chop",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 39.54,
+      "subtotal": 39.54
+    },
+    {
+      "product_id": "fd_691",
+      "name": "Mountain Fresh Tortilla Chips",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 4.79,
+      "subtotal": 4.79
+    },
+    {
+      "product_id": "fd_1555",
+      "name": "Plum Organics Fruit Blend",
+      "category": "Baby",
+      "quantity": 1,
+      "price": 9.94,
+      "subtotal": 9.94
+    },
+    {
+      "product_id": "fd_0981",
+      "name": "Driscoll's Durian",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.11,
+      "subtotal": 4.11
+    },
+    {
+      "product_id": "fd_1693",
+      "name": "Local Farm Fresh Parsley",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 1.48,
+      "subtotal": 1.48
+    }
+  ],
+  "total": 59.86,
+  "currency": "USD"
+}

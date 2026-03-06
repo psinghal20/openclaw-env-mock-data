@@ -1,0 +1,177 @@
+{
+  "persona_id": "persona_014",
+  "store_id": "amazon",
+  "store_name": "Amazon",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 9,
+    "total_spent": 2723.39,
+    "first_date": "2025-11-08",
+    "last_date": "2026-02-28"
+  },
+  "items": [
+    {
+      "order_id": "ORDER-000041",
+      "status": "delivered",
+      "total": 377.99,
+      "item_count": 3,
+      "created_at": "2026-02-28T21:03:13",
+      "item_preview": "Arches Watercolor Paper Block 9x12, Kaweco Sport Fountain Pen, ..."
+    },
+    {
+      "order_id": "ORDER-000040",
+      "status": "delivered",
+      "total": 179.99,
+      "item_count": 1,
+      "created_at": "2026-02-09T13:21:03",
+      "item_preview": "Singer Heavy Duty 4423 Sewing Machine"
+    },
+    {
+      "order_id": "ORDER-000046",
+      "status": "delivered",
+      "total": 899.98,
+      "item_count": 1,
+      "created_at": "2026-01-18T13:27:40",
+      "item_preview": "Brother ScanNCut DX Cutting Machine"
+    },
+    {
+      "order_id": "ORDER-000043",
+      "status": "delivered",
+      "total": 46.0,
+      "item_count": 2,
+      "created_at": "2026-01-12T14:26:48",
+      "item_preview": "The Creative Act by Rick Rubin, Benefit Precisely My Brow Pencil"
+    },
+    {
+      "order_id": "ORDER-000047",
+      "status": "delivered",
+      "total": 89.99,
+      "item_count": 1,
+      "created_at": "2026-01-04T07:38:05",
+      "item_preview": "Prismacolor Premier Colored Pencils 150 Set"
+    },
+    {
+      "order_id": "ORDER-000039",
+      "status": "delivered",
+      "total": 249.99,
+      "item_count": 1,
+      "created_at": "2025-12-11T07:01:05",
+      "item_preview": "Ecobee Smart Thermostat Premium"
+    },
+    {
+      "order_id": "ORDER-000045",
+      "status": "delivered",
+      "total": 264.48,
+      "item_count": 2,
+      "created_at": "2025-11-20T00:28:45",
+      "item_preview": "Ecobee Smart Thermostat Premium, Strathmore 400 Series Sketch Pad 9x12"
+    },
+    {
+      "order_id": "ORDER-000044",
+      "status": "delivered",
+      "total": 299.99,
+      "item_count": 1,
+      "created_at": "2025-11-13T05:06:51",
+      "item_preview": "Schlage Encode Plus Smart Lock"
+    },
+    {
+      "order_id": "ORDER-000042",
+      "status": "delivered",
+      "total": 314.98,
+      "item_count": 3,
+      "created_at": "2025-11-08T19:37:45",
+      "item_preview": "Crayola Inspiration Art Case, Tarte Shape Tape Concealer, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 9,
+        "total_spent": 2723.39,
+        "first_date": "2025-11-08",
+        "last_date": "2026-02-28"
+      },
+      "items": [
+        {
+          "order_id": "ORDER-000041",
+          "status": "delivered",
+          "total": 377.99,
+          "item_count": 3,
+          "created_at": "2026-02-28T21:03:13",
+          "item_preview": "Arches Watercolor Paper Block 9x12, Kaweco Sport Fountain Pen, ..."
+        },
+        {
+          "order_id": "ORDER-000040",
+          "status": "delivered",
+          "total": 179.99,
+          "item_count": 1,
+          "created_at": "2026-02-09T13:21:03",
+          "item_preview": "Singer Heavy Duty 4423 Sewing Machine"
+        },
+        {
+          "order_id": "ORDER-000046",
+          "status": "delivered",
+          "total": 899.98,
+          "item_count": 1,
+          "created_at": "2026-01-18T13:27:40",
+          "item_preview": "Brother ScanNCut DX Cutting Machine"
+        },
+        {
+          "order_id": "ORDER-000043",
+          "status": "delivered",
+          "total": 46.0,
+          "item_count": 2,
+          "created_at": "2026-01-12T14:26:48",
+          "item_preview": "The Creative Act by Rick Rubin, Benefit Precisely My Brow Pencil"
+        },
+        {
+          "order_id": "ORDER-000047",
+          "status": "delivered",
+          "total": 89.99,
+          "item_count": 1,
+          "created_at": "2026-01-04T07:38:05",
+          "item_preview": "Prismacolor Premier Colored Pencils 150 Set"
+        },
+        {
+          "order_id": "ORDER-000039",
+          "status": "delivered",
+          "total": 249.99,
+          "item_count": 1,
+          "created_at": "2025-12-11T07:01:05",
+          "item_preview": "Ecobee Smart Thermostat Premium"
+        },
+        {
+          "order_id": "ORDER-000045",
+          "status": "delivered",
+          "total": 264.48,
+          "item_count": 2,
+          "created_at": "2025-11-20T00:28:45",
+          "item_preview": "Ecobee Smart Thermostat Premium, Strathmore 400 Series Sketch Pad 9x12"
+        },
+        {
+          "order_id": "ORDER-000044",
+          "status": "delivered",
+          "total": 299.99,
+          "item_count": 1,
+          "created_at": "2025-11-13T05:06:51",
+          "item_preview": "Schlage Encode Plus Smart Lock"
+        },
+        {
+          "order_id": "ORDER-000042",
+          "status": "delivered",
+          "total": 314.98,
+          "item_count": 3,
+          "created_at": "2025-11-08T19:37:45",
+          "item_preview": "Crayola Inspiration Art Case, Tarte Shape Tape Concealer, ..."
+        }
+      ]
+    }
+  ]
+}

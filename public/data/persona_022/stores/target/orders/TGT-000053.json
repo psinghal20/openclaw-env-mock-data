@@ -1,0 +1,30 @@
+{
+  "order_id": "TGT-000053",
+  "persona_id": "persona_022",
+  "store_id": "target",
+  "status": "cancelled",
+  "created_at": "2026-03-01T05:55:35",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "TGT00001697",
+      "name": "Product TGT00001697",
+      "category": "",
+      "quantity": 1,
+      "price": 14.99,
+      "subtotal": 14.99
+    },
+    {
+      "product_id": "TGT00001198",
+      "name": "Product TGT00001198",
+      "category": "",
+      "quantity": 1,
+      "price": 171.75,
+      "subtotal": 171.75
+    }
+  ],
+  "total": 186.74,
+  "currency": "USD"
+}

@@ -1,0 +1,30 @@
+{
+  "order_id": "WMT-000069",
+  "persona_id": "persona_027",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2026-03-05T20:31:13",
+  "shipped_at": "2026-03-07T20:31:13",
+  "delivered_at": "2026-03-11T20:31:13",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "WMT00001165",
+      "name": "Barbie Barbie Dreamhouse",
+      "category": "Toys",
+      "quantity": 1,
+      "price": 180.26,
+      "subtotal": 180.26
+    },
+    {
+      "product_id": "WMT00000896",
+      "name": "Nabisco Candy Bar Kit Kat",
+      "category": "Grocery",
+      "quantity": 1,
+      "price": 2.89,
+      "subtotal": 2.89
+    }
+  ],
+  "total": 183.15,
+  "currency": "USD"
+}

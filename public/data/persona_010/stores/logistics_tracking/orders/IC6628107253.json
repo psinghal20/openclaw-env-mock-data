@@ -1,0 +1,35 @@
+{
+  "order_id": "IC6628107253",
+  "persona_id": "persona_010",
+  "store_id": "logistics_tracking",
+  "tracking_number": "IC6628107253",
+  "carrier": "Instacart",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "321 French Quarter Ave, New Orleans, LA 70116",
+  "estimated_delivery": "2026-01-28",
+  "actual_delivery": "2026-01-28",
+  "created_at": "2026-01-28T23:43:30",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2026-01-28T23:43:30"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Chicago, IL",
+      "timestamp": "2026-01-28T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2026-01-28T17:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

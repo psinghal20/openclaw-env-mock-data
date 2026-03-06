@@ -1,0 +1,47 @@
+{
+  "order_id": "1ZYZUBVM4533741578",
+  "persona_id": "persona_002",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1ZYZUBVM4533741578",
+  "carrier": "UPS",
+  "status": "Delivered",
+  "origin": "Memphis, TN",
+  "destination": "456 Tech Park Drive, San Jose, CA 95110",
+  "estimated_delivery": "2026-01-15T03:19:44",
+  "actual_delivery": "2026-01-15T03:19:44",
+  "created_at": "2026-01-10T03:19:44",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Memphis, TN",
+      "timestamp": "2026-01-10T03:19:44"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Memphis, TN",
+      "timestamp": "2026-01-11T03:19:44"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Denver, CO",
+      "location": "Denver, CO",
+      "timestamp": "2026-01-13T03:19:44"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "456 Tech Park Drive, San Jose, CA 95110",
+      "timestamp": "2026-01-15T08:28:44"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "456 Tech Park Drive, San Jose, CA 95110",
+      "timestamp": "2026-01-15T03:19:44"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

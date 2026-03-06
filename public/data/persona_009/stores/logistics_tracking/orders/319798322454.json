@@ -1,0 +1,47 @@
+{
+  "order_id": "319798322454",
+  "persona_id": "persona_009",
+  "store_id": "logistics_tracking",
+  "tracking_number": "319798322454",
+  "carrier": "FedEx",
+  "status": "Delivered",
+  "origin": "Memphis, TN",
+  "destination": "789 Veterans Blvd, Tampa, FL 33602",
+  "estimated_delivery": "2025-12-27T06:12:41",
+  "actual_delivery": "2025-12-27T06:12:41",
+  "created_at": "2025-12-20T06:12:41",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Memphis, TN",
+      "timestamp": "2025-12-20T06:12:41"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Memphis, TN",
+      "timestamp": "2025-12-23T06:12:41"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Denver, CO",
+      "location": "Denver, CO",
+      "timestamp": "2025-12-25T06:12:41"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "789 Veterans Blvd, Tampa, FL 33602",
+      "timestamp": "2025-12-27T08:27:41"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "789 Veterans Blvd, Tampa, FL 33602",
+      "timestamp": "2025-12-27T06:12:41"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

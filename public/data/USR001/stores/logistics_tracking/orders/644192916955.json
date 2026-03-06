@@ -1,0 +1,47 @@
+{
+  "order_id": "644192916955",
+  "persona_id": "USR001",
+  "store_id": "logistics_tracking",
+  "tracking_number": "644192916955",
+  "carrier": "FedEx",
+  "status": "Delivered",
+  "origin": "Dallas, TX",
+  "destination": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "estimated_delivery": "2026-03-05T05:53:15",
+  "actual_delivery": "2026-03-05T05:53:15",
+  "created_at": "2026-02-27T05:53:15",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Dallas, TX",
+      "timestamp": "2026-02-27T05:53:15"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Dallas, TX",
+      "timestamp": "2026-03-02T05:53:15"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Nashville, TN",
+      "location": "Nashville, TN",
+      "timestamp": "2026-03-04T05:53:15"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+      "timestamp": "2026-03-05T08:03:15"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+      "timestamp": "2026-03-05T05:53:15"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

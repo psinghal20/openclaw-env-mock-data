@@ -1,0 +1,30 @@
+{
+  "order_id": "ORDER-000098",
+  "persona_id": "persona_031",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-11-25T07:03:36",
+  "shipped_at": "2025-11-28T07:03:36",
+  "delivered_at": "2025-12-01T07:03:36",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "B0TOYS0222",
+      "name": "LEGO LEGO Friends Heartlake City Mall",
+      "category": "Toys & Games",
+      "quantity": 1,
+      "price": 145.12,
+      "subtotal": 145.12
+    },
+    {
+      "product_id": "B0TOYS0028",
+      "name": "Hasbro Trivial Pursuit Family Edition",
+      "category": "Toys & Games",
+      "quantity": 1,
+      "price": 26.59,
+      "subtotal": 26.59
+    }
+  ],
+  "total": 171.71,
+  "currency": "USD"
+}

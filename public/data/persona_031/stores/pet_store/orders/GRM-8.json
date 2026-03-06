@@ -1,0 +1,25 @@
+{
+  "order_id": "GRM-8",
+  "persona_id": "persona_031",
+  "store_id": "pet_store",
+  "type": "grooming",
+  "status": "scheduled",
+  "appointment_date": "2026-01-13",
+  "appointment_time": "11:00",
+  "items": [
+    {
+      "product_id": "GRM033",
+      "name": "Creative Grooming Color",
+      "description": "Pet-safe temporary color application",
+      "pet_name": "",
+      "pet_type": "",
+      "pet_breed": "",
+      "duration_minutes": "120",
+      "quantity": 1,
+      "price": 75.0,
+      "subtotal": 75.0
+    }
+  ],
+  "total": 75.0,
+  "currency": "USD"
+}

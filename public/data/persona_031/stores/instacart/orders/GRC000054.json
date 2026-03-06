@@ -1,0 +1,78 @@
+{
+  "order_id": "GRC000054",
+  "persona_id": "persona_031",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2025-12-21T07:22:52",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "prod_919",
+      "name": "Farm Fresh Aluminum Foil",
+      "category": "Household",
+      "quantity": 1,
+      "price": 5.85,
+      "subtotal": 5.85
+    },
+    {
+      "product_id": "prod_001",
+      "name": "Bananas",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 0.59,
+      "subtotal": 0.59
+    },
+    {
+      "product_id": "GRO-1696",
+      "name": "Organic Valley Green Asparagus",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 8.48,
+      "subtotal": 8.48
+    },
+    {
+      "product_id": "prod_358",
+      "name": "Market Fresh Sugar",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 3.54,
+      "subtotal": 3.54
+    },
+    {
+      "product_id": "prod_219",
+      "name": "Pure & Simple Organic Almond Milk",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 7.01,
+      "subtotal": 7.01
+    },
+    {
+      "product_id": "prod_061",
+      "name": "Market Fresh Peaches",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 9.26,
+      "subtotal": 9.26
+    },
+    {
+      "product_id": "prod_718",
+      "name": "Organic Choice Cashews",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 12.43,
+      "subtotal": 12.43
+    },
+    {
+      "product_id": "prod_958",
+      "name": "Local Pride Organic Dog Food Wet",
+      "category": "Pet",
+      "quantity": 3,
+      "price": 3.51,
+      "subtotal": 10.53
+    }
+  ],
+  "total": 57.69,
+  "currency": "USD"
+}

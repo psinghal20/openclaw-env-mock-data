@@ -1,0 +1,40 @@
+{
+  "order_id": "6",
+  "persona_id": "persona_010",
+  "store_id": "florist",
+  "status": "delivered",
+  "created_at": "2026-02-28T08:07:08",
+  "shipped_at": "",
+  "delivered_at": "2026-03-01",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "recipient_name": "Grandmother",
+  "card_message": "Thank you!",
+  "items": [
+    {
+      "product_id": "8",
+      "name": "Elegant White Lilies",
+      "category": "Lilies",
+      "quantity": 1,
+      "price": 74.99,
+      "subtotal": 74.99
+    },
+    {
+      "product_id": "49",
+      "name": "Balloon Bouquet Deluxe",
+      "category": "Add-on",
+      "quantity": 1,
+      "price": 24.99,
+      "subtotal": 24.99
+    },
+    {
+      "product_id": "57",
+      "name": "Wine - Prosecco",
+      "category": "Add-on",
+      "quantity": 1,
+      "price": 22.99,
+      "subtotal": 22.99
+    }
+  ],
+  "total": 122.97,
+  "currency": "USD"
+}

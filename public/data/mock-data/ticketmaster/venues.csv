@@ -1,0 +1,19 @@
+id,name,city,state,capacity,venue_type,address,zip
+VEN001,Madison Square Garden,New York,NY,20789,arena,4 Pennsylvania Plaza,10001
+VEN002,SoFi Stadium,Los Angeles,CA,70240,stadium,1001 Stadium Dr,90301
+VEN003,Red Rocks Amphitheatre,Morrison,CO,9525,outdoor,18300 W Alameda Pkwy,80465
+VEN004,Fenway Park,Boston,MA,37755,stadium,4 Jersey St,02215
+VEN005,United Center,Chicago,IL,20917,arena,1901 W Madison St,60612
+VEN006,Ryman Auditorium,Nashville,TN,2362,theater,116 5th Ave N,37219
+VEN007,The Fox Theatre,Atlanta,GA,4665,theater,660 Peachtree St NE,30308
+VEN008,Moody Center,Austin,TX,15000,arena,2001 Robert Dedman Dr,78712
+VEN009,T-Mobile Arena,Las Vegas,NV,20000,arena,3780 S Las Vegas Blvd,89158
+VEN010,The Anthem,Washington,DC,6000,club,901 Wharf St SW,20024
+VEN011,Chase Center,San Francisco,CA,18064,arena,1 Warriors Way,94158
+VEN012,Kaseya Center,Miami,FL,19600,arena,601 Biscayne Blvd,33132
+VEN013,Toyota Center,Houston,TX,18055,arena,1510 Polk St,77002
+VEN014,Crypto.com Arena,Los Angeles,CA,20000,arena,1111 S Figueroa St,90015
+VEN015,Wrigley Field,Chicago,IL,41649,stadium,1060 W Addison St,60613
+VEN016,The Wiltern,Los Angeles,CA,1850,club,3790 Wilshire Blvd,90010
+VEN017,Radio City Music Hall,New York,NY,5960,theater,1260 6th Ave,10020
+VEN018,Gorge Amphitheatre,George,WA,27500,outdoor,754 Silica Rd NW,98848

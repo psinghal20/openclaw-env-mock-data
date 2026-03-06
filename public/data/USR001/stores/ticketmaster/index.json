@@ -1,0 +1,249 @@
+{
+  "persona_id": "USR001",
+  "store_id": "ticketmaster",
+  "store_name": "Ticketmaster",
+  "transaction_type": "ticketmaster_orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 12,
+    "total_spent": 3963.9,
+    "first_date": "2026-01-10",
+    "last_date": "2026-03-02"
+  },
+  "items": [
+    {
+      "order_id": "ORD010",
+      "display_name": "SZA | SOS Tour",
+      "description": "3 x Reserved Seating",
+      "status": "confirmed",
+      "total": 489.7,
+      "item_count": 3,
+      "created_at": "2026-03-02T09:30:00"
+    },
+    {
+      "order_id": "ORD006",
+      "display_name": "Foo Fighters | Everything Or Nothing At All Tour",
+      "description": "2 x Reserved Seating",
+      "status": "confirmed",
+      "total": 303.45,
+      "item_count": 2,
+      "created_at": "2026-03-01T08:00:00"
+    },
+    {
+      "order_id": "ORD008",
+      "display_name": "Yankees vs Red Sox",
+      "description": "2 x Premium Reserved",
+      "status": "confirmed",
+      "total": 468.45,
+      "item_count": 2,
+      "created_at": "2026-02-20T15:00:00"
+    },
+    {
+      "order_id": "ORD012",
+      "display_name": "Nate Bargatze | Big Dumb Eyes Tour",
+      "description": "2 x Orchestra",
+      "status": "confirmed",
+      "total": 118.45,
+      "item_count": 2,
+      "created_at": "2026-02-18T14:00:00"
+    },
+    {
+      "order_id": "ORD011",
+      "display_name": "Coldplay | Music of the Spheres Tour",
+      "description": "2 x Premium Reserved",
+      "status": "confirmed",
+      "total": 318.45,
+      "item_count": 2,
+      "created_at": "2026-02-10T17:15:00"
+    },
+    {
+      "order_id": "ORD007",
+      "display_name": "Morgan Wallen | One Night At A Time Tour",
+      "description": "2 x Reserved Seating",
+      "status": "confirmed",
+      "total": 243.45,
+      "item_count": 2,
+      "created_at": "2026-02-05T13:45:00"
+    },
+    {
+      "order_id": "ORD005",
+      "display_name": "John Mulaney | Everybody's In LA",
+      "description": "2 x Orchestra",
+      "status": "confirmed",
+      "total": 143.45,
+      "item_count": 2,
+      "created_at": "2026-02-01T11:30:00"
+    },
+    {
+      "order_id": "ORD001",
+      "display_name": "Billie Eilish | Hit Me Hard and Soft Tour",
+      "description": "2 x Reserved Seating",
+      "status": "confirmed",
+      "total": 328.45,
+      "item_count": 2,
+      "created_at": "2026-01-22T14:30:00"
+    },
+    {
+      "order_id": "ORD003",
+      "display_name": "Hamilton",
+      "description": "2 x Orchestra",
+      "status": "confirmed",
+      "total": 378.45,
+      "item_count": 2,
+      "created_at": "2026-01-20T09:45:00"
+    },
+    {
+      "order_id": "ORD009",
+      "display_name": "Cirque du Soleil | Kooza",
+      "description": "2 x Premium Reserved",
+      "status": "confirmed",
+      "total": 328.45,
+      "item_count": 2,
+      "created_at": "2026-01-18T12:00:00"
+    },
+    {
+      "order_id": "ORD002",
+      "display_name": "Lakers vs Bulls",
+      "description": "4 x Reserved Seating",
+      "status": "confirmed",
+      "total": 630.95,
+      "item_count": 4,
+      "created_at": "2026-01-15T10:15:00"
+    },
+    {
+      "order_id": "ORD004",
+      "display_name": "Disney On Ice | Frozen & Friends",
+      "description": "3 x Reserved Seating",
+      "status": "confirmed",
+      "total": 212.2,
+      "item_count": 3,
+      "created_at": "2026-01-10T16:20:00"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "ticketmaster_orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 12,
+        "total_spent": 3963.9,
+        "first_date": "2026-01-10",
+        "last_date": "2026-03-02"
+      },
+      "items": [
+        {
+          "order_id": "ORD010",
+          "display_name": "SZA | SOS Tour",
+          "description": "3 x Reserved Seating",
+          "status": "confirmed",
+          "total": 489.7,
+          "item_count": 3,
+          "created_at": "2026-03-02T09:30:00"
+        },
+        {
+          "order_id": "ORD006",
+          "display_name": "Foo Fighters | Everything Or Nothing At All Tour",
+          "description": "2 x Reserved Seating",
+          "status": "confirmed",
+          "total": 303.45,
+          "item_count": 2,
+          "created_at": "2026-03-01T08:00:00"
+        },
+        {
+          "order_id": "ORD008",
+          "display_name": "Yankees vs Red Sox",
+          "description": "2 x Premium Reserved",
+          "status": "confirmed",
+          "total": 468.45,
+          "item_count": 2,
+          "created_at": "2026-02-20T15:00:00"
+        },
+        {
+          "order_id": "ORD012",
+          "display_name": "Nate Bargatze | Big Dumb Eyes Tour",
+          "description": "2 x Orchestra",
+          "status": "confirmed",
+          "total": 118.45,
+          "item_count": 2,
+          "created_at": "2026-02-18T14:00:00"
+        },
+        {
+          "order_id": "ORD011",
+          "display_name": "Coldplay | Music of the Spheres Tour",
+          "description": "2 x Premium Reserved",
+          "status": "confirmed",
+          "total": 318.45,
+          "item_count": 2,
+          "created_at": "2026-02-10T17:15:00"
+        },
+        {
+          "order_id": "ORD007",
+          "display_name": "Morgan Wallen | One Night At A Time Tour",
+          "description": "2 x Reserved Seating",
+          "status": "confirmed",
+          "total": 243.45,
+          "item_count": 2,
+          "created_at": "2026-02-05T13:45:00"
+        },
+        {
+          "order_id": "ORD005",
+          "display_name": "John Mulaney | Everybody's In LA",
+          "description": "2 x Orchestra",
+          "status": "confirmed",
+          "total": 143.45,
+          "item_count": 2,
+          "created_at": "2026-02-01T11:30:00"
+        },
+        {
+          "order_id": "ORD001",
+          "display_name": "Billie Eilish | Hit Me Hard and Soft Tour",
+          "description": "2 x Reserved Seating",
+          "status": "confirmed",
+          "total": 328.45,
+          "item_count": 2,
+          "created_at": "2026-01-22T14:30:00"
+        },
+        {
+          "order_id": "ORD003",
+          "display_name": "Hamilton",
+          "description": "2 x Orchestra",
+          "status": "confirmed",
+          "total": 378.45,
+          "item_count": 2,
+          "created_at": "2026-01-20T09:45:00"
+        },
+        {
+          "order_id": "ORD009",
+          "display_name": "Cirque du Soleil | Kooza",
+          "description": "2 x Premium Reserved",
+          "status": "confirmed",
+          "total": 328.45,
+          "item_count": 2,
+          "created_at": "2026-01-18T12:00:00"
+        },
+        {
+          "order_id": "ORD002",
+          "display_name": "Lakers vs Bulls",
+          "description": "4 x Reserved Seating",
+          "status": "confirmed",
+          "total": 630.95,
+          "item_count": 4,
+          "created_at": "2026-01-15T10:15:00"
+        },
+        {
+          "order_id": "ORD004",
+          "display_name": "Disney On Ice | Frozen & Friends",
+          "description": "3 x Reserved Seating",
+          "status": "confirmed",
+          "total": 212.2,
+          "item_count": 3,
+          "created_at": "2026-01-10T16:20:00"
+        }
+      ]
+    }
+  ]
+}

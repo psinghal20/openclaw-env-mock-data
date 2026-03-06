@@ -1,0 +1,54 @@
+{
+  "order_id": "FRD000055",
+  "persona_id": "persona_022",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2026-02-08T01:40:59",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "fd_1653",
+      "name": "Organic Valley Russet Potato",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.4,
+      "subtotal": 6.4
+    },
+    {
+      "product_id": "fd_667",
+      "name": "Local Pride Organic Soda Cola",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 1.89,
+      "subtotal": 1.89
+    },
+    {
+      "product_id": "fd_599",
+      "name": "Golden Harvest Organic Ice Cream Strawberry",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 9.78,
+      "subtotal": 9.78
+    },
+    {
+      "product_id": "fd_638",
+      "name": "Premium Select Organic Black Tea",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 3.91,
+      "subtotal": 3.91
+    },
+    {
+      "product_id": "fd_218",
+      "name": "Premium Select Organic Almond Milk",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 6.56,
+      "subtotal": 6.56
+    }
+  ],
+  "total": 28.54,
+  "currency": "USD"
+}

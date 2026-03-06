@@ -1,0 +1,47 @@
+{
+  "order_id": "1ZOI7BQV9671366123",
+  "persona_id": "persona_016",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1ZOI7BQV9671366123",
+  "carrier": "UPS",
+  "status": "Delivered",
+  "origin": "Memphis, TN",
+  "destination": "222 Tech Campus Way, Austin, TX 78701",
+  "estimated_delivery": "2026-02-13T14:27:28",
+  "actual_delivery": "2026-02-13T14:27:28",
+  "created_at": "2026-02-06T14:27:28",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Memphis, TN",
+      "timestamp": "2026-02-06T14:27:28"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Memphis, TN",
+      "timestamp": "2026-02-08T14:27:28"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Charlotte, NC",
+      "location": "Charlotte, NC",
+      "timestamp": "2026-02-09T14:27:28"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2026-02-13T08:18:28"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2026-02-13T14:27:28"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

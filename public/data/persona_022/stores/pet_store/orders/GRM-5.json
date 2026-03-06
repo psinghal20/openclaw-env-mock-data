@@ -1,0 +1,25 @@
+{
+  "order_id": "GRM-5",
+  "persona_id": "persona_022",
+  "store_id": "pet_store",
+  "type": "grooming",
+  "status": "scheduled",
+  "appointment_date": "2025-12-21",
+  "appointment_time": "10:00",
+  "items": [
+    {
+      "product_id": "GRM016",
+      "name": "Full Grooming Package",
+      "description": "Bath brush nail trim ear cleaning and sanitary trim",
+      "pet_name": "",
+      "pet_type": "",
+      "pet_breed": "",
+      "duration_minutes": "90",
+      "quantity": 1,
+      "price": 75.0,
+      "subtotal": 75.0
+    }
+  ],
+  "total": 75.0,
+  "currency": "USD"
+}

@@ -1,0 +1,19 @@
+{
+  "order_id": "PUR-29",
+  "persona_id": "persona_031",
+  "store_id": "pharmacy",
+  "status": "completed",
+  "created_at": "2026-01-03T20:07:09",
+  "items": [
+    {
+      "product_id": "305",
+      "name": "Emergen-C",
+      "category": "Cold & Flu",
+      "quantity": 1,
+      "price": 13.99,
+      "subtotal": 13.99
+    }
+  ],
+  "total": 13.99,
+  "currency": "USD"
+}

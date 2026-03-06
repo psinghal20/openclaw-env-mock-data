@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000082",
+  "persona_id": "persona_023",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-12-11T09:41:16",
+  "shipped_at": "2025-12-12T09:41:16",
+  "delivered_at": "2025-12-17T09:41:16",
+  "shipping_address": "777 East Side Ave, Cleveland, OH 44114",
+  "items": [
+    {
+      "product_id": "B0AMZN1806",
+      "name": "Razer Gigantus V2",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 24.99,
+      "subtotal": 24.99
+    }
+  ],
+  "total": 24.99,
+  "currency": "USD"
+}

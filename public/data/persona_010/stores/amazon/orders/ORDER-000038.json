@@ -1,0 +1,30 @@
+{
+  "order_id": "ORDER-000038",
+  "persona_id": "persona_010",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-12-24T14:00:36",
+  "shipped_at": "2025-12-26T14:00:36",
+  "delivered_at": "2025-12-31T14:00:36",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "B010076758",
+      "name": "Hamilton Beach Eclectrics Stand Mixer",
+      "category": "Home & Kitchen",
+      "quantity": 1,
+      "price": 200.67,
+      "subtotal": 200.67
+    },
+    {
+      "product_id": "B0AMZN1261",
+      "name": "Bodum Chambord French Press",
+      "category": "Home & Kitchen",
+      "quantity": 1,
+      "price": 34.99,
+      "subtotal": 34.99
+    }
+  ],
+  "total": 235.66,
+  "currency": "USD"
+}

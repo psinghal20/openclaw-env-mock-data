@@ -1,0 +1,129 @@
+{
+  "persona_id": "persona_022",
+  "store_id": "bookstore",
+  "store_name": "Bookstore",
+  "transaction_type": "purchases",
+  "transaction_label": "purchases",
+  "has_cost": true,
+  "summary": {
+    "total_count": 6,
+    "total_spent": 96.95,
+    "first_date": "2025-11-12",
+    "last_date": "2026-03-06"
+  },
+  "items": [
+    {
+      "order_id": "PUR-33",
+      "status": "completed",
+      "total": 9.99,
+      "item_count": 1,
+      "created_at": "2026-03-06T13:01:37",
+      "item_preview": "Pride and Prejudice"
+    },
+    {
+      "order_id": "PUR-32",
+      "status": "completed",
+      "total": 16.99,
+      "item_count": 1,
+      "created_at": "2026-02-09T11:22:04",
+      "item_preview": "A Closed and Common Orbit"
+    },
+    {
+      "order_id": "PUR-36",
+      "status": "completed",
+      "total": 16.99,
+      "item_count": 1,
+      "created_at": "2026-02-01T17:42:39",
+      "item_preview": "Neuromancer"
+    },
+    {
+      "order_id": "PUR-35",
+      "status": "completed",
+      "total": 17.99,
+      "item_count": 1,
+      "created_at": "2026-01-12T05:28:06",
+      "item_preview": "Rebecca"
+    },
+    {
+      "order_id": "PUR-37",
+      "status": "completed",
+      "total": 16.99,
+      "item_count": 1,
+      "created_at": "2025-11-13T09:48:03",
+      "item_preview": "The Color Purple"
+    },
+    {
+      "order_id": "PUR-34",
+      "status": "completed",
+      "total": 18.0,
+      "item_count": 1,
+      "created_at": "2025-11-12T21:30:24",
+      "item_preview": "Tomorrow and Tomorrow and Tomorrow"
+    }
+  ],
+  "categories": [
+    {
+      "id": "purchases",
+      "name": "Purchases",
+      "type": "purchases",
+      "label": "purchases",
+      "has_cost": true,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 96.95,
+        "first_date": "2025-11-12",
+        "last_date": "2026-03-06"
+      },
+      "items": [
+        {
+          "order_id": "PUR-33",
+          "status": "completed",
+          "total": 9.99,
+          "item_count": 1,
+          "created_at": "2026-03-06T13:01:37",
+          "item_preview": "Pride and Prejudice"
+        },
+        {
+          "order_id": "PUR-32",
+          "status": "completed",
+          "total": 16.99,
+          "item_count": 1,
+          "created_at": "2026-02-09T11:22:04",
+          "item_preview": "A Closed and Common Orbit"
+        },
+        {
+          "order_id": "PUR-36",
+          "status": "completed",
+          "total": 16.99,
+          "item_count": 1,
+          "created_at": "2026-02-01T17:42:39",
+          "item_preview": "Neuromancer"
+        },
+        {
+          "order_id": "PUR-35",
+          "status": "completed",
+          "total": 17.99,
+          "item_count": 1,
+          "created_at": "2026-01-12T05:28:06",
+          "item_preview": "Rebecca"
+        },
+        {
+          "order_id": "PUR-37",
+          "status": "completed",
+          "total": 16.99,
+          "item_count": 1,
+          "created_at": "2025-11-13T09:48:03",
+          "item_preview": "The Color Purple"
+        },
+        {
+          "order_id": "PUR-34",
+          "status": "completed",
+          "total": 18.0,
+          "item_count": 1,
+          "created_at": "2025-11-12T21:30:24",
+          "item_preview": "Tomorrow and Tomorrow and Tomorrow"
+        }
+      ]
+    }
+  ]
+}

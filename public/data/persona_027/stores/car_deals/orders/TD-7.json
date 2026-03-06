@@ -1,0 +1,21 @@
+{
+  "order_id": "TD-7",
+  "persona_id": "persona_027",
+  "store_id": "car_deals",
+  "type": "test_drive",
+  "status": "completed",
+  "scheduled_date": "2025-12-01",
+  "preferred_time": "16:00",
+  "notes": "",
+  "items": [
+    {
+      "product_id": "CAR175",
+      "name": "Cybertruck",
+      "quantity": 1,
+      "price": 98500.0,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

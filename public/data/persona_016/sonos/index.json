@@ -1,0 +1,278 @@
+{
+  "persona_id": "persona_016",
+  "speakers": [
+    {
+      "room": "Living Room",
+      "model": "Sonos Beam",
+      "volume": 20,
+      "state": "PLAYING",
+      "now_playing": {
+        "title": "Om Meditation",
+        "artist": "Meditative Mind",
+        "source": "Spotify"
+      }
+    }
+  ],
+  "groups": [],
+  "favorites": [
+    {
+      "index": 1,
+      "title": "Yoga & Meditation",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Om Meditation",
+          "artist": "Meditative Mind",
+          "album": "Deep Meditation",
+          "duration_seconds": 600
+        },
+        {
+          "title": "Morning Raaga",
+          "artist": "Ravi Shankar",
+          "album": "Bridges",
+          "duration_seconds": 480
+        },
+        {
+          "title": "Peaceful Stillness",
+          "artist": "Deuter",
+          "album": "Earth Blue",
+          "duration_seconds": 420
+        },
+        {
+          "title": "Yoga Flow",
+          "artist": "Liquid Mind",
+          "album": "Relaxation",
+          "duration_seconds": 540
+        },
+        {
+          "title": "Sacred Space",
+          "artist": "Deva Premal",
+          "album": "Essence",
+          "duration_seconds": 390
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Bollywood Hits",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Tum Hi Ho",
+          "artist": "Arijit Singh",
+          "album": "Aashiqui 2",
+          "duration_seconds": 262
+        },
+        {
+          "title": "Kal Ho Naa Ho",
+          "artist": "Sonu Nigam",
+          "album": "Kal Ho Naa Ho",
+          "duration_seconds": 326
+        },
+        {
+          "title": "Chaiyya Chaiyya",
+          "artist": "Sukhwinder Singh",
+          "album": "Dil Se",
+          "duration_seconds": 372
+        },
+        {
+          "title": "Jai Ho",
+          "artist": "A.R. Rahman",
+          "album": "Slumdog Millionaire",
+          "duration_seconds": 340
+        },
+        {
+          "title": "Kesariya",
+          "artist": "Arijit Singh",
+          "album": "Brahmastra",
+          "duration_seconds": 268
+        },
+        {
+          "title": "Tere Bina",
+          "artist": "A.R. Rahman",
+          "album": "Guru",
+          "duration_seconds": 327
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Indian Classical Ragas",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Raga Yaman",
+          "artist": "Ravi Shankar",
+          "album": "The Genius of Ravi Shankar",
+          "duration_seconds": 720
+        },
+        {
+          "title": "Raga Bhairavi",
+          "artist": "Hariprasad Chaurasia",
+          "album": "Call of the Valley",
+          "duration_seconds": 540
+        },
+        {
+          "title": "Raga Desh",
+          "artist": "Amjad Ali Khan",
+          "album": "Sarod",
+          "duration_seconds": 660
+        },
+        {
+          "title": "Raga Malkauns",
+          "artist": "Ustad Vilayat Khan",
+          "album": "Sitar",
+          "duration_seconds": 600
+        },
+        {
+          "title": "Raga Todi",
+          "artist": "Pandit Jasraj",
+          "album": "Vocal",
+          "duration_seconds": 480
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Austin FM",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    },
+    {
+      "index": 5,
+      "title": "Hindi Indie",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Kahaan Hoon Main",
+          "artist": "Prateek Kuhad",
+          "album": "cold/mess",
+          "duration_seconds": 224
+        },
+        {
+          "title": "Tune Kaha",
+          "artist": "Prateek Kuhad",
+          "album": "cold/mess",
+          "duration_seconds": 228
+        },
+        {
+          "title": "Aur Ho",
+          "artist": "When Chai Met Toast",
+          "album": "When Chai Met Toast",
+          "duration_seconds": 203
+        },
+        {
+          "title": "Khoj",
+          "artist": "The Local Train",
+          "album": "Aalas ka Pedh",
+          "duration_seconds": 265
+        },
+        {
+          "title": "Namo Namo",
+          "artist": "Amit Trivedi",
+          "album": "Kedarnath",
+          "duration_seconds": 312
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "Focus Flow",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Weightless",
+          "artist": "Marconi Union",
+          "album": "Weightless",
+          "duration_seconds": 480
+        },
+        {
+          "title": "Clair de Lune",
+          "artist": "Claude Debussy",
+          "album": "Suite bergamasque",
+          "duration_seconds": 303
+        },
+        {
+          "title": "Gymnop\u00e9die No. 1",
+          "artist": "Erik Satie",
+          "album": "Gymnop\u00e9dies",
+          "duration_seconds": 197
+        },
+        {
+          "title": "An Ending (Ascent)",
+          "artist": "Brian Eno",
+          "album": "Apollo",
+          "duration_seconds": 261
+        },
+        {
+          "title": "On the Nature of Daylight",
+          "artist": "Max Richter",
+          "album": "The Blue Notebooks",
+          "duration_seconds": 367
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Desi Workout",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Malhari",
+          "artist": "Vishal Dadlani",
+          "album": "Bajirao Mastani",
+          "duration_seconds": 239
+        },
+        {
+          "title": "Zingaat",
+          "artist": "Ajay-Atul",
+          "album": "Dhadak",
+          "duration_seconds": 218
+        },
+        {
+          "title": "Badtameez Dil",
+          "artist": "Benny Dayal",
+          "album": "Yeh Jawaani Hai Deewani",
+          "duration_seconds": 248
+        },
+        {
+          "title": "Swag Se Swagat",
+          "artist": "Vishal Dadlani",
+          "album": "Tiger Zinda Hai",
+          "duration_seconds": 232
+        },
+        {
+          "title": "Kar Gayi Chull",
+          "artist": "Badshah",
+          "album": "Kapoor & Sons",
+          "duration_seconds": 210
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "title": "TED Radio Hour",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    }
+  ],
+  "summary": {
+    "speaker_count": 1,
+    "favorite_count": 8,
+    "group_count": 0
+  }
+}

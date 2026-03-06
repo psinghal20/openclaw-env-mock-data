@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-8SB98S3I",
+  "persona_id": "USR001",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2025-10-04T07:47:32",
+  "shipped_at": "2025-10-07T07:47:32",
+  "delivered_at": "2025-10-10T07:47:32",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "B0AMZN1778",
+      "name": "Ergotron LX Desk Monitor Arm",
+      "category": "Office Products",
+      "quantity": 1,
+      "price": 179.0,
+      "subtotal": 179.0
+    }
+  ],
+  "total": 179.0,
+  "currency": "USD"
+}

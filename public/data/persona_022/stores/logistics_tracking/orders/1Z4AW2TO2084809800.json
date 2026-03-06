@@ -1,0 +1,35 @@
+{
+  "order_id": "1Z4AW2TO2084809800",
+  "persona_id": "persona_022",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1Z4AW2TO2084809800",
+  "carrier": "UPS",
+  "status": "InTransit",
+  "origin": "Memphis, TN",
+  "destination": "444 Polish Hill St, Philadelphia, PA 19123",
+  "estimated_delivery": "2026-03-08",
+  "actual_delivery": "",
+  "created_at": "2026-03-06T14:21:05",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Memphis, TN",
+      "timestamp": "2026-03-06T14:21:05"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Memphis, TN",
+      "timestamp": "2026-03-08T14:21:05"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Nashville, TN",
+      "location": "Nashville, TN",
+      "timestamp": "2026-03-10T14:21:05"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

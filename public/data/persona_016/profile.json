@@ -1,0 +1,1011 @@
+{
+  "id": "persona_016",
+  "name": "Priya Sharma",
+  "initials": "PS",
+  "demographics": {
+    "age_group": "young",
+    "gender": "female",
+    "ethnicity": "Indian-American",
+    "marital_status": "single",
+    "family_role": ""
+  },
+  "professional": {
+    "profession": "data analyst",
+    "industry": "technology",
+    "experience_level": "junior"
+  },
+  "location": {
+    "city": "Austin",
+    "region": "Texas",
+    "country": "USA",
+    "address": "222 Tech Campus Way, Austin, TX 78701"
+  },
+  "personality_traits": [
+    "curious",
+    "analytical",
+    "eager"
+  ],
+  "interests": [
+    "technology",
+    "yoga",
+    "Bollywood",
+    "food",
+    "tech meetups"
+  ],
+  "summary": "You are Priya Sharma, a junior data analyst at a tech company in Austin, Texas. You're a young, single Indian-American woman who recently graduated from UT Austin. Your parents run a motel in a small Texas town. You're curious, analytical, and hungry to learn and prove yourself in the tech world. You dream of becoming a data scientist and eventually getting an MBA. Outside work, you enjoy yoga, Bollywood movies with your mom, trying Austin's food scene, and attending tech meetups. You're actively seeking mentorship.",
+  "stores": [
+    {
+      "id": "logistics_tracking",
+      "name": "Logistics Tracking",
+      "item_count": 47,
+      "total_spent": 0,
+      "transaction_type": "shipments",
+      "transaction_label": "shipments",
+      "has_cost": false,
+      "categories": [
+        {
+          "id": "shipments",
+          "name": "Shipments",
+          "type": "shipments",
+          "item_count": 47,
+          "total_spent": 0,
+          "has_cost": false
+        }
+      ]
+    },
+    {
+      "id": "instacart",
+      "name": "Instacart",
+      "item_count": 10,
+      "total_spent": 658.1,
+      "transaction_type": "orders",
+      "transaction_label": "orders",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "orders",
+          "name": "Orders",
+          "type": "orders",
+          "item_count": 10,
+          "total_spent": 658.1,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "target",
+      "name": "Target",
+      "item_count": 9,
+      "total_spent": 788.71,
+      "transaction_type": "orders",
+      "transaction_label": "orders",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "orders",
+          "name": "Orders",
+          "type": "orders",
+          "item_count": 9,
+          "total_spent": 788.71,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "amazon_fresh",
+      "name": "Amazon Fresh",
+      "item_count": 9,
+      "total_spent": 415.08,
+      "transaction_type": "orders",
+      "transaction_label": "orders",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "orders",
+          "name": "Orders",
+          "type": "orders",
+          "item_count": 9,
+          "total_spent": 415.08,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "zillow",
+      "name": "Zillow",
+      "item_count": 9,
+      "total_spent": 0,
+      "transaction_type": "tours",
+      "transaction_label": "tours",
+      "has_cost": false,
+      "categories": [
+        {
+          "id": "tours",
+          "name": "Scheduled Tours",
+          "type": "tours",
+          "item_count": 5,
+          "total_spent": 0,
+          "has_cost": false
+        },
+        {
+          "id": "saved",
+          "name": "Saved Properties",
+          "type": "saved",
+          "item_count": 4,
+          "total_spent": 0,
+          "has_cost": false
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "item_count": 8,
+      "total_spent": 1552.67,
+      "transaction_type": "orders",
+      "transaction_label": "orders",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "orders",
+          "name": "Orders",
+          "type": "orders",
+          "item_count": 8,
+          "total_spent": 1552.67,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "fresh_direct",
+      "name": "FreshDirect",
+      "item_count": 8,
+      "total_spent": 362.49,
+      "transaction_type": "orders",
+      "transaction_label": "orders",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "orders",
+          "name": "Orders",
+          "type": "orders",
+          "item_count": 8,
+          "total_spent": 362.49,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "walmart",
+      "name": "Walmart",
+      "item_count": 7,
+      "total_spent": 717.21,
+      "transaction_type": "orders",
+      "transaction_label": "orders",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "orders",
+          "name": "Orders",
+          "type": "orders",
+          "item_count": 7,
+          "total_spent": 717.21,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "bookstore",
+      "name": "Bookstore",
+      "item_count": 6,
+      "total_spent": 115.98,
+      "transaction_type": "purchases",
+      "transaction_label": "purchases",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "purchases",
+          "name": "Purchases",
+          "type": "purchases",
+          "item_count": 6,
+          "total_spent": 115.98,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "electronics_store",
+      "name": "Electronics Store",
+      "item_count": 4,
+      "total_spent": 712.1,
+      "transaction_type": "orders",
+      "transaction_label": "orders",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "orders",
+          "name": "Orders",
+          "type": "orders",
+          "item_count": 4,
+          "total_spent": 712.1,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster",
+      "item_count": 4,
+      "total_spent": 1238.8,
+      "transaction_type": "ticketmaster_orders",
+      "transaction_label": "orders",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "orders",
+          "name": "Orders",
+          "type": "ticketmaster_orders",
+          "item_count": 4,
+          "total_spent": 1238.8,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "Fashion",
+      "item_count": 3,
+      "total_spent": 522.21,
+      "transaction_type": "orders",
+      "transaction_label": "orders",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "orders",
+          "name": "Orders",
+          "type": "orders",
+          "item_count": 3,
+          "total_spent": 522.21,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "sephora",
+      "name": "Sephora",
+      "item_count": 3,
+      "total_spent": 218.56,
+      "transaction_type": "orders",
+      "transaction_label": "orders",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "orders",
+          "name": "Orders",
+          "type": "orders",
+          "item_count": 3,
+          "total_spent": 218.56,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "coffee_roaster",
+      "name": "Coffee Roaster",
+      "item_count": 3,
+      "total_spent": 144.99,
+      "transaction_type": "purchases",
+      "transaction_label": "purchases",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "purchases",
+          "name": "Purchases",
+          "type": "purchases",
+          "item_count": 2,
+          "total_spent": 100.0,
+          "has_cost": true
+        },
+        {
+          "id": "subscriptions",
+          "name": "Subscriptions",
+          "type": "subscriptions",
+          "item_count": 1,
+          "total_spent": 44.99,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "pharmacy",
+      "name": "Pharmacy",
+      "item_count": 3,
+      "total_spent": 76.95,
+      "transaction_type": "purchases",
+      "transaction_label": "purchases",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "purchases",
+          "name": "Purchases",
+          "type": "purchases",
+          "item_count": 3,
+          "total_spent": 76.95,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "sporting_goods",
+      "name": "Sporting Goods",
+      "item_count": 2,
+      "total_spent": 531.99,
+      "transaction_type": "orders",
+      "transaction_label": "orders",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "orders",
+          "name": "Orders",
+          "type": "orders",
+          "item_count": 2,
+          "total_spent": 531.99,
+          "has_cost": true
+        }
+      ]
+    },
+    {
+      "id": "movie_theater",
+      "name": "Movie Theater",
+      "item_count": 2,
+      "total_spent": 119.94,
+      "transaction_type": "bookings",
+      "transaction_label": "bookings",
+      "has_cost": true,
+      "categories": [
+        {
+          "id": "bookings",
+          "name": "Bookings",
+          "type": "bookings",
+          "item_count": 2,
+          "total_spent": 119.94,
+          "has_cost": true
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_orders": 137,
+    "total_spent": 8175.78,
+    "stores_count": 17
+  },
+  "health_profile": {
+    "demographics": {
+      "dob": "1992-09-08",
+      "gender": "female",
+      "height_cm": 160,
+      "weight_kg": 55.3,
+      "blood_type": "B+",
+      "race": {
+        "code": "2028-9",
+        "display": "Asian"
+      },
+      "ethnicity": {
+        "code": "2186-5",
+        "display": "Not Hispanic or Latino"
+      },
+      "location": {
+        "city": "Austin",
+        "state": "Texas",
+        "zip": "78701"
+      },
+      "contact": {
+        "email": "priya.sharma@email.com",
+        "phone": "555-0116",
+        "emergency_contact": "Raj Sharma",
+        "emergency_phone": "555-0117"
+      }
+    },
+    "conditions": [
+      {
+        "icd10": "E04.1",
+        "snomed": "237495005",
+        "name": "Nontoxic single thyroid nodule",
+        "category": "endocrine",
+        "onset": "2023-05-10",
+        "status": "active",
+        "severity": "mild",
+        "provider_ref": "endocrinology",
+        "notes": "Monitoring with ultrasound, benign appearance",
+        "effects": {
+          "activity_limit": "none",
+          "fatigue_increase": 0,
+          "glucose_impact": "none"
+        }
+      },
+      {
+        "icd10": "E11.65",
+        "snomed": "609568004",
+        "name": "Type 2 diabetes mellitus with hyperglycemia",
+        "category": "metabolic",
+        "onset": "2024-01-20",
+        "status": "active",
+        "severity": "moderate",
+        "provider_ref": "endocrinology",
+        "notes": "Recent diagnosis, adjusting therapy",
+        "effects": {
+          "activity_limit": "none",
+          "fatigue_increase": 0.1,
+          "glucose_impact": "moderate_elevation",
+          "dietary_restrictions": [
+            "low_sugar",
+            "low_carb"
+          ]
+        }
+      }
+    ],
+    "medications": [
+      {
+        "name": "Levothyroxine",
+        "brand": "Synthroid",
+        "rxnorm": "10582",
+        "ndc": "00378-1805-01",
+        "dose": "50mcg",
+        "frequency": "once_daily",
+        "route": "oral",
+        "for_condition": "E04.1",
+        "start_date": "2023-06-15",
+        "prescriber_ref": "endocrinology",
+        "pharmacy": "HEB Pharmacy",
+        "refills_remaining": 5,
+        "notes": "Take on empty stomach"
+      },
+      {
+        "name": "Metformin",
+        "brand": "Glucophage",
+        "rxnorm": "6809",
+        "ndc": "00093-7212-01",
+        "dose": "500mg",
+        "frequency": "once_daily",
+        "route": "oral",
+        "for_condition": "E11.65",
+        "start_date": "2024-02-01",
+        "prescriber_ref": "endocrinology",
+        "pharmacy": "HEB Pharmacy",
+        "refills_remaining": 3,
+        "notes": "Starting dose, may titrate up"
+      }
+    ],
+    "allergies": [
+      {
+        "allergen": "Amoxicillin",
+        "type": "medication",
+        "reaction": "Skin rash",
+        "severity": "moderate",
+        "notes": "Penicillin family allergy"
+      }
+    ],
+    "vitals": {
+      "blood_pressure": {
+        "systolic": 118,
+        "diastolic": 76,
+        "variance": 6
+      },
+      "resting_hr": 70,
+      "resting_hr_variance": 5,
+      "max_hr": 187,
+      "spo2": 99,
+      "respiratory_rate": 14,
+      "temperature_c": 36.7
+    },
+    "fitness": {
+      "level": "active",
+      "vo2_max": 38,
+      "training_status": "maintaining",
+      "daily_activity": {
+        "steps_target": 10000,
+        "steps_typical": [
+          7000,
+          12000
+        ],
+        "active_minutes_target": 45,
+        "active_calories_target": 400
+      },
+      "weekly_workouts": [
+        {
+          "type": "yoga",
+          "frequency": 4,
+          "duration_min": 60,
+          "intensity": "moderate",
+          "preferred_time": "morning"
+        },
+        {
+          "type": "running",
+          "frequency": 2,
+          "duration_min": 30,
+          "intensity": "moderate",
+          "preferred_time": "morning"
+        },
+        {
+          "type": "meditation",
+          "frequency": 5,
+          "duration_min": 20,
+          "intensity": "light"
+        },
+        {
+          "type": "cycling",
+          "frequency": 2,
+          "duration_min": 45,
+          "intensity": "moderate"
+        },
+        {
+          "type": "swimming",
+          "frequency": 1,
+          "duration_min": 45,
+          "intensity": "moderate"
+        }
+      ],
+      "sports": {
+        "primary": "yoga",
+        "secondary": "running"
+      },
+      "performance": {
+        "running_pace_min_per_km": 6.5,
+        "cycling_ftp_watts": null
+      }
+    },
+    "sleep": {
+      "target_hours": 7.5,
+      "typical_hours": [
+        6.5,
+        8.0
+      ],
+      "quality": "good",
+      "schedule": {
+        "chronotype": "intermediate",
+        "typical_bedtime": "23:00",
+        "typical_wake": "06:30",
+        "weekend_shift_hours": 1
+      },
+      "architecture": {
+        "deep_pct": 18,
+        "rem_pct": 22,
+        "light_pct": 52,
+        "awake_pct": 8
+      },
+      "issues": []
+    },
+    "nutrition": {
+      "diet_type": "diabetic",
+      "calorie_target": 1700,
+      "macros": {
+        "protein_pct": 25,
+        "carbs_pct": 40,
+        "fat_pct": 35
+      },
+      "restrictions": [
+        "low_sugar",
+        "low_carb"
+      ],
+      "hydration": {
+        "target_ml": 2500,
+        "typical_ml": [
+          2200,
+          3000
+        ]
+      },
+      "meal_patterns": {
+        "meals_per_day": 3,
+        "snacks_per_day": 2,
+        "typical_meal_times": [
+          "07:00",
+          "12:30",
+          "19:00"
+        ]
+      }
+    },
+    "devices": {
+      "fitness_tracker": {
+        "enabled": true,
+        "brand": "garmin",
+        "model": "Venu 3S",
+        "device_id": "GRM-P016-001"
+      },
+      "smart_scale": {
+        "enabled": true,
+        "brand": "renpho",
+        "model": "ES-CS20M"
+      },
+      "cgm": {
+        "enabled": true,
+        "brand": "abbott",
+        "model": "FreeStyle Libre 3",
+        "sensor_id": "FL3-439208"
+      },
+      "blood_pressure_monitor": {
+        "enabled": false
+      }
+    },
+    "insurance": {
+      "provider": "Blue Cross Blue Shield",
+      "plan": "PPO",
+      "member_id": "INS016",
+      "group_id": "GRP016"
+    }
+  },
+  "healthcare": {
+    "servers": [
+      {
+        "id": "myfitnesspal",
+        "name": "MyFitnessPal",
+        "item_count": 781,
+        "category_count": 3,
+        "primary_category": "Food Logs",
+        "categories": [
+          {
+            "id": "food_logs",
+            "name": "Food Logs",
+            "count": 90
+          },
+          {
+            "id": "exercise_logs",
+            "name": "Exercise Logs",
+            "count": 136
+          },
+          {
+            "id": "water_logs",
+            "name": "Water Logs",
+            "count": 555
+          }
+        ]
+      },
+      {
+        "id": "garmin_health",
+        "name": "Garmin Health",
+        "item_count": 678,
+        "category_count": 9,
+        "primary_category": "Daily Stats",
+        "categories": [
+          {
+            "id": "daily_stats",
+            "name": "Daily Stats",
+            "count": 90
+          },
+          {
+            "id": "sleep",
+            "name": "Sleep",
+            "count": 90
+          },
+          {
+            "id": "stress",
+            "name": "Stress",
+            "count": 90
+          },
+          {
+            "id": "body_battery",
+            "name": "Body Battery",
+            "count": 90
+          },
+          {
+            "id": "activities",
+            "name": "Activities",
+            "count": 18
+          },
+          {
+            "id": "heart_rate",
+            "name": "Heart Rate",
+            "count": 90
+          },
+          {
+            "id": "hrv",
+            "name": "HRV",
+            "count": 90
+          },
+          {
+            "id": "spo2",
+            "name": "SpO2",
+            "count": 90
+          },
+          {
+            "id": "body_composition",
+            "name": "Body Composition",
+            "count": 30
+          }
+        ]
+      },
+      {
+        "id": "apple_health",
+        "name": "Apple Health",
+        "item_count": 486,
+        "category_count": 6,
+        "primary_category": "Workouts",
+        "categories": [
+          {
+            "id": "workouts",
+            "name": "Workouts",
+            "count": 189
+          },
+          {
+            "id": "heart_rate",
+            "name": "Heart Rate",
+            "count": 90
+          },
+          {
+            "id": "sleep",
+            "name": "Sleep",
+            "count": 90
+          },
+          {
+            "id": "steps",
+            "name": "Steps",
+            "count": 90
+          },
+          {
+            "id": "body_measurements",
+            "name": "Body Measurements",
+            "count": 14
+          },
+          {
+            "id": "vo2_max",
+            "name": "VO2 Max",
+            "count": 13
+          }
+        ]
+      },
+      {
+        "id": "fitbit",
+        "name": "Fitbit",
+        "item_count": 301,
+        "category_count": 5,
+        "primary_category": "Daily Activity",
+        "categories": [
+          {
+            "id": "daily_stats",
+            "name": "Daily Activity",
+            "count": 91
+          },
+          {
+            "id": "sleep",
+            "name": "Sleep Logs",
+            "count": 91
+          },
+          {
+            "id": "activities",
+            "name": "Activities",
+            "count": 20
+          },
+          {
+            "id": "heart_rate",
+            "name": "Heart Rate",
+            "count": 91
+          },
+          {
+            "id": "body",
+            "name": "Body Measurements",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "id": "whoop",
+        "name": "WHOOP",
+        "item_count": 298,
+        "category_count": 4,
+        "primary_category": "Physiological Cycles",
+        "categories": [
+          {
+            "id": "cycles",
+            "name": "Physiological Cycles",
+            "count": 91
+          },
+          {
+            "id": "recovery",
+            "name": "Recovery",
+            "count": 91
+          },
+          {
+            "id": "sleep",
+            "name": "Sleep",
+            "count": 91
+          },
+          {
+            "id": "workouts",
+            "name": "Workouts",
+            "count": 25
+          }
+        ]
+      },
+      {
+        "id": "eight_sleep",
+        "name": "Eight Sleep Pod",
+        "item_count": 95,
+        "category_count": 3,
+        "primary_category": "Sleep Sessions",
+        "categories": [
+          {
+            "id": "sleep_sessions",
+            "name": "Sleep Sessions",
+            "count": 91
+          },
+          {
+            "id": "temperature_schedules",
+            "name": "Temperature Schedules",
+            "count": 2
+          },
+          {
+            "id": "alarms",
+            "name": "Alarms",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "id": "librelink",
+        "name": "LibreLink CGM",
+        "item_count": 91,
+        "category_count": 1,
+        "primary_category": "Glucose Readings",
+        "categories": [
+          {
+            "id": "glucose",
+            "name": "Glucose Readings",
+            "count": 91
+          }
+        ]
+      },
+      {
+        "id": "strava",
+        "name": "Strava",
+        "item_count": 78,
+        "category_count": 1,
+        "primary_category": "Activities",
+        "categories": [
+          {
+            "id": "activities",
+            "name": "Activities",
+            "count": 78
+          }
+        ]
+      },
+      {
+        "id": "renpho",
+        "name": "Renpho Scale",
+        "item_count": 29,
+        "category_count": 1,
+        "primary_category": "Body Measurements",
+        "categories": [
+          {
+            "id": "measurements",
+            "name": "Body Measurements",
+            "count": 29
+          }
+        ]
+      },
+      {
+        "id": "athenahealth",
+        "name": "Athenahealth EHR",
+        "item_count": 15,
+        "category_count": 7,
+        "primary_category": "Medical Conditions",
+        "categories": [
+          {
+            "id": "conditions",
+            "name": "Medical Conditions",
+            "count": 2
+          },
+          {
+            "id": "prescriptions",
+            "name": "Prescriptions",
+            "count": 2
+          },
+          {
+            "id": "allergies",
+            "name": "Allergies",
+            "count": 1
+          },
+          {
+            "id": "appointments",
+            "name": "Appointments",
+            "count": 1
+          },
+          {
+            "id": "encounters",
+            "name": "Encounters",
+            "count": 1
+          },
+          {
+            "id": "vitals",
+            "name": "Vitals",
+            "count": 3
+          },
+          {
+            "id": "labs",
+            "name": "Lab Results",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "id": "genetics",
+        "name": "Genetics",
+        "item_count": 15,
+        "category_count": 4,
+        "primary_category": "Health Risks",
+        "categories": [
+          {
+            "id": "health_risks",
+            "name": "Health Risks",
+            "count": 5
+          },
+          {
+            "id": "pharmacogenomics",
+            "name": "Pharmacogenomics",
+            "count": 4
+          },
+          {
+            "id": "carrier_status",
+            "name": "Carrier Status",
+            "count": 3
+          },
+          {
+            "id": "screenings",
+            "name": "Recommended Screenings",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "id": "pharmacy",
+        "name": "Pharmacy",
+        "item_count": 3,
+        "category_count": 1,
+        "primary_category": "Purchases",
+        "categories": [
+          {
+            "id": "purchases",
+            "name": "Purchases",
+            "count": 3
+          }
+        ]
+      }
+    ],
+    "stats": {
+      "total_items": 2870,
+      "servers_count": 12
+    }
+  },
+  "obsidian": {
+    "total_notes": 14,
+    "folders": [
+      {
+        "name": "Attachments",
+        "note_count": 0
+      },
+      {
+        "name": "Daily Notes",
+        "note_count": 6
+      },
+      {
+        "name": "Personal",
+        "note_count": 7
+      },
+      {
+        "name": "Projects",
+        "note_count": 0
+      },
+      {
+        "name": "Reference",
+        "note_count": 0
+      },
+      {
+        "name": "Templates",
+        "note_count": 0
+      }
+    ]
+  },
+  "sonos": {
+    "speaker_count": 1,
+    "favorite_count": 8,
+    "group_count": 0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "order_id": "WMT-000037",
+  "persona_id": "persona_014",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2026-01-15T18:06:38",
+  "shipped_at": "2026-01-18T18:06:38",
+  "delivered_at": "2026-01-21T18:06:38",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "WMT00002156",
+      "name": "Fashion Forward Polyester Leather Jacket",
+      "category": "Clothing",
+      "quantity": 1,
+      "price": 278.54,
+      "subtotal": 278.54
+    },
+    {
+      "product_id": "WMT00001207",
+      "name": "MGA Entertainment Na Na Na Surprise",
+      "category": "Toys",
+      "quantity": 1,
+      "price": 18.41,
+      "subtotal": 18.41
+    }
+  ],
+  "total": 296.95,
+  "currency": "USD"
+}

@@ -1,0 +1,54 @@
+{
+  "order_id": "AMF000065",
+  "persona_id": "persona_016",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-02-18T03:02:08",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "af_865",
+      "name": "Market Fresh Relish",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 2.73,
+      "subtotal": 2.73
+    },
+    {
+      "product_id": "af_219",
+      "name": "Pure & Simple Organic Almond Milk",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 7.98,
+      "subtotal": 7.98
+    },
+    {
+      "product_id": "af_229",
+      "name": "Pure & Simple Organic Ribeye Steak",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 18.9,
+      "subtotal": 18.9
+    },
+    {
+      "product_id": "af_836",
+      "name": "Organic Choice Thyme",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 4.15,
+      "subtotal": 4.15
+    },
+    {
+      "product_id": "af_1731",
+      "name": "Organic Valley Plantain Green",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.05,
+      "subtotal": 6.05
+    }
+  ],
+  "total": 39.81,
+  "currency": "USD"
+}

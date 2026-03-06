@@ -1,0 +1,30 @@
+{
+  "order_id": "ORD-20260226-PF0009",
+  "persona_id": "persona_014",
+  "store_id": "perfume_shop",
+  "status": "delivered",
+  "created_at": "2026-02-26T19:12:31",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "PF096",
+      "name": "Brit for Her",
+      "category": "women",
+      "quantity": 1,
+      "price": 115.0,
+      "subtotal": 115.0
+    },
+    {
+      "product_id": "PF133",
+      "name": "Xerjoff Erba Pura",
+      "category": "unisex",
+      "quantity": 1,
+      "price": 285.0,
+      "subtotal": 285.0
+    }
+  ],
+  "total": 400.0,
+  "currency": "USD"
+}

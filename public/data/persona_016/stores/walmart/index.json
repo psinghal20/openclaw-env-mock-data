@@ -1,0 +1,145 @@
+{
+  "persona_id": "persona_016",
+  "store_id": "walmart",
+  "store_name": "Walmart",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 7,
+    "total_spent": 717.21,
+    "first_date": "2025-11-14",
+    "last_date": "2026-02-09"
+  },
+  "items": [
+    {
+      "order_id": "WMT-000048",
+      "status": "delivered",
+      "total": 7.39,
+      "item_count": 1,
+      "created_at": "2026-02-09T11:56:38",
+      "item_preview": "Quality First Organic Popsicles"
+    },
+    {
+      "order_id": "WMT-000047",
+      "status": "delivered",
+      "total": 78.69,
+      "item_count": 1,
+      "created_at": "2026-01-19T03:29:26",
+      "item_preview": "Lululemon Metal Vent Tech Polo"
+    },
+    {
+      "order_id": "WMT-000053",
+      "status": "delivered",
+      "total": 18.47,
+      "item_count": 2,
+      "created_at": "2026-01-10T22:46:34",
+      "item_preview": "Fresh Farms Organic Clams, Organic Choice Breakfast Bars"
+    },
+    {
+      "order_id": "WMT-000049",
+      "status": "delivered",
+      "total": 7.39,
+      "item_count": 1,
+      "created_at": "2025-12-13T09:16:12",
+      "item_preview": "Quality First Organic Popsicles"
+    },
+    {
+      "order_id": "WMT-000052",
+      "status": "delivered",
+      "total": 201.6,
+      "item_count": 2,
+      "created_at": "2025-12-07T06:08:40",
+      "item_preview": "Nespresso Vertuo Next Premium Coffee Machine, Home Style Cumin"
+    },
+    {
+      "order_id": "WMT-000050",
+      "status": "delivered",
+      "total": 204.51,
+      "item_count": 2,
+      "created_at": "2025-11-15T23:54:20",
+      "item_preview": "Golden Harvest Organic Applesauce, Keurig K-Supreme Plus Smart"
+    },
+    {
+      "order_id": "WMT-000051",
+      "status": "cancelled",
+      "total": 199.16,
+      "item_count": 2,
+      "created_at": "2025-11-14T02:33:27",
+      "item_preview": "Home Style Organic Cream Cheese, Keurig K-Supreme Plus Smart"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 7,
+        "total_spent": 717.21,
+        "first_date": "2025-11-14",
+        "last_date": "2026-02-09"
+      },
+      "items": [
+        {
+          "order_id": "WMT-000048",
+          "status": "delivered",
+          "total": 7.39,
+          "item_count": 1,
+          "created_at": "2026-02-09T11:56:38",
+          "item_preview": "Quality First Organic Popsicles"
+        },
+        {
+          "order_id": "WMT-000047",
+          "status": "delivered",
+          "total": 78.69,
+          "item_count": 1,
+          "created_at": "2026-01-19T03:29:26",
+          "item_preview": "Lululemon Metal Vent Tech Polo"
+        },
+        {
+          "order_id": "WMT-000053",
+          "status": "delivered",
+          "total": 18.47,
+          "item_count": 2,
+          "created_at": "2026-01-10T22:46:34",
+          "item_preview": "Fresh Farms Organic Clams, Organic Choice Breakfast Bars"
+        },
+        {
+          "order_id": "WMT-000049",
+          "status": "delivered",
+          "total": 7.39,
+          "item_count": 1,
+          "created_at": "2025-12-13T09:16:12",
+          "item_preview": "Quality First Organic Popsicles"
+        },
+        {
+          "order_id": "WMT-000052",
+          "status": "delivered",
+          "total": 201.6,
+          "item_count": 2,
+          "created_at": "2025-12-07T06:08:40",
+          "item_preview": "Nespresso Vertuo Next Premium Coffee Machine, Home Style Cumin"
+        },
+        {
+          "order_id": "WMT-000050",
+          "status": "delivered",
+          "total": 204.51,
+          "item_count": 2,
+          "created_at": "2025-11-15T23:54:20",
+          "item_preview": "Golden Harvest Organic Applesauce, Keurig K-Supreme Plus Smart"
+        },
+        {
+          "order_id": "WMT-000051",
+          "status": "cancelled",
+          "total": 199.16,
+          "item_count": 2,
+          "created_at": "2025-11-14T02:33:27",
+          "item_preview": "Home Style Organic Cream Cheese, Keurig K-Supreme Plus Smart"
+        }
+      ]
+    }
+  ]
+}

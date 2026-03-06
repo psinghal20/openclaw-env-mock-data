@@ -1,0 +1,94 @@
+{
+  "order_id": "FRD000015",
+  "persona_id": "USR001",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2026-02-17T16:23:08",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "fd_837",
+      "name": "Daily Delight Organic Thyme",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 6.01,
+      "subtotal": 6.01
+    },
+    {
+      "product_id": "fd_652",
+      "name": "Fresh Farms Organic Instant Coffee",
+      "category": "Beverages",
+      "quantity": 3,
+      "price": 9.23,
+      "subtotal": 27.69
+    },
+    {
+      "product_id": "fd_0984",
+      "name": "Local Farm Papaya",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.18,
+      "subtotal": 2.18
+    },
+    {
+      "product_id": "fd_145",
+      "name": "Organic Choice Brussels Sprouts",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.62,
+      "subtotal": 4.62
+    },
+    {
+      "product_id": "fd_259",
+      "name": "Meadow Gold Organic Ground Pork",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 6.74,
+      "subtotal": 6.74
+    },
+    {
+      "product_id": "fd_1730",
+      "name": "Organic Valley Organic Banana",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.97,
+      "subtotal": 5.97
+    },
+    {
+      "product_id": "fd_619",
+      "name": "Premium Select Organic Water Case",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 8.66,
+      "subtotal": 8.66
+    },
+    {
+      "product_id": "fd_743",
+      "name": "Local Pride Organic Salsa",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 7.33,
+      "subtotal": 7.33
+    },
+    {
+      "product_id": "fd_456",
+      "name": "Premium Select Canned Corn",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 1.59,
+      "subtotal": 1.59
+    },
+    {
+      "product_id": "fd_244",
+      "name": "Mountain Fresh Ground Turkey",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 23.85,
+      "subtotal": 23.85
+    }
+  ],
+  "total": 94.64,
+  "currency": "USD"
+}

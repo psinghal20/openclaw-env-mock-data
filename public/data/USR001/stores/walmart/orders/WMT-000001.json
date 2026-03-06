@@ -1,0 +1,22 @@
+{
+  "order_id": "WMT-000001",
+  "persona_id": "USR001",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2025-11-17T06:41:11",
+  "shipped_at": "2025-11-19T06:41:11",
+  "delivered_at": "2025-11-24T06:41:11",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "WMT00003053",
+      "name": "Ninja Professional Plus Food Processor",
+      "category": "Home Appliances",
+      "quantity": 1,
+      "price": 146.93,
+      "subtotal": 146.93
+    }
+  ],
+  "total": 146.93,
+  "currency": "USD"
+}

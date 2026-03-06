@@ -1,0 +1,47 @@
+{
+  "order_id": "773499461622",
+  "persona_id": "persona_023",
+  "store_id": "logistics_tracking",
+  "tracking_number": "773499461622",
+  "carrier": "FedEx",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "777 East Side Ave, Cleveland, OH 44114",
+  "estimated_delivery": "2026-03-04T10:27:23",
+  "actual_delivery": "2026-03-04T10:27:23",
+  "created_at": "2026-02-26T10:27:23",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2026-02-26T10:27:23"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Chicago, IL",
+      "timestamp": "2026-02-27T10:27:23"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Columbus, OH",
+      "location": "Columbus, OH",
+      "timestamp": "2026-02-28T10:27:23"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "777 East Side Ave, Cleveland, OH 44114",
+      "timestamp": "2026-03-04T08:19:23"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "777 East Side Ave, Cleveland, OH 44114",
+      "timestamp": "2026-03-04T10:27:23"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

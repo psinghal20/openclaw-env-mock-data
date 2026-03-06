@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-17",
+  "persona_id": "persona_016",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "scheduled",
+  "scheduled_time": "2026-02-02T16:00:00",
+  "notes": "Looking at kitchen updates",
+  "items": [
+    {
+      "product_id": "8625",
+      "name": "2358 Ocean Street",
+      "address": "2358 Ocean Street",
+      "city": "",
+      "price": 616115.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

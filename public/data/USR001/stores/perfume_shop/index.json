@@ -1,0 +1,97 @@
+{
+  "persona_id": "USR001",
+  "store_id": "perfume_shop",
+  "store_name": "Perfume Shop",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 4,
+    "total_spent": 660.0,
+    "first_date": "2025-11-21",
+    "last_date": "2026-03-02"
+  },
+  "items": [
+    {
+      "order_id": "ORD-20260302-PF0003",
+      "status": "delivered",
+      "total": 115.0,
+      "item_count": 1,
+      "created_at": "2026-03-02T05:35:50",
+      "item_preview": "Marc Jacobs Daisy"
+    },
+    {
+      "order_id": "ORD-20260218-PF0001",
+      "status": "delivered",
+      "total": 140.0,
+      "item_count": 1,
+      "created_at": "2026-02-18T17:58:20",
+      "item_preview": "Y Eau de Parfum"
+    },
+    {
+      "order_id": "ORD-20260115-PF0002",
+      "status": "cancelled",
+      "total": 290.0,
+      "item_count": 1,
+      "created_at": "2026-01-15T05:25:19",
+      "item_preview": "Byredo Gypsy Water"
+    },
+    {
+      "order_id": "ORD-20251121-PF0004",
+      "status": "cancelled",
+      "total": 115.0,
+      "item_count": 1,
+      "created_at": "2025-11-21T13:47:46",
+      "item_preview": "Marc Jacobs Daisy"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 4,
+        "total_spent": 660.0,
+        "first_date": "2025-11-21",
+        "last_date": "2026-03-02"
+      },
+      "items": [
+        {
+          "order_id": "ORD-20260302-PF0003",
+          "status": "delivered",
+          "total": 115.0,
+          "item_count": 1,
+          "created_at": "2026-03-02T05:35:50",
+          "item_preview": "Marc Jacobs Daisy"
+        },
+        {
+          "order_id": "ORD-20260218-PF0001",
+          "status": "delivered",
+          "total": 140.0,
+          "item_count": 1,
+          "created_at": "2026-02-18T17:58:20",
+          "item_preview": "Y Eau de Parfum"
+        },
+        {
+          "order_id": "ORD-20260115-PF0002",
+          "status": "cancelled",
+          "total": 290.0,
+          "item_count": 1,
+          "created_at": "2026-01-15T05:25:19",
+          "item_preview": "Byredo Gypsy Water"
+        },
+        {
+          "order_id": "ORD-20251121-PF0004",
+          "status": "cancelled",
+          "total": 115.0,
+          "item_count": 1,
+          "created_at": "2025-11-21T13:47:46",
+          "item_preview": "Marc Jacobs Daisy"
+        }
+      ]
+    }
+  ]
+}

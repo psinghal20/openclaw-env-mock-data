@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC2191355972",
+  "persona_id": "USR001",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC2191355972",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "estimated_delivery": "2025-12-20",
+  "actual_delivery": "2025-12-20",
+  "created_at": "2025-12-20T20:33:12",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2025-12-20T20:33:12"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Chicago, IL",
+      "timestamp": "2025-12-20T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+      "timestamp": "2025-12-20T15:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

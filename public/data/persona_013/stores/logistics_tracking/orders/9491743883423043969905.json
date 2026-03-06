@@ -1,0 +1,47 @@
+{
+  "order_id": "9491743883423043969905",
+  "persona_id": "persona_013",
+  "store_id": "logistics_tracking",
+  "tracking_number": "9491743883423043969905",
+  "carrier": "USPS",
+  "status": "Delivered",
+  "origin": "Louisville, KY",
+  "destination": "555 Community Center Rd, Houston, TX 77001",
+  "estimated_delivery": "2026-02-26T01:14:14",
+  "actual_delivery": "2026-02-26T01:14:14",
+  "created_at": "2026-02-20T01:14:14",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Louisville, KY",
+      "timestamp": "2026-02-20T01:14:14"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Louisville, KY",
+      "timestamp": "2026-02-23T01:14:14"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Charlotte, NC",
+      "location": "Charlotte, NC",
+      "timestamp": "2026-02-25T01:14:14"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "555 Community Center Rd, Houston, TX 77001",
+      "timestamp": "2026-02-26T08:00:14"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "555 Community Center Rd, Houston, TX 77001",
+      "timestamp": "2026-02-26T01:14:14"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

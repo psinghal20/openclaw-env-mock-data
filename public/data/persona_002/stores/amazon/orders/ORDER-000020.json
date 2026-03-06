@@ -1,0 +1,30 @@
+{
+  "order_id": "ORDER-000020",
+  "persona_id": "persona_002",
+  "store_id": "amazon",
+  "status": "cancelled",
+  "created_at": "2025-11-13T08:06:51",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "B0BDGK680K",
+      "name": "Satechi 108W Pro USB-C Multiport Hub",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 79.99,
+      "subtotal": 79.99
+    },
+    {
+      "product_id": "B0BCGK713L",
+      "name": "Anker USB-C Hub 7-in-1",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 34.99,
+      "subtotal": 34.99
+    }
+  ],
+  "total": 114.98,
+  "currency": "USD"
+}

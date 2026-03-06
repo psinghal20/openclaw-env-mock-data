@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC8879420777",
+  "persona_id": "USR001",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC8879420777",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "estimated_delivery": "2026-02-20",
+  "actual_delivery": "2026-02-20",
+  "created_at": "2026-02-19T21:19:27",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-19T21:19:27"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-20T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+      "timestamp": "2026-02-20T15:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

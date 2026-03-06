@@ -1,0 +1,94 @@
+{
+  "order_id": "FRD000006",
+  "persona_id": "USR001",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-12-08T04:59:30",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "fd_127",
+      "name": "Local Pride Asparagus",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.84,
+      "subtotal": 5.84
+    },
+    {
+      "product_id": "fd_631",
+      "name": "Farm Fresh Organic Iced Tea",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 6.32,
+      "subtotal": 6.32
+    },
+    {
+      "product_id": "fd_1721",
+      "name": "Local Farm Mini Watermelon",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.14,
+      "subtotal": 6.14
+    },
+    {
+      "product_id": "fd_869",
+      "name": "Premium Select Pickles",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 3.32,
+      "subtotal": 3.32
+    },
+    {
+      "product_id": "fd_0999",
+      "name": "Cal-Organic Jerusalem Artichoke",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 8.02,
+      "subtotal": 8.02
+    },
+    {
+      "product_id": "fd_1731",
+      "name": "Organic Valley Plantain Green",
+      "category": "Produce",
+      "quantity": 3,
+      "price": 7.28,
+      "subtotal": 21.84
+    },
+    {
+      "product_id": "fd_152",
+      "name": "Farm Fresh Bell Peppers",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.45,
+      "subtotal": 4.45
+    },
+    {
+      "product_id": "fd_1021",
+      "name": "Taylor Farms Fresh Sage",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.23,
+      "subtotal": 7.23
+    },
+    {
+      "product_id": "fd_0980",
+      "name": "Taylor Farms Rambutan",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 10.31,
+      "subtotal": 10.31
+    },
+    {
+      "product_id": "fd_294",
+      "name": "Local Pride Lobster Tail",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 70.9,
+      "subtotal": 70.9
+    }
+  ],
+  "total": 144.37,
+  "currency": "USD"
+}

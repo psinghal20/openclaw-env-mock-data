@@ -1,0 +1,32 @@
+record_id,user_id,activity_id,activity_type,record_type,record_name,value,unit,date_achieved
+48097,USR001,10000044,Run,time,5K,1964.2,seconds,2025-03-05
+48098,USR001,10000034,Run,time,10K,3679.5,seconds,2025-07-04
+48099,USR001,10000069,Run,time,Half Marathon,5962.3,seconds,2025-08-26
+48100,USR001,10000036,Run,distance,Longest Run,30003.3,meters,2025-07-08
+48101,USR001,10000049,Ride,distance,Longest Ride,71125.5,meters,2026-01-12
+48102,USR001,10000073,Ride,elevation,Biggest Climb,1476.6,meters,2025-06-27
+48103,USR001,10000062,Ride,power,Best 20min Power,201.9,watts,2025-04-12
+89981,persona_002,10000163,Run,time,5K,1500.3,seconds,2025-10-24
+89982,persona_002,10000142,Run,time,10K,4060.5,seconds,2026-01-05
+89983,persona_002,10000165,Run,time,Half Marathon,5759.1,seconds,2026-01-30
+89984,persona_002,10000127,Run,distance,Longest Run,29642.7,meters,2025-09-10
+26004,persona_013,10000410,Ride,distance,Longest Ride,131577.8,meters,2025-08-19
+26005,persona_013,10000395,Ride,elevation,Biggest Climb,598.7,meters,2026-01-19
+26006,persona_013,10000402,Ride,power,Best 20min Power,237.1,watts,2025-12-19
+73626,persona_016,10000553,Run,time,5K,1552.5,seconds,2025-06-27
+73627,persona_016,10000583,Run,time,10K,2707.8,seconds,2025-08-23
+73628,persona_016,10000557,Run,time,Half Marathon,5882.0,seconds,2025-05-01
+73629,persona_016,10000576,Run,distance,Longest Run,30431.6,meters,2025-04-26
+73630,persona_016,10000557,Ride,distance,Longest Ride,143769.5,meters,2025-08-02
+73631,persona_016,10000546,Ride,elevation,Biggest Climb,1334.0,meters,2025-12-29
+73632,persona_016,10000578,Ride,power,Best 20min Power,162.5,watts,2025-10-29
+1513,persona_022,10000637,Ride,distance,Longest Ride,97678.2,meters,2025-05-15
+1514,persona_022,10000639,Ride,elevation,Biggest Climb,1679.6,meters,2025-09-06
+1515,persona_022,10000655,Ride,power,Best 20min Power,165.7,watts,2025-10-18
+45477,persona_023,10000719,Run,time,5K,1896.5,seconds,2025-05-26
+45478,persona_023,10000701,Run,time,10K,2468.9,seconds,2025-12-16
+45479,persona_023,10000721,Run,time,Half Marathon,6699.8,seconds,2025-04-21
+45480,persona_023,10000731,Run,distance,Longest Run,43231.9,meters,2025-12-10
+23007,persona_027,10000811,Ride,distance,Longest Ride,120831.3,meters,2025-11-18
+23008,persona_027,10000791,Ride,elevation,Biggest Climb,1844.4,meters,2025-10-08
+23009,persona_027,10000797,Ride,power,Best 20min Power,221.4,watts,2025-09-28

@@ -1,0 +1,47 @@
+{
+  "order_id": "9488715232446384174269",
+  "persona_id": "persona_027",
+  "store_id": "logistics_tracking",
+  "tracking_number": "9488715232446384174269",
+  "carrier": "USPS",
+  "status": "Delivered",
+  "origin": "Memphis, TN",
+  "destination": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "estimated_delivery": "2026-01-11T17:31:29",
+  "actual_delivery": "2026-01-11T17:31:29",
+  "created_at": "2026-01-06T17:31:29",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Memphis, TN",
+      "timestamp": "2026-01-06T17:31:29"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Memphis, TN",
+      "timestamp": "2026-01-08T17:31:29"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Nashville, TN",
+      "location": "Nashville, TN",
+      "timestamp": "2026-01-10T17:31:29"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "123 Jamaica Plain Rd, Boston, MA 02130",
+      "timestamp": "2026-01-11T08:30:29"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Jamaica Plain Rd, Boston, MA 02130",
+      "timestamp": "2026-01-11T17:31:29"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

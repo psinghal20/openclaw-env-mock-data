@@ -1,0 +1,47 @@
+{
+  "order_id": "1ZPTT2ZG0693899365",
+  "persona_id": "persona_002",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1ZPTT2ZG0693899365",
+  "carrier": "UPS",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "456 Tech Park Drive, San Jose, CA 95110",
+  "estimated_delivery": "2026-01-08T11:20:49",
+  "actual_delivery": "2026-01-08T11:20:49",
+  "created_at": "2026-01-05T11:20:49",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-01-05T11:20:49"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-01-06T11:20:49"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Denver, CO",
+      "location": "Denver, CO",
+      "timestamp": "2026-01-08T11:20:49"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "456 Tech Park Drive, San Jose, CA 95110",
+      "timestamp": "2026-01-08T08:25:49"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "456 Tech Park Drive, San Jose, CA 95110",
+      "timestamp": "2026-01-08T11:20:49"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,26 @@
+{
+  "order_id": "SAVED-13",
+  "persona_id": "persona_014",
+  "store_id": "zillow",
+  "type": "saved_property",
+  "status": "saved",
+  "created_at": "2026-03-04T03:25:32",
+  "notes": "Close to work",
+  "items": [
+    {
+      "product_id": "7520",
+      "name": "9270 Hill Boulevard",
+      "address": "9270 Hill Boulevard",
+      "city": "",
+      "price": 604751.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

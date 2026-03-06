@@ -1,0 +1,38 @@
+{
+  "order_id": "FRD000026",
+  "persona_id": "persona_014",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-12-12T05:39:46",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "fd_1699",
+      "name": "Local Farm Fresh Green Beans",
+      "category": "Produce",
+      "quantity": 2,
+      "price": 4.13,
+      "subtotal": 8.26
+    },
+    {
+      "product_id": "fd_1646",
+      "name": "Organic Valley Ghost Pepper",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.82,
+      "subtotal": 2.82
+    },
+    {
+      "product_id": "fd_631",
+      "name": "Farm Fresh Organic Iced Tea",
+      "category": "Beverages",
+      "quantity": 2,
+      "price": 6.32,
+      "subtotal": 12.64
+    }
+  ],
+  "total": 23.72,
+  "currency": "USD"
+}

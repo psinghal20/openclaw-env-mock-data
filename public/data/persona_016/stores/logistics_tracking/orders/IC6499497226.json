@@ -1,0 +1,35 @@
+{
+  "order_id": "IC6499497226",
+  "persona_id": "persona_016",
+  "store_id": "logistics_tracking",
+  "tracking_number": "IC6499497226",
+  "carrier": "Instacart",
+  "status": "Delivered",
+  "origin": "Louisville, KY",
+  "destination": "222 Tech Campus Way, Austin, TX 78701",
+  "estimated_delivery": "2026-01-22",
+  "actual_delivery": "2026-01-22",
+  "created_at": "2026-01-20T23:00:07",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Louisville, KY",
+      "timestamp": "2026-01-20T23:00:07"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Louisville, KY",
+      "timestamp": "2026-01-22T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2026-01-22T09:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

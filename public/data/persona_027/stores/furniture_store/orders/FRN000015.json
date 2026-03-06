@@ -1,0 +1,22 @@
+{
+  "order_id": "FRN000015",
+  "persona_id": "persona_027",
+  "store_id": "furniture_store",
+  "status": "delivered",
+  "created_at": "2026-01-26T05:45:12",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "OF004",
+      "name": "Oslo Executive Chair",
+      "category": "Chairs",
+      "quantity": 1,
+      "price": 399.99,
+      "subtotal": 399.99
+    }
+  ],
+  "total": 399.99,
+  "currency": "USD"
+}

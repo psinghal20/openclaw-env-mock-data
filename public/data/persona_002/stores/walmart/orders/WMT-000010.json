@@ -1,0 +1,22 @@
+{
+  "order_id": "WMT-000010",
+  "persona_id": "persona_002",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2025-12-25T01:24:18",
+  "shipped_at": "2025-12-27T01:24:18",
+  "delivered_at": "2025-12-29T01:24:18",
+  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+  "items": [
+    {
+      "product_id": "WMT00000292",
+      "name": "Nature's Best Fruit Snacks",
+      "category": "Grocery",
+      "quantity": 1,
+      "price": 4.47,
+      "subtotal": 4.47
+    }
+  ],
+  "total": 4.47,
+  "currency": "USD"
+}

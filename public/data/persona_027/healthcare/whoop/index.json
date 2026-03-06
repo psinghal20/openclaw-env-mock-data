@@ -1,0 +1,3044 @@
+{
+  "persona_id": "persona_027",
+  "server_id": "whoop",
+  "server_name": "WHOOP",
+  "summary": {
+    "total_items": 298,
+    "category_count": 4
+  },
+  "categories": [
+    {
+      "id": "cycles",
+      "name": "Physiological Cycles",
+      "item_count": 91,
+      "items": [
+        {
+          "id": "CYC-P027-001",
+          "date": "2026-03-05",
+          "start_time": "2026-03-05T04:00:00Z",
+          "end_time": "2026-03-05T23:59:59Z",
+          "strain": 6.3,
+          "kilojoules": 1950,
+          "average_heart_rate": 89,
+          "max_heart_rate": 136
+        },
+        {
+          "id": "CYC-P027-002",
+          "date": "2026-03-04",
+          "start_time": "2026-03-04T04:00:00Z",
+          "end_time": "2026-03-04T23:59:59Z",
+          "strain": 7.1,
+          "kilojoules": 1933,
+          "average_heart_rate": 95,
+          "max_heart_rate": 139
+        },
+        {
+          "id": "CYC-P027-003",
+          "date": "2026-03-03",
+          "start_time": "2026-03-03T04:00:00Z",
+          "end_time": "2026-03-03T23:59:59Z",
+          "strain": 2.5,
+          "kilojoules": 1816,
+          "average_heart_rate": 88,
+          "max_heart_rate": 125
+        },
+        {
+          "id": "CYC-P027-004",
+          "date": "2026-03-02",
+          "start_time": "2026-03-02T04:00:00Z",
+          "end_time": "2026-03-02T23:59:59Z",
+          "strain": 5.2,
+          "kilojoules": 2550,
+          "average_heart_rate": 89,
+          "max_heart_rate": 114
+        },
+        {
+          "id": "CYC-P027-005",
+          "date": "2026-03-01",
+          "start_time": "2026-03-01T04:00:00Z",
+          "end_time": "2026-03-01T23:59:59Z",
+          "strain": 2.1,
+          "kilojoules": 1793,
+          "average_heart_rate": 82,
+          "max_heart_rate": 106
+        },
+        {
+          "id": "CYC-P027-006",
+          "date": "2026-02-28",
+          "start_time": "2026-02-28T04:00:00Z",
+          "end_time": "2026-02-28T23:59:59Z",
+          "strain": 6.8,
+          "kilojoules": 2113,
+          "average_heart_rate": 98,
+          "max_heart_rate": 142
+        },
+        {
+          "id": "CYC-P027-007",
+          "date": "2026-02-27",
+          "start_time": "2026-02-27T04:00:00Z",
+          "end_time": "2026-02-27T23:59:59Z",
+          "strain": 4.3,
+          "kilojoules": 1487,
+          "average_heart_rate": 92,
+          "max_heart_rate": 129
+        },
+        {
+          "id": "CYC-P027-008",
+          "date": "2026-02-26",
+          "start_time": "2026-02-26T04:00:00Z",
+          "end_time": "2026-02-26T23:59:59Z",
+          "strain": 4.6,
+          "kilojoules": 1318,
+          "average_heart_rate": 83,
+          "max_heart_rate": 123
+        },
+        {
+          "id": "CYC-P027-009",
+          "date": "2026-02-25",
+          "start_time": "2026-02-25T04:00:00Z",
+          "end_time": "2026-02-25T23:59:59Z",
+          "strain": 2.0,
+          "kilojoules": 2067,
+          "average_heart_rate": 86,
+          "max_heart_rate": 120
+        },
+        {
+          "id": "CYC-P027-010",
+          "date": "2026-02-24",
+          "start_time": "2026-02-24T04:00:00Z",
+          "end_time": "2026-02-24T23:59:59Z",
+          "strain": 4.6,
+          "kilojoules": 2012,
+          "average_heart_rate": 87,
+          "max_heart_rate": 112
+        },
+        {
+          "id": "CYC-P027-011",
+          "date": "2026-02-23",
+          "start_time": "2026-02-23T04:00:00Z",
+          "end_time": "2026-02-23T23:59:59Z",
+          "strain": 5.0,
+          "kilojoules": 1337,
+          "average_heart_rate": 91,
+          "max_heart_rate": 134
+        },
+        {
+          "id": "CYC-P027-012",
+          "date": "2026-02-22",
+          "start_time": "2026-02-22T04:00:00Z",
+          "end_time": "2026-02-22T23:59:59Z",
+          "strain": 7.9,
+          "kilojoules": 2704,
+          "average_heart_rate": 99,
+          "max_heart_rate": 139
+        },
+        {
+          "id": "CYC-P027-013",
+          "date": "2026-02-21",
+          "start_time": "2026-02-21T04:00:00Z",
+          "end_time": "2026-02-21T23:59:59Z",
+          "strain": 7.9,
+          "kilojoules": 2134,
+          "average_heart_rate": 101,
+          "max_heart_rate": 136
+        },
+        {
+          "id": "CYC-P027-014",
+          "date": "2026-02-20",
+          "start_time": "2026-02-20T04:00:00Z",
+          "end_time": "2026-02-20T23:59:59Z",
+          "strain": 4.6,
+          "kilojoules": 2058,
+          "average_heart_rate": 87,
+          "max_heart_rate": 128
+        },
+        {
+          "id": "CYC-P027-015",
+          "date": "2026-02-19",
+          "start_time": "2026-02-19T04:00:00Z",
+          "end_time": "2026-02-19T23:59:59Z",
+          "strain": 6.1,
+          "kilojoules": 1784,
+          "average_heart_rate": 99,
+          "max_heart_rate": 135
+        },
+        {
+          "id": "CYC-P027-016",
+          "date": "2026-02-18",
+          "start_time": "2026-02-18T04:00:00Z",
+          "end_time": "2026-02-18T23:59:59Z",
+          "strain": 6.3,
+          "kilojoules": 1225,
+          "average_heart_rate": 99,
+          "max_heart_rate": 128
+        },
+        {
+          "id": "CYC-P027-017",
+          "date": "2026-02-17",
+          "start_time": "2026-02-17T04:00:00Z",
+          "end_time": "2026-02-17T23:59:59Z",
+          "strain": 1.6,
+          "kilojoules": 1443,
+          "average_heart_rate": 83,
+          "max_heart_rate": 100
+        },
+        {
+          "id": "CYC-P027-018",
+          "date": "2026-02-16",
+          "start_time": "2026-02-16T04:00:00Z",
+          "end_time": "2026-02-16T23:59:59Z",
+          "strain": 5.4,
+          "kilojoules": 2525,
+          "average_heart_rate": 89,
+          "max_heart_rate": 124
+        },
+        {
+          "id": "CYC-P027-019",
+          "date": "2026-02-15",
+          "start_time": "2026-02-15T04:00:00Z",
+          "end_time": "2026-02-15T23:59:59Z",
+          "strain": 5.0,
+          "kilojoules": 2228,
+          "average_heart_rate": 92,
+          "max_heart_rate": 134
+        },
+        {
+          "id": "CYC-P027-020",
+          "date": "2026-02-14",
+          "start_time": "2026-02-14T04:00:00Z",
+          "end_time": "2026-02-14T23:59:59Z",
+          "strain": 3.6,
+          "kilojoules": 1457,
+          "average_heart_rate": 86,
+          "max_heart_rate": 110
+        },
+        {
+          "id": "CYC-P027-021",
+          "date": "2026-02-13",
+          "start_time": "2026-02-13T04:00:00Z",
+          "end_time": "2026-02-13T23:59:59Z",
+          "strain": 8.5,
+          "kilojoules": 2517,
+          "average_heart_rate": 101,
+          "max_heart_rate": 153
+        },
+        {
+          "id": "CYC-P027-022",
+          "date": "2026-02-12",
+          "start_time": "2026-02-12T04:00:00Z",
+          "end_time": "2026-02-12T23:59:59Z",
+          "strain": 4.1,
+          "kilojoules": 2011,
+          "average_heart_rate": 82,
+          "max_heart_rate": 121
+        },
+        {
+          "id": "CYC-P027-023",
+          "date": "2026-02-11",
+          "start_time": "2026-02-11T04:00:00Z",
+          "end_time": "2026-02-11T23:59:59Z",
+          "strain": 4.8,
+          "kilojoules": 1743,
+          "average_heart_rate": 85,
+          "max_heart_rate": 113
+        },
+        {
+          "id": "CYC-P027-024",
+          "date": "2026-02-10",
+          "start_time": "2026-02-10T04:00:00Z",
+          "end_time": "2026-02-10T23:59:59Z",
+          "strain": 6.6,
+          "kilojoules": 1915,
+          "average_heart_rate": 88,
+          "max_heart_rate": 132
+        },
+        {
+          "id": "CYC-P027-025",
+          "date": "2026-02-09",
+          "start_time": "2026-02-09T04:00:00Z",
+          "end_time": "2026-02-09T23:59:59Z",
+          "strain": 4.9,
+          "kilojoules": 1700,
+          "average_heart_rate": 82,
+          "max_heart_rate": 123
+        },
+        {
+          "id": "CYC-P027-026",
+          "date": "2026-02-08",
+          "start_time": "2026-02-08T04:00:00Z",
+          "end_time": "2026-02-08T23:59:59Z",
+          "strain": 2.3,
+          "kilojoules": 1863,
+          "average_heart_rate": 84,
+          "max_heart_rate": 105
+        },
+        {
+          "id": "CYC-P027-027",
+          "date": "2026-02-07",
+          "start_time": "2026-02-07T04:00:00Z",
+          "end_time": "2026-02-07T23:59:59Z",
+          "strain": 7.5,
+          "kilojoules": 2044,
+          "average_heart_rate": 88,
+          "max_heart_rate": 132
+        },
+        {
+          "id": "CYC-P027-028",
+          "date": "2026-02-06",
+          "start_time": "2026-02-06T04:00:00Z",
+          "end_time": "2026-02-06T23:59:59Z",
+          "strain": 7.2,
+          "kilojoules": 2264,
+          "average_heart_rate": 89,
+          "max_heart_rate": 134
+        },
+        {
+          "id": "CYC-P027-029",
+          "date": "2026-02-05",
+          "start_time": "2026-02-05T04:00:00Z",
+          "end_time": "2026-02-05T23:59:59Z",
+          "strain": 6.8,
+          "kilojoules": 1857,
+          "average_heart_rate": 86,
+          "max_heart_rate": 116
+        },
+        {
+          "id": "CYC-P027-030",
+          "date": "2026-02-04",
+          "start_time": "2026-02-04T04:00:00Z",
+          "end_time": "2026-02-04T23:59:59Z",
+          "strain": 6.7,
+          "kilojoules": 2352,
+          "average_heart_rate": 93,
+          "max_heart_rate": 127
+        },
+        {
+          "id": "CYC-P027-031",
+          "date": "2026-02-03",
+          "start_time": "2026-02-03T04:00:00Z",
+          "end_time": "2026-02-03T23:59:59Z",
+          "strain": 3.8,
+          "kilojoules": 2103,
+          "average_heart_rate": 90,
+          "max_heart_rate": 131
+        },
+        {
+          "id": "CYC-P027-032",
+          "date": "2026-02-02",
+          "start_time": "2026-02-02T04:00:00Z",
+          "end_time": "2026-02-02T23:59:59Z",
+          "strain": 4.4,
+          "kilojoules": 887,
+          "average_heart_rate": 85,
+          "max_heart_rate": 122
+        },
+        {
+          "id": "CYC-P027-033",
+          "date": "2026-02-01",
+          "start_time": "2026-02-01T04:00:00Z",
+          "end_time": "2026-02-01T23:59:59Z",
+          "strain": 4.7,
+          "kilojoules": 2140,
+          "average_heart_rate": 89,
+          "max_heart_rate": 115
+        },
+        {
+          "id": "CYC-P027-034",
+          "date": "2026-01-31",
+          "start_time": "2026-01-31T04:00:00Z",
+          "end_time": "2026-01-31T23:59:59Z",
+          "strain": 5.1,
+          "kilojoules": 2239,
+          "average_heart_rate": 91,
+          "max_heart_rate": 136
+        },
+        {
+          "id": "CYC-P027-035",
+          "date": "2026-01-30",
+          "start_time": "2026-01-30T04:00:00Z",
+          "end_time": "2026-01-30T23:59:59Z",
+          "strain": 4.2,
+          "kilojoules": 1739,
+          "average_heart_rate": 86,
+          "max_heart_rate": 108
+        },
+        {
+          "id": "CYC-P027-036",
+          "date": "2026-01-29",
+          "start_time": "2026-01-29T04:00:00Z",
+          "end_time": "2026-01-29T23:59:59Z",
+          "strain": 3.7,
+          "kilojoules": 1720,
+          "average_heart_rate": 87,
+          "max_heart_rate": 117
+        },
+        {
+          "id": "CYC-P027-037",
+          "date": "2026-01-28",
+          "start_time": "2026-01-28T04:00:00Z",
+          "end_time": "2026-01-28T23:59:59Z",
+          "strain": 5.9,
+          "kilojoules": 1685,
+          "average_heart_rate": 87,
+          "max_heart_rate": 125
+        },
+        {
+          "id": "CYC-P027-038",
+          "date": "2026-01-27",
+          "start_time": "2026-01-27T04:00:00Z",
+          "end_time": "2026-01-27T23:59:59Z",
+          "strain": 3.5,
+          "kilojoules": 1923,
+          "average_heart_rate": 81,
+          "max_heart_rate": 105
+        },
+        {
+          "id": "CYC-P027-039",
+          "date": "2026-01-26",
+          "start_time": "2026-01-26T04:00:00Z",
+          "end_time": "2026-01-26T23:59:59Z",
+          "strain": 9.5,
+          "kilojoules": 2283,
+          "average_heart_rate": 93,
+          "max_heart_rate": 132
+        },
+        {
+          "id": "CYC-P027-040",
+          "date": "2026-01-25",
+          "start_time": "2026-01-25T04:00:00Z",
+          "end_time": "2026-01-25T23:59:59Z",
+          "strain": 6.7,
+          "kilojoules": 2157,
+          "average_heart_rate": 97,
+          "max_heart_rate": 135
+        },
+        {
+          "id": "CYC-P027-041",
+          "date": "2026-01-24",
+          "start_time": "2026-01-24T04:00:00Z",
+          "end_time": "2026-01-24T23:59:59Z",
+          "strain": 4.0,
+          "kilojoules": 1874,
+          "average_heart_rate": 86,
+          "max_heart_rate": 126
+        },
+        {
+          "id": "CYC-P027-042",
+          "date": "2026-01-23",
+          "start_time": "2026-01-23T04:00:00Z",
+          "end_time": "2026-01-23T23:59:59Z",
+          "strain": 7.2,
+          "kilojoules": 2965,
+          "average_heart_rate": 88,
+          "max_heart_rate": 128
+        },
+        {
+          "id": "CYC-P027-043",
+          "date": "2026-01-22",
+          "start_time": "2026-01-22T04:00:00Z",
+          "end_time": "2026-01-22T23:59:59Z",
+          "strain": 4.7,
+          "kilojoules": 2218,
+          "average_heart_rate": 94,
+          "max_heart_rate": 130
+        },
+        {
+          "id": "CYC-P027-044",
+          "date": "2026-01-21",
+          "start_time": "2026-01-21T04:00:00Z",
+          "end_time": "2026-01-21T23:59:59Z",
+          "strain": 6.9,
+          "kilojoules": 2442,
+          "average_heart_rate": 91,
+          "max_heart_rate": 125
+        },
+        {
+          "id": "CYC-P027-045",
+          "date": "2026-01-20",
+          "start_time": "2026-01-20T04:00:00Z",
+          "end_time": "2026-01-20T23:59:59Z",
+          "strain": 6.7,
+          "kilojoules": 2708,
+          "average_heart_rate": 84,
+          "max_heart_rate": 126
+        },
+        {
+          "id": "CYC-P027-046",
+          "date": "2026-01-19",
+          "start_time": "2026-01-19T04:00:00Z",
+          "end_time": "2026-01-19T23:59:59Z",
+          "strain": 5.1,
+          "kilojoules": 2247,
+          "average_heart_rate": 97,
+          "max_heart_rate": 142
+        },
+        {
+          "id": "CYC-P027-047",
+          "date": "2026-01-18",
+          "start_time": "2026-01-18T04:00:00Z",
+          "end_time": "2026-01-18T23:59:59Z",
+          "strain": 4.7,
+          "kilojoules": 1057,
+          "average_heart_rate": 80,
+          "max_heart_rate": 111
+        },
+        {
+          "id": "CYC-P027-048",
+          "date": "2026-01-17",
+          "start_time": "2026-01-17T04:00:00Z",
+          "end_time": "2026-01-17T23:59:59Z",
+          "strain": 5.2,
+          "kilojoules": 1564,
+          "average_heart_rate": 88,
+          "max_heart_rate": 119
+        },
+        {
+          "id": "CYC-P027-049",
+          "date": "2026-01-16",
+          "start_time": "2026-01-16T04:00:00Z",
+          "end_time": "2026-01-16T23:59:59Z",
+          "strain": 4.9,
+          "kilojoules": 2018,
+          "average_heart_rate": 90,
+          "max_heart_rate": 127
+        },
+        {
+          "id": "CYC-P027-050",
+          "date": "2026-01-15",
+          "start_time": "2026-01-15T04:00:00Z",
+          "end_time": "2026-01-15T23:59:59Z",
+          "strain": 2.7,
+          "kilojoules": 1699,
+          "average_heart_rate": 87,
+          "max_heart_rate": 108
+        },
+        {
+          "id": "CYC-P027-051",
+          "date": "2026-01-14",
+          "start_time": "2026-01-14T04:00:00Z",
+          "end_time": "2026-01-14T23:59:59Z",
+          "strain": 7.6,
+          "kilojoules": 2123,
+          "average_heart_rate": 100,
+          "max_heart_rate": 149
+        },
+        {
+          "id": "CYC-P027-052",
+          "date": "2026-01-13",
+          "start_time": "2026-01-13T04:00:00Z",
+          "end_time": "2026-01-13T23:59:59Z",
+          "strain": 5.7,
+          "kilojoules": 1810,
+          "average_heart_rate": 93,
+          "max_heart_rate": 130
+        },
+        {
+          "id": "CYC-P027-053",
+          "date": "2026-01-12",
+          "start_time": "2026-01-12T04:00:00Z",
+          "end_time": "2026-01-12T23:59:59Z",
+          "strain": 7.7,
+          "kilojoules": 2181,
+          "average_heart_rate": 89,
+          "max_heart_rate": 140
+        },
+        {
+          "id": "CYC-P027-054",
+          "date": "2026-01-11",
+          "start_time": "2026-01-11T04:00:00Z",
+          "end_time": "2026-01-11T23:59:59Z",
+          "strain": 3.0,
+          "kilojoules": 1396,
+          "average_heart_rate": 91,
+          "max_heart_rate": 129
+        },
+        {
+          "id": "CYC-P027-055",
+          "date": "2026-01-10",
+          "start_time": "2026-01-10T04:00:00Z",
+          "end_time": "2026-01-10T23:59:59Z",
+          "strain": 4.3,
+          "kilojoules": 1975,
+          "average_heart_rate": 93,
+          "max_heart_rate": 133
+        },
+        {
+          "id": "CYC-P027-056",
+          "date": "2026-01-09",
+          "start_time": "2026-01-09T04:00:00Z",
+          "end_time": "2026-01-09T23:59:59Z",
+          "strain": 6.4,
+          "kilojoules": 2532,
+          "average_heart_rate": 91,
+          "max_heart_rate": 135
+        },
+        {
+          "id": "CYC-P027-057",
+          "date": "2026-01-08",
+          "start_time": "2026-01-08T04:00:00Z",
+          "end_time": "2026-01-08T23:59:59Z",
+          "strain": 3.5,
+          "kilojoules": 1724,
+          "average_heart_rate": 88,
+          "max_heart_rate": 124
+        },
+        {
+          "id": "CYC-P027-058",
+          "date": "2026-01-07",
+          "start_time": "2026-01-07T04:00:00Z",
+          "end_time": "2026-01-07T23:59:59Z",
+          "strain": 5.5,
+          "kilojoules": 1741,
+          "average_heart_rate": 94,
+          "max_heart_rate": 138
+        },
+        {
+          "id": "CYC-P027-059",
+          "date": "2026-01-06",
+          "start_time": "2026-01-06T04:00:00Z",
+          "end_time": "2026-01-06T23:59:59Z",
+          "strain": 3.4,
+          "kilojoules": 2146,
+          "average_heart_rate": 88,
+          "max_heart_rate": 122
+        },
+        {
+          "id": "CYC-P027-060",
+          "date": "2026-01-05",
+          "start_time": "2026-01-05T04:00:00Z",
+          "end_time": "2026-01-05T23:59:59Z",
+          "strain": 6.1,
+          "kilojoules": 1850,
+          "average_heart_rate": 82,
+          "max_heart_rate": 122
+        },
+        {
+          "id": "CYC-P027-061",
+          "date": "2026-01-04",
+          "start_time": "2026-01-04T04:00:00Z",
+          "end_time": "2026-01-04T23:59:59Z",
+          "strain": 5.4,
+          "kilojoules": 2128,
+          "average_heart_rate": 86,
+          "max_heart_rate": 120
+        },
+        {
+          "id": "CYC-P027-062",
+          "date": "2026-01-03",
+          "start_time": "2026-01-03T04:00:00Z",
+          "end_time": "2026-01-03T23:59:59Z",
+          "strain": 4.4,
+          "kilojoules": 2067,
+          "average_heart_rate": 89,
+          "max_heart_rate": 125
+        },
+        {
+          "id": "CYC-P027-063",
+          "date": "2026-01-02",
+          "start_time": "2026-01-02T04:00:00Z",
+          "end_time": "2026-01-02T23:59:59Z",
+          "strain": 5.1,
+          "kilojoules": 1933,
+          "average_heart_rate": 89,
+          "max_heart_rate": 125
+        },
+        {
+          "id": "CYC-P027-064",
+          "date": "2026-01-01",
+          "start_time": "2026-01-01T04:00:00Z",
+          "end_time": "2026-01-01T23:59:59Z",
+          "strain": 5.4,
+          "kilojoules": 2545,
+          "average_heart_rate": 93,
+          "max_heart_rate": 138
+        },
+        {
+          "id": "CYC-P027-065",
+          "date": "2025-12-31",
+          "start_time": "2025-12-31T04:00:00Z",
+          "end_time": "2025-12-31T23:59:59Z",
+          "strain": 5.0,
+          "kilojoules": 1489,
+          "average_heart_rate": 86,
+          "max_heart_rate": 131
+        },
+        {
+          "id": "CYC-P027-066",
+          "date": "2025-12-30",
+          "start_time": "2025-12-30T04:00:00Z",
+          "end_time": "2025-12-30T23:59:59Z",
+          "strain": 6.5,
+          "kilojoules": 840,
+          "average_heart_rate": 88,
+          "max_heart_rate": 123
+        },
+        {
+          "id": "CYC-P027-067",
+          "date": "2025-12-29",
+          "start_time": "2025-12-29T04:00:00Z",
+          "end_time": "2025-12-29T23:59:59Z",
+          "strain": 1.5,
+          "kilojoules": 1778,
+          "average_heart_rate": 91,
+          "max_heart_rate": 115
+        },
+        {
+          "id": "CYC-P027-068",
+          "date": "2025-12-28",
+          "start_time": "2025-12-28T04:00:00Z",
+          "end_time": "2025-12-28T23:59:59Z",
+          "strain": 5.1,
+          "kilojoules": 2331,
+          "average_heart_rate": 85,
+          "max_heart_rate": 115
+        },
+        {
+          "id": "CYC-P027-069",
+          "date": "2025-12-27",
+          "start_time": "2025-12-27T04:00:00Z",
+          "end_time": "2025-12-27T23:59:59Z",
+          "strain": 5.6,
+          "kilojoules": 2079,
+          "average_heart_rate": 89,
+          "max_heart_rate": 125
+        },
+        {
+          "id": "CYC-P027-070",
+          "date": "2025-12-26",
+          "start_time": "2025-12-26T04:00:00Z",
+          "end_time": "2025-12-26T23:59:59Z",
+          "strain": 4.9,
+          "kilojoules": 2382,
+          "average_heart_rate": 92,
+          "max_heart_rate": 128
+        },
+        {
+          "id": "CYC-P027-071",
+          "date": "2025-12-25",
+          "start_time": "2025-12-25T04:00:00Z",
+          "end_time": "2025-12-25T23:59:59Z",
+          "strain": 8.4,
+          "kilojoules": 1743,
+          "average_heart_rate": 92,
+          "max_heart_rate": 141
+        },
+        {
+          "id": "CYC-P027-072",
+          "date": "2025-12-24",
+          "start_time": "2025-12-24T04:00:00Z",
+          "end_time": "2025-12-24T23:59:59Z",
+          "strain": 6.4,
+          "kilojoules": 1868,
+          "average_heart_rate": 102,
+          "max_heart_rate": 139
+        },
+        {
+          "id": "CYC-P027-073",
+          "date": "2025-12-23",
+          "start_time": "2025-12-23T04:00:00Z",
+          "end_time": "2025-12-23T23:59:59Z",
+          "strain": 4.0,
+          "kilojoules": 1648,
+          "average_heart_rate": 83,
+          "max_heart_rate": 119
+        },
+        {
+          "id": "CYC-P027-074",
+          "date": "2025-12-22",
+          "start_time": "2025-12-22T04:00:00Z",
+          "end_time": "2025-12-22T23:59:59Z",
+          "strain": 5.1,
+          "kilojoules": 1770,
+          "average_heart_rate": 92,
+          "max_heart_rate": 117
+        },
+        {
+          "id": "CYC-P027-075",
+          "date": "2025-12-21",
+          "start_time": "2025-12-21T04:00:00Z",
+          "end_time": "2025-12-21T23:59:59Z",
+          "strain": 7.9,
+          "kilojoules": 1977,
+          "average_heart_rate": 100,
+          "max_heart_rate": 151
+        },
+        {
+          "id": "CYC-P027-076",
+          "date": "2025-12-20",
+          "start_time": "2025-12-20T04:00:00Z",
+          "end_time": "2025-12-20T23:59:59Z",
+          "strain": 3.5,
+          "kilojoules": 1947,
+          "average_heart_rate": 80,
+          "max_heart_rate": 115
+        },
+        {
+          "id": "CYC-P027-077",
+          "date": "2025-12-19",
+          "start_time": "2025-12-19T04:00:00Z",
+          "end_time": "2025-12-19T23:59:59Z",
+          "strain": 5.6,
+          "kilojoules": 2119,
+          "average_heart_rate": 93,
+          "max_heart_rate": 135
+        },
+        {
+          "id": "CYC-P027-078",
+          "date": "2025-12-18",
+          "start_time": "2025-12-18T04:00:00Z",
+          "end_time": "2025-12-18T23:59:59Z",
+          "strain": 7.4,
+          "kilojoules": 2221,
+          "average_heart_rate": 93,
+          "max_heart_rate": 132
+        },
+        {
+          "id": "CYC-P027-079",
+          "date": "2025-12-17",
+          "start_time": "2025-12-17T04:00:00Z",
+          "end_time": "2025-12-17T23:59:59Z",
+          "strain": 4.5,
+          "kilojoules": 1964,
+          "average_heart_rate": 93,
+          "max_heart_rate": 128
+        },
+        {
+          "id": "CYC-P027-080",
+          "date": "2025-12-16",
+          "start_time": "2025-12-16T04:00:00Z",
+          "end_time": "2025-12-16T23:59:59Z",
+          "strain": 3.9,
+          "kilojoules": 1448,
+          "average_heart_rate": 91,
+          "max_heart_rate": 129
+        },
+        {
+          "id": "CYC-P027-081",
+          "date": "2025-12-15",
+          "start_time": "2025-12-15T04:00:00Z",
+          "end_time": "2025-12-15T23:59:59Z",
+          "strain": 4.2,
+          "kilojoules": 1856,
+          "average_heart_rate": 78,
+          "max_heart_rate": 116
+        },
+        {
+          "id": "CYC-P027-082",
+          "date": "2025-12-14",
+          "start_time": "2025-12-14T04:00:00Z",
+          "end_time": "2025-12-14T23:59:59Z",
+          "strain": 3.4,
+          "kilojoules": 1853,
+          "average_heart_rate": 83,
+          "max_heart_rate": 104
+        },
+        {
+          "id": "CYC-P027-083",
+          "date": "2025-12-13",
+          "start_time": "2025-12-13T04:00:00Z",
+          "end_time": "2025-12-13T23:59:59Z",
+          "strain": 8.0,
+          "kilojoules": 1647,
+          "average_heart_rate": 87,
+          "max_heart_rate": 127
+        },
+        {
+          "id": "CYC-P027-084",
+          "date": "2025-12-12",
+          "start_time": "2025-12-12T04:00:00Z",
+          "end_time": "2025-12-12T23:59:59Z",
+          "strain": 5.4,
+          "kilojoules": 1521,
+          "average_heart_rate": 94,
+          "max_heart_rate": 131
+        },
+        {
+          "id": "CYC-P027-085",
+          "date": "2025-12-11",
+          "start_time": "2025-12-11T04:00:00Z",
+          "end_time": "2025-12-11T23:59:59Z",
+          "strain": 3.2,
+          "kilojoules": 1879,
+          "average_heart_rate": 90,
+          "max_heart_rate": 114
+        },
+        {
+          "id": "CYC-P027-086",
+          "date": "2025-12-10",
+          "start_time": "2025-12-10T04:00:00Z",
+          "end_time": "2025-12-10T23:59:59Z",
+          "strain": 5.6,
+          "kilojoules": 1781,
+          "average_heart_rate": 83,
+          "max_heart_rate": 127
+        },
+        {
+          "id": "CYC-P027-087",
+          "date": "2025-12-09",
+          "start_time": "2025-12-09T04:00:00Z",
+          "end_time": "2025-12-09T23:59:59Z",
+          "strain": 2.7,
+          "kilojoules": 2443,
+          "average_heart_rate": 80,
+          "max_heart_rate": 118
+        },
+        {
+          "id": "CYC-P027-088",
+          "date": "2025-12-08",
+          "start_time": "2025-12-08T04:00:00Z",
+          "end_time": "2025-12-08T23:59:59Z",
+          "strain": 7.3,
+          "kilojoules": 2658,
+          "average_heart_rate": 91,
+          "max_heart_rate": 136
+        },
+        {
+          "id": "CYC-P027-089",
+          "date": "2025-12-07",
+          "start_time": "2025-12-07T04:00:00Z",
+          "end_time": "2025-12-07T23:59:59Z",
+          "strain": 8.1,
+          "kilojoules": 1791,
+          "average_heart_rate": 87,
+          "max_heart_rate": 140
+        },
+        {
+          "id": "CYC-P027-090",
+          "date": "2025-12-06",
+          "start_time": "2025-12-06T04:00:00Z",
+          "end_time": "2025-12-06T23:59:59Z",
+          "strain": 6.8,
+          "kilojoules": 2105,
+          "average_heart_rate": 92,
+          "max_heart_rate": 130
+        },
+        {
+          "id": "CYC-P027-091",
+          "date": "2025-12-05",
+          "start_time": "2025-12-05T04:00:00Z",
+          "end_time": "2025-12-05T23:59:59Z",
+          "strain": 4.4,
+          "kilojoules": 1591,
+          "average_heart_rate": 88,
+          "max_heart_rate": 112
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "name": "Recovery",
+      "item_count": 91,
+      "items": [
+        {
+          "id": "CYC-P027-001",
+          "date": "",
+          "recovery_score": 60,
+          "resting_heart_rate": 83.0,
+          "hrv": 54.1,
+          "spo2": 95.0,
+          "skin_temp": 36.2,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-002",
+          "date": "",
+          "recovery_score": 54,
+          "resting_heart_rate": 86.0,
+          "hrv": 42.7,
+          "spo2": 95.0,
+          "skin_temp": 36.3,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-003",
+          "date": "",
+          "recovery_score": 65,
+          "resting_heart_rate": 86.0,
+          "hrv": 43.3,
+          "spo2": 95.0,
+          "skin_temp": 36.0,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-004",
+          "date": "",
+          "recovery_score": 53,
+          "resting_heart_rate": 82.0,
+          "hrv": 40.9,
+          "spo2": 95.0,
+          "skin_temp": 35.7,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-005",
+          "date": "",
+          "recovery_score": 66,
+          "resting_heart_rate": 76.0,
+          "hrv": 35.2,
+          "spo2": 95.3,
+          "skin_temp": 36.1,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-006",
+          "date": "",
+          "recovery_score": 57,
+          "resting_heart_rate": 82.0,
+          "hrv": 59.3,
+          "spo2": 95.0,
+          "skin_temp": 35.9,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-007",
+          "date": "",
+          "recovery_score": 47,
+          "resting_heart_rate": 85.0,
+          "hrv": 41.9,
+          "spo2": 95.3,
+          "skin_temp": 36.4,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-008",
+          "date": "",
+          "recovery_score": 63,
+          "resting_heart_rate": 81.0,
+          "hrv": 34.4,
+          "spo2": 95.0,
+          "skin_temp": 35.5,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-009",
+          "date": "",
+          "recovery_score": 61,
+          "resting_heart_rate": 89.0,
+          "hrv": 46.2,
+          "spo2": 95.0,
+          "skin_temp": 36.3,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-010",
+          "date": "",
+          "recovery_score": 48,
+          "resting_heart_rate": 76.0,
+          "hrv": 29.5,
+          "spo2": 95.0,
+          "skin_temp": 36.6,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-011",
+          "date": "",
+          "recovery_score": 48,
+          "resting_heart_rate": 85.0,
+          "hrv": 37.6,
+          "spo2": 95.1,
+          "skin_temp": 35.7,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-012",
+          "date": "",
+          "recovery_score": 51,
+          "resting_heart_rate": 86.0,
+          "hrv": 45.7,
+          "spo2": 95.0,
+          "skin_temp": 36.3,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-013",
+          "date": "",
+          "recovery_score": 47,
+          "resting_heart_rate": 90.0,
+          "hrv": 29.8,
+          "spo2": 95.0,
+          "skin_temp": 36.5,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-014",
+          "date": "",
+          "recovery_score": 56,
+          "resting_heart_rate": 85.0,
+          "hrv": 42.0,
+          "spo2": 95.0,
+          "skin_temp": 35.7,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-015",
+          "date": "",
+          "recovery_score": 52,
+          "resting_heart_rate": 83.0,
+          "hrv": 53.7,
+          "spo2": 95.0,
+          "skin_temp": 36.7,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-016",
+          "date": "",
+          "recovery_score": 48,
+          "resting_heart_rate": 88.0,
+          "hrv": 48.0,
+          "spo2": 95.0,
+          "skin_temp": 36.3,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-017",
+          "date": "",
+          "recovery_score": 56,
+          "resting_heart_rate": 79.0,
+          "hrv": 38.5,
+          "spo2": 95.2,
+          "skin_temp": 36.1,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-018",
+          "date": "",
+          "recovery_score": 46,
+          "resting_heart_rate": 79.0,
+          "hrv": 25.4,
+          "spo2": 95.0,
+          "skin_temp": 36.1,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-019",
+          "date": "",
+          "recovery_score": 49,
+          "resting_heart_rate": 90.0,
+          "hrv": 28.8,
+          "spo2": 95.0,
+          "skin_temp": 36.4,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-020",
+          "date": "",
+          "recovery_score": 59,
+          "resting_heart_rate": 84.0,
+          "hrv": 37.2,
+          "spo2": 95.0,
+          "skin_temp": 35.8,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-021",
+          "date": "",
+          "recovery_score": 48,
+          "resting_heart_rate": 85.0,
+          "hrv": 22.0,
+          "spo2": 95.5,
+          "skin_temp": 36.1,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-022",
+          "date": "",
+          "recovery_score": 52,
+          "resting_heart_rate": 75.0,
+          "hrv": 54.2,
+          "spo2": 95.0,
+          "skin_temp": 36.7,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-023",
+          "date": "",
+          "recovery_score": 54,
+          "resting_heart_rate": 78.0,
+          "hrv": 53.2,
+          "spo2": 95.4,
+          "skin_temp": 36.2,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-024",
+          "date": "",
+          "recovery_score": 57,
+          "resting_heart_rate": 85.0,
+          "hrv": 42.6,
+          "spo2": 95.0,
+          "skin_temp": 36.3,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-025",
+          "date": "",
+          "recovery_score": 51,
+          "resting_heart_rate": 74.0,
+          "hrv": 42.4,
+          "spo2": 95.0,
+          "skin_temp": 36.1,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-026",
+          "date": "",
+          "recovery_score": 63,
+          "resting_heart_rate": 80.0,
+          "hrv": 35.6,
+          "spo2": 95.0,
+          "skin_temp": 35.5,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-027",
+          "date": "",
+          "recovery_score": 58,
+          "resting_heart_rate": 82.0,
+          "hrv": 36.7,
+          "spo2": 95.0,
+          "skin_temp": 36.5,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-028",
+          "date": "",
+          "recovery_score": 46,
+          "resting_heart_rate": 82.0,
+          "hrv": 39.9,
+          "spo2": 95.1,
+          "skin_temp": 36.2,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-029",
+          "date": "",
+          "recovery_score": 42,
+          "resting_heart_rate": 81.0,
+          "hrv": 24.6,
+          "spo2": 95.0,
+          "skin_temp": 35.7,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-030",
+          "date": "",
+          "recovery_score": 50,
+          "resting_heart_rate": 83.0,
+          "hrv": 56.4,
+          "spo2": 95.2,
+          "skin_temp": 35.7,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-031",
+          "date": "",
+          "recovery_score": 67,
+          "resting_heart_rate": 83.0,
+          "hrv": 40.1,
+          "spo2": 95.0,
+          "skin_temp": 35.5,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-032",
+          "date": "",
+          "recovery_score": 66,
+          "resting_heart_rate": 75.0,
+          "hrv": 48.5,
+          "spo2": 95.0,
+          "skin_temp": 36.6,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-033",
+          "date": "",
+          "recovery_score": 45,
+          "resting_heart_rate": 91.0,
+          "hrv": 43.5,
+          "spo2": 95.1,
+          "skin_temp": 35.7,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-034",
+          "date": "",
+          "recovery_score": 56,
+          "resting_heart_rate": 84.0,
+          "hrv": 31.5,
+          "spo2": 95.0,
+          "skin_temp": 36.4,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-035",
+          "date": "",
+          "recovery_score": 66,
+          "resting_heart_rate": 81.0,
+          "hrv": 33.0,
+          "spo2": 95.0,
+          "skin_temp": 36.3,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-036",
+          "date": "",
+          "recovery_score": 64,
+          "resting_heart_rate": 84.0,
+          "hrv": 43.8,
+          "spo2": 95.0,
+          "skin_temp": 36.0,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-037",
+          "date": "",
+          "recovery_score": 54,
+          "resting_heart_rate": 80.0,
+          "hrv": 33.2,
+          "spo2": 95.0,
+          "skin_temp": 35.8,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-038",
+          "date": "",
+          "recovery_score": 52,
+          "resting_heart_rate": 76.0,
+          "hrv": 44.3,
+          "spo2": 95.0,
+          "skin_temp": 36.6,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-039",
+          "date": "",
+          "recovery_score": 43,
+          "resting_heart_rate": 90.0,
+          "hrv": 32.2,
+          "spo2": 95.0,
+          "skin_temp": 36.0,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-040",
+          "date": "",
+          "recovery_score": 52,
+          "resting_heart_rate": 88.0,
+          "hrv": 42.9,
+          "spo2": 95.3,
+          "skin_temp": 36.3,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-041",
+          "date": "",
+          "recovery_score": 51,
+          "resting_heart_rate": 84.0,
+          "hrv": 45.0,
+          "spo2": 95.1,
+          "skin_temp": 36.2,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-042",
+          "date": "",
+          "recovery_score": 43,
+          "resting_heart_rate": 83.0,
+          "hrv": 42.0,
+          "spo2": 95.0,
+          "skin_temp": 36.0,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-043",
+          "date": "",
+          "recovery_score": 48,
+          "resting_heart_rate": 83.0,
+          "hrv": 26.1,
+          "spo2": 95.0,
+          "skin_temp": 36.2,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-044",
+          "date": "",
+          "recovery_score": 55,
+          "resting_heart_rate": 82.0,
+          "hrv": 40.2,
+          "spo2": 95.0,
+          "skin_temp": 36.2,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-045",
+          "date": "",
+          "recovery_score": 59,
+          "resting_heart_rate": 76.0,
+          "hrv": 37.6,
+          "spo2": 95.0,
+          "skin_temp": 36.6,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-046",
+          "date": "",
+          "recovery_score": 62,
+          "resting_heart_rate": 87.0,
+          "hrv": 46.7,
+          "spo2": 95.0,
+          "skin_temp": 36.1,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-047",
+          "date": "",
+          "recovery_score": 61,
+          "resting_heart_rate": 81.0,
+          "hrv": 58.3,
+          "spo2": 95.0,
+          "skin_temp": 36.2,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-048",
+          "date": "",
+          "recovery_score": 51,
+          "resting_heart_rate": 87.0,
+          "hrv": 49.0,
+          "spo2": 95.0,
+          "skin_temp": 36.5,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-049",
+          "date": "",
+          "recovery_score": 62,
+          "resting_heart_rate": 90.0,
+          "hrv": 58.1,
+          "spo2": 95.0,
+          "skin_temp": 35.7,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-050",
+          "date": "",
+          "recovery_score": 60,
+          "resting_heart_rate": 79.0,
+          "hrv": 51.9,
+          "spo2": 95.0,
+          "skin_temp": 36.3,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-051",
+          "date": "",
+          "recovery_score": 51,
+          "resting_heart_rate": 85.0,
+          "hrv": 47.2,
+          "spo2": 95.0,
+          "skin_temp": 36.1,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-052",
+          "date": "",
+          "recovery_score": 62,
+          "resting_heart_rate": 82.0,
+          "hrv": 51.2,
+          "spo2": 95.5,
+          "skin_temp": 36.5,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-053",
+          "date": "",
+          "recovery_score": 55,
+          "resting_heart_rate": 78.0,
+          "hrv": 46.7,
+          "spo2": 95.0,
+          "skin_temp": 35.9,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-054",
+          "date": "",
+          "recovery_score": 60,
+          "resting_heart_rate": 80.0,
+          "hrv": 40.3,
+          "spo2": 95.0,
+          "skin_temp": 36.0,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-055",
+          "date": "",
+          "recovery_score": 52,
+          "resting_heart_rate": 88.0,
+          "hrv": 49.6,
+          "spo2": 95.0,
+          "skin_temp": 36.2,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-056",
+          "date": "",
+          "recovery_score": 51,
+          "resting_heart_rate": 81.0,
+          "hrv": 52.7,
+          "spo2": 95.0,
+          "skin_temp": 36.6,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-057",
+          "date": "",
+          "recovery_score": 61,
+          "resting_heart_rate": 81.0,
+          "hrv": 36.2,
+          "spo2": 95.0,
+          "skin_temp": 36.0,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-058",
+          "date": "",
+          "recovery_score": 56,
+          "resting_heart_rate": 84.0,
+          "hrv": 40.6,
+          "spo2": 95.4,
+          "skin_temp": 35.9,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-059",
+          "date": "",
+          "recovery_score": 63,
+          "resting_heart_rate": 86.0,
+          "hrv": 43.4,
+          "spo2": 95.5,
+          "skin_temp": 35.6,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-060",
+          "date": "",
+          "recovery_score": 53,
+          "resting_heart_rate": 77.0,
+          "hrv": 43.5,
+          "spo2": 95.2,
+          "skin_temp": 36.5,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-061",
+          "date": "",
+          "recovery_score": 57,
+          "resting_heart_rate": 75.0,
+          "hrv": 56.8,
+          "spo2": 95.0,
+          "skin_temp": 36.0,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-062",
+          "date": "",
+          "recovery_score": 53,
+          "resting_heart_rate": 87.0,
+          "hrv": 57.4,
+          "spo2": 95.0,
+          "skin_temp": 36.3,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-063",
+          "date": "",
+          "recovery_score": 60,
+          "resting_heart_rate": 82.0,
+          "hrv": 33.0,
+          "spo2": 95.0,
+          "skin_temp": 36.3,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-064",
+          "date": "",
+          "recovery_score": 59,
+          "resting_heart_rate": 86.0,
+          "hrv": 35.4,
+          "spo2": 95.0,
+          "skin_temp": 36.4,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-065",
+          "date": "",
+          "recovery_score": 54,
+          "resting_heart_rate": 83.0,
+          "hrv": 53.0,
+          "spo2": 95.0,
+          "skin_temp": 36.2,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-066",
+          "date": "",
+          "recovery_score": 51,
+          "resting_heart_rate": 86.0,
+          "hrv": 34.8,
+          "spo2": 95.0,
+          "skin_temp": 36.3,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-067",
+          "date": "",
+          "recovery_score": 61,
+          "resting_heart_rate": 86.0,
+          "hrv": 54.6,
+          "spo2": 95.0,
+          "skin_temp": 36.4,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-068",
+          "date": "",
+          "recovery_score": 62,
+          "resting_heart_rate": 83.0,
+          "hrv": 53.3,
+          "spo2": 95.0,
+          "skin_temp": 36.5,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-069",
+          "date": "",
+          "recovery_score": 48,
+          "resting_heart_rate": 79.0,
+          "hrv": 46.5,
+          "spo2": 95.0,
+          "skin_temp": 35.8,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-070",
+          "date": "",
+          "recovery_score": 47,
+          "resting_heart_rate": 85.0,
+          "hrv": 45.1,
+          "spo2": 95.0,
+          "skin_temp": 35.9,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-071",
+          "date": "",
+          "recovery_score": 52,
+          "resting_heart_rate": 86.0,
+          "hrv": 46.0,
+          "spo2": 95.5,
+          "skin_temp": 36.5,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-072",
+          "date": "",
+          "recovery_score": 47,
+          "resting_heart_rate": 92.0,
+          "hrv": 22.2,
+          "spo2": 95.0,
+          "skin_temp": 35.7,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-073",
+          "date": "",
+          "recovery_score": 61,
+          "resting_heart_rate": 79.0,
+          "hrv": 41.7,
+          "spo2": 95.3,
+          "skin_temp": 35.8,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-074",
+          "date": "",
+          "recovery_score": 57,
+          "resting_heart_rate": 84.0,
+          "hrv": 40.2,
+          "spo2": 95.0,
+          "skin_temp": 35.9,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-075",
+          "date": "",
+          "recovery_score": 50,
+          "resting_heart_rate": 89.0,
+          "hrv": 53.6,
+          "spo2": 95.0,
+          "skin_temp": 35.9,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-076",
+          "date": "",
+          "recovery_score": 61,
+          "resting_heart_rate": 77.0,
+          "hrv": 45.6,
+          "spo2": 95.0,
+          "skin_temp": 35.9,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-077",
+          "date": "",
+          "recovery_score": 47,
+          "resting_heart_rate": 91.0,
+          "hrv": 39.1,
+          "spo2": 95.0,
+          "skin_temp": 36.1,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-078",
+          "date": "",
+          "recovery_score": 53,
+          "resting_heart_rate": 77.0,
+          "hrv": 35.4,
+          "spo2": 95.4,
+          "skin_temp": 35.5,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-079",
+          "date": "",
+          "recovery_score": 55,
+          "resting_heart_rate": 88.0,
+          "hrv": 49.2,
+          "spo2": 95.0,
+          "skin_temp": 36.4,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-080",
+          "date": "",
+          "recovery_score": 51,
+          "resting_heart_rate": 89.0,
+          "hrv": 55.7,
+          "spo2": 95.0,
+          "skin_temp": 36.0,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-081",
+          "date": "",
+          "recovery_score": 47,
+          "resting_heart_rate": 83.0,
+          "hrv": 22.0,
+          "spo2": 95.0,
+          "skin_temp": 35.6,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-082",
+          "date": "",
+          "recovery_score": 61,
+          "resting_heart_rate": 79.0,
+          "hrv": 39.4,
+          "spo2": 95.0,
+          "skin_temp": 36.2,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-083",
+          "date": "",
+          "recovery_score": 50,
+          "resting_heart_rate": 78.0,
+          "hrv": 58.0,
+          "spo2": 95.0,
+          "skin_temp": 36.0,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-084",
+          "date": "",
+          "recovery_score": 62,
+          "resting_heart_rate": 85.0,
+          "hrv": 48.9,
+          "spo2": 95.1,
+          "skin_temp": 36.3,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-085",
+          "date": "",
+          "recovery_score": 67,
+          "resting_heart_rate": 88.0,
+          "hrv": 30.8,
+          "spo2": 95.0,
+          "skin_temp": 36.6,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-086",
+          "date": "",
+          "recovery_score": 61,
+          "resting_heart_rate": 81.0,
+          "hrv": 43.9,
+          "spo2": 95.0,
+          "skin_temp": 35.8,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-087",
+          "date": "",
+          "recovery_score": 58,
+          "resting_heart_rate": 79.0,
+          "hrv": 42.6,
+          "spo2": 95.0,
+          "skin_temp": 36.1,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-088",
+          "date": "",
+          "recovery_score": 51,
+          "resting_heart_rate": 80.0,
+          "hrv": 51.7,
+          "spo2": 95.0,
+          "skin_temp": 36.4,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-089",
+          "date": "",
+          "recovery_score": 47,
+          "resting_heart_rate": 80.0,
+          "hrv": 34.6,
+          "spo2": 95.5,
+          "skin_temp": 35.6,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-090",
+          "date": "",
+          "recovery_score": 61,
+          "resting_heart_rate": 87.0,
+          "hrv": 52.3,
+          "spo2": 95.0,
+          "skin_temp": 36.2,
+          "state": "green"
+        },
+        {
+          "id": "CYC-P027-091",
+          "date": "",
+          "recovery_score": 51,
+          "resting_heart_rate": 83.0,
+          "hrv": 54.9,
+          "spo2": 95.5,
+          "skin_temp": 35.8,
+          "state": "green"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "name": "Sleep",
+      "item_count": 91,
+      "items": [
+        {
+          "id": "",
+          "date": "2026-03-04",
+          "start_time": "2026-03-04T22:40:00Z",
+          "end_time": "2026-03-05T05:54:17Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.7
+        },
+        {
+          "id": "",
+          "date": "2026-03-03",
+          "start_time": "2026-03-03T23:31:00Z",
+          "end_time": "2026-03-04T05:24:15Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.7
+        },
+        {
+          "id": "",
+          "date": "2026-03-02",
+          "start_time": "2026-03-02T23:44:00Z",
+          "end_time": "2026-03-03T06:31:01Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.2
+        },
+        {
+          "id": "",
+          "date": "2026-03-01",
+          "start_time": "2026-03-01T22:15:00Z",
+          "end_time": "2026-03-02T03:12:54Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.6
+        },
+        {
+          "id": "",
+          "date": "2026-02-28",
+          "start_time": "2026-02-28T23:38:00Z",
+          "end_time": "2026-03-01T06:31:53Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.3
+        },
+        {
+          "id": "",
+          "date": "2026-02-27",
+          "start_time": "2026-02-27T23:40:00Z",
+          "end_time": "2026-02-28T06:41:09Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.4
+        },
+        {
+          "id": "",
+          "date": "2026-02-26",
+          "start_time": "2026-02-26T22:25:00Z",
+          "end_time": "2026-02-27T05:45:05Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.2
+        },
+        {
+          "id": "",
+          "date": "2026-02-25",
+          "start_time": "2026-02-25T23:45:00Z",
+          "end_time": "2026-02-26T06:35:40Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.2
+        },
+        {
+          "id": "",
+          "date": "2026-02-24",
+          "start_time": "2026-02-24T23:44:00Z",
+          "end_time": "2026-02-25T06:39:31Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.3
+        },
+        {
+          "id": "",
+          "date": "2026-02-23",
+          "start_time": "2026-02-23T23:19:00Z",
+          "end_time": "2026-02-24T06:27:19Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.5
+        },
+        {
+          "id": "",
+          "date": "2026-02-22",
+          "start_time": "2026-02-22T22:16:00Z",
+          "end_time": "2026-02-23T03:01:42Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.0
+        },
+        {
+          "id": "",
+          "date": "2026-02-21",
+          "start_time": "2026-02-21T23:20:00Z",
+          "end_time": "2026-02-22T06:08:54Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.1
+        },
+        {
+          "id": "",
+          "date": "2026-02-20",
+          "start_time": "2026-02-20T23:39:00Z",
+          "end_time": "2026-02-21T06:38:55Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.6
+        },
+        {
+          "id": "",
+          "date": "2026-02-19",
+          "start_time": "2026-02-19T23:24:00Z",
+          "end_time": "2026-02-20T05:32:10Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.0
+        },
+        {
+          "id": "",
+          "date": "2026-02-18",
+          "start_time": "2026-02-18T23:08:00Z",
+          "end_time": "2026-02-19T05:25:40Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.2
+        },
+        {
+          "id": "",
+          "date": "2026-02-17",
+          "start_time": "2026-02-17T22:15:00Z",
+          "end_time": "2026-02-18T03:19:29Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.7
+        },
+        {
+          "id": "",
+          "date": "2026-02-16",
+          "start_time": "2026-02-16T22:11:00Z",
+          "end_time": "2026-02-17T04:57:41Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.6
+        },
+        {
+          "id": "",
+          "date": "2026-02-15",
+          "start_time": "2026-02-15T23:37:00Z",
+          "end_time": "2026-02-16T04:51:54Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.8
+        },
+        {
+          "id": "",
+          "date": "2026-02-14",
+          "start_time": "2026-02-14T23:34:00Z",
+          "end_time": "2026-02-15T06:29:05Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.8
+        },
+        {
+          "id": "",
+          "date": "2026-02-13",
+          "start_time": "2026-02-13T23:11:00Z",
+          "end_time": "2026-02-14T06:03:21Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.3
+        },
+        {
+          "id": "",
+          "date": "2026-02-12",
+          "start_time": "2026-02-12T22:19:00Z",
+          "end_time": "2026-02-13T05:14:26Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.3
+        },
+        {
+          "id": "",
+          "date": "2026-02-11",
+          "start_time": "2026-02-11T23:43:00Z",
+          "end_time": "2026-02-12T04:49:34Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.3
+        },
+        {
+          "id": "",
+          "date": "2026-02-10",
+          "start_time": "2026-02-10T23:35:00Z",
+          "end_time": "2026-02-11T05:45:07Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.6
+        },
+        {
+          "id": "",
+          "date": "2026-02-09",
+          "start_time": "2026-02-09T23:30:00Z",
+          "end_time": "2026-02-10T04:27:38Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.3
+        },
+        {
+          "id": "",
+          "date": "2026-02-08",
+          "start_time": "2026-02-08T23:11:00Z",
+          "end_time": "2026-02-09T03:58:14Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.8
+        },
+        {
+          "id": "",
+          "date": "2026-02-07",
+          "start_time": "2026-02-07T23:06:00Z",
+          "end_time": "2026-02-08T06:21:55Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.3
+        },
+        {
+          "id": "",
+          "date": "2026-02-06",
+          "start_time": "2026-02-06T23:34:00Z",
+          "end_time": "2026-02-07T06:34:15Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.4
+        },
+        {
+          "id": "",
+          "date": "2026-02-05",
+          "start_time": "2026-02-05T23:18:00Z",
+          "end_time": "2026-02-06T06:17:34Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.7
+        },
+        {
+          "id": "",
+          "date": "2026-02-04",
+          "start_time": "2026-02-04T22:20:00Z",
+          "end_time": "2026-02-05T04:09:51Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.7
+        },
+        {
+          "id": "",
+          "date": "2026-02-03",
+          "start_time": "2026-02-03T23:28:00Z",
+          "end_time": "2026-02-04T06:30:05Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.9
+        },
+        {
+          "id": "",
+          "date": "2026-02-02",
+          "start_time": "2026-02-02T22:26:00Z",
+          "end_time": "2026-02-03T05:26:57Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.6
+        },
+        {
+          "id": "",
+          "date": "2026-02-01",
+          "start_time": "2026-02-01T22:32:00Z",
+          "end_time": "2026-02-02T05:43:31Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.6
+        },
+        {
+          "id": "",
+          "date": "2026-01-31",
+          "start_time": "2026-01-31T23:38:00Z",
+          "end_time": "2026-02-01T06:03:41Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.6
+        },
+        {
+          "id": "",
+          "date": "2026-01-30",
+          "start_time": "2026-01-30T23:14:00Z",
+          "end_time": "2026-01-31T06:21:48Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.5
+        },
+        {
+          "id": "",
+          "date": "2026-01-29",
+          "start_time": "2026-01-29T23:40:00Z",
+          "end_time": "2026-01-30T04:46:04Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.2
+        },
+        {
+          "id": "",
+          "date": "2026-01-28",
+          "start_time": "2026-01-28T23:41:00Z",
+          "end_time": "2026-01-29T06:23:51Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.5
+        },
+        {
+          "id": "",
+          "date": "2026-01-27",
+          "start_time": "2026-01-27T23:02:00Z",
+          "end_time": "2026-01-28T04:54:44Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.1
+        },
+        {
+          "id": "",
+          "date": "2026-01-26",
+          "start_time": "2026-01-26T23:06:00Z",
+          "end_time": "2026-01-27T06:07:19Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.5
+        },
+        {
+          "id": "",
+          "date": "2026-01-25",
+          "start_time": "2026-01-25T22:23:00Z",
+          "end_time": "2026-01-26T05:06:23Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.0
+        },
+        {
+          "id": "",
+          "date": "2026-01-24",
+          "start_time": "2026-01-24T23:09:00Z",
+          "end_time": "2026-01-25T06:02:41Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.6
+        },
+        {
+          "id": "",
+          "date": "2026-01-23",
+          "start_time": "2026-01-23T23:17:00Z",
+          "end_time": "2026-01-24T06:25:01Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.9
+        },
+        {
+          "id": "",
+          "date": "2026-01-22",
+          "start_time": "2026-01-22T23:04:00Z",
+          "end_time": "2026-01-23T04:35:23Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.3
+        },
+        {
+          "id": "",
+          "date": "2026-01-21",
+          "start_time": "2026-01-21T23:27:00Z",
+          "end_time": "2026-01-22T04:40:23Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.9
+        },
+        {
+          "id": "",
+          "date": "2026-01-20",
+          "start_time": "2026-01-20T22:44:00Z",
+          "end_time": "2026-01-21T05:52:19Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.0
+        },
+        {
+          "id": "",
+          "date": "2026-01-19",
+          "start_time": "2026-01-19T22:22:00Z",
+          "end_time": "2026-01-20T05:17:10Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.2
+        },
+        {
+          "id": "",
+          "date": "2026-01-18",
+          "start_time": "2026-01-18T23:17:00Z",
+          "end_time": "2026-01-19T06:02:54Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.6
+        },
+        {
+          "id": "",
+          "date": "2026-01-17",
+          "start_time": "2026-01-17T23:20:00Z",
+          "end_time": "2026-01-18T05:53:12Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.7
+        },
+        {
+          "id": "",
+          "date": "2026-01-16",
+          "start_time": "2026-01-16T23:00:00Z",
+          "end_time": "2026-01-17T05:18:29Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.9
+        },
+        {
+          "id": "",
+          "date": "2026-01-15",
+          "start_time": "2026-01-15T22:23:00Z",
+          "end_time": "2026-01-16T05:18:47Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.8
+        },
+        {
+          "id": "",
+          "date": "2026-01-14",
+          "start_time": "2026-01-14T22:15:00Z",
+          "end_time": "2026-01-15T04:59:16Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.8
+        },
+        {
+          "id": "",
+          "date": "2026-01-13",
+          "start_time": "2026-01-13T22:39:00Z",
+          "end_time": "2026-01-14T05:20:21Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.9
+        },
+        {
+          "id": "",
+          "date": "2026-01-12",
+          "start_time": "2026-01-12T22:26:00Z",
+          "end_time": "2026-01-13T03:37:56Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.4
+        },
+        {
+          "id": "",
+          "date": "2026-01-11",
+          "start_time": "2026-01-11T23:16:00Z",
+          "end_time": "2026-01-12T04:49:49Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.8
+        },
+        {
+          "id": "",
+          "date": "2026-01-10",
+          "start_time": "2026-01-10T23:22:00Z",
+          "end_time": "2026-01-11T06:01:16Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.5
+        },
+        {
+          "id": "",
+          "date": "2026-01-09",
+          "start_time": "2026-01-09T23:07:00Z",
+          "end_time": "2026-01-10T06:15:30Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.6
+        },
+        {
+          "id": "",
+          "date": "2026-01-08",
+          "start_time": "2026-01-08T23:39:00Z",
+          "end_time": "2026-01-09T05:36:16Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.3
+        },
+        {
+          "id": "",
+          "date": "2026-01-07",
+          "start_time": "2026-01-07T23:23:00Z",
+          "end_time": "2026-01-08T06:13:18Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.7
+        },
+        {
+          "id": "",
+          "date": "2026-01-06",
+          "start_time": "2026-01-06T23:32:00Z",
+          "end_time": "2026-01-07T04:43:34Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.6
+        },
+        {
+          "id": "",
+          "date": "2026-01-05",
+          "start_time": "2026-01-05T23:21:00Z",
+          "end_time": "2026-01-06T04:11:55Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.2
+        },
+        {
+          "id": "",
+          "date": "2026-01-04",
+          "start_time": "2026-01-04T23:39:00Z",
+          "end_time": "2026-01-05T06:40:43Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.2
+        },
+        {
+          "id": "",
+          "date": "2026-01-03",
+          "start_time": "2026-01-03T22:17:00Z",
+          "end_time": "2026-01-04T05:37:45Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.6
+        },
+        {
+          "id": "",
+          "date": "2026-01-02",
+          "start_time": "2026-01-02T22:07:00Z",
+          "end_time": "2026-01-03T04:51:32Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.3
+        },
+        {
+          "id": "",
+          "date": "2026-01-01",
+          "start_time": "2026-01-01T22:10:00Z",
+          "end_time": "2026-01-02T05:01:35Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.8
+        },
+        {
+          "id": "",
+          "date": "2025-12-31",
+          "start_time": "2025-12-31T23:30:00Z",
+          "end_time": "2026-01-01T05:33:39Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.3
+        },
+        {
+          "id": "",
+          "date": "2025-12-30",
+          "start_time": "2025-12-30T23:27:00Z",
+          "end_time": "2025-12-31T04:36:17Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.3
+        },
+        {
+          "id": "",
+          "date": "2025-12-29",
+          "start_time": "2025-12-29T23:09:00Z",
+          "end_time": "2025-12-30T06:05:44Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.5
+        },
+        {
+          "id": "",
+          "date": "2025-12-28",
+          "start_time": "2025-12-28T23:14:00Z",
+          "end_time": "2025-12-29T06:22:15Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.6
+        },
+        {
+          "id": "",
+          "date": "2025-12-27",
+          "start_time": "2025-12-27T22:26:00Z",
+          "end_time": "2025-12-28T05:36:57Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.6
+        },
+        {
+          "id": "",
+          "date": "2025-12-26",
+          "start_time": "2025-12-26T23:28:00Z",
+          "end_time": "2025-12-27T06:39:02Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.1
+        },
+        {
+          "id": "",
+          "date": "2025-12-25",
+          "start_time": "2025-12-25T23:41:00Z",
+          "end_time": "2025-12-26T04:41:07Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.4
+        },
+        {
+          "id": "",
+          "date": "2025-12-24",
+          "start_time": "2025-12-24T23:36:00Z",
+          "end_time": "2025-12-25T04:43:23Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.9
+        },
+        {
+          "id": "",
+          "date": "2025-12-23",
+          "start_time": "2025-12-23T23:31:00Z",
+          "end_time": "2025-12-24T06:41:37Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.6
+        },
+        {
+          "id": "",
+          "date": "2025-12-22",
+          "start_time": "2025-12-22T22:03:00Z",
+          "end_time": "2025-12-23T04:40:34Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.2
+        },
+        {
+          "id": "",
+          "date": "2025-12-21",
+          "start_time": "2025-12-21T22:38:00Z",
+          "end_time": "2025-12-22T04:20:50Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.1
+        },
+        {
+          "id": "",
+          "date": "2025-12-20",
+          "start_time": "2025-12-20T23:24:00Z",
+          "end_time": "2025-12-21T06:21:20Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.6
+        },
+        {
+          "id": "",
+          "date": "2025-12-19",
+          "start_time": "2025-12-19T23:20:00Z",
+          "end_time": "2025-12-20T06:04:34Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.6
+        },
+        {
+          "id": "",
+          "date": "2025-12-18",
+          "start_time": "2025-12-18T22:41:00Z",
+          "end_time": "2025-12-19T05:05:11Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.2
+        },
+        {
+          "id": "",
+          "date": "2025-12-17",
+          "start_time": "2025-12-17T23:12:00Z",
+          "end_time": "2025-12-18T05:00:38Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.8
+        },
+        {
+          "id": "",
+          "date": "2025-12-16",
+          "start_time": "2025-12-16T23:37:00Z",
+          "end_time": "2025-12-17T06:41:16Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.6
+        },
+        {
+          "id": "",
+          "date": "2025-12-15",
+          "start_time": "2025-12-15T23:45:00Z",
+          "end_time": "2025-12-16T06:36:13Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.3
+        },
+        {
+          "id": "",
+          "date": "2025-12-14",
+          "start_time": "2025-12-14T23:30:00Z",
+          "end_time": "2025-12-15T06:14:03Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.0
+        },
+        {
+          "id": "",
+          "date": "2025-12-13",
+          "start_time": "2025-12-13T22:16:00Z",
+          "end_time": "2025-12-14T04:57:09Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.7
+        },
+        {
+          "id": "",
+          "date": "2025-12-12",
+          "start_time": "2025-12-12T23:06:00Z",
+          "end_time": "2025-12-13T05:23:42Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.9
+        },
+        {
+          "id": "",
+          "date": "2025-12-11",
+          "start_time": "2025-12-11T22:21:00Z",
+          "end_time": "2025-12-12T05:03:56Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.4
+        },
+        {
+          "id": "",
+          "date": "2025-12-10",
+          "start_time": "2025-12-10T23:18:00Z",
+          "end_time": "2025-12-11T05:22:51Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.2
+        },
+        {
+          "id": "",
+          "date": "2025-12-09",
+          "start_time": "2025-12-09T23:28:00Z",
+          "end_time": "2025-12-10T04:31:24Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 13.8
+        },
+        {
+          "id": "",
+          "date": "2025-12-08",
+          "start_time": "2025-12-08T23:07:00Z",
+          "end_time": "2025-12-09T05:24:26Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.9
+        },
+        {
+          "id": "",
+          "date": "2025-12-07",
+          "start_time": "2025-12-07T23:10:00Z",
+          "end_time": "2025-12-08T05:27:01Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.4
+        },
+        {
+          "id": "",
+          "date": "2025-12-06",
+          "start_time": "2025-12-06T23:11:00Z",
+          "end_time": "2025-12-07T06:01:19Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.3
+        },
+        {
+          "id": "",
+          "date": "2025-12-05",
+          "start_time": "2025-12-05T22:24:00Z",
+          "end_time": "2025-12-06T05:20:47Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 14.6
+        },
+        {
+          "id": "",
+          "date": "2025-12-04",
+          "start_time": "2025-12-04T22:31:00Z",
+          "end_time": "2025-12-05T04:05:59Z",
+          "is_nap": false,
+          "score_total": 0,
+          "efficiency": 0.0,
+          "respiratory_rate": 15.6
+        }
+      ]
+    },
+    {
+      "id": "workouts",
+      "name": "Workouts",
+      "item_count": 25,
+      "items": [
+        {
+          "id": "",
+          "date": "2026-03-05",
+          "start_time": "2026-03-05T18:13:00Z",
+          "end_time": "2026-03-05T18:36:00Z",
+          "sport_name": "Cycling",
+          "strain": 6.3,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-03-04",
+          "start_time": "2026-03-04T07:19:00Z",
+          "end_time": "2026-03-04T08:08:00Z",
+          "sport_name": "Walking",
+          "strain": 10.0,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-03-04",
+          "start_time": "2026-03-04T07:16:00Z",
+          "end_time": "2026-03-04T07:57:00Z",
+          "sport_name": "Cycling",
+          "strain": 6.5,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-03-03",
+          "start_time": "2026-03-03T07:20:00Z",
+          "end_time": "2026-03-03T07:53:00Z",
+          "sport_name": "Cycling",
+          "strain": 4.7,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-03-03",
+          "start_time": "2026-03-03T05:27:00Z",
+          "end_time": "2026-03-03T05:58:00Z",
+          "sport_name": "Walking",
+          "strain": 9.7,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-03-01",
+          "start_time": "2026-03-01T16:16:00Z",
+          "end_time": "2026-03-01T16:44:00Z",
+          "sport_name": "Cycling",
+          "strain": 6.0,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-28",
+          "start_time": "2026-02-28T19:25:00Z",
+          "end_time": "2026-02-28T22:16:00Z",
+          "sport_name": "Golf",
+          "strain": 13.4,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-28",
+          "start_time": "2026-02-28T09:27:00Z",
+          "end_time": "2026-02-28T09:54:00Z",
+          "sport_name": "Walking",
+          "strain": 8.4,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-27",
+          "start_time": "2026-02-27T10:14:00Z",
+          "end_time": "2026-02-27T13:29:00Z",
+          "sport_name": "Golf",
+          "strain": 14.4,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-27",
+          "start_time": "2026-02-27T09:09:00Z",
+          "end_time": "2026-02-27T09:56:00Z",
+          "sport_name": "Walking",
+          "strain": 8.6,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-26",
+          "start_time": "2026-02-26T19:18:00Z",
+          "end_time": "2026-02-26T19:59:00Z",
+          "sport_name": "Strength Training",
+          "strain": 6.4,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-24",
+          "start_time": "2026-02-24T07:05:00Z",
+          "end_time": "2026-02-24T07:55:00Z",
+          "sport_name": "Walking",
+          "strain": 8.8,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-23",
+          "start_time": "2026-02-23T08:10:00Z",
+          "end_time": "2026-02-23T08:49:00Z",
+          "sport_name": "Walking",
+          "strain": 8.9,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-23",
+          "start_time": "2026-02-23T06:17:00Z",
+          "end_time": "2026-02-23T07:01:00Z",
+          "sport_name": "Walking",
+          "strain": 10.5,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-22",
+          "start_time": "2026-02-22T11:25:00Z",
+          "end_time": "2026-02-22T11:46:00Z",
+          "sport_name": "Strength Training",
+          "strain": 6.0,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-21",
+          "start_time": "2026-02-21T19:15:00Z",
+          "end_time": "2026-02-21T22:10:00Z",
+          "sport_name": "Golf",
+          "strain": 14.5,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-21",
+          "start_time": "2026-02-21T10:21:00Z",
+          "end_time": "2026-02-21T10:52:00Z",
+          "sport_name": "Strength Training",
+          "strain": 5.4,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-21",
+          "start_time": "2026-02-21T06:28:00Z",
+          "end_time": "2026-02-21T06:59:00Z",
+          "sport_name": "Walking",
+          "strain": 8.1,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-21",
+          "start_time": "2026-02-21T05:26:00Z",
+          "end_time": "2026-02-21T06:14:00Z",
+          "sport_name": "Walking",
+          "strain": 9.9,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-18",
+          "start_time": "2026-02-18T18:16:00Z",
+          "end_time": "2026-02-18T18:44:00Z",
+          "sport_name": "Cycling",
+          "strain": 6.5,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-18",
+          "start_time": "2026-02-18T09:23:00Z",
+          "end_time": "2026-02-18T10:11:00Z",
+          "sport_name": "Walking",
+          "strain": 10.3,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-18",
+          "start_time": "2026-02-18T05:30:00Z",
+          "end_time": "2026-02-18T06:07:00Z",
+          "sport_name": "Walking",
+          "strain": 10.1,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-17",
+          "start_time": "2026-02-17T18:29:00Z",
+          "end_time": "2026-02-17T19:12:00Z",
+          "sport_name": "Cycling",
+          "strain": 6.6,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-16",
+          "start_time": "2026-02-16T06:29:00Z",
+          "end_time": "2026-02-16T07:07:00Z",
+          "sport_name": "Cycling",
+          "strain": 6.3,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        },
+        {
+          "id": "",
+          "date": "2026-02-14",
+          "start_time": "2026-02-14T07:00:00Z",
+          "end_time": "2026-02-14T07:36:00Z",
+          "sport_name": "Walking",
+          "strain": 8.6,
+          "average_heart_rate": 0,
+          "max_heart_rate": 0,
+          "kilojoules": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "persona_id": "persona_014",
+  "store_id": "movie_theater",
+  "store_name": "Movie Theater",
+  "transaction_type": "bookings",
+  "transaction_label": "bookings",
+  "has_cost": true,
+  "summary": {
+    "total_count": 4,
+    "total_spent": 217.9,
+    "first_date": "2025-11-14",
+    "last_date": "2026-02-22"
+  },
+  "items": [
+    {
+      "order_id": "BK00000014",
+      "display_name": "Kingdom of the Planet of the Apes",
+      "description": "3 seats",
+      "status": "confirmed",
+      "total": 59.97,
+      "item_count": 3,
+      "created_at": "2026-02-22T19:21:30"
+    },
+    {
+      "order_id": "BK00000013",
+      "display_name": "Ghostbusters: Frozen Empire",
+      "description": "1 seat",
+      "status": "confirmed",
+      "total": 25.99,
+      "item_count": 1,
+      "created_at": "2026-02-13T10:45:31"
+    },
+    {
+      "order_id": "BK00000015",
+      "display_name": "A Quiet Place: Day One",
+      "description": "3 seats",
+      "status": "confirmed",
+      "total": 53.97,
+      "item_count": 3,
+      "created_at": "2025-12-02T03:55:30"
+    },
+    {
+      "order_id": "BK00000016",
+      "display_name": "Imaginary",
+      "description": "3 seats",
+      "status": "confirmed",
+      "total": 77.97,
+      "item_count": 3,
+      "created_at": "2025-11-14T02:28:08"
+    }
+  ],
+  "categories": [
+    {
+      "id": "bookings",
+      "name": "Bookings",
+      "type": "bookings",
+      "label": "bookings",
+      "has_cost": true,
+      "summary": {
+        "total_count": 4,
+        "total_spent": 217.9,
+        "first_date": "2025-11-14",
+        "last_date": "2026-02-22"
+      },
+      "items": [
+        {
+          "order_id": "BK00000014",
+          "display_name": "Kingdom of the Planet of the Apes",
+          "description": "3 seats",
+          "status": "confirmed",
+          "total": 59.97,
+          "item_count": 3,
+          "created_at": "2026-02-22T19:21:30"
+        },
+        {
+          "order_id": "BK00000013",
+          "display_name": "Ghostbusters: Frozen Empire",
+          "description": "1 seat",
+          "status": "confirmed",
+          "total": 25.99,
+          "item_count": 1,
+          "created_at": "2026-02-13T10:45:31"
+        },
+        {
+          "order_id": "BK00000015",
+          "display_name": "A Quiet Place: Day One",
+          "description": "3 seats",
+          "status": "confirmed",
+          "total": 53.97,
+          "item_count": 3,
+          "created_at": "2025-12-02T03:55:30"
+        },
+        {
+          "order_id": "BK00000016",
+          "display_name": "Imaginary",
+          "description": "3 seats",
+          "status": "confirmed",
+          "total": 77.97,
+          "item_count": 3,
+          "created_at": "2025-11-14T02:28:08"
+        }
+      ]
+    }
+  ]
+}

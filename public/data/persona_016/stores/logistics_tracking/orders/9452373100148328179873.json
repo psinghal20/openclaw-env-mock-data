@@ -1,0 +1,47 @@
+{
+  "order_id": "9452373100148328179873",
+  "persona_id": "persona_016",
+  "store_id": "logistics_tracking",
+  "tracking_number": "9452373100148328179873",
+  "carrier": "USPS",
+  "status": "Delivered",
+  "origin": "Indianapolis, IN",
+  "destination": "222 Tech Campus Way, Austin, TX 78701",
+  "estimated_delivery": "2025-11-14T20:04:23",
+  "actual_delivery": "2025-11-14T20:04:23",
+  "created_at": "2025-11-10T20:04:23",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Indianapolis, IN",
+      "timestamp": "2025-11-10T20:04:23"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Indianapolis, IN",
+      "timestamp": "2025-11-11T20:04:23"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Phoenix, AZ",
+      "location": "Phoenix, AZ",
+      "timestamp": "2025-11-13T20:04:23"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2025-11-14T08:22:23"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2025-11-14T20:04:23"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

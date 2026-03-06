@@ -1,0 +1,22 @@
+{
+  "order_id": "SPH000015",
+  "persona_id": "persona_022",
+  "store_id": "sephora",
+  "status": "delivered",
+  "created_at": "2026-02-28T06:43:33",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "SPH0494",
+      "name": "Rich Cream",
+      "category": "Skincare",
+      "quantity": 1,
+      "price": 38.7,
+      "subtotal": 38.7
+    }
+  ],
+  "total": 38.7,
+  "currency": "USD"
+}

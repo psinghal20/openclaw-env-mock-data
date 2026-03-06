@@ -1,0 +1,22 @@
+{
+  "order_id": "SPH000005",
+  "persona_id": "persona_010",
+  "store_id": "sephora",
+  "status": "delivered",
+  "created_at": "2026-02-08T21:53:38",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "SPH0370",
+      "name": "Chemical Sunscreen",
+      "category": "Skincare",
+      "quantity": 1,
+      "price": 49.08,
+      "subtotal": 49.08
+    }
+  ],
+  "total": 49.08,
+  "currency": "USD"
+}

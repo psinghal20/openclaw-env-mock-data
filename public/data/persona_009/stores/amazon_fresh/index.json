@@ -1,0 +1,193 @@
+{
+  "persona_id": "persona_009",
+  "store_id": "amazon_fresh",
+  "store_name": "Amazon Fresh",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 10,
+    "total_spent": 574.67,
+    "first_date": "2025-11-21",
+    "last_date": "2026-02-23"
+  },
+  "items": [
+    {
+      "order_id": "AMF000022",
+      "status": "delivered",
+      "total": 49.95,
+      "item_count": 5,
+      "created_at": "2026-02-23T09:40:52",
+      "item_preview": "Farm Fresh Quinoa, Perdue Flap Meat, ..."
+    },
+    {
+      "order_id": "AMF000020",
+      "status": "delivered",
+      "total": 18.1,
+      "item_count": 3,
+      "created_at": "2026-02-22T14:13:07",
+      "item_preview": "Fresh Farms Swiss Cheese, Country Best Organic Apple Juice, ..."
+    },
+    {
+      "order_id": "AMF000017",
+      "status": "delivered",
+      "total": 41.13,
+      "item_count": 3,
+      "created_at": "2026-02-16T09:18:45",
+      "item_preview": "Tyson Lobster Meat, Fresh Farms Ginger, ..."
+    },
+    {
+      "order_id": "AMF000023",
+      "status": "delivered",
+      "total": 45.87,
+      "item_count": 5,
+      "created_at": "2026-02-12T04:51:40",
+      "item_preview": "Fresh Farms Frozen Shrimp, Organic Valley Fresh Pineapple, ..."
+    },
+    {
+      "order_id": "AMF000026",
+      "status": "delivered",
+      "total": 84.88,
+      "item_count": 8,
+      "created_at": "2025-12-22T14:46:55",
+      "item_preview": "Market Fresh Deli Turkey, Market Fresh Kiwi, ..."
+    },
+    {
+      "order_id": "AMF000021",
+      "status": "delivered",
+      "total": 45.72,
+      "item_count": 3,
+      "created_at": "2025-12-17T16:20:08",
+      "item_preview": "Home Style Grape Juice, Udi's Keto Bread, ..."
+    },
+    {
+      "order_id": "AMF000024",
+      "status": "delivered",
+      "total": 92.35,
+      "item_count": 8,
+      "created_at": "2025-12-16T09:25:29",
+      "item_preview": "Pure & Simple Tuna Steak, Quality First Coconut Milk, ..."
+    },
+    {
+      "order_id": "AMF000019",
+      "status": "delivered",
+      "total": 51.06,
+      "item_count": 8,
+      "created_at": "2025-12-07T07:25:43",
+      "item_preview": "Sunrise Farms Cranberry Juice, Pure & Simple Organic Almond Milk, ..."
+    },
+    {
+      "order_id": "AMF000025",
+      "status": "delivered",
+      "total": 116.6,
+      "item_count": 5,
+      "created_at": "2025-11-22T16:33:58",
+      "item_preview": "Starbucks Cranberry Juice Bottle, So Delicious Oat Milk Original, ..."
+    },
+    {
+      "order_id": "AMF000018",
+      "status": "delivered",
+      "total": 29.01,
+      "item_count": 3,
+      "created_at": "2025-11-21T15:22:59",
+      "item_preview": "Organic Valley Fresh Pineapple, So Delicious Oat Milk Original, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 10,
+        "total_spent": 574.67,
+        "first_date": "2025-11-21",
+        "last_date": "2026-02-23"
+      },
+      "items": [
+        {
+          "order_id": "AMF000022",
+          "status": "delivered",
+          "total": 49.95,
+          "item_count": 5,
+          "created_at": "2026-02-23T09:40:52",
+          "item_preview": "Farm Fresh Quinoa, Perdue Flap Meat, ..."
+        },
+        {
+          "order_id": "AMF000020",
+          "status": "delivered",
+          "total": 18.1,
+          "item_count": 3,
+          "created_at": "2026-02-22T14:13:07",
+          "item_preview": "Fresh Farms Swiss Cheese, Country Best Organic Apple Juice, ..."
+        },
+        {
+          "order_id": "AMF000017",
+          "status": "delivered",
+          "total": 41.13,
+          "item_count": 3,
+          "created_at": "2026-02-16T09:18:45",
+          "item_preview": "Tyson Lobster Meat, Fresh Farms Ginger, ..."
+        },
+        {
+          "order_id": "AMF000023",
+          "status": "delivered",
+          "total": 45.87,
+          "item_count": 5,
+          "created_at": "2026-02-12T04:51:40",
+          "item_preview": "Fresh Farms Frozen Shrimp, Organic Valley Fresh Pineapple, ..."
+        },
+        {
+          "order_id": "AMF000026",
+          "status": "delivered",
+          "total": 84.88,
+          "item_count": 8,
+          "created_at": "2025-12-22T14:46:55",
+          "item_preview": "Market Fresh Deli Turkey, Market Fresh Kiwi, ..."
+        },
+        {
+          "order_id": "AMF000021",
+          "status": "delivered",
+          "total": 45.72,
+          "item_count": 3,
+          "created_at": "2025-12-17T16:20:08",
+          "item_preview": "Home Style Grape Juice, Udi's Keto Bread, ..."
+        },
+        {
+          "order_id": "AMF000024",
+          "status": "delivered",
+          "total": 92.35,
+          "item_count": 8,
+          "created_at": "2025-12-16T09:25:29",
+          "item_preview": "Pure & Simple Tuna Steak, Quality First Coconut Milk, ..."
+        },
+        {
+          "order_id": "AMF000019",
+          "status": "delivered",
+          "total": 51.06,
+          "item_count": 8,
+          "created_at": "2025-12-07T07:25:43",
+          "item_preview": "Sunrise Farms Cranberry Juice, Pure & Simple Organic Almond Milk, ..."
+        },
+        {
+          "order_id": "AMF000025",
+          "status": "delivered",
+          "total": 116.6,
+          "item_count": 5,
+          "created_at": "2025-11-22T16:33:58",
+          "item_preview": "Starbucks Cranberry Juice Bottle, So Delicious Oat Milk Original, ..."
+        },
+        {
+          "order_id": "AMF000018",
+          "status": "delivered",
+          "total": 29.01,
+          "item_count": 3,
+          "created_at": "2025-11-21T15:22:59",
+          "item_preview": "Organic Valley Fresh Pineapple, So Delicious Oat Milk Original, ..."
+        }
+      ]
+    }
+  ]
+}

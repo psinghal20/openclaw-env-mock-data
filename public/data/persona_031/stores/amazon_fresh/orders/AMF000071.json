@@ -1,0 +1,54 @@
+{
+  "order_id": "AMF000071",
+  "persona_id": "persona_031",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-12-23T03:47:57",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "af_473",
+      "name": "Farm Fresh Applesauce",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 4.07,
+      "subtotal": 4.07
+    },
+    {
+      "product_id": "af_2140",
+      "name": "Lay's Potato Chips BBQ",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 10.28,
+      "subtotal": 10.28
+    },
+    {
+      "product_id": "af_1994",
+      "name": "Bush's Paprika",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 8.74,
+      "subtotal": 8.74
+    },
+    {
+      "product_id": "af_358",
+      "name": "Market Fresh Sugar",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 3.31,
+      "subtotal": 3.31
+    },
+    {
+      "product_id": "af_1024",
+      "name": "Local Farm Fresh Chervil",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 12.89,
+      "subtotal": 12.89
+    }
+  ],
+  "total": 39.29,
+  "currency": "USD"
+}

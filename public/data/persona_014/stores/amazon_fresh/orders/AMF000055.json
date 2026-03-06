@@ -1,0 +1,54 @@
+{
+  "order_id": "AMF000055",
+  "persona_id": "persona_014",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-11-20T14:30:09",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "af_136",
+      "name": "Mountain Fresh Lettuce",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.52,
+      "subtotal": 2.52
+    },
+    {
+      "product_id": "af_629",
+      "name": "Golden Harvest Organic Lemonade",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 6.37,
+      "subtotal": 6.37
+    },
+    {
+      "product_id": "af_1028",
+      "name": "Earthbound Farm Fresh Curry Leaves",
+      "category": "Produce",
+      "quantity": 3,
+      "price": 7.56,
+      "subtotal": 22.68
+    },
+    {
+      "product_id": "af_103",
+      "name": "Sunrise Farms Organic Cucumber",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 1.57,
+      "subtotal": 1.57
+    },
+    {
+      "product_id": "af_963",
+      "name": "Fresh Farms Dog Treats",
+      "category": "Pet",
+      "quantity": 2,
+      "price": 9.97,
+      "subtotal": 19.94
+    }
+  ],
+  "total": 53.08,
+  "currency": "USD"
+}

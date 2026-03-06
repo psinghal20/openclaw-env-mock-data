@@ -1,0 +1,30 @@
+{
+  "order_id": "SPG000022",
+  "persona_id": "persona_027",
+  "store_id": "sporting_goods",
+  "status": "delivered",
+  "created_at": "2026-02-06T10:01:38",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "BKB006",
+      "name": "Evolution NXT Basketball",
+      "category": "Basketballs",
+      "quantity": 1,
+      "price": 49.99,
+      "subtotal": 49.99
+    },
+    {
+      "product_id": "GLF012",
+      "name": "Pro V1 Golf Balls",
+      "category": "Balls",
+      "quantity": 1,
+      "price": 54.99,
+      "subtotal": 54.99
+    }
+  ],
+  "total": 104.98,
+  "currency": "USD"
+}

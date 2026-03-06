@@ -1,0 +1,22 @@
+{
+  "order_id": "TGT-000018",
+  "persona_id": "persona_009",
+  "store_id": "target",
+  "status": "delivered",
+  "created_at": "2025-11-19T07:17:28",
+  "shipped_at": "2025-11-20T07:17:28",
+  "delivered_at": "2025-11-24T07:17:28",
+  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+  "items": [
+    {
+      "product_id": "TGT00001184",
+      "name": "Product TGT00001184",
+      "category": "",
+      "quantity": 1,
+      "price": 199.0,
+      "subtotal": 199.0
+    }
+  ],
+  "total": 199.0,
+  "currency": "USD"
+}

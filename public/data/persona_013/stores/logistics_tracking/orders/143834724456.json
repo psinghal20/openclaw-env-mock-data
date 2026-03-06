@@ -1,0 +1,47 @@
+{
+  "order_id": "143834724456",
+  "persona_id": "persona_013",
+  "store_id": "logistics_tracking",
+  "tracking_number": "143834724456",
+  "carrier": "FedEx",
+  "status": "Delivered",
+  "origin": "Memphis, TN",
+  "destination": "555 Community Center Rd, Houston, TX 77001",
+  "estimated_delivery": "2026-01-11T14:05:44",
+  "actual_delivery": "2026-01-11T14:05:44",
+  "created_at": "2026-01-07T14:05:44",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Memphis, TN",
+      "timestamp": "2026-01-07T14:05:44"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Memphis, TN",
+      "timestamp": "2026-01-09T14:05:44"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Charlotte, NC",
+      "location": "Charlotte, NC",
+      "timestamp": "2026-01-10T14:05:44"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "555 Community Center Rd, Houston, TX 77001",
+      "timestamp": "2026-01-11T08:29:44"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "555 Community Center Rd, Houston, TX 77001",
+      "timestamp": "2026-01-11T14:05:44"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,54 @@
+{
+  "order_id": "GRC000040",
+  "persona_id": "persona_022",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2026-01-27T02:18:21",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "prod_322",
+      "name": "Green Valley Organic Deli Roast Beef",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 46.41,
+      "subtotal": 46.41
+    },
+    {
+      "product_id": "prod_346",
+      "name": "Farm Fresh Quinoa",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 8.04,
+      "subtotal": 8.04
+    },
+    {
+      "product_id": "GRO-1806",
+      "name": "Organic Valley Eggs Large Dozen",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 9.36,
+      "subtotal": 9.36
+    },
+    {
+      "product_id": "prod_633",
+      "name": "Fresh Farms Organic Green Tea",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 5.12,
+      "subtotal": 5.12
+    },
+    {
+      "product_id": "GRO-1653",
+      "name": "Organic Valley Russet Potato",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.69,
+      "subtotal": 5.69
+    }
+  ],
+  "total": 74.62,
+  "currency": "USD"
+}

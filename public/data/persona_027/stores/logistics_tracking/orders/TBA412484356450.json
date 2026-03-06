@@ -1,0 +1,47 @@
+{
+  "order_id": "TBA412484356450",
+  "persona_id": "persona_027",
+  "store_id": "logistics_tracking",
+  "tracking_number": "TBA412484356450",
+  "carrier": "Amazon Logistics",
+  "status": "Delivered",
+  "origin": "Dallas, TX",
+  "destination": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "estimated_delivery": "2025-12-20T11:27:57",
+  "actual_delivery": "2025-12-20T11:27:57",
+  "created_at": "2025-12-14T11:27:57",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Dallas, TX",
+      "timestamp": "2025-12-14T11:27:57"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Dallas, TX",
+      "timestamp": "2025-12-15T11:27:57"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Denver, CO",
+      "location": "Denver, CO",
+      "timestamp": "2025-12-17T11:27:57"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "123 Jamaica Plain Rd, Boston, MA 02130",
+      "timestamp": "2025-12-20T08:21:57"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "123 Jamaica Plain Rd, Boston, MA 02130",
+      "timestamp": "2025-12-20T11:27:57"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

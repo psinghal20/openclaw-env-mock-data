@@ -1,0 +1,258 @@
+{
+  "persona_id": "persona_009",
+  "speakers": [
+    {
+      "room": "Living Room",
+      "model": "Sonos Five",
+      "volume": 40,
+      "state": "PLAYING",
+      "now_playing": {
+        "title": "NPR Morning Edition",
+        "artist": "NPR",
+        "source": "TuneIn"
+      }
+    },
+    {
+      "room": "Patio",
+      "model": "Move 2",
+      "volume": 30,
+      "state": "IDLE"
+    }
+  ],
+  "groups": [],
+  "favorites": [
+    {
+      "index": 1,
+      "title": "NPR News",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    },
+    {
+      "index": 2,
+      "title": "Fox News Radio",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    },
+    {
+      "index": 3,
+      "title": "Country Classics",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Ring of Fire",
+          "artist": "Johnny Cash",
+          "album": "Ring of Fire: The Best of Johnny Cash",
+          "duration_seconds": 157
+        },
+        {
+          "title": "Friends in Low Places",
+          "artist": "Garth Brooks",
+          "album": "No Fences",
+          "duration_seconds": 254
+        },
+        {
+          "title": "Jolene",
+          "artist": "Dolly Parton",
+          "album": "Jolene",
+          "duration_seconds": 162
+        },
+        {
+          "title": "Take Me Home, Country Roads",
+          "artist": "John Denver",
+          "album": "Poems, Prayers and Promises",
+          "duration_seconds": 197
+        },
+        {
+          "title": "The Gambler",
+          "artist": "Kenny Rogers",
+          "album": "The Gambler",
+          "duration_seconds": 210
+        },
+        {
+          "title": "On the Road Again",
+          "artist": "Willie Nelson",
+          "album": "Honeysuckle Rose",
+          "duration_seconds": 152
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Classic Rock Anthems",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Hotel California",
+          "artist": "Eagles",
+          "album": "Hotel California",
+          "duration_seconds": 391
+        },
+        {
+          "title": "Stairway to Heaven",
+          "artist": "Led Zeppelin",
+          "album": "Led Zeppelin IV",
+          "duration_seconds": 482
+        },
+        {
+          "title": "Bohemian Rhapsody",
+          "artist": "Queen",
+          "album": "A Night at the Opera",
+          "duration_seconds": 355
+        },
+        {
+          "title": "Born to Run",
+          "artist": "Bruce Springsteen",
+          "album": "Born to Run",
+          "duration_seconds": 270
+        },
+        {
+          "title": "Free Bird",
+          "artist": "Lynyrd Skynyrd",
+          "album": "Pronounced Leh-Nerd Skin-Nerd",
+          "duration_seconds": 545
+        },
+        {
+          "title": "Sweet Home Alabama",
+          "artist": "Lynyrd Skynyrd",
+          "album": "Second Helping",
+          "duration_seconds": 283
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Oldies But Goodies",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Stand By Me",
+          "artist": "Ben E. King",
+          "album": "Don't Play That Song!",
+          "duration_seconds": 178
+        },
+        {
+          "title": "What a Wonderful World",
+          "artist": "Louis Armstrong",
+          "album": "What a Wonderful World",
+          "duration_seconds": 139
+        },
+        {
+          "title": "Unchained Melody",
+          "artist": "The Righteous Brothers",
+          "album": "Just Once in My Life",
+          "duration_seconds": 216
+        },
+        {
+          "title": "My Girl",
+          "artist": "The Temptations",
+          "album": "The Temptations Sing Smokey",
+          "duration_seconds": 168
+        },
+        {
+          "title": "Can't Help Falling in Love",
+          "artist": "Elvis Presley",
+          "album": "Blue Hawaii",
+          "duration_seconds": 182
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "Patriotic Favorites",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "God Bless the USA",
+          "artist": "Lee Greenwood",
+          "album": "You've Got a Good Love Comin'",
+          "duration_seconds": 218
+        },
+        {
+          "title": "Born in the U.S.A.",
+          "artist": "Bruce Springsteen",
+          "album": "Born in the U.S.A.",
+          "duration_seconds": 278
+        },
+        {
+          "title": "Courtesy of the Red, White and Blue",
+          "artist": "Toby Keith",
+          "album": "Unleashed",
+          "duration_seconds": 218
+        },
+        {
+          "title": "Ragged Old Flag",
+          "artist": "Johnny Cash",
+          "album": "Ragged Old Flag",
+          "duration_seconds": 210
+        },
+        {
+          "title": "American Soldier",
+          "artist": "Toby Keith",
+          "album": "That Don't Make Me a Bad Guy",
+          "duration_seconds": 243
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Easy Listening",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Wonderful Tonight",
+          "artist": "Eric Clapton",
+          "album": "Slowhand",
+          "duration_seconds": 223
+        },
+        {
+          "title": "Your Song",
+          "artist": "Elton John",
+          "album": "Elton John",
+          "duration_seconds": 241
+        },
+        {
+          "title": "The Way You Look Tonight",
+          "artist": "Frank Sinatra",
+          "album": "A Swingin' Affair!",
+          "duration_seconds": 199
+        },
+        {
+          "title": "Moon River",
+          "artist": "Andy Williams",
+          "album": "Moon River and Other Great Movie Themes",
+          "duration_seconds": 168
+        },
+        {
+          "title": "Unforgettable",
+          "artist": "Nat King Cole",
+          "album": "Unforgettable",
+          "duration_seconds": 193
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "title": "Golf Channel Radio",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    }
+  ],
+  "summary": {
+    "speaker_count": 2,
+    "favorite_count": 8,
+    "group_count": 0
+  }
+}

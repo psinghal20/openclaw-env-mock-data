@@ -1,0 +1,38 @@
+{
+  "order_id": "ORD-000006",
+  "persona_id": "USR001",
+  "store_id": "pc_parts",
+  "status": "delivered",
+  "created_at": "2025-12-23T06:15:37",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "SSD011",
+      "name": "Black SN770",
+      "category": "ssds",
+      "quantity": 1,
+      "price": 109.99,
+      "subtotal": 109.99
+    },
+    {
+      "product_id": "SSD083",
+      "name": "P3 Plus",
+      "category": "ssds",
+      "quantity": 1,
+      "price": 79.99,
+      "subtotal": 79.99
+    },
+    {
+      "product_id": "SSD086",
+      "name": "MP33 PRO",
+      "category": "ssds",
+      "quantity": 1,
+      "price": 64.99,
+      "subtotal": 64.99
+    }
+  ],
+  "total": 254.97,
+  "currency": "USD"
+}

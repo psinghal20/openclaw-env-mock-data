@@ -1,0 +1,195 @@
+{
+  "skills": [
+    {
+      "slug": "amazon",
+      "displayName": "Amazon",
+      "description": "Search products, view order history, analyze spending patterns, and explore the Amazon catalog.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 1,
+      "catalogRowCount": 2830
+    },
+    {
+      "slug": "amazon-fresh",
+      "displayName": "Amazon Fresh",
+      "description": "Browse Amazon Fresh grocery products, view order history, track deliveries, and analyze spending patterns.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 4,
+      "catalogRowCount": 2947
+    },
+    {
+      "slug": "eight-sleep",
+      "displayName": "Eight Sleep Pod Analysis",
+      "description": "Access Eight Sleep Pod smart bed data for sleep analytics, temperature control, HRV, and alarm management.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 0,
+      "catalogRowCount": 0
+    },
+    {
+      "slug": "fitbit",
+      "displayName": "Fitbit",
+      "description": "Query Fitbit health data including sleep, heart rate, activity, steps, calories, and body measurements.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 0,
+      "catalogFileCount": 0,
+      "catalogRowCount": 0
+    },
+    {
+      "slug": "freshdirect",
+      "displayName": "FreshDirect",
+      "description": "Browse FreshDirect grocery products, view order history, track deliveries, and analyze spending patterns.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 4,
+      "catalogRowCount": 3037
+    },
+    {
+      "slug": "garmin-connect",
+      "displayName": "Garmin Connect",
+      "description": "Access Garmin Connect health and fitness data including daily activity, sleep, heart rate, HRV, stress, body battery, SpO2, training readiness, and workouts.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 0,
+      "catalogRowCount": 0
+    },
+    {
+      "slug": "health-guardian",
+      "displayName": "Health Guardian",
+      "description": "Proactive health monitoring using Apple Health data. Track heart rate, HRV, sleep, steps, workouts, VO2 Max, and body metrics. Detect patterns and anomalies.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 0,
+      "catalogRowCount": 0
+    },
+    {
+      "slug": "instacart",
+      "displayName": "Instacart",
+      "description": "Browse grocery products, view order history, track deliveries, and analyze spending patterns.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 4,
+      "catalogRowCount": 3945
+    },
+    {
+      "slug": "logistics-tracking",
+      "displayName": "Logistics Tracking",
+      "description": "Track packages across carriers -- view shipment status, delivery timeline, and carrier details.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 0,
+      "catalogFileCount": 0,
+      "catalogRowCount": 0
+    },
+    {
+      "slug": "myfitnesspal",
+      "displayName": "MyFitnessPal",
+      "description": "Access MyFitnessPal nutrition tracking data including daily food logs, meal breakdowns, macro/micronutrients, exercise logs, water intake, and nutrition goal tracking.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 0,
+      "catalogRowCount": 0
+    },
+    {
+      "slug": "obsidian",
+      "displayName": "Obsidian",
+      "description": "Work with Obsidian vaults. Search, read, create, edit, move, and delete notes. Explore tags, wikilinks, and backlinks.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 0,
+      "catalogFileCount": 0,
+      "catalogRowCount": 0
+    },
+    {
+      "slug": "renpho",
+      "displayName": "Renpho Body Composition",
+      "description": "Access Renpho smart scale data for weight, BMI, body fat, muscle mass, visceral fat, and metabolic age tracking.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 0,
+      "catalogRowCount": 0
+    },
+    {
+      "slug": "sonos",
+      "displayName": "Sonos",
+      "description": "Control Sonos speakers \u2014 play/pause music, adjust volume, manage groups, browse favorites, and view playback status across rooms.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 0,
+      "catalogRowCount": 0
+    },
+    {
+      "slug": "strava",
+      "displayName": "Strava",
+      "description": "Load and analyze Strava activities, stats, and workouts including runs, rides, swims, and more.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 0,
+      "catalogFileCount": 10,
+      "catalogRowCount": 390
+    },
+    {
+      "slug": "target",
+      "displayName": "Target",
+      "description": "Search products, view order history, analyze spending patterns, browse Target Circle deals, and explore departments and categories.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 1,
+      "catalogRowCount": 3596
+    },
+    {
+      "slug": "ticketmaster",
+      "displayName": "Ticketmaster",
+      "description": "Search events, browse venues and attractions, check ticket availability, manage cart, and purchase tickets across concerts, sports, theater, comedy, and family shows.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 5,
+      "catalogRowCount": 601
+    },
+    {
+      "slug": "walmart",
+      "displayName": "Walmart",
+      "description": "Search products, view order history, analyze spending patterns, and browse Walmart departments and categories.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 1,
+      "catalogFileCount": 1,
+      "catalogRowCount": 2309
+    },
+    {
+      "slug": "whoop-health-analysis",
+      "displayName": "Whoop Health Analysis",
+      "description": "Access Whoop wearable health data and generate interactive charts for sleep, recovery, strain, HRV, and workouts.",
+      "version": "1.0.0",
+      "fileCount": 3,
+      "referenceCount": 1,
+      "catalogFileCount": 0,
+      "catalogRowCount": 0
+    },
+    {
+      "slug": "zillow",
+      "displayName": "Zillow",
+      "description": "Search real estate listings, get Zestimates, analyze market trends, calculate mortgages, and evaluate investment properties.",
+      "version": "1.0.0",
+      "fileCount": 2,
+      "referenceCount": 2,
+      "catalogFileCount": 2,
+      "catalogRowCount": 10165
+    }
+  ],
+  "total": 19
+}

@@ -1,0 +1,23 @@
+{
+  "order_id": "ORD010",
+  "persona_id": "USR001",
+  "store_id": "ticketmaster",
+  "type": "ticketmaster_order",
+  "status": "confirmed",
+  "created_at": "2026-03-02T09:30:00",
+  "confirmation_code": "TM-D3E8F2",
+  "items": [
+    {
+      "product_id": "EVT017",
+      "name": "SZA | SOS Tour",
+      "event_date": "",
+      "venue": "",
+      "ticket_type": "Reserved Seating",
+      "quantity": 3,
+      "price": 163.23,
+      "subtotal": 489.7
+    }
+  ],
+  "total": 489.7,
+  "currency": "USD"
+}

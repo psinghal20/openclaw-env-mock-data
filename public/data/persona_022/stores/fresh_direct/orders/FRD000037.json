@@ -1,0 +1,78 @@
+{
+  "order_id": "FRD000037",
+  "persona_id": "persona_022",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2026-01-26T12:52:26",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "fd_152",
+      "name": "Farm Fresh Bell Peppers",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 1.59,
+      "subtotal": 1.59
+    },
+    {
+      "product_id": "fd_1067",
+      "name": "Chobani European Style Butter",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 14.2,
+      "subtotal": 14.2
+    },
+    {
+      "product_id": "fd_051",
+      "name": "Organic Choice Mangoes",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 1.78,
+      "subtotal": 1.78
+    },
+    {
+      "product_id": "fd_1140",
+      "name": "De Cecco Fresh Ravioli",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 10.17,
+      "subtotal": 10.17
+    },
+    {
+      "product_id": "fd_1707",
+      "name": "Local Farm Butternut Squash",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 1.22,
+      "subtotal": 1.22
+    },
+    {
+      "product_id": "fd_1693",
+      "name": "Local Farm Fresh Parsley",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 1.48,
+      "subtotal": 1.48
+    },
+    {
+      "product_id": "fd_044",
+      "name": "Simply Good Organic Lemons",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 0.72,
+      "subtotal": 0.72
+    },
+    {
+      "product_id": "fd_088",
+      "name": "Quality First Organic Grapefruit",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.54,
+      "subtotal": 4.54
+    }
+  ],
+  "total": 35.7,
+  "currency": "USD"
+}

@@ -1,0 +1,54 @@
+{
+  "order_id": "AMF000037",
+  "persona_id": "persona_013",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-01-18T20:32:56",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "555 Community Center Rd, Houston, TX 77001",
+  "items": [
+    {
+      "product_id": "af_301",
+      "name": "Mountain Fresh Clams",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 9.1,
+      "subtotal": 9.1
+    },
+    {
+      "product_id": "af_938",
+      "name": "Mountain Fresh Baby Formula",
+      "category": "Baby",
+      "quantity": 1,
+      "price": 33.58,
+      "subtotal": 33.58
+    },
+    {
+      "product_id": "af_1942",
+      "name": "Gold Medal Vegetable Broth",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 2.11,
+      "subtotal": 2.11
+    },
+    {
+      "product_id": "af_1928",
+      "name": "Barilla Canned Diced Tomatoes",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 7.5,
+      "subtotal": 7.5
+    },
+    {
+      "product_id": "af_1964",
+      "name": "Del Monte Ketchup Regular",
+      "category": "Pantry",
+      "quantity": 3,
+      "price": 8.84,
+      "subtotal": 26.52
+    }
+  ],
+  "total": 78.81,
+  "currency": "USD"
+}

@@ -1,0 +1,54 @@
+{
+  "order_id": "FRD000027",
+  "persona_id": "persona_014",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-11-20T22:35:18",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "fd_1034",
+      "name": "Fresh Express Chanterelle Mushrooms",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 11.67,
+      "subtotal": 11.67
+    },
+    {
+      "product_id": "fd_090",
+      "name": "Classic Kitchen Organic Papaya",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.89,
+      "subtotal": 4.89
+    },
+    {
+      "product_id": "fd_1721",
+      "name": "Local Farm Mini Watermelon",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.14,
+      "subtotal": 6.14
+    },
+    {
+      "product_id": "fd_067",
+      "name": "Simply Good Organic Cherries",
+      "category": "Produce",
+      "quantity": 3,
+      "price": 8.35,
+      "subtotal": 25.05
+    },
+    {
+      "product_id": "fd_1614",
+      "name": "Local Farm Valencia Orange",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.54,
+      "subtotal": 4.54
+    }
+  ],
+  "total": 52.29,
+  "currency": "USD"
+}

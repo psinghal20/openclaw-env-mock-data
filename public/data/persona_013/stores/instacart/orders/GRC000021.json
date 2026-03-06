@@ -1,0 +1,54 @@
+{
+  "order_id": "GRC000021",
+  "persona_id": "persona_013",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2026-02-10T02:13:38",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "555 Community Center Rd, Houston, TX 77001",
+  "items": [
+    {
+      "product_id": "GRO-2163",
+      "name": "Doritos Mixed Nuts Salted",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 2.67,
+      "subtotal": 2.67
+    },
+    {
+      "product_id": "GRO-2141",
+      "name": "Nabisco Potato Chips Sour Cream",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 4.23,
+      "subtotal": 4.23
+    },
+    {
+      "product_id": "GRO-2166",
+      "name": "Doritos Cashews Salted",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 5.38,
+      "subtotal": 5.38
+    },
+    {
+      "product_id": "GRO-2180",
+      "name": "Tostitos Crackers Ritz",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 2.49,
+      "subtotal": 2.49
+    },
+    {
+      "product_id": "GRO-2202",
+      "name": "Planters Fruit Leather",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 5.63,
+      "subtotal": 5.63
+    }
+  ],
+  "total": 20.4,
+  "currency": "USD"
+}

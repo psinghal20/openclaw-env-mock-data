@@ -1,0 +1,129 @@
+{
+  "persona_id": "persona_027",
+  "store_id": "instacart",
+  "store_name": "Instacart",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 6,
+    "total_spent": 1041.7,
+    "first_date": "2025-11-15",
+    "last_date": "2026-02-02"
+  },
+  "items": [
+    {
+      "order_id": "GRC000046",
+      "status": "delivered",
+      "total": 469.61,
+      "item_count": 8,
+      "created_at": "2026-02-02T15:35:03",
+      "item_preview": "D'Artagnan Ground Turkey, Snake River Farms Crawfish, ..."
+    },
+    {
+      "order_id": "GRC000043",
+      "status": "delivered",
+      "total": 102.12,
+      "item_count": 5,
+      "created_at": "2026-01-25T17:36:16",
+      "item_preview": "Niman Ranch Pork Sausage Links, Sea Best Bay Scallops, ..."
+    },
+    {
+      "order_id": "GRC000045",
+      "status": "delivered",
+      "total": 243.02,
+      "item_count": 8,
+      "created_at": "2025-12-22T20:04:04",
+      "item_preview": "Applegate Beef Chuck Roast, Lay's Potato Chips BBQ, ..."
+    },
+    {
+      "order_id": "GRC000044",
+      "status": "delivered",
+      "total": 52.78,
+      "item_count": 5,
+      "created_at": "2025-12-14T02:54:48",
+      "item_preview": "Mountain Fresh Ground Turkey, Applegate Boneless Chicken Thigh, ..."
+    },
+    {
+      "order_id": "GRC000042",
+      "status": "delivered",
+      "total": 45.71,
+      "item_count": 3,
+      "created_at": "2025-11-24T03:45:46",
+      "item_preview": "Niman Ranch Salmon Portions, Fresh Farms Organic Potatoes, ..."
+    },
+    {
+      "order_id": "GRC000047",
+      "status": "delivered",
+      "total": 128.46,
+      "item_count": 5,
+      "created_at": "2025-11-15T04:54:35",
+      "item_preview": "Del Monte Japanese Sweet Potato, Perdue Flap Meat, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 1041.7,
+        "first_date": "2025-11-15",
+        "last_date": "2026-02-02"
+      },
+      "items": [
+        {
+          "order_id": "GRC000046",
+          "status": "delivered",
+          "total": 469.61,
+          "item_count": 8,
+          "created_at": "2026-02-02T15:35:03",
+          "item_preview": "D'Artagnan Ground Turkey, Snake River Farms Crawfish, ..."
+        },
+        {
+          "order_id": "GRC000043",
+          "status": "delivered",
+          "total": 102.12,
+          "item_count": 5,
+          "created_at": "2026-01-25T17:36:16",
+          "item_preview": "Niman Ranch Pork Sausage Links, Sea Best Bay Scallops, ..."
+        },
+        {
+          "order_id": "GRC000045",
+          "status": "delivered",
+          "total": 243.02,
+          "item_count": 8,
+          "created_at": "2025-12-22T20:04:04",
+          "item_preview": "Applegate Beef Chuck Roast, Lay's Potato Chips BBQ, ..."
+        },
+        {
+          "order_id": "GRC000044",
+          "status": "delivered",
+          "total": 52.78,
+          "item_count": 5,
+          "created_at": "2025-12-14T02:54:48",
+          "item_preview": "Mountain Fresh Ground Turkey, Applegate Boneless Chicken Thigh, ..."
+        },
+        {
+          "order_id": "GRC000042",
+          "status": "delivered",
+          "total": 45.71,
+          "item_count": 3,
+          "created_at": "2025-11-24T03:45:46",
+          "item_preview": "Niman Ranch Salmon Portions, Fresh Farms Organic Potatoes, ..."
+        },
+        {
+          "order_id": "GRC000047",
+          "status": "delivered",
+          "total": 128.46,
+          "item_count": 5,
+          "created_at": "2025-11-15T04:54:35",
+          "item_preview": "Del Monte Japanese Sweet Potato, Perdue Flap Meat, ..."
+        }
+      ]
+    }
+  ]
+}

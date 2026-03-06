@@ -1,0 +1,38 @@
+{
+  "order_id": "GRC000005",
+  "persona_id": "USR001",
+  "store_id": "instacart",
+  "status": "delivered",
+  "created_at": "2026-01-19T16:04:25",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "GRO-1000",
+      "name": "Fresh Express Lotus Root",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 1.84,
+      "subtotal": 1.84
+    },
+    {
+      "product_id": "prod_150",
+      "name": "Simply Good Organic Eggplant",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 9.4,
+      "subtotal": 9.4
+    },
+    {
+      "product_id": "GRO-0993",
+      "name": "Cal-Organic Rutabaga",
+      "category": "Produce",
+      "quantity": 3,
+      "price": 4.56,
+      "subtotal": 13.68
+    }
+  ],
+  "total": 24.92,
+  "currency": "USD"
+}

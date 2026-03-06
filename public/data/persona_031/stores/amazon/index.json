@@ -1,0 +1,209 @@
+{
+  "persona_id": "persona_031",
+  "store_id": "amazon",
+  "store_name": "Amazon",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 11,
+    "total_spent": 1621.8,
+    "first_date": "2025-11-24",
+    "last_date": "2026-03-02"
+  },
+  "items": [
+    {
+      "order_id": "ORDER-000093",
+      "status": "shipped",
+      "total": 53.04,
+      "item_count": 2,
+      "created_at": "2026-03-02T00:26:45",
+      "item_preview": "Calico Critters Calico Critters Family Set, Mojang Minecraft Java & Bedrock Edition"
+    },
+    {
+      "order_id": "ORDER-000090",
+      "status": "delivered",
+      "total": 39.45,
+      "item_count": 1,
+      "created_at": "2026-02-14T19:15:52",
+      "item_preview": "Plan B Games Azul"
+    },
+    {
+      "order_id": "ORDER-000089",
+      "status": "delivered",
+      "total": 15.16,
+      "item_count": 1,
+      "created_at": "2026-02-09T20:23:39",
+      "item_preview": "Fat Brain Toys Fat Brain Dimpl"
+    },
+    {
+      "order_id": "ORDER-000094",
+      "status": "delivered",
+      "total": 82.77,
+      "item_count": 2,
+      "created_at": "2026-02-01T14:19:09",
+      "item_preview": "Smart Games Smart Games Castle Logix, Hamilton Beach Stack & Snap Food Processor"
+    },
+    {
+      "order_id": "ORDER-000088",
+      "status": "delivered",
+      "total": 54.46,
+      "item_count": 3,
+      "created_at": "2025-12-30T07:56:32",
+      "item_preview": "Codenames Board Game, Educational Insights Playfoam Combo 8-Pack, ..."
+    },
+    {
+      "order_id": "ORDER-000096",
+      "status": "delivered",
+      "total": 715.87,
+      "item_count": 2,
+      "created_at": "2025-12-21T13:42:10",
+      "item_preview": "Manhattan Toy Manhattan Toy Winkel, Vitamix E310 Explorian Blender"
+    },
+    {
+      "order_id": "ORDER-000095",
+      "status": "delivered",
+      "total": 115.53,
+      "item_count": 3,
+      "created_at": "2025-12-10T04:53:25",
+      "item_preview": "Azul Board Game, Hasbro Trivial Pursuit Family Edition, ..."
+    },
+    {
+      "order_id": "ORDER-000091",
+      "status": "delivered",
+      "total": 107.7,
+      "item_count": 2,
+      "created_at": "2025-12-09T20:48:02",
+      "item_preview": "Ticket to Ride Board Game, A Game of Thrones by George R.R. Martin"
+    },
+    {
+      "order_id": "ORDER-000092",
+      "status": "delivered",
+      "total": 119.99,
+      "item_count": 1,
+      "created_at": "2025-12-06T05:13:28",
+      "item_preview": "COSORI Air Fryer Pro LE 5-Qt"
+    },
+    {
+      "order_id": "ORDER-000086",
+      "status": "delivered",
+      "total": 67.84,
+      "item_count": 2,
+      "created_at": "2025-11-30T03:45:54",
+      "item_preview": "Z-Man Games Pandemic, Monopoly Classic Board Game"
+    },
+    {
+      "order_id": "ORDER-000087",
+      "status": "delivered",
+      "total": 249.99,
+      "item_count": 1,
+      "created_at": "2025-11-24T07:16:52",
+      "item_preview": "Cuisinart Food Processor 14-Cup"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 11,
+        "total_spent": 1621.8,
+        "first_date": "2025-11-24",
+        "last_date": "2026-03-02"
+      },
+      "items": [
+        {
+          "order_id": "ORDER-000093",
+          "status": "shipped",
+          "total": 53.04,
+          "item_count": 2,
+          "created_at": "2026-03-02T00:26:45",
+          "item_preview": "Calico Critters Calico Critters Family Set, Mojang Minecraft Java & Bedrock Edition"
+        },
+        {
+          "order_id": "ORDER-000090",
+          "status": "delivered",
+          "total": 39.45,
+          "item_count": 1,
+          "created_at": "2026-02-14T19:15:52",
+          "item_preview": "Plan B Games Azul"
+        },
+        {
+          "order_id": "ORDER-000089",
+          "status": "delivered",
+          "total": 15.16,
+          "item_count": 1,
+          "created_at": "2026-02-09T20:23:39",
+          "item_preview": "Fat Brain Toys Fat Brain Dimpl"
+        },
+        {
+          "order_id": "ORDER-000094",
+          "status": "delivered",
+          "total": 82.77,
+          "item_count": 2,
+          "created_at": "2026-02-01T14:19:09",
+          "item_preview": "Smart Games Smart Games Castle Logix, Hamilton Beach Stack & Snap Food Processor"
+        },
+        {
+          "order_id": "ORDER-000088",
+          "status": "delivered",
+          "total": 54.46,
+          "item_count": 3,
+          "created_at": "2025-12-30T07:56:32",
+          "item_preview": "Codenames Board Game, Educational Insights Playfoam Combo 8-Pack, ..."
+        },
+        {
+          "order_id": "ORDER-000096",
+          "status": "delivered",
+          "total": 715.87,
+          "item_count": 2,
+          "created_at": "2025-12-21T13:42:10",
+          "item_preview": "Manhattan Toy Manhattan Toy Winkel, Vitamix E310 Explorian Blender"
+        },
+        {
+          "order_id": "ORDER-000095",
+          "status": "delivered",
+          "total": 115.53,
+          "item_count": 3,
+          "created_at": "2025-12-10T04:53:25",
+          "item_preview": "Azul Board Game, Hasbro Trivial Pursuit Family Edition, ..."
+        },
+        {
+          "order_id": "ORDER-000091",
+          "status": "delivered",
+          "total": 107.7,
+          "item_count": 2,
+          "created_at": "2025-12-09T20:48:02",
+          "item_preview": "Ticket to Ride Board Game, A Game of Thrones by George R.R. Martin"
+        },
+        {
+          "order_id": "ORDER-000092",
+          "status": "delivered",
+          "total": 119.99,
+          "item_count": 1,
+          "created_at": "2025-12-06T05:13:28",
+          "item_preview": "COSORI Air Fryer Pro LE 5-Qt"
+        },
+        {
+          "order_id": "ORDER-000086",
+          "status": "delivered",
+          "total": 67.84,
+          "item_count": 2,
+          "created_at": "2025-11-30T03:45:54",
+          "item_preview": "Z-Man Games Pandemic, Monopoly Classic Board Game"
+        },
+        {
+          "order_id": "ORDER-000087",
+          "status": "delivered",
+          "total": 249.99,
+          "item_count": 1,
+          "created_at": "2025-11-24T07:16:52",
+          "item_preview": "Cuisinart Food Processor 14-Cup"
+        }
+      ]
+    }
+  ]
+}

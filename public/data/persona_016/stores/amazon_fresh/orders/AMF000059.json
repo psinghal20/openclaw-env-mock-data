@@ -1,0 +1,78 @@
+{
+  "order_id": "AMF000059",
+  "persona_id": "persona_016",
+  "store_id": "amazon_fresh",
+  "status": "cancelled",
+  "created_at": "2026-02-22T14:20:18",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "af_353",
+      "name": "Market Fresh All Purpose Flour",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 3.56,
+      "subtotal": 3.56
+    },
+    {
+      "product_id": "af_587",
+      "name": "Heritage Foods Organic Frozen Lasagna",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 16.04,
+      "subtotal": 16.04
+    },
+    {
+      "product_id": "af_652",
+      "name": "Fresh Farms Organic Instant Coffee",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 11.7,
+      "subtotal": 11.7
+    },
+    {
+      "product_id": "af_639",
+      "name": "Farm Fresh Herbal Tea",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 3.18,
+      "subtotal": 3.18
+    },
+    {
+      "product_id": "af_275",
+      "name": "Daily Delight Organic Whole Chicken",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 2.72,
+      "subtotal": 2.72
+    },
+    {
+      "product_id": "af_649",
+      "name": "Fresh Farms Decaf Coffee",
+      "category": "Beverages",
+      "quantity": 2,
+      "price": 11.08,
+      "subtotal": 22.16
+    },
+    {
+      "product_id": "af_206",
+      "name": "Fresh Farms Blue Cheese",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 7.2,
+      "subtotal": 7.2
+    },
+    {
+      "product_id": "af_436",
+      "name": "Heritage Foods Organic Sardines",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 2.89,
+      "subtotal": 2.89
+    }
+  ],
+  "total": 69.45,
+  "currency": "USD"
+}

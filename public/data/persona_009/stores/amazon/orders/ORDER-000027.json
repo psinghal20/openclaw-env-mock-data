@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000027",
+  "persona_id": "persona_009",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-06T06:29:24",
+  "shipped_at": "2026-01-07T06:29:24",
+  "delivered_at": "2026-01-10T06:29:24",
+  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+  "items": [
+    {
+      "product_id": "B0BDGJ157L",
+      "name": "Felco F-2 Classic Manual Hand Pruner",
+      "category": "Patio Lawn Garden",
+      "quantity": 1,
+      "price": 59.95,
+      "subtotal": 59.95
+    }
+  ],
+  "total": 59.95,
+  "currency": "USD"
+}

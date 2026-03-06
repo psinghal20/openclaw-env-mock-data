@@ -1,0 +1,22 @@
+{
+  "order_id": "WMT-000061",
+  "persona_id": "persona_022",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2026-02-13T23:59:21",
+  "shipped_at": "2026-02-16T23:59:21",
+  "delivered_at": "2026-02-18T23:59:21",
+  "shipping_address": "444 Polish Hill St, Philadelphia, PA 19123",
+  "items": [
+    {
+      "product_id": "WMT00003075",
+      "name": "KitchenAid 13-Cup Food Processor",
+      "category": "Home Appliances",
+      "quantity": 1,
+      "price": 239.98,
+      "subtotal": 239.98
+    }
+  ],
+  "total": 239.98,
+  "currency": "USD"
+}

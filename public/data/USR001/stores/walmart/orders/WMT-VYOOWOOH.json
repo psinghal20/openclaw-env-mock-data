@@ -1,0 +1,38 @@
+{
+  "order_id": "WMT-VYOOWOOH",
+  "persona_id": "USR001",
+  "store_id": "walmart",
+  "status": "pending",
+  "created_at": "2026-01-25T08:05:54",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "WMT00003032",
+      "name": "Ninja Foodi 14-in-1 Pressure Cooker",
+      "category": "Home Appliances",
+      "quantity": 1,
+      "price": 219.95,
+      "subtotal": 219.95
+    },
+    {
+      "product_id": "WMT00001092",
+      "name": "MOFT MOFT Laptop Stand",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 27.54,
+      "subtotal": 27.54
+    },
+    {
+      "product_id": "WMT00000970",
+      "name": "Google Google Nest Hub 2nd Gen",
+      "category": "Electronics",
+      "quantity": 1,
+      "price": 102.19,
+      "subtotal": 102.19
+    }
+  ],
+  "total": 349.68,
+  "currency": "USD"
+}

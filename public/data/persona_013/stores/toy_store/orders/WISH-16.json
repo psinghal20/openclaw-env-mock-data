@@ -1,0 +1,23 @@
+{
+  "order_id": "WISH-16",
+  "persona_id": "persona_013",
+  "store_id": "toy_store",
+  "type": "wishlist",
+  "status": "low",
+  "created_at": "2026-02-17T16:02:41",
+  "items": [
+    {
+      "product_id": "TOY-205",
+      "name": "Webkinz Classic Pet",
+      "category": "Plush & Stuffed Animals",
+      "child_name": "Diego",
+      "occasion": "Birthday",
+      "priority": "low",
+      "quantity": 1,
+      "price": 14.99,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

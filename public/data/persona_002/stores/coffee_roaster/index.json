@@ -1,0 +1,97 @@
+{
+  "persona_id": "persona_002",
+  "store_id": "coffee_roaster",
+  "store_name": "Coffee Roaster",
+  "transaction_type": "purchases",
+  "transaction_label": "purchases",
+  "has_cost": true,
+  "summary": {
+    "total_count": 4,
+    "total_spent": 215.5,
+    "first_date": "2025-11-27",
+    "last_date": "2026-02-20"
+  },
+  "items": [
+    {
+      "order_id": "PUR-6",
+      "status": "completed",
+      "total": 56.0,
+      "item_count": 1,
+      "created_at": "2026-02-20T00:35:04",
+      "item_preview": "New Orleans Style"
+    },
+    {
+      "order_id": "PUR-4",
+      "status": "completed",
+      "total": 15.5,
+      "item_count": 1,
+      "created_at": "2026-02-14T22:19:54",
+      "item_preview": "French Roast"
+    },
+    {
+      "order_id": "PUR-5",
+      "status": "completed",
+      "total": 88.0,
+      "item_count": 1,
+      "created_at": "2025-12-16T11:42:31",
+      "item_preview": "Espresso Single Origin Ethiopia"
+    },
+    {
+      "order_id": "PUR-3",
+      "status": "completed",
+      "total": 56.0,
+      "item_count": 1,
+      "created_at": "2025-11-27T20:32:21",
+      "item_preview": "New Orleans Style"
+    }
+  ],
+  "categories": [
+    {
+      "id": "purchases",
+      "name": "Purchases",
+      "type": "purchases",
+      "label": "purchases",
+      "has_cost": true,
+      "summary": {
+        "total_count": 4,
+        "total_spent": 215.5,
+        "first_date": "2025-11-27",
+        "last_date": "2026-02-20"
+      },
+      "items": [
+        {
+          "order_id": "PUR-6",
+          "status": "completed",
+          "total": 56.0,
+          "item_count": 1,
+          "created_at": "2026-02-20T00:35:04",
+          "item_preview": "New Orleans Style"
+        },
+        {
+          "order_id": "PUR-4",
+          "status": "completed",
+          "total": 15.5,
+          "item_count": 1,
+          "created_at": "2026-02-14T22:19:54",
+          "item_preview": "French Roast"
+        },
+        {
+          "order_id": "PUR-5",
+          "status": "completed",
+          "total": 88.0,
+          "item_count": 1,
+          "created_at": "2025-12-16T11:42:31",
+          "item_preview": "Espresso Single Origin Ethiopia"
+        },
+        {
+          "order_id": "PUR-3",
+          "status": "completed",
+          "total": 56.0,
+          "item_count": 1,
+          "created_at": "2025-11-27T20:32:21",
+          "item_preview": "New Orleans Style"
+        }
+      ]
+    }
+  ]
+}

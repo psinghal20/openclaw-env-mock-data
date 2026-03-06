@@ -1,0 +1,81 @@
+{
+  "persona_id": "persona_009",
+  "store_id": "sporting_goods",
+  "store_name": "Sporting Goods",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 3,
+    "total_spent": 841.93,
+    "first_date": "2025-11-28",
+    "last_date": "2026-02-13"
+  },
+  "items": [
+    {
+      "order_id": "SPG000009",
+      "status": "delivered",
+      "total": 308.98,
+      "item_count": 2,
+      "created_at": "2026-02-13T14:25:18",
+      "item_preview": "Sun Mountain C-130S Cart Bag, FootJoy StaSof Golf Glove"
+    },
+    {
+      "order_id": "SPG000010",
+      "status": "delivered",
+      "total": 452.97,
+      "item_count": 2,
+      "created_at": "2026-01-08T15:02:28",
+      "item_preview": "TP5x Golf Balls, Tent: Blacktail 3"
+    },
+    {
+      "order_id": "SPG000011",
+      "status": "delivered",
+      "total": 79.98,
+      "item_count": 1,
+      "created_at": "2025-11-28T08:54:04",
+      "item_preview": "Sawyer Squeeze Filter"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 3,
+        "total_spent": 841.93,
+        "first_date": "2025-11-28",
+        "last_date": "2026-02-13"
+      },
+      "items": [
+        {
+          "order_id": "SPG000009",
+          "status": "delivered",
+          "total": 308.98,
+          "item_count": 2,
+          "created_at": "2026-02-13T14:25:18",
+          "item_preview": "Sun Mountain C-130S Cart Bag, FootJoy StaSof Golf Glove"
+        },
+        {
+          "order_id": "SPG000010",
+          "status": "delivered",
+          "total": 452.97,
+          "item_count": 2,
+          "created_at": "2026-01-08T15:02:28",
+          "item_preview": "TP5x Golf Balls, Tent: Blacktail 3"
+        },
+        {
+          "order_id": "SPG000011",
+          "status": "delivered",
+          "total": 79.98,
+          "item_count": 1,
+          "created_at": "2025-11-28T08:54:04",
+          "item_preview": "Sawyer Squeeze Filter"
+        }
+      ]
+    }
+  ]
+}

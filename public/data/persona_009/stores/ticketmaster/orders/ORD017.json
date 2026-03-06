@@ -1,0 +1,23 @@
+{
+  "order_id": "ORD017",
+  "persona_id": "persona_009",
+  "store_id": "ticketmaster",
+  "type": "ticketmaster_order",
+  "status": "confirmed",
+  "created_at": "2026-01-15T11:00:00",
+  "confirmation_code": "TM-WT01P3",
+  "items": [
+    {
+      "product_id": "EVT038",
+      "name": "Heat vs Bulls",
+      "event_date": "",
+      "venue": "",
+      "ticket_type": "Reserved Seating",
+      "quantity": 4,
+      "price": 120.24,
+      "subtotal": 480.95
+    }
+  ],
+  "total": 480.95,
+  "currency": "USD"
+}

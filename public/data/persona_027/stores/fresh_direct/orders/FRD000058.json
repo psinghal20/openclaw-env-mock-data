@@ -1,0 +1,54 @@
+{
+  "order_id": "FRD000058",
+  "persona_id": "persona_027",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-12-22T07:21:18",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "fd_238",
+      "name": "Local Pride Filet Mignon",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 27.67,
+      "subtotal": 27.67
+    },
+    {
+      "product_id": "fd_941",
+      "name": "Mountain Fresh Baby Food",
+      "category": "Baby",
+      "quantity": 1,
+      "price": 1.6,
+      "subtotal": 1.6
+    },
+    {
+      "product_id": "fd_127",
+      "name": "Local Pride Asparagus",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.84,
+      "subtotal": 5.84
+    },
+    {
+      "product_id": "fd_765",
+      "name": "Green Valley Organic Cereal Frosted Flakes",
+      "category": "Breakfast",
+      "quantity": 1,
+      "price": 6.94,
+      "subtotal": 6.94
+    },
+    {
+      "product_id": "fd_1111",
+      "name": "Snake River Farms Wild Salmon Fillet",
+      "category": "Meat & Seafood",
+      "quantity": 3,
+      "price": 52.95,
+      "subtotal": 158.85
+    }
+  ],
+  "total": 200.9,
+  "currency": "USD"
+}

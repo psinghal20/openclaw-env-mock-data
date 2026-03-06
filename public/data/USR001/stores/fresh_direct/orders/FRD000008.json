@@ -1,0 +1,38 @@
+{
+  "order_id": "FRD000008",
+  "persona_id": "USR001",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-12-16T11:57:03",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "fd_580",
+      "name": "Local Pride Frozen Pancakes",
+      "category": "Frozen",
+      "quantity": 3,
+      "price": 4.73,
+      "subtotal": 14.19
+    },
+    {
+      "product_id": "fd_310",
+      "name": "Local Pride Organic Hot Dogs",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 7.69,
+      "subtotal": 7.69
+    },
+    {
+      "product_id": "fd_0999",
+      "name": "Cal-Organic Jerusalem Artichoke",
+      "category": "Produce",
+      "quantity": 3,
+      "price": 8.02,
+      "subtotal": 24.06
+    }
+  ],
+  "total": 45.94,
+  "currency": "USD"
+}

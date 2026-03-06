@@ -1,0 +1,2965 @@
+{
+  "persona_id": "persona_031",
+  "server_id": "apple_health",
+  "server_name": "Apple Health",
+  "summary": {
+    "total_items": 400,
+    "category_count": 6
+  },
+  "categories": [
+    {
+      "id": "workouts",
+      "name": "Workouts",
+      "item_count": 102,
+      "items": [
+        {
+          "id": "2026-03-04 19:10:31 +0000",
+          "date": "2026-03-04",
+          "activity_type": "Yoga",
+          "start_date": "2026-03-04 19:10:31 +0000",
+          "end_date": "2026-03-04 19:40:39 +0000",
+          "duration_min": 30.1,
+          "calories": 113,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-03-04 07:04:36 +0000",
+          "date": "2026-03-04",
+          "activity_type": "Walking",
+          "start_date": "2026-03-04 07:04:36 +0000",
+          "end_date": "2026-03-04 07:34:55 +0000",
+          "duration_min": 30.3,
+          "calories": 162,
+          "distance_km": 2.15
+        },
+        {
+          "id": "2026-03-03 06:07:44 +0000",
+          "date": "2026-03-03",
+          "activity_type": "Walking",
+          "start_date": "2026-03-03 06:07:44 +0000",
+          "end_date": "2026-03-03 06:38:30 +0000",
+          "duration_min": 30.8,
+          "calories": 176,
+          "distance_km": 1.82
+        },
+        {
+          "id": "2026-03-02 08:25:35 +0000",
+          "date": "2026-03-02",
+          "activity_type": "Walking",
+          "start_date": "2026-03-02 08:25:35 +0000",
+          "end_date": "2026-03-02 08:55:58 +0000",
+          "duration_min": 30.4,
+          "calories": 165,
+          "distance_km": 1.86
+        },
+        {
+          "id": "2026-03-01 18:02:56 +0000",
+          "date": "2026-03-01",
+          "activity_type": "Yoga",
+          "start_date": "2026-03-01 18:02:56 +0000",
+          "end_date": "2026-03-01 18:33:30 +0000",
+          "duration_min": 30.6,
+          "calories": 108,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-03-01 08:23:31 +0000",
+          "date": "2026-03-01",
+          "activity_type": "Walking",
+          "start_date": "2026-03-01 08:23:31 +0000",
+          "end_date": "2026-03-01 08:54:17 +0000",
+          "duration_min": 30.8,
+          "calories": 131,
+          "distance_km": 2.11
+        },
+        {
+          "id": "2026-02-28 18:01:43 +0000",
+          "date": "2026-02-28",
+          "activity_type": "Yoga",
+          "start_date": "2026-02-28 18:01:43 +0000",
+          "end_date": "2026-02-28 18:32:28 +0000",
+          "duration_min": 30.8,
+          "calories": 61,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-02-28 08:21:23 +0000",
+          "date": "2026-02-28",
+          "activity_type": "Walking",
+          "start_date": "2026-02-28 08:21:23 +0000",
+          "end_date": "2026-02-28 08:51:39 +0000",
+          "duration_min": 30.3,
+          "calories": 172,
+          "distance_km": 1.86
+        },
+        {
+          "id": "2026-02-27 19:30:29 +0000",
+          "date": "2026-02-27",
+          "activity_type": "Yoga",
+          "start_date": "2026-02-27 19:30:29 +0000",
+          "end_date": "2026-02-27 20:01:12 +0000",
+          "duration_min": 30.7,
+          "calories": 81,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-02-27 08:00:44 +0000",
+          "date": "2026-02-27",
+          "activity_type": "Walking",
+          "start_date": "2026-02-27 08:00:44 +0000",
+          "end_date": "2026-02-27 08:31:19 +0000",
+          "duration_min": 30.6,
+          "calories": 142,
+          "distance_km": 2.52
+        },
+        {
+          "id": "2026-02-25 08:22:48 +0000",
+          "date": "2026-02-25",
+          "activity_type": "Walking",
+          "start_date": "2026-02-25 08:22:48 +0000",
+          "end_date": "2026-02-25 08:53:39 +0000",
+          "duration_min": 30.9,
+          "calories": 136,
+          "distance_km": 2.53
+        },
+        {
+          "id": "2026-02-25 08:19:50 +0000",
+          "date": "2026-02-25",
+          "activity_type": "Swimming",
+          "start_date": "2026-02-25 08:19:50 +0000",
+          "end_date": "2026-02-25 08:49:59 +0000",
+          "duration_min": 30.2,
+          "calories": 267,
+          "distance_km": 1.18
+        },
+        {
+          "id": "2026-02-23 18:07:10 +0000",
+          "date": "2026-02-23",
+          "activity_type": "Yoga",
+          "start_date": "2026-02-23 18:07:10 +0000",
+          "end_date": "2026-02-23 18:37:57 +0000",
+          "duration_min": 30.8,
+          "calories": 67,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-02-23 08:04:17 +0000",
+          "date": "2026-02-23",
+          "activity_type": "Walking",
+          "start_date": "2026-02-23 08:04:17 +0000",
+          "end_date": "2026-02-23 08:34:43 +0000",
+          "duration_min": 30.4,
+          "calories": 140,
+          "distance_km": 2.47
+        },
+        {
+          "id": "2026-02-21 18:01:38 +0000",
+          "date": "2026-02-21",
+          "activity_type": "Yoga",
+          "start_date": "2026-02-21 18:01:38 +0000",
+          "end_date": "2026-02-21 18:32:23 +0000",
+          "duration_min": 30.8,
+          "calories": 94,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-02-21 08:13:44 +0000",
+          "date": "2026-02-21",
+          "activity_type": "Walking",
+          "start_date": "2026-02-21 08:13:44 +0000",
+          "end_date": "2026-02-21 08:43:46 +0000",
+          "duration_min": 30.0,
+          "calories": 149,
+          "distance_km": 2.42
+        },
+        {
+          "id": "2026-02-20 07:08:09 +0000",
+          "date": "2026-02-20",
+          "activity_type": "Walking",
+          "start_date": "2026-02-20 07:08:09 +0000",
+          "end_date": "2026-02-20 07:38:17 +0000",
+          "duration_min": 30.1,
+          "calories": 92,
+          "distance_km": 1.91
+        },
+        {
+          "id": "2026-02-20 06:07:34 +0000",
+          "date": "2026-02-20",
+          "activity_type": "Swimming",
+          "start_date": "2026-02-20 06:07:34 +0000",
+          "end_date": "2026-02-20 06:38:28 +0000",
+          "duration_min": 30.9,
+          "calories": 309,
+          "distance_km": 0.83
+        },
+        {
+          "id": "2026-02-17 06:23:15 +0000",
+          "date": "2026-02-17",
+          "activity_type": "Walking",
+          "start_date": "2026-02-17 06:23:15 +0000",
+          "end_date": "2026-02-17 06:53:21 +0000",
+          "duration_min": 30.1,
+          "calories": 138,
+          "distance_km": 2.13
+        },
+        {
+          "id": "2026-02-14 06:16:05 +0000",
+          "date": "2026-02-14",
+          "activity_type": "Walking",
+          "start_date": "2026-02-14 06:16:05 +0000",
+          "end_date": "2026-02-14 06:46:20 +0000",
+          "duration_min": 30.3,
+          "calories": 179,
+          "distance_km": 2.54
+        },
+        {
+          "id": "2026-02-13 06:04:45 +0000",
+          "date": "2026-02-13",
+          "activity_type": "Walking",
+          "start_date": "2026-02-13 06:04:45 +0000",
+          "end_date": "2026-02-13 06:35:18 +0000",
+          "duration_min": 30.6,
+          "calories": 97,
+          "distance_km": 2.02
+        },
+        {
+          "id": "2026-02-12 19:17:23 +0000",
+          "date": "2026-02-12",
+          "activity_type": "Yoga",
+          "start_date": "2026-02-12 19:17:23 +0000",
+          "end_date": "2026-02-12 19:48:20 +0000",
+          "duration_min": 31.0,
+          "calories": 103,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-02-11 06:14:48 +0000",
+          "date": "2026-02-11",
+          "activity_type": "Walking",
+          "start_date": "2026-02-11 06:14:48 +0000",
+          "end_date": "2026-02-11 06:45:32 +0000",
+          "duration_min": 30.7,
+          "calories": 143,
+          "distance_km": 2.66
+        },
+        {
+          "id": "2026-02-09 06:23:55 +0000",
+          "date": "2026-02-09",
+          "activity_type": "Walking",
+          "start_date": "2026-02-09 06:23:55 +0000",
+          "end_date": "2026-02-09 06:54:29 +0000",
+          "duration_min": 30.6,
+          "calories": 125,
+          "distance_km": 2.2
+        },
+        {
+          "id": "2026-02-08 06:10:58 +0000",
+          "date": "2026-02-08",
+          "activity_type": "Walking",
+          "start_date": "2026-02-08 06:10:58 +0000",
+          "end_date": "2026-02-08 06:41:28 +0000",
+          "duration_min": 30.5,
+          "calories": 153,
+          "distance_km": 2.58
+        },
+        {
+          "id": "2026-02-07 06:20:12 +0000",
+          "date": "2026-02-07",
+          "activity_type": "Walking",
+          "start_date": "2026-02-07 06:20:12 +0000",
+          "end_date": "2026-02-07 06:50:22 +0000",
+          "duration_min": 30.2,
+          "calories": 107,
+          "distance_km": 2.19
+        },
+        {
+          "id": "2026-02-06 08:27:37 +0000",
+          "date": "2026-02-06",
+          "activity_type": "Walking",
+          "start_date": "2026-02-06 08:27:37 +0000",
+          "end_date": "2026-02-06 08:58:16 +0000",
+          "duration_min": 30.7,
+          "calories": 140,
+          "distance_km": 2.13
+        },
+        {
+          "id": "2026-02-05 18:06:56 +0000",
+          "date": "2026-02-05",
+          "activity_type": "Yoga",
+          "start_date": "2026-02-05 18:06:56 +0000",
+          "end_date": "2026-02-05 18:37:40 +0000",
+          "duration_min": 30.7,
+          "calories": 60,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-02-05 07:01:39 +0000",
+          "date": "2026-02-05",
+          "activity_type": "Walking",
+          "start_date": "2026-02-05 07:01:39 +0000",
+          "end_date": "2026-02-05 07:31:40 +0000",
+          "duration_min": 30.0,
+          "calories": 162,
+          "distance_km": 2.44
+        },
+        {
+          "id": "2026-02-04 07:23:15 +0000",
+          "date": "2026-02-04",
+          "activity_type": "Walking",
+          "start_date": "2026-02-04 07:23:15 +0000",
+          "end_date": "2026-02-04 07:53:43 +0000",
+          "duration_min": 30.5,
+          "calories": 161,
+          "distance_km": 2.37
+        },
+        {
+          "id": "2026-02-03 07:19:04 +0000",
+          "date": "2026-02-03",
+          "activity_type": "Swimming",
+          "start_date": "2026-02-03 07:19:04 +0000",
+          "end_date": "2026-02-03 07:50:01 +0000",
+          "duration_min": 31.0,
+          "calories": 300,
+          "distance_km": 1.01
+        },
+        {
+          "id": "2026-02-03 06:04:48 +0000",
+          "date": "2026-02-03",
+          "activity_type": "Walking",
+          "start_date": "2026-02-03 06:04:48 +0000",
+          "end_date": "2026-02-03 06:35:20 +0000",
+          "duration_min": 30.5,
+          "calories": 167,
+          "distance_km": 2.43
+        },
+        {
+          "id": "2026-02-02 06:06:25 +0000",
+          "date": "2026-02-02",
+          "activity_type": "Walking",
+          "start_date": "2026-02-02 06:06:25 +0000",
+          "end_date": "2026-02-02 06:37:12 +0000",
+          "duration_min": 30.8,
+          "calories": 114,
+          "distance_km": 1.88
+        },
+        {
+          "id": "2026-02-01 18:24:44 +0000",
+          "date": "2026-02-01",
+          "activity_type": "Yoga",
+          "start_date": "2026-02-01 18:24:44 +0000",
+          "end_date": "2026-02-01 18:55:35 +0000",
+          "duration_min": 30.9,
+          "calories": 82,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-02-01 06:02:29 +0000",
+          "date": "2026-02-01",
+          "activity_type": "Walking",
+          "start_date": "2026-02-01 06:02:29 +0000",
+          "end_date": "2026-02-01 06:32:48 +0000",
+          "duration_min": 30.3,
+          "calories": 124,
+          "distance_km": 2.55
+        },
+        {
+          "id": "2026-01-31 19:00:38 +0000",
+          "date": "2026-01-31",
+          "activity_type": "Yoga",
+          "start_date": "2026-01-31 19:00:38 +0000",
+          "end_date": "2026-01-31 19:30:42 +0000",
+          "duration_min": 30.1,
+          "calories": 90,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-01-31 06:07:12 +0000",
+          "date": "2026-01-31",
+          "activity_type": "Walking",
+          "start_date": "2026-01-31 06:07:12 +0000",
+          "end_date": "2026-01-31 06:37:54 +0000",
+          "duration_min": 30.7,
+          "calories": 149,
+          "distance_km": 2.38
+        },
+        {
+          "id": "2026-01-30 17:15:14 +0000",
+          "date": "2026-01-30",
+          "activity_type": "Yoga",
+          "start_date": "2026-01-30 17:15:14 +0000",
+          "end_date": "2026-01-30 17:46:12 +0000",
+          "duration_min": 31.0,
+          "calories": 67,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-01-30 06:10:14 +0000",
+          "date": "2026-01-30",
+          "activity_type": "Walking",
+          "start_date": "2026-01-30 06:10:14 +0000",
+          "end_date": "2026-01-30 06:40:44 +0000",
+          "duration_min": 30.5,
+          "calories": 146,
+          "distance_km": 1.95
+        },
+        {
+          "id": "2026-01-29 19:25:20 +0000",
+          "date": "2026-01-29",
+          "activity_type": "Yoga",
+          "start_date": "2026-01-29 19:25:20 +0000",
+          "end_date": "2026-01-29 19:56:17 +0000",
+          "duration_min": 31.0,
+          "calories": 74,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-01-29 08:21:03 +0000",
+          "date": "2026-01-29",
+          "activity_type": "Walking",
+          "start_date": "2026-01-29 08:21:03 +0000",
+          "end_date": "2026-01-29 08:51:21 +0000",
+          "duration_min": 30.3,
+          "calories": 113,
+          "distance_km": 2.6
+        },
+        {
+          "id": "2026-01-28 08:05:14 +0000",
+          "date": "2026-01-28",
+          "activity_type": "Walking",
+          "start_date": "2026-01-28 08:05:14 +0000",
+          "end_date": "2026-01-28 08:35:22 +0000",
+          "duration_min": 30.1,
+          "calories": 167,
+          "distance_km": 2.28
+        },
+        {
+          "id": "2026-01-27 08:04:54 +0000",
+          "date": "2026-01-27",
+          "activity_type": "Walking",
+          "start_date": "2026-01-27 08:04:54 +0000",
+          "end_date": "2026-01-27 08:34:58 +0000",
+          "duration_min": 30.1,
+          "calories": 106,
+          "distance_km": 2.18
+        },
+        {
+          "id": "2026-01-27 08:04:49 +0000",
+          "date": "2026-01-27",
+          "activity_type": "Swimming",
+          "start_date": "2026-01-27 08:04:49 +0000",
+          "end_date": "2026-01-27 08:34:57 +0000",
+          "duration_min": 30.1,
+          "calories": 306,
+          "distance_km": 0.68
+        },
+        {
+          "id": "2026-01-25 07:05:22 +0000",
+          "date": "2026-01-25",
+          "activity_type": "Walking",
+          "start_date": "2026-01-25 07:05:22 +0000",
+          "end_date": "2026-01-25 07:35:54 +0000",
+          "duration_min": 30.5,
+          "calories": 93,
+          "distance_km": 2.2
+        },
+        {
+          "id": "2026-01-24 06:07:50 +0000",
+          "date": "2026-01-24",
+          "activity_type": "Walking",
+          "start_date": "2026-01-24 06:07:50 +0000",
+          "end_date": "2026-01-24 06:38:10 +0000",
+          "duration_min": 30.3,
+          "calories": 103,
+          "distance_km": 2.53
+        },
+        {
+          "id": "2026-01-23 07:22:39 +0000",
+          "date": "2026-01-23",
+          "activity_type": "Walking",
+          "start_date": "2026-01-23 07:22:39 +0000",
+          "end_date": "2026-01-23 07:53:19 +0000",
+          "duration_min": 30.7,
+          "calories": 93,
+          "distance_km": 1.91
+        },
+        {
+          "id": "2026-01-22 06:26:28 +0000",
+          "date": "2026-01-22",
+          "activity_type": "Walking",
+          "start_date": "2026-01-22 06:26:28 +0000",
+          "end_date": "2026-01-22 06:56:28 +0000",
+          "duration_min": 30.0,
+          "calories": 177,
+          "distance_km": 2.35
+        },
+        {
+          "id": "2026-01-21 08:26:49 +0000",
+          "date": "2026-01-21",
+          "activity_type": "Walking",
+          "start_date": "2026-01-21 08:26:49 +0000",
+          "end_date": "2026-01-21 08:57:20 +0000",
+          "duration_min": 30.5,
+          "calories": 170,
+          "distance_km": 2.69
+        },
+        {
+          "id": "2026-01-20 06:09:02 +0000",
+          "date": "2026-01-20",
+          "activity_type": "Walking",
+          "start_date": "2026-01-20 06:09:02 +0000",
+          "end_date": "2026-01-20 06:39:44 +0000",
+          "duration_min": 30.7,
+          "calories": 130,
+          "distance_km": 2.61
+        },
+        {
+          "id": "2026-01-19 07:18:50 +0000",
+          "date": "2026-01-19",
+          "activity_type": "Walking",
+          "start_date": "2026-01-19 07:18:50 +0000",
+          "end_date": "2026-01-19 07:48:53 +0000",
+          "duration_min": 30.1,
+          "calories": 120,
+          "distance_km": 2.6
+        },
+        {
+          "id": "2026-01-18 07:06:21 +0000",
+          "date": "2026-01-18",
+          "activity_type": "Walking",
+          "start_date": "2026-01-18 07:06:21 +0000",
+          "end_date": "2026-01-18 07:36:48 +0000",
+          "duration_min": 30.5,
+          "calories": 159,
+          "distance_km": 2.22
+        },
+        {
+          "id": "2026-01-17 08:12:00 +0000",
+          "date": "2026-01-17",
+          "activity_type": "Walking",
+          "start_date": "2026-01-17 08:12:00 +0000",
+          "end_date": "2026-01-17 08:42:49 +0000",
+          "duration_min": 30.8,
+          "calories": 134,
+          "distance_km": 2.45
+        },
+        {
+          "id": "2026-01-17 07:25:41 +0000",
+          "date": "2026-01-17",
+          "activity_type": "Swimming",
+          "start_date": "2026-01-17 07:25:41 +0000",
+          "end_date": "2026-01-17 07:55:43 +0000",
+          "duration_min": 30.0,
+          "calories": 300,
+          "distance_km": 0.63
+        },
+        {
+          "id": "2026-01-16 19:13:40 +0000",
+          "date": "2026-01-16",
+          "activity_type": "Yoga",
+          "start_date": "2026-01-16 19:13:40 +0000",
+          "end_date": "2026-01-16 19:44:10 +0000",
+          "duration_min": 30.5,
+          "calories": 82,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-01-16 08:20:58 +0000",
+          "date": "2026-01-16",
+          "activity_type": "Walking",
+          "start_date": "2026-01-16 08:20:58 +0000",
+          "end_date": "2026-01-16 08:51:13 +0000",
+          "duration_min": 30.3,
+          "calories": 128,
+          "distance_km": 2.25
+        },
+        {
+          "id": "2026-01-15 18:22:44 +0000",
+          "date": "2026-01-15",
+          "activity_type": "Yoga",
+          "start_date": "2026-01-15 18:22:44 +0000",
+          "end_date": "2026-01-15 18:53:31 +0000",
+          "duration_min": 30.8,
+          "calories": 78,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-01-15 07:08:02 +0000",
+          "date": "2026-01-15",
+          "activity_type": "Walking",
+          "start_date": "2026-01-15 07:08:02 +0000",
+          "end_date": "2026-01-15 07:38:38 +0000",
+          "duration_min": 30.6,
+          "calories": 173,
+          "distance_km": 2.43
+        },
+        {
+          "id": "2026-01-15 07:01:30 +0000",
+          "date": "2026-01-15",
+          "activity_type": "Swimming",
+          "start_date": "2026-01-15 07:01:30 +0000",
+          "end_date": "2026-01-15 07:32:18 +0000",
+          "duration_min": 30.8,
+          "calories": 273,
+          "distance_km": 0.98
+        },
+        {
+          "id": "2026-01-14 08:19:05 +0000",
+          "date": "2026-01-14",
+          "activity_type": "Walking",
+          "start_date": "2026-01-14 08:19:05 +0000",
+          "end_date": "2026-01-14 08:50:03 +0000",
+          "duration_min": 31.0,
+          "calories": 168,
+          "distance_km": 2.53
+        },
+        {
+          "id": "2026-01-13 08:30:11 +0000",
+          "date": "2026-01-13",
+          "activity_type": "Walking",
+          "start_date": "2026-01-13 08:30:11 +0000",
+          "end_date": "2026-01-13 09:00:13 +0000",
+          "duration_min": 30.0,
+          "calories": 135,
+          "distance_km": 2.61
+        },
+        {
+          "id": "2026-01-11 07:13:10 +0000",
+          "date": "2026-01-11",
+          "activity_type": "Swimming",
+          "start_date": "2026-01-11 07:13:10 +0000",
+          "end_date": "2026-01-11 07:43:29 +0000",
+          "duration_min": 30.3,
+          "calories": 262,
+          "distance_km": 1.08
+        },
+        {
+          "id": "2026-01-10 07:10:27 +0000",
+          "date": "2026-01-10",
+          "activity_type": "Walking",
+          "start_date": "2026-01-10 07:10:27 +0000",
+          "end_date": "2026-01-10 07:41:12 +0000",
+          "duration_min": 30.8,
+          "calories": 131,
+          "distance_km": 2.31
+        },
+        {
+          "id": "2026-01-09 18:26:48 +0000",
+          "date": "2026-01-09",
+          "activity_type": "Yoga",
+          "start_date": "2026-01-09 18:26:48 +0000",
+          "end_date": "2026-01-09 18:57:31 +0000",
+          "duration_min": 30.7,
+          "calories": 73,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-01-09 06:12:34 +0000",
+          "date": "2026-01-09",
+          "activity_type": "Walking",
+          "start_date": "2026-01-09 06:12:34 +0000",
+          "end_date": "2026-01-09 06:43:31 +0000",
+          "duration_min": 31.0,
+          "calories": 157,
+          "distance_km": 2.64
+        },
+        {
+          "id": "2026-01-07 07:04:11 +0000",
+          "date": "2026-01-07",
+          "activity_type": "Walking",
+          "start_date": "2026-01-07 07:04:11 +0000",
+          "end_date": "2026-01-07 07:34:57 +0000",
+          "duration_min": 30.8,
+          "calories": 118,
+          "distance_km": 2.37
+        },
+        {
+          "id": "2026-01-05 18:17:59 +0000",
+          "date": "2026-01-05",
+          "activity_type": "Yoga",
+          "start_date": "2026-01-05 18:17:59 +0000",
+          "end_date": "2026-01-05 18:48:37 +0000",
+          "duration_min": 30.6,
+          "calories": 75,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-01-04 19:24:57 +0000",
+          "date": "2026-01-04",
+          "activity_type": "Yoga",
+          "start_date": "2026-01-04 19:24:57 +0000",
+          "end_date": "2026-01-04 19:55:52 +0000",
+          "duration_min": 30.9,
+          "calories": 101,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-01-03 18:05:45 +0000",
+          "date": "2026-01-03",
+          "activity_type": "Yoga",
+          "start_date": "2026-01-03 18:05:45 +0000",
+          "end_date": "2026-01-03 18:35:45 +0000",
+          "duration_min": 30.0,
+          "calories": 90,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-01-02 17:18:04 +0000",
+          "date": "2026-01-02",
+          "activity_type": "Yoga",
+          "start_date": "2026-01-02 17:18:04 +0000",
+          "end_date": "2026-01-02 17:48:19 +0000",
+          "duration_min": 30.3,
+          "calories": 67,
+          "distance_km": 0
+        },
+        {
+          "id": "2026-01-02 08:16:45 +0000",
+          "date": "2026-01-02",
+          "activity_type": "Walking",
+          "start_date": "2026-01-02 08:16:45 +0000",
+          "end_date": "2026-01-02 08:46:56 +0000",
+          "duration_min": 30.2,
+          "calories": 109,
+          "distance_km": 1.96
+        },
+        {
+          "id": "2026-01-01 07:30:32 +0000",
+          "date": "2026-01-01",
+          "activity_type": "Walking",
+          "start_date": "2026-01-01 07:30:32 +0000",
+          "end_date": "2026-01-01 08:01:23 +0000",
+          "duration_min": 30.9,
+          "calories": 178,
+          "distance_km": 2.3
+        },
+        {
+          "id": "2025-12-31 17:12:17 +0000",
+          "date": "2025-12-31",
+          "activity_type": "Yoga",
+          "start_date": "2025-12-31 17:12:17 +0000",
+          "end_date": "2025-12-31 17:42:59 +0000",
+          "duration_min": 30.7,
+          "calories": 99,
+          "distance_km": 0
+        },
+        {
+          "id": "2025-12-31 06:13:36 +0000",
+          "date": "2025-12-31",
+          "activity_type": "Walking",
+          "start_date": "2025-12-31 06:13:36 +0000",
+          "end_date": "2025-12-31 06:44:11 +0000",
+          "duration_min": 30.6,
+          "calories": 178,
+          "distance_km": 2.07
+        },
+        {
+          "id": "2025-12-30 08:12:23 +0000",
+          "date": "2025-12-30",
+          "activity_type": "Walking",
+          "start_date": "2025-12-30 08:12:23 +0000",
+          "end_date": "2025-12-30 08:42:41 +0000",
+          "duration_min": 30.3,
+          "calories": 122,
+          "distance_km": 2.48
+        },
+        {
+          "id": "2025-12-29 07:13:53 +0000",
+          "date": "2025-12-29",
+          "activity_type": "Walking",
+          "start_date": "2025-12-29 07:13:53 +0000",
+          "end_date": "2025-12-29 07:44:49 +0000",
+          "duration_min": 30.9,
+          "calories": 98,
+          "distance_km": 2.43
+        },
+        {
+          "id": "2025-12-28 19:22:51 +0000",
+          "date": "2025-12-28",
+          "activity_type": "Yoga",
+          "start_date": "2025-12-28 19:22:51 +0000",
+          "end_date": "2025-12-28 19:53:11 +0000",
+          "duration_min": 30.3,
+          "calories": 75,
+          "distance_km": 0
+        },
+        {
+          "id": "2025-12-26 06:22:25 +0000",
+          "date": "2025-12-26",
+          "activity_type": "Walking",
+          "start_date": "2025-12-26 06:22:25 +0000",
+          "end_date": "2025-12-26 06:53:09 +0000",
+          "duration_min": 30.7,
+          "calories": 141,
+          "distance_km": 2.04
+        },
+        {
+          "id": "2025-12-24 07:20:05 +0000",
+          "date": "2025-12-24",
+          "activity_type": "Swimming",
+          "start_date": "2025-12-24 07:20:05 +0000",
+          "end_date": "2025-12-24 07:50:05 +0000",
+          "duration_min": 30.0,
+          "calories": 291,
+          "distance_km": 0.86
+        },
+        {
+          "id": "2025-12-24 06:18:53 +0000",
+          "date": "2025-12-24",
+          "activity_type": "Walking",
+          "start_date": "2025-12-24 06:18:53 +0000",
+          "end_date": "2025-12-24 06:49:16 +0000",
+          "duration_min": 30.4,
+          "calories": 163,
+          "distance_km": 2.55
+        },
+        {
+          "id": "2025-12-23 07:27:51 +0000",
+          "date": "2025-12-23",
+          "activity_type": "Walking",
+          "start_date": "2025-12-23 07:27:51 +0000",
+          "end_date": "2025-12-23 07:58:41 +0000",
+          "duration_min": 30.8,
+          "calories": 107,
+          "distance_km": 2.42
+        },
+        {
+          "id": "2025-12-21 07:04:38 +0000",
+          "date": "2025-12-21",
+          "activity_type": "Swimming",
+          "start_date": "2025-12-21 07:04:38 +0000",
+          "end_date": "2025-12-21 07:35:18 +0000",
+          "duration_min": 30.7,
+          "calories": 213,
+          "distance_km": 1.14
+        },
+        {
+          "id": "2025-12-21 06:16:19 +0000",
+          "date": "2025-12-21",
+          "activity_type": "Walking",
+          "start_date": "2025-12-21 06:16:19 +0000",
+          "end_date": "2025-12-21 06:47:06 +0000",
+          "duration_min": 30.8,
+          "calories": 112,
+          "distance_km": 2.09
+        },
+        {
+          "id": "2025-12-18 06:00:11 +0000",
+          "date": "2025-12-18",
+          "activity_type": "Swimming",
+          "start_date": "2025-12-18 06:00:11 +0000",
+          "end_date": "2025-12-18 06:30:53 +0000",
+          "duration_min": 30.7,
+          "calories": 322,
+          "distance_km": 0.76
+        },
+        {
+          "id": "2025-12-17 07:26:22 +0000",
+          "date": "2025-12-17",
+          "activity_type": "Swimming",
+          "start_date": "2025-12-17 07:26:22 +0000",
+          "end_date": "2025-12-17 07:57:13 +0000",
+          "duration_min": 30.9,
+          "calories": 212,
+          "distance_km": 1.11
+        },
+        {
+          "id": "2025-12-16 19:12:06 +0000",
+          "date": "2025-12-16",
+          "activity_type": "Yoga",
+          "start_date": "2025-12-16 19:12:06 +0000",
+          "end_date": "2025-12-16 19:42:06 +0000",
+          "duration_min": 30.0,
+          "calories": 91,
+          "distance_km": 0
+        },
+        {
+          "id": "2025-12-16 06:19:45 +0000",
+          "date": "2025-12-16",
+          "activity_type": "Walking",
+          "start_date": "2025-12-16 06:19:45 +0000",
+          "end_date": "2025-12-16 06:50:02 +0000",
+          "duration_min": 30.3,
+          "calories": 152,
+          "distance_km": 2.26
+        },
+        {
+          "id": "2025-12-15 18:06:35 +0000",
+          "date": "2025-12-15",
+          "activity_type": "Yoga",
+          "start_date": "2025-12-15 18:06:35 +0000",
+          "end_date": "2025-12-15 18:36:41 +0000",
+          "duration_min": 30.1,
+          "calories": 68,
+          "distance_km": 0
+        },
+        {
+          "id": "2025-12-15 07:16:10 +0000",
+          "date": "2025-12-15",
+          "activity_type": "Swimming",
+          "start_date": "2025-12-15 07:16:10 +0000",
+          "end_date": "2025-12-15 07:46:56 +0000",
+          "duration_min": 30.8,
+          "calories": 251,
+          "distance_km": 0.7
+        },
+        {
+          "id": "2025-12-14 06:00:27 +0000",
+          "date": "2025-12-14",
+          "activity_type": "Walking",
+          "start_date": "2025-12-14 06:00:27 +0000",
+          "end_date": "2025-12-14 06:31:04 +0000",
+          "duration_min": 30.6,
+          "calories": 90,
+          "distance_km": 1.91
+        },
+        {
+          "id": "2025-12-13 18:00:22 +0000",
+          "date": "2025-12-13",
+          "activity_type": "Yoga",
+          "start_date": "2025-12-13 18:00:22 +0000",
+          "end_date": "2025-12-13 18:30:37 +0000",
+          "duration_min": 30.3,
+          "calories": 112,
+          "distance_km": 0
+        },
+        {
+          "id": "2025-12-13 08:09:10 +0000",
+          "date": "2025-12-13",
+          "activity_type": "Walking",
+          "start_date": "2025-12-13 08:09:10 +0000",
+          "end_date": "2025-12-13 08:39:51 +0000",
+          "duration_min": 30.7,
+          "calories": 132,
+          "distance_km": 2.66
+        },
+        {
+          "id": "2025-12-13 06:03:24 +0000",
+          "date": "2025-12-13",
+          "activity_type": "Swimming",
+          "start_date": "2025-12-13 06:03:24 +0000",
+          "end_date": "2025-12-13 06:33:26 +0000",
+          "duration_min": 30.0,
+          "calories": 243,
+          "distance_km": 0.82
+        },
+        {
+          "id": "2025-12-12 19:30:28 +0000",
+          "date": "2025-12-12",
+          "activity_type": "Yoga",
+          "start_date": "2025-12-12 19:30:28 +0000",
+          "end_date": "2025-12-12 20:01:06 +0000",
+          "duration_min": 30.6,
+          "calories": 94,
+          "distance_km": 0
+        },
+        {
+          "id": "2025-12-12 06:17:20 +0000",
+          "date": "2025-12-12",
+          "activity_type": "Walking",
+          "start_date": "2025-12-12 06:17:20 +0000",
+          "end_date": "2025-12-12 06:48:10 +0000",
+          "duration_min": 30.8,
+          "calories": 115,
+          "distance_km": 2.44
+        },
+        {
+          "id": "2025-12-11 07:07:24 +0000",
+          "date": "2025-12-11",
+          "activity_type": "Walking",
+          "start_date": "2025-12-11 07:07:24 +0000",
+          "end_date": "2025-12-11 07:37:24 +0000",
+          "duration_min": 30.0,
+          "calories": 133,
+          "distance_km": 2.63
+        },
+        {
+          "id": "2025-12-10 08:02:20 +0000",
+          "date": "2025-12-10",
+          "activity_type": "Walking",
+          "start_date": "2025-12-10 08:02:20 +0000",
+          "end_date": "2025-12-10 08:32:38 +0000",
+          "duration_min": 30.3,
+          "calories": 159,
+          "distance_km": 1.87
+        },
+        {
+          "id": "2025-12-09 07:26:30 +0000",
+          "date": "2025-12-09",
+          "activity_type": "Walking",
+          "start_date": "2025-12-09 07:26:30 +0000",
+          "end_date": "2025-12-09 07:57:05 +0000",
+          "duration_min": 30.6,
+          "calories": 121,
+          "distance_km": 2.14
+        },
+        {
+          "id": "2025-12-08 07:04:48 +0000",
+          "date": "2025-12-08",
+          "activity_type": "Walking",
+          "start_date": "2025-12-08 07:04:48 +0000",
+          "end_date": "2025-12-08 07:35:44 +0000",
+          "duration_min": 30.9,
+          "calories": 153,
+          "distance_km": 2.45
+        },
+        {
+          "id": "2025-12-06 19:04:17 +0000",
+          "date": "2025-12-06",
+          "activity_type": "Yoga",
+          "start_date": "2025-12-06 19:04:17 +0000",
+          "end_date": "2025-12-06 19:34:34 +0000",
+          "duration_min": 30.3,
+          "calories": 71,
+          "distance_km": 0
+        },
+        {
+          "id": "2025-12-06 07:06:27 +0000",
+          "date": "2025-12-06",
+          "activity_type": "Walking",
+          "start_date": "2025-12-06 07:06:27 +0000",
+          "end_date": "2025-12-06 07:36:30 +0000",
+          "duration_min": 30.1,
+          "calories": 107,
+          "distance_km": 1.95
+        },
+        {
+          "id": "2025-12-05 08:22:21 +0000",
+          "date": "2025-12-05",
+          "activity_type": "Walking",
+          "start_date": "2025-12-05 08:22:21 +0000",
+          "end_date": "2025-12-05 08:53:17 +0000",
+          "duration_min": 30.9,
+          "calories": 117,
+          "distance_km": 1.99
+        }
+      ]
+    },
+    {
+      "id": "heart_rate",
+      "name": "Heart Rate",
+      "item_count": 90,
+      "items": [
+        {
+          "id": "2026-03-04",
+          "date": "2026-03-04",
+          "min_bpm": 74,
+          "max_bpm": 158,
+          "avg_bpm": 101,
+          "reading_count": 47
+        },
+        {
+          "id": "2026-03-03",
+          "date": "2026-03-03",
+          "min_bpm": 75,
+          "max_bpm": 160,
+          "avg_bpm": 99,
+          "reading_count": 46
+        },
+        {
+          "id": "2026-03-02",
+          "date": "2026-03-02",
+          "min_bpm": 74,
+          "max_bpm": 154,
+          "avg_bpm": 96,
+          "reading_count": 48
+        },
+        {
+          "id": "2026-03-01",
+          "date": "2026-03-01",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 95,
+          "reading_count": 46
+        },
+        {
+          "id": "2026-02-28",
+          "date": "2026-02-28",
+          "min_bpm": 74,
+          "max_bpm": 156,
+          "avg_bpm": 95,
+          "reading_count": 44
+        },
+        {
+          "id": "2026-02-27",
+          "date": "2026-02-27",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 96,
+          "reading_count": 56
+        },
+        {
+          "id": "2026-02-26",
+          "date": "2026-02-26",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 96,
+          "reading_count": 47
+        },
+        {
+          "id": "2026-02-25",
+          "date": "2026-02-25",
+          "min_bpm": 74,
+          "max_bpm": 147,
+          "avg_bpm": 89,
+          "reading_count": 44
+        },
+        {
+          "id": "2026-02-24",
+          "date": "2026-02-24",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 92,
+          "reading_count": 47
+        },
+        {
+          "id": "2026-02-23",
+          "date": "2026-02-23",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 99,
+          "reading_count": 49
+        },
+        {
+          "id": "2026-02-22",
+          "date": "2026-02-22",
+          "min_bpm": 75,
+          "max_bpm": 159,
+          "avg_bpm": 94,
+          "reading_count": 57
+        },
+        {
+          "id": "2026-02-21",
+          "date": "2026-02-21",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 95,
+          "reading_count": 52
+        },
+        {
+          "id": "2026-02-20",
+          "date": "2026-02-20",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 98,
+          "reading_count": 46
+        },
+        {
+          "id": "2026-02-19",
+          "date": "2026-02-19",
+          "min_bpm": 74,
+          "max_bpm": 158,
+          "avg_bpm": 93,
+          "reading_count": 51
+        },
+        {
+          "id": "2026-02-18",
+          "date": "2026-02-18",
+          "min_bpm": 75,
+          "max_bpm": 150,
+          "avg_bpm": 90,
+          "reading_count": 52
+        },
+        {
+          "id": "2026-02-17",
+          "date": "2026-02-17",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 102,
+          "reading_count": 43
+        },
+        {
+          "id": "2026-02-16",
+          "date": "2026-02-16",
+          "min_bpm": 74,
+          "max_bpm": 156,
+          "avg_bpm": 98,
+          "reading_count": 53
+        },
+        {
+          "id": "2026-02-15",
+          "date": "2026-02-15",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 101,
+          "reading_count": 52
+        },
+        {
+          "id": "2026-02-14",
+          "date": "2026-02-14",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 97,
+          "reading_count": 52
+        },
+        {
+          "id": "2026-02-13",
+          "date": "2026-02-13",
+          "min_bpm": 74,
+          "max_bpm": 156,
+          "avg_bpm": 94,
+          "reading_count": 39
+        },
+        {
+          "id": "2026-02-12",
+          "date": "2026-02-12",
+          "min_bpm": 74,
+          "max_bpm": 158,
+          "avg_bpm": 100,
+          "reading_count": 44
+        },
+        {
+          "id": "2026-02-11",
+          "date": "2026-02-11",
+          "min_bpm": 74,
+          "max_bpm": 144,
+          "avg_bpm": 94,
+          "reading_count": 52
+        },
+        {
+          "id": "2026-02-10",
+          "date": "2026-02-10",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 105,
+          "reading_count": 48
+        },
+        {
+          "id": "2026-02-09",
+          "date": "2026-02-09",
+          "min_bpm": 74,
+          "max_bpm": 149,
+          "avg_bpm": 93,
+          "reading_count": 46
+        },
+        {
+          "id": "2026-02-08",
+          "date": "2026-02-08",
+          "min_bpm": 74,
+          "max_bpm": 156,
+          "avg_bpm": 104,
+          "reading_count": 45
+        },
+        {
+          "id": "2026-02-07",
+          "date": "2026-02-07",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 97,
+          "reading_count": 44
+        },
+        {
+          "id": "2026-02-06",
+          "date": "2026-02-06",
+          "min_bpm": 74,
+          "max_bpm": 158,
+          "avg_bpm": 100,
+          "reading_count": 40
+        },
+        {
+          "id": "2026-02-05",
+          "date": "2026-02-05",
+          "min_bpm": 74,
+          "max_bpm": 155,
+          "avg_bpm": 88,
+          "reading_count": 45
+        },
+        {
+          "id": "2026-02-04",
+          "date": "2026-02-04",
+          "min_bpm": 75,
+          "max_bpm": 159,
+          "avg_bpm": 96,
+          "reading_count": 50
+        },
+        {
+          "id": "2026-02-03",
+          "date": "2026-02-03",
+          "min_bpm": 74,
+          "max_bpm": 153,
+          "avg_bpm": 97,
+          "reading_count": 46
+        },
+        {
+          "id": "2026-02-02",
+          "date": "2026-02-02",
+          "min_bpm": 75,
+          "max_bpm": 149,
+          "avg_bpm": 96,
+          "reading_count": 55
+        },
+        {
+          "id": "2026-02-01",
+          "date": "2026-02-01",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 96,
+          "reading_count": 47
+        },
+        {
+          "id": "2026-01-31",
+          "date": "2026-01-31",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 95,
+          "reading_count": 51
+        },
+        {
+          "id": "2026-01-30",
+          "date": "2026-01-30",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 97,
+          "reading_count": 57
+        },
+        {
+          "id": "2026-01-29",
+          "date": "2026-01-29",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 97,
+          "reading_count": 49
+        },
+        {
+          "id": "2026-01-28",
+          "date": "2026-01-28",
+          "min_bpm": 74,
+          "max_bpm": 154,
+          "avg_bpm": 98,
+          "reading_count": 47
+        },
+        {
+          "id": "2026-01-27",
+          "date": "2026-01-27",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 103,
+          "reading_count": 48
+        },
+        {
+          "id": "2026-01-26",
+          "date": "2026-01-26",
+          "min_bpm": 74,
+          "max_bpm": 153,
+          "avg_bpm": 96,
+          "reading_count": 52
+        },
+        {
+          "id": "2026-01-25",
+          "date": "2026-01-25",
+          "min_bpm": 74,
+          "max_bpm": 157,
+          "avg_bpm": 94,
+          "reading_count": 49
+        },
+        {
+          "id": "2026-01-24",
+          "date": "2026-01-24",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 97,
+          "reading_count": 43
+        },
+        {
+          "id": "2026-01-23",
+          "date": "2026-01-23",
+          "min_bpm": 74,
+          "max_bpm": 158,
+          "avg_bpm": 94,
+          "reading_count": 42
+        },
+        {
+          "id": "2026-01-22",
+          "date": "2026-01-22",
+          "min_bpm": 74,
+          "max_bpm": 158,
+          "avg_bpm": 99,
+          "reading_count": 56
+        },
+        {
+          "id": "2026-01-21",
+          "date": "2026-01-21",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 95,
+          "reading_count": 40
+        },
+        {
+          "id": "2026-01-20",
+          "date": "2026-01-20",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 95,
+          "reading_count": 43
+        },
+        {
+          "id": "2026-01-19",
+          "date": "2026-01-19",
+          "min_bpm": 74,
+          "max_bpm": 158,
+          "avg_bpm": 96,
+          "reading_count": 49
+        },
+        {
+          "id": "2026-01-18",
+          "date": "2026-01-18",
+          "min_bpm": 74,
+          "max_bpm": 151,
+          "avg_bpm": 88,
+          "reading_count": 47
+        },
+        {
+          "id": "2026-01-17",
+          "date": "2026-01-17",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 95,
+          "reading_count": 48
+        },
+        {
+          "id": "2026-01-16",
+          "date": "2026-01-16",
+          "min_bpm": 75,
+          "max_bpm": 148,
+          "avg_bpm": 97,
+          "reading_count": 47
+        },
+        {
+          "id": "2026-01-15",
+          "date": "2026-01-15",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 100,
+          "reading_count": 44
+        },
+        {
+          "id": "2026-01-14",
+          "date": "2026-01-14",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 98,
+          "reading_count": 47
+        },
+        {
+          "id": "2026-01-13",
+          "date": "2026-01-13",
+          "min_bpm": 74,
+          "max_bpm": 152,
+          "avg_bpm": 89,
+          "reading_count": 49
+        },
+        {
+          "id": "2026-01-12",
+          "date": "2026-01-12",
+          "min_bpm": 74,
+          "max_bpm": 153,
+          "avg_bpm": 91,
+          "reading_count": 50
+        },
+        {
+          "id": "2026-01-11",
+          "date": "2026-01-11",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 101,
+          "reading_count": 50
+        },
+        {
+          "id": "2026-01-10",
+          "date": "2026-01-10",
+          "min_bpm": 74,
+          "max_bpm": 154,
+          "avg_bpm": 97,
+          "reading_count": 52
+        },
+        {
+          "id": "2026-01-09",
+          "date": "2026-01-09",
+          "min_bpm": 74,
+          "max_bpm": 155,
+          "avg_bpm": 92,
+          "reading_count": 53
+        },
+        {
+          "id": "2026-01-08",
+          "date": "2026-01-08",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 94,
+          "reading_count": 53
+        },
+        {
+          "id": "2026-01-07",
+          "date": "2026-01-07",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 100,
+          "reading_count": 43
+        },
+        {
+          "id": "2026-01-06",
+          "date": "2026-01-06",
+          "min_bpm": 74,
+          "max_bpm": 155,
+          "avg_bpm": 96,
+          "reading_count": 48
+        },
+        {
+          "id": "2026-01-05",
+          "date": "2026-01-05",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 97,
+          "reading_count": 49
+        },
+        {
+          "id": "2026-01-04",
+          "date": "2026-01-04",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 99,
+          "reading_count": 51
+        },
+        {
+          "id": "2026-01-03",
+          "date": "2026-01-03",
+          "min_bpm": 74,
+          "max_bpm": 151,
+          "avg_bpm": 95,
+          "reading_count": 55
+        },
+        {
+          "id": "2026-01-02",
+          "date": "2026-01-02",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 99,
+          "reading_count": 50
+        },
+        {
+          "id": "2026-01-01",
+          "date": "2026-01-01",
+          "min_bpm": 74,
+          "max_bpm": 157,
+          "avg_bpm": 88,
+          "reading_count": 48
+        },
+        {
+          "id": "2025-12-31",
+          "date": "2025-12-31",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 96,
+          "reading_count": 51
+        },
+        {
+          "id": "2025-12-30",
+          "date": "2025-12-30",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 100,
+          "reading_count": 50
+        },
+        {
+          "id": "2025-12-29",
+          "date": "2025-12-29",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 89,
+          "reading_count": 49
+        },
+        {
+          "id": "2025-12-28",
+          "date": "2025-12-28",
+          "min_bpm": 75,
+          "max_bpm": 159,
+          "avg_bpm": 104,
+          "reading_count": 49
+        },
+        {
+          "id": "2025-12-27",
+          "date": "2025-12-27",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 96,
+          "reading_count": 52
+        },
+        {
+          "id": "2025-12-26",
+          "date": "2025-12-26",
+          "min_bpm": 75,
+          "max_bpm": 159,
+          "avg_bpm": 100,
+          "reading_count": 43
+        },
+        {
+          "id": "2025-12-25",
+          "date": "2025-12-25",
+          "min_bpm": 74,
+          "max_bpm": 158,
+          "avg_bpm": 98,
+          "reading_count": 52
+        },
+        {
+          "id": "2025-12-24",
+          "date": "2025-12-24",
+          "min_bpm": 74,
+          "max_bpm": 157,
+          "avg_bpm": 98,
+          "reading_count": 51
+        },
+        {
+          "id": "2025-12-23",
+          "date": "2025-12-23",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 98,
+          "reading_count": 50
+        },
+        {
+          "id": "2025-12-22",
+          "date": "2025-12-22",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 94,
+          "reading_count": 51
+        },
+        {
+          "id": "2025-12-21",
+          "date": "2025-12-21",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 91,
+          "reading_count": 55
+        },
+        {
+          "id": "2025-12-20",
+          "date": "2025-12-20",
+          "min_bpm": 74,
+          "max_bpm": 157,
+          "avg_bpm": 94,
+          "reading_count": 52
+        },
+        {
+          "id": "2025-12-19",
+          "date": "2025-12-19",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 93,
+          "reading_count": 53
+        },
+        {
+          "id": "2025-12-18",
+          "date": "2025-12-18",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 91,
+          "reading_count": 44
+        },
+        {
+          "id": "2025-12-17",
+          "date": "2025-12-17",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 97,
+          "reading_count": 49
+        },
+        {
+          "id": "2025-12-16",
+          "date": "2025-12-16",
+          "min_bpm": 74,
+          "max_bpm": 159,
+          "avg_bpm": 93,
+          "reading_count": 48
+        },
+        {
+          "id": "2025-12-15",
+          "date": "2025-12-15",
+          "min_bpm": 74,
+          "max_bpm": 155,
+          "avg_bpm": 96,
+          "reading_count": 49
+        },
+        {
+          "id": "2025-12-14",
+          "date": "2025-12-14",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 97,
+          "reading_count": 50
+        },
+        {
+          "id": "2025-12-13",
+          "date": "2025-12-13",
+          "min_bpm": 74,
+          "max_bpm": 143,
+          "avg_bpm": 95,
+          "reading_count": 47
+        },
+        {
+          "id": "2025-12-12",
+          "date": "2025-12-12",
+          "min_bpm": 75,
+          "max_bpm": 160,
+          "avg_bpm": 96,
+          "reading_count": 41
+        },
+        {
+          "id": "2025-12-11",
+          "date": "2025-12-11",
+          "min_bpm": 74,
+          "max_bpm": 155,
+          "avg_bpm": 98,
+          "reading_count": 55
+        },
+        {
+          "id": "2025-12-10",
+          "date": "2025-12-10",
+          "min_bpm": 74,
+          "max_bpm": 157,
+          "avg_bpm": 94,
+          "reading_count": 49
+        },
+        {
+          "id": "2025-12-09",
+          "date": "2025-12-09",
+          "min_bpm": 74,
+          "max_bpm": 153,
+          "avg_bpm": 97,
+          "reading_count": 59
+        },
+        {
+          "id": "2025-12-08",
+          "date": "2025-12-08",
+          "min_bpm": 74,
+          "max_bpm": 156,
+          "avg_bpm": 91,
+          "reading_count": 47
+        },
+        {
+          "id": "2025-12-07",
+          "date": "2025-12-07",
+          "min_bpm": 74,
+          "max_bpm": 158,
+          "avg_bpm": 93,
+          "reading_count": 44
+        },
+        {
+          "id": "2025-12-06",
+          "date": "2025-12-06",
+          "min_bpm": 74,
+          "max_bpm": 160,
+          "avg_bpm": 100,
+          "reading_count": 51
+        },
+        {
+          "id": "2025-12-05",
+          "date": "2025-12-05",
+          "min_bpm": 75,
+          "max_bpm": 154,
+          "avg_bpm": 95,
+          "reading_count": 45
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "name": "Sleep",
+      "item_count": 91,
+      "items": [
+        {
+          "id": "2026-03-05",
+          "date": "2026-03-05",
+          "total_hours": 4.1,
+          "record_count": 7
+        },
+        {
+          "id": "2026-03-04",
+          "date": "2026-03-04",
+          "total_hours": 8.3,
+          "record_count": 9
+        },
+        {
+          "id": "2026-03-03",
+          "date": "2026-03-03",
+          "total_hours": 5.6,
+          "record_count": 7
+        },
+        {
+          "id": "2026-03-02",
+          "date": "2026-03-02",
+          "total_hours": 7.7,
+          "record_count": 8
+        },
+        {
+          "id": "2026-03-01",
+          "date": "2026-03-01",
+          "total_hours": 7.6,
+          "record_count": 9
+        },
+        {
+          "id": "2026-02-28",
+          "date": "2026-02-28",
+          "total_hours": 7.5,
+          "record_count": 10
+        },
+        {
+          "id": "2026-02-27",
+          "date": "2026-02-27",
+          "total_hours": 6.9,
+          "record_count": 9
+        },
+        {
+          "id": "2026-02-26",
+          "date": "2026-02-26",
+          "total_hours": 6.2,
+          "record_count": 9
+        },
+        {
+          "id": "2026-02-25",
+          "date": "2026-02-25",
+          "total_hours": 7.7,
+          "record_count": 8
+        },
+        {
+          "id": "2026-02-24",
+          "date": "2026-02-24",
+          "total_hours": 6.1,
+          "record_count": 7
+        },
+        {
+          "id": "2026-02-23",
+          "date": "2026-02-23",
+          "total_hours": 9.6,
+          "record_count": 11
+        },
+        {
+          "id": "2026-02-22",
+          "date": "2026-02-22",
+          "total_hours": 7.0,
+          "record_count": 10
+        },
+        {
+          "id": "2026-02-21",
+          "date": "2026-02-21",
+          "total_hours": 6.5,
+          "record_count": 7
+        },
+        {
+          "id": "2026-02-20",
+          "date": "2026-02-20",
+          "total_hours": 6.9,
+          "record_count": 8
+        },
+        {
+          "id": "2026-02-19",
+          "date": "2026-02-19",
+          "total_hours": 8.6,
+          "record_count": 11
+        },
+        {
+          "id": "2026-02-18",
+          "date": "2026-02-18",
+          "total_hours": 5.8,
+          "record_count": 6
+        },
+        {
+          "id": "2026-02-17",
+          "date": "2026-02-17",
+          "total_hours": 8.2,
+          "record_count": 8
+        },
+        {
+          "id": "2026-02-16",
+          "date": "2026-02-16",
+          "total_hours": 8.1,
+          "record_count": 10
+        },
+        {
+          "id": "2026-02-15",
+          "date": "2026-02-15",
+          "total_hours": 7.2,
+          "record_count": 8
+        },
+        {
+          "id": "2026-02-14",
+          "date": "2026-02-14",
+          "total_hours": 8.3,
+          "record_count": 12
+        },
+        {
+          "id": "2026-02-13",
+          "date": "2026-02-13",
+          "total_hours": 3.1,
+          "record_count": 4
+        },
+        {
+          "id": "2026-02-12",
+          "date": "2026-02-12",
+          "total_hours": 8.5,
+          "record_count": 13
+        },
+        {
+          "id": "2026-02-11",
+          "date": "2026-02-11",
+          "total_hours": 6.2,
+          "record_count": 7
+        },
+        {
+          "id": "2026-02-10",
+          "date": "2026-02-10",
+          "total_hours": 8.2,
+          "record_count": 11
+        },
+        {
+          "id": "2026-02-09",
+          "date": "2026-02-09",
+          "total_hours": 7.4,
+          "record_count": 8
+        },
+        {
+          "id": "2026-02-08",
+          "date": "2026-02-08",
+          "total_hours": 6.2,
+          "record_count": 7
+        },
+        {
+          "id": "2026-02-07",
+          "date": "2026-02-07",
+          "total_hours": 9.5,
+          "record_count": 9
+        },
+        {
+          "id": "2026-02-06",
+          "date": "2026-02-06",
+          "total_hours": 6.2,
+          "record_count": 6
+        },
+        {
+          "id": "2026-02-05",
+          "date": "2026-02-05",
+          "total_hours": 6.5,
+          "record_count": 9
+        },
+        {
+          "id": "2026-02-04",
+          "date": "2026-02-04",
+          "total_hours": 7.4,
+          "record_count": 8
+        },
+        {
+          "id": "2026-02-03",
+          "date": "2026-02-03",
+          "total_hours": 6.7,
+          "record_count": 7
+        },
+        {
+          "id": "2026-02-02",
+          "date": "2026-02-02",
+          "total_hours": 6.2,
+          "record_count": 8
+        },
+        {
+          "id": "2026-02-01",
+          "date": "2026-02-01",
+          "total_hours": 9.6,
+          "record_count": 13
+        },
+        {
+          "id": "2026-01-31",
+          "date": "2026-01-31",
+          "total_hours": 5.3,
+          "record_count": 6
+        },
+        {
+          "id": "2026-01-30",
+          "date": "2026-01-30",
+          "total_hours": 6.7,
+          "record_count": 7
+        },
+        {
+          "id": "2026-01-29",
+          "date": "2026-01-29",
+          "total_hours": 5.9,
+          "record_count": 8
+        },
+        {
+          "id": "2026-01-28",
+          "date": "2026-01-28",
+          "total_hours": 7.8,
+          "record_count": 9
+        },
+        {
+          "id": "2026-01-27",
+          "date": "2026-01-27",
+          "total_hours": 7.4,
+          "record_count": 8
+        },
+        {
+          "id": "2026-01-26",
+          "date": "2026-01-26",
+          "total_hours": 6.6,
+          "record_count": 8
+        },
+        {
+          "id": "2026-01-25",
+          "date": "2026-01-25",
+          "total_hours": 8.2,
+          "record_count": 11
+        },
+        {
+          "id": "2026-01-24",
+          "date": "2026-01-24",
+          "total_hours": 8.6,
+          "record_count": 12
+        },
+        {
+          "id": "2026-01-23",
+          "date": "2026-01-23",
+          "total_hours": 7.3,
+          "record_count": 9
+        },
+        {
+          "id": "2026-01-22",
+          "date": "2026-01-22",
+          "total_hours": 7.9,
+          "record_count": 9
+        },
+        {
+          "id": "2026-01-21",
+          "date": "2026-01-21",
+          "total_hours": 6.4,
+          "record_count": 9
+        },
+        {
+          "id": "2026-01-20",
+          "date": "2026-01-20",
+          "total_hours": 7.3,
+          "record_count": 10
+        },
+        {
+          "id": "2026-01-19",
+          "date": "2026-01-19",
+          "total_hours": 7.0,
+          "record_count": 8
+        },
+        {
+          "id": "2026-01-18",
+          "date": "2026-01-18",
+          "total_hours": 5.7,
+          "record_count": 7
+        },
+        {
+          "id": "2026-01-17",
+          "date": "2026-01-17",
+          "total_hours": 11.1,
+          "record_count": 13
+        },
+        {
+          "id": "2026-01-16",
+          "date": "2026-01-16",
+          "total_hours": 6.7,
+          "record_count": 9
+        },
+        {
+          "id": "2026-01-15",
+          "date": "2026-01-15",
+          "total_hours": 3.5,
+          "record_count": 4
+        },
+        {
+          "id": "2026-01-14",
+          "date": "2026-01-14",
+          "total_hours": 10.1,
+          "record_count": 9
+        },
+        {
+          "id": "2026-01-13",
+          "date": "2026-01-13",
+          "total_hours": 6.2,
+          "record_count": 6
+        },
+        {
+          "id": "2026-01-12",
+          "date": "2026-01-12",
+          "total_hours": 8.1,
+          "record_count": 12
+        },
+        {
+          "id": "2026-01-11",
+          "date": "2026-01-11",
+          "total_hours": 8.2,
+          "record_count": 12
+        },
+        {
+          "id": "2026-01-10",
+          "date": "2026-01-10",
+          "total_hours": 6.1,
+          "record_count": 6
+        },
+        {
+          "id": "2026-01-09",
+          "date": "2026-01-09",
+          "total_hours": 8.9,
+          "record_count": 12
+        },
+        {
+          "id": "2026-01-08",
+          "date": "2026-01-08",
+          "total_hours": 7.0,
+          "record_count": 8
+        },
+        {
+          "id": "2026-01-07",
+          "date": "2026-01-07",
+          "total_hours": 7.1,
+          "record_count": 10
+        },
+        {
+          "id": "2026-01-06",
+          "date": "2026-01-06",
+          "total_hours": 5.6,
+          "record_count": 6
+        },
+        {
+          "id": "2026-01-05",
+          "date": "2026-01-05",
+          "total_hours": 6.4,
+          "record_count": 9
+        },
+        {
+          "id": "2026-01-04",
+          "date": "2026-01-04",
+          "total_hours": 6.6,
+          "record_count": 6
+        },
+        {
+          "id": "2026-01-03",
+          "date": "2026-01-03",
+          "total_hours": 9.2,
+          "record_count": 10
+        },
+        {
+          "id": "2026-01-02",
+          "date": "2026-01-02",
+          "total_hours": 7.5,
+          "record_count": 11
+        },
+        {
+          "id": "2026-01-01",
+          "date": "2026-01-01",
+          "total_hours": 4.9,
+          "record_count": 6
+        },
+        {
+          "id": "2025-12-31",
+          "date": "2025-12-31",
+          "total_hours": 9.8,
+          "record_count": 13
+        },
+        {
+          "id": "2025-12-30",
+          "date": "2025-12-30",
+          "total_hours": 4.5,
+          "record_count": 5
+        },
+        {
+          "id": "2025-12-29",
+          "date": "2025-12-29",
+          "total_hours": 6.9,
+          "record_count": 8
+        },
+        {
+          "id": "2025-12-28",
+          "date": "2025-12-28",
+          "total_hours": 9.6,
+          "record_count": 14
+        },
+        {
+          "id": "2025-12-27",
+          "date": "2025-12-27",
+          "total_hours": 5.8,
+          "record_count": 8
+        },
+        {
+          "id": "2025-12-26",
+          "date": "2025-12-26",
+          "total_hours": 6.8,
+          "record_count": 6
+        },
+        {
+          "id": "2025-12-25",
+          "date": "2025-12-25",
+          "total_hours": 6.8,
+          "record_count": 8
+        },
+        {
+          "id": "2025-12-24",
+          "date": "2025-12-24",
+          "total_hours": 9.0,
+          "record_count": 11
+        },
+        {
+          "id": "2025-12-23",
+          "date": "2025-12-23",
+          "total_hours": 6.2,
+          "record_count": 7
+        },
+        {
+          "id": "2025-12-22",
+          "date": "2025-12-22",
+          "total_hours": 7.4,
+          "record_count": 9
+        },
+        {
+          "id": "2025-12-21",
+          "date": "2025-12-21",
+          "total_hours": 7.2,
+          "record_count": 9
+        },
+        {
+          "id": "2025-12-20",
+          "date": "2025-12-20",
+          "total_hours": 6.8,
+          "record_count": 10
+        },
+        {
+          "id": "2025-12-19",
+          "date": "2025-12-19",
+          "total_hours": 7.8,
+          "record_count": 8
+        },
+        {
+          "id": "2025-12-18",
+          "date": "2025-12-18",
+          "total_hours": 6.7,
+          "record_count": 7
+        },
+        {
+          "id": "2025-12-17",
+          "date": "2025-12-17",
+          "total_hours": 7.7,
+          "record_count": 8
+        },
+        {
+          "id": "2025-12-16",
+          "date": "2025-12-16",
+          "total_hours": 6.1,
+          "record_count": 7
+        },
+        {
+          "id": "2025-12-15",
+          "date": "2025-12-15",
+          "total_hours": 8.9,
+          "record_count": 12
+        },
+        {
+          "id": "2025-12-14",
+          "date": "2025-12-14",
+          "total_hours": 6.1,
+          "record_count": 9
+        },
+        {
+          "id": "2025-12-13",
+          "date": "2025-12-13",
+          "total_hours": 5.5,
+          "record_count": 6
+        },
+        {
+          "id": "2025-12-12",
+          "date": "2025-12-12",
+          "total_hours": 7.2,
+          "record_count": 8
+        },
+        {
+          "id": "2025-12-11",
+          "date": "2025-12-11",
+          "total_hours": 9.2,
+          "record_count": 13
+        },
+        {
+          "id": "2025-12-10",
+          "date": "2025-12-10",
+          "total_hours": 6.3,
+          "record_count": 6
+        },
+        {
+          "id": "2025-12-09",
+          "date": "2025-12-09",
+          "total_hours": 9.3,
+          "record_count": 11
+        },
+        {
+          "id": "2025-12-08",
+          "date": "2025-12-08",
+          "total_hours": 6.4,
+          "record_count": 7
+        },
+        {
+          "id": "2025-12-07",
+          "date": "2025-12-07",
+          "total_hours": 8.1,
+          "record_count": 12
+        },
+        {
+          "id": "2025-12-06",
+          "date": "2025-12-06",
+          "total_hours": 6.0,
+          "record_count": 7
+        },
+        {
+          "id": "2025-12-05",
+          "date": "2025-12-05",
+          "total_hours": 2.1,
+          "record_count": 2
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "name": "Steps",
+      "item_count": 90,
+      "items": [
+        {
+          "id": "2026-03-04",
+          "date": "2026-03-04",
+          "steps": 6435
+        },
+        {
+          "id": "2026-03-03",
+          "date": "2026-03-03",
+          "steps": 7968
+        },
+        {
+          "id": "2026-03-02",
+          "date": "2026-03-02",
+          "steps": 6350
+        },
+        {
+          "id": "2026-03-01",
+          "date": "2026-03-01",
+          "steps": 5873
+        },
+        {
+          "id": "2026-02-28",
+          "date": "2026-02-28",
+          "steps": 6008
+        },
+        {
+          "id": "2026-02-27",
+          "date": "2026-02-27",
+          "steps": 6974
+        },
+        {
+          "id": "2026-02-26",
+          "date": "2026-02-26",
+          "steps": 8669
+        },
+        {
+          "id": "2026-02-25",
+          "date": "2026-02-25",
+          "steps": 7153
+        },
+        {
+          "id": "2026-02-24",
+          "date": "2026-02-24",
+          "steps": 6070
+        },
+        {
+          "id": "2026-02-23",
+          "date": "2026-02-23",
+          "steps": 8686
+        },
+        {
+          "id": "2026-02-22",
+          "date": "2026-02-22",
+          "steps": 5876
+        },
+        {
+          "id": "2026-02-21",
+          "date": "2026-02-21",
+          "steps": 6691
+        },
+        {
+          "id": "2026-02-20",
+          "date": "2026-02-20",
+          "steps": 6797
+        },
+        {
+          "id": "2026-02-19",
+          "date": "2026-02-19",
+          "steps": 7402
+        },
+        {
+          "id": "2026-02-18",
+          "date": "2026-02-18",
+          "steps": 8572
+        },
+        {
+          "id": "2026-02-17",
+          "date": "2026-02-17",
+          "steps": 7881
+        },
+        {
+          "id": "2026-02-16",
+          "date": "2026-02-16",
+          "steps": 6101
+        },
+        {
+          "id": "2026-02-15",
+          "date": "2026-02-15",
+          "steps": 7792
+        },
+        {
+          "id": "2026-02-14",
+          "date": "2026-02-14",
+          "steps": 5992
+        },
+        {
+          "id": "2026-02-13",
+          "date": "2026-02-13",
+          "steps": 7499
+        },
+        {
+          "id": "2026-02-12",
+          "date": "2026-02-12",
+          "steps": 8214
+        },
+        {
+          "id": "2026-02-11",
+          "date": "2026-02-11",
+          "steps": 6929
+        },
+        {
+          "id": "2026-02-10",
+          "date": "2026-02-10",
+          "steps": 8793
+        },
+        {
+          "id": "2026-02-09",
+          "date": "2026-02-09",
+          "steps": 7151
+        },
+        {
+          "id": "2026-02-08",
+          "date": "2026-02-08",
+          "steps": 8071
+        },
+        {
+          "id": "2026-02-07",
+          "date": "2026-02-07",
+          "steps": 6086
+        },
+        {
+          "id": "2026-02-06",
+          "date": "2026-02-06",
+          "steps": 6063
+        },
+        {
+          "id": "2026-02-05",
+          "date": "2026-02-05",
+          "steps": 8126
+        },
+        {
+          "id": "2026-02-04",
+          "date": "2026-02-04",
+          "steps": 6044
+        },
+        {
+          "id": "2026-02-03",
+          "date": "2026-02-03",
+          "steps": 6155
+        },
+        {
+          "id": "2026-02-02",
+          "date": "2026-02-02",
+          "steps": 5953
+        },
+        {
+          "id": "2026-02-01",
+          "date": "2026-02-01",
+          "steps": 6654
+        },
+        {
+          "id": "2026-01-31",
+          "date": "2026-01-31",
+          "steps": 6152
+        },
+        {
+          "id": "2026-01-30",
+          "date": "2026-01-30",
+          "steps": 5990
+        },
+        {
+          "id": "2026-01-29",
+          "date": "2026-01-29",
+          "steps": 7996
+        },
+        {
+          "id": "2026-01-28",
+          "date": "2026-01-28",
+          "steps": 6098
+        },
+        {
+          "id": "2026-01-27",
+          "date": "2026-01-27",
+          "steps": 7314
+        },
+        {
+          "id": "2026-01-26",
+          "date": "2026-01-26",
+          "steps": 7453
+        },
+        {
+          "id": "2026-01-25",
+          "date": "2026-01-25",
+          "steps": 5895
+        },
+        {
+          "id": "2026-01-24",
+          "date": "2026-01-24",
+          "steps": 6895
+        },
+        {
+          "id": "2026-01-23",
+          "date": "2026-01-23",
+          "steps": 7799
+        },
+        {
+          "id": "2026-01-22",
+          "date": "2026-01-22",
+          "steps": 5940
+        },
+        {
+          "id": "2026-01-21",
+          "date": "2026-01-21",
+          "steps": 8916
+        },
+        {
+          "id": "2026-01-20",
+          "date": "2026-01-20",
+          "steps": 6105
+        },
+        {
+          "id": "2026-01-19",
+          "date": "2026-01-19",
+          "steps": 7355
+        },
+        {
+          "id": "2026-01-18",
+          "date": "2026-01-18",
+          "steps": 6846
+        },
+        {
+          "id": "2026-01-17",
+          "date": "2026-01-17",
+          "steps": 7243
+        },
+        {
+          "id": "2026-01-16",
+          "date": "2026-01-16",
+          "steps": 7170
+        },
+        {
+          "id": "2026-01-15",
+          "date": "2026-01-15",
+          "steps": 9057
+        },
+        {
+          "id": "2026-01-14",
+          "date": "2026-01-14",
+          "steps": 8308
+        },
+        {
+          "id": "2026-01-13",
+          "date": "2026-01-13",
+          "steps": 8236
+        },
+        {
+          "id": "2026-01-12",
+          "date": "2026-01-12",
+          "steps": 8863
+        },
+        {
+          "id": "2026-01-11",
+          "date": "2026-01-11",
+          "steps": 6155
+        },
+        {
+          "id": "2026-01-10",
+          "date": "2026-01-10",
+          "steps": 7055
+        },
+        {
+          "id": "2026-01-09",
+          "date": "2026-01-09",
+          "steps": 5850
+        },
+        {
+          "id": "2026-01-08",
+          "date": "2026-01-08",
+          "steps": 8623
+        },
+        {
+          "id": "2026-01-07",
+          "date": "2026-01-07",
+          "steps": 8956
+        },
+        {
+          "id": "2026-01-06",
+          "date": "2026-01-06",
+          "steps": 6135
+        },
+        {
+          "id": "2026-01-05",
+          "date": "2026-01-05",
+          "steps": 9521
+        },
+        {
+          "id": "2026-01-04",
+          "date": "2026-01-04",
+          "steps": 6115
+        },
+        {
+          "id": "2026-01-03",
+          "date": "2026-01-03",
+          "steps": 6010
+        },
+        {
+          "id": "2026-01-02",
+          "date": "2026-01-02",
+          "steps": 6035
+        },
+        {
+          "id": "2026-01-01",
+          "date": "2026-01-01",
+          "steps": 6076
+        },
+        {
+          "id": "2025-12-31",
+          "date": "2025-12-31",
+          "steps": 7951
+        },
+        {
+          "id": "2025-12-30",
+          "date": "2025-12-30",
+          "steps": 8905
+        },
+        {
+          "id": "2025-12-29",
+          "date": "2025-12-29",
+          "steps": 6158
+        },
+        {
+          "id": "2025-12-28",
+          "date": "2025-12-28",
+          "steps": 6140
+        },
+        {
+          "id": "2025-12-27",
+          "date": "2025-12-27",
+          "steps": 6942
+        },
+        {
+          "id": "2025-12-26",
+          "date": "2025-12-26",
+          "steps": 6015
+        },
+        {
+          "id": "2025-12-25",
+          "date": "2025-12-25",
+          "steps": 8919
+        },
+        {
+          "id": "2025-12-24",
+          "date": "2025-12-24",
+          "steps": 6161
+        },
+        {
+          "id": "2025-12-23",
+          "date": "2025-12-23",
+          "steps": 6539
+        },
+        {
+          "id": "2025-12-22",
+          "date": "2025-12-22",
+          "steps": 6775
+        },
+        {
+          "id": "2025-12-21",
+          "date": "2025-12-21",
+          "steps": 6025
+        },
+        {
+          "id": "2025-12-20",
+          "date": "2025-12-20",
+          "steps": 7198
+        },
+        {
+          "id": "2025-12-19",
+          "date": "2025-12-19",
+          "steps": 7615
+        },
+        {
+          "id": "2025-12-18",
+          "date": "2025-12-18",
+          "steps": 8815
+        },
+        {
+          "id": "2025-12-17",
+          "date": "2025-12-17",
+          "steps": 9116
+        },
+        {
+          "id": "2025-12-16",
+          "date": "2025-12-16",
+          "steps": 8173
+        },
+        {
+          "id": "2025-12-15",
+          "date": "2025-12-15",
+          "steps": 9748
+        },
+        {
+          "id": "2025-12-14",
+          "date": "2025-12-14",
+          "steps": 5860
+        },
+        {
+          "id": "2025-12-13",
+          "date": "2025-12-13",
+          "steps": 6057
+        },
+        {
+          "id": "2025-12-12",
+          "date": "2025-12-12",
+          "steps": 7508
+        },
+        {
+          "id": "2025-12-11",
+          "date": "2025-12-11",
+          "steps": 8421
+        },
+        {
+          "id": "2025-12-10",
+          "date": "2025-12-10",
+          "steps": 8255
+        },
+        {
+          "id": "2025-12-09",
+          "date": "2025-12-09",
+          "steps": 6026
+        },
+        {
+          "id": "2025-12-08",
+          "date": "2025-12-08",
+          "steps": 9317
+        },
+        {
+          "id": "2025-12-07",
+          "date": "2025-12-07",
+          "steps": 5997
+        },
+        {
+          "id": "2025-12-06",
+          "date": "2025-12-06",
+          "steps": 5939
+        },
+        {
+          "id": "2025-12-05",
+          "date": "2025-12-05",
+          "steps": 5916
+        }
+      ]
+    },
+    {
+      "id": "body_measurements",
+      "name": "Body Measurements",
+      "item_count": 14,
+      "items": [
+        {
+          "id": "2026-02-27 07:23:00 +0000",
+          "date": "2026-02-27",
+          "type": "weight",
+          "value": 63.8,
+          "unit": "kg"
+        },
+        {
+          "id": "2026-02-18 07:21:00 +0000",
+          "date": "2026-02-18",
+          "type": "weight",
+          "value": 63.9,
+          "unit": "kg"
+        },
+        {
+          "id": "2026-02-12 07:22:00 +0000",
+          "date": "2026-02-12",
+          "type": "weight",
+          "value": 62.9,
+          "unit": "kg"
+        },
+        {
+          "id": "2026-02-03 07:29:00 +0000",
+          "date": "2026-02-03",
+          "type": "weight",
+          "value": 62.0,
+          "unit": "kg"
+        },
+        {
+          "id": "2026-01-26 07:26:00 +0000",
+          "date": "2026-01-26",
+          "type": "weight",
+          "value": 62.4,
+          "unit": "kg"
+        },
+        {
+          "id": "2026-01-19 07:20:00 +0000",
+          "date": "2026-01-19",
+          "type": "weight",
+          "value": 62.3,
+          "unit": "kg"
+        },
+        {
+          "id": "2026-01-12 07:29:00 +0000",
+          "date": "2026-01-12",
+          "type": "weight",
+          "value": 64.0,
+          "unit": "kg"
+        },
+        {
+          "id": "2026-01-04 07:12:00 +0000",
+          "date": "2026-01-04",
+          "type": "weight",
+          "value": 63.7,
+          "unit": "kg"
+        },
+        {
+          "id": "2025-12-28 07:19:00 +0000",
+          "date": "2025-12-28",
+          "type": "weight",
+          "value": 63.3,
+          "unit": "kg"
+        },
+        {
+          "id": "2025-12-22 07:30:00 +0000",
+          "date": "2025-12-22",
+          "type": "weight",
+          "value": 61.1,
+          "unit": "kg"
+        },
+        {
+          "id": "2025-12-17 07:17:00 +0000",
+          "date": "2025-12-17",
+          "type": "weight",
+          "value": 62.3,
+          "unit": "kg"
+        },
+        {
+          "id": "2025-12-11 07:19:00 +0000",
+          "date": "2025-12-11",
+          "type": "weight",
+          "value": 62.9,
+          "unit": "kg"
+        },
+        {
+          "id": "2025-12-05 07:25:00 +0000",
+          "date": "2025-12-05",
+          "type": "weight",
+          "value": 63.1,
+          "unit": "kg"
+        },
+        {
+          "id": "2025-12-05 10:00:00 +0000",
+          "date": "2025-12-05",
+          "type": "height",
+          "value": 160.0,
+          "unit": "cm"
+        }
+      ]
+    },
+    {
+      "id": "vo2_max",
+      "name": "VO2 Max",
+      "item_count": 13,
+      "items": [
+        {
+          "id": "2026-02-27 18:00:00 +0000",
+          "date": "2026-02-27",
+          "value": 33.3,
+          "unit": "mL/min\u00b7kg"
+        },
+        {
+          "id": "2026-02-20 18:00:00 +0000",
+          "date": "2026-02-20",
+          "value": 30.5,
+          "unit": "mL/min\u00b7kg"
+        },
+        {
+          "id": "2026-02-13 18:00:00 +0000",
+          "date": "2026-02-13",
+          "value": 33.6,
+          "unit": "mL/min\u00b7kg"
+        },
+        {
+          "id": "2026-02-06 18:00:00 +0000",
+          "date": "2026-02-06",
+          "value": 33.3,
+          "unit": "mL/min\u00b7kg"
+        },
+        {
+          "id": "2026-01-30 18:00:00 +0000",
+          "date": "2026-01-30",
+          "value": 31.2,
+          "unit": "mL/min\u00b7kg"
+        },
+        {
+          "id": "2026-01-23 18:00:00 +0000",
+          "date": "2026-01-23",
+          "value": 30.1,
+          "unit": "mL/min\u00b7kg"
+        },
+        {
+          "id": "2026-01-16 18:00:00 +0000",
+          "date": "2026-01-16",
+          "value": 31.6,
+          "unit": "mL/min\u00b7kg"
+        },
+        {
+          "id": "2026-01-09 18:00:00 +0000",
+          "date": "2026-01-09",
+          "value": 31.5,
+          "unit": "mL/min\u00b7kg"
+        },
+        {
+          "id": "2026-01-02 18:00:00 +0000",
+          "date": "2026-01-02",
+          "value": 31.6,
+          "unit": "mL/min\u00b7kg"
+        },
+        {
+          "id": "2025-12-26 18:00:00 +0000",
+          "date": "2025-12-26",
+          "value": 32.7,
+          "unit": "mL/min\u00b7kg"
+        },
+        {
+          "id": "2025-12-19 18:00:00 +0000",
+          "date": "2025-12-19",
+          "value": 33.9,
+          "unit": "mL/min\u00b7kg"
+        },
+        {
+          "id": "2025-12-12 18:00:00 +0000",
+          "date": "2025-12-12",
+          "value": 32.7,
+          "unit": "mL/min\u00b7kg"
+        },
+        {
+          "id": "2025-12-05 18:00:00 +0000",
+          "date": "2025-12-05",
+          "value": 30.6,
+          "unit": "mL/min\u00b7kg"
+        }
+      ]
+    }
+  ]
+}

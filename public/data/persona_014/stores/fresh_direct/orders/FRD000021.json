@@ -1,0 +1,54 @@
+{
+  "order_id": "FRD000021",
+  "persona_id": "persona_014",
+  "store_id": "fresh_direct",
+  "status": "cancelled",
+  "created_at": "2025-12-06T02:40:59",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "fd_1744",
+      "name": "Driscoll's Fresh Leek",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.66,
+      "subtotal": 4.66
+    },
+    {
+      "product_id": "fd_083",
+      "name": "Fresh Farms Organic Pomegranate",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.84,
+      "subtotal": 7.84
+    },
+    {
+      "product_id": "fd_1644",
+      "name": "Local Farm Serrano Pepper",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.83,
+      "subtotal": 6.83
+    },
+    {
+      "product_id": "fd_124",
+      "name": "Sunrise Farms Organic Zucchini",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.9,
+      "subtotal": 7.9
+    },
+    {
+      "product_id": "fd_162",
+      "name": "Organic Choice Ginger",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 15.55,
+      "subtotal": 15.55
+    }
+  ],
+  "total": 42.78,
+  "currency": "USD"
+}

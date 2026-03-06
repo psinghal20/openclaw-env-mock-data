@@ -1,0 +1,19 @@
+{
+  "order_id": "PUR-14",
+  "persona_id": "persona_009",
+  "store_id": "pet_store",
+  "status": "completed",
+  "created_at": "2025-12-14T23:56:06",
+  "items": [
+    {
+      "product_id": "DOG096",
+      "name": "Dremel PawControl Nail Grinder",
+      "category": "Grooming",
+      "quantity": 1,
+      "price": 34.99,
+      "subtotal": 34.99
+    }
+  ],
+  "total": 34.99,
+  "currency": "USD"
+}

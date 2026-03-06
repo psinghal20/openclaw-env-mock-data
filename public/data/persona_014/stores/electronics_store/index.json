@@ -1,0 +1,97 @@
+{
+  "persona_id": "persona_014",
+  "store_id": "electronics_store",
+  "store_name": "Electronics Store",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 4,
+    "total_spent": 1339.96,
+    "first_date": "2026-01-20",
+    "last_date": "2026-02-14"
+  },
+  "items": [
+    {
+      "order_id": "EL000017",
+      "status": "delivered",
+      "total": 79.99,
+      "item_count": 2,
+      "created_at": "2026-02-14T09:53:46",
+      "item_preview": "Samsung 65W Trio Charger, Samsung SmartTag2"
+    },
+    {
+      "order_id": "EL000018",
+      "status": "delivered",
+      "total": 59.99,
+      "item_count": 2,
+      "created_at": "2026-02-11T15:49:23",
+      "item_preview": "Apple MagSafe Clear Case, Samsung SmartTag2"
+    },
+    {
+      "order_id": "EL000012",
+      "status": "delivered",
+      "total": 599.99,
+      "item_count": 1,
+      "created_at": "2026-01-27T20:04:57",
+      "item_preview": "iPad Air 11\" M2 128GB"
+    },
+    {
+      "order_id": "EL000013",
+      "status": "delivered",
+      "total": 599.99,
+      "item_count": 1,
+      "created_at": "2026-01-20T00:46:02",
+      "item_preview": "iPad Air 11\" M2 128GB"
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 4,
+        "total_spent": 1339.96,
+        "first_date": "2026-01-20",
+        "last_date": "2026-02-14"
+      },
+      "items": [
+        {
+          "order_id": "EL000017",
+          "status": "delivered",
+          "total": 79.99,
+          "item_count": 2,
+          "created_at": "2026-02-14T09:53:46",
+          "item_preview": "Samsung 65W Trio Charger, Samsung SmartTag2"
+        },
+        {
+          "order_id": "EL000018",
+          "status": "delivered",
+          "total": 59.99,
+          "item_count": 2,
+          "created_at": "2026-02-11T15:49:23",
+          "item_preview": "Apple MagSafe Clear Case, Samsung SmartTag2"
+        },
+        {
+          "order_id": "EL000012",
+          "status": "delivered",
+          "total": 599.99,
+          "item_count": 1,
+          "created_at": "2026-01-27T20:04:57",
+          "item_preview": "iPad Air 11\" M2 128GB"
+        },
+        {
+          "order_id": "EL000013",
+          "status": "delivered",
+          "total": 599.99,
+          "item_count": 1,
+          "created_at": "2026-01-20T00:46:02",
+          "item_preview": "iPad Air 11\" M2 128GB"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "order_id": "TOY000022",
+  "persona_id": "persona_031",
+  "store_id": "toy_store",
+  "status": "delivered",
+  "created_at": "2025-11-14T22:42:29",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "TOY-126",
+      "name": "Cards Against Humanity Family",
+      "category": "Games & Puzzles",
+      "quantity": 1,
+      "price": 24.99,
+      "subtotal": 24.99
+    },
+    {
+      "product_id": "TOY-165",
+      "name": "Stomp Rocket",
+      "category": "Outdoor Play",
+      "quantity": 1,
+      "price": 29.99,
+      "subtotal": 29.99
+    }
+  ],
+  "total": 54.98,
+  "currency": "USD"
+}

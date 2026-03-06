@@ -1,0 +1,78 @@
+{
+  "order_id": "AMF000070",
+  "persona_id": "persona_031",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-11-21T09:50:41",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "af_445",
+      "name": "Simply Good Chickpeas",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 1.72,
+      "subtotal": 1.72
+    },
+    {
+      "product_id": "af_2003",
+      "name": "Hunt's Allspice",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 6.52,
+      "subtotal": 6.52
+    },
+    {
+      "product_id": "af_1913",
+      "name": "Barilla Instant Rice Brown",
+      "category": "Pantry",
+      "quantity": 2,
+      "price": 11.56,
+      "subtotal": 23.12
+    },
+    {
+      "product_id": "af_1891",
+      "name": "Perdue Fresh Oysters",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 26.86,
+      "subtotal": 26.86
+    },
+    {
+      "product_id": "af_1381",
+      "name": "Boom Chicka Pop Truffle Popcorn",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 5.95,
+      "subtotal": 5.95
+    },
+    {
+      "product_id": "af_2147",
+      "name": "Jack Link's Tortilla Chips Regular",
+      "category": "Snacks",
+      "quantity": 3,
+      "price": 9.35,
+      "subtotal": 28.05
+    },
+    {
+      "product_id": "af_390",
+      "name": "Organic Choice Hot Sauce",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 4.49,
+      "subtotal": 4.49
+    },
+    {
+      "product_id": "af_963",
+      "name": "Fresh Farms Dog Treats",
+      "category": "Pet",
+      "quantity": 1,
+      "price": 9.97,
+      "subtotal": 9.97
+    }
+  ],
+  "total": 106.68,
+  "currency": "USD"
+}

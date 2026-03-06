@@ -1,0 +1,47 @@
+{
+  "order_id": "1ZDGYT5D6878027508",
+  "persona_id": "persona_016",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1ZDGYT5D6878027508",
+  "carrier": "UPS",
+  "status": "Delivered",
+  "origin": "Chicago, IL",
+  "destination": "222 Tech Campus Way, Austin, TX 78701",
+  "estimated_delivery": "2025-12-19T09:16:12",
+  "actual_delivery": "2025-12-19T09:16:12",
+  "created_at": "2025-12-13T09:16:12",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Chicago, IL",
+      "timestamp": "2025-12-13T09:16:12"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Chicago, IL",
+      "timestamp": "2025-12-15T09:16:12"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Denver, CO",
+      "location": "Denver, CO",
+      "timestamp": "2025-12-17T09:16:12"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2025-12-19T08:07:12"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "222 Tech Campus Way, Austin, TX 78701",
+      "timestamp": "2025-12-19T09:16:12"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

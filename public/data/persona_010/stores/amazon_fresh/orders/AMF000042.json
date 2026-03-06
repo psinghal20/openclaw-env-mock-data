@@ -1,0 +1,78 @@
+{
+  "order_id": "AMF000042",
+  "persona_id": "persona_010",
+  "store_id": "amazon_fresh",
+  "status": "cancelled",
+  "created_at": "2026-02-21T08:07:13",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "af_829",
+      "name": "Market Fresh Organic Oregano",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 6.98,
+      "subtotal": 6.98
+    },
+    {
+      "product_id": "af_216",
+      "name": "Farm Fresh Yogurt",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 1.17,
+      "subtotal": 1.17
+    },
+    {
+      "product_id": "af_750",
+      "name": "Daily Delight Organic Chocolate Chips",
+      "category": "Snacks",
+      "quantity": 1,
+      "price": 5.22,
+      "subtotal": 5.22
+    },
+    {
+      "product_id": "af_040",
+      "name": "Green Valley Organic Blueberries",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.98,
+      "subtotal": 5.98
+    },
+    {
+      "product_id": "af_590",
+      "name": "Fresh Farms Frozen Mac and Cheese",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 5.96,
+      "subtotal": 5.96
+    },
+    {
+      "product_id": "af_941",
+      "name": "Mountain Fresh Baby Food",
+      "category": "Baby",
+      "quantity": 1,
+      "price": 1.45,
+      "subtotal": 1.45
+    },
+    {
+      "product_id": "af_455",
+      "name": "Mountain Fresh Lentils",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 2.3,
+      "subtotal": 2.3
+    },
+    {
+      "product_id": "af_1754",
+      "name": "Kraft Organic Whole Milk",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 10.57,
+      "subtotal": 10.57
+    }
+  ],
+  "total": 39.63,
+  "currency": "USD"
+}

@@ -1,0 +1,47 @@
+{
+  "order_id": "1ZWFCEF57025849153",
+  "persona_id": "persona_002",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1ZWFCEF57025849153",
+  "carrier": "UPS",
+  "status": "Delivered",
+  "origin": "Indianapolis, IN",
+  "destination": "456 Tech Park Drive, San Jose, CA 95110",
+  "estimated_delivery": "2026-01-31T14:44:24",
+  "actual_delivery": "2026-01-31T14:44:24",
+  "created_at": "2026-01-26T14:44:24",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Indianapolis, IN",
+      "timestamp": "2026-01-26T14:44:24"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Indianapolis, IN",
+      "timestamp": "2026-01-27T14:44:24"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Phoenix, AZ",
+      "location": "Phoenix, AZ",
+      "timestamp": "2026-01-28T14:44:24"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "456 Tech Park Drive, San Jose, CA 95110",
+      "timestamp": "2026-01-31T08:30:24"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "456 Tech Park Drive, San Jose, CA 95110",
+      "timestamp": "2026-01-31T14:44:24"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

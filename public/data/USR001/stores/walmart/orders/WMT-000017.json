@@ -1,0 +1,22 @@
+{
+  "order_id": "WMT-000017",
+  "persona_id": "USR001",
+  "store_id": "walmart",
+  "status": "delivered",
+  "created_at": "2025-12-29T03:28:17",
+  "shipped_at": "2025-12-31T03:28:17",
+  "delivered_at": "2026-01-03T03:28:17",
+  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "WMT00000391",
+      "name": "Sunrise Farms Organic Cat Food Dry",
+      "category": "Grocery",
+      "quantity": 2,
+      "price": 28.14,
+      "subtotal": 56.28
+    }
+  ],
+  "total": 56.28,
+  "currency": "USD"
+}

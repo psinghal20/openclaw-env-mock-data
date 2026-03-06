@@ -1,0 +1,22 @@
+{
+  "order_id": "ORDER-000060",
+  "persona_id": "persona_014",
+  "store_id": "amazon",
+  "status": "delivered",
+  "created_at": "2026-01-15T11:20:37",
+  "shipped_at": "2026-01-18T11:20:37",
+  "delivered_at": "2026-01-22T11:20:37",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "B0AMZN1520",
+      "name": "Tarte Shape Tape Concealer",
+      "category": "Beauty",
+      "quantity": 1,
+      "price": 30.0,
+      "subtotal": 30.0
+    }
+  ],
+  "total": 30.0,
+  "currency": "USD"
+}

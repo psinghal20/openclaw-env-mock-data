@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-12",
+  "persona_id": "USR001",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "completed",
+  "scheduled_time": "2026-01-03T13:00:00",
+  "notes": "Interested in the backyard",
+  "items": [
+    {
+      "product_id": "7599",
+      "name": "1290 Third Circle",
+      "address": "1290 Third Circle",
+      "city": "",
+      "price": 1554420.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

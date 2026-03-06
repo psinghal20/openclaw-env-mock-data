@@ -1,0 +1,133 @@
+user_id,zone_type,zone_number,zone_name,min_value,max_value
+USR001,heart_rate,1,Zone 1 - Recovery,92,111
+USR001,heart_rate,2,Zone 2 - Endurance,111,129
+USR001,heart_rate,3,Zone 3 - Tempo,129,148
+USR001,heart_rate,4,Zone 4 - Threshold,148,166
+USR001,heart_rate,5,Zone 5 - VO2 Max,166,185
+USR001,power,1,Active Recovery,0,110
+USR001,power,2,Endurance,110,150
+USR001,power,3,Tempo,150,180
+USR001,power,4,Threshold,180,210
+USR001,power,5,VO2 Max,210,240
+USR001,power,6,Anaerobic,240,300
+USR001,power,7,Neuromuscular,300,400
+persona_002,heart_rate,1,Zone 1 - Recovery,94,112
+persona_002,heart_rate,2,Zone 2 - Endurance,112,131
+persona_002,heart_rate,3,Zone 3 - Tempo,131,150
+persona_002,heart_rate,4,Zone 4 - Threshold,150,169
+persona_002,heart_rate,5,Zone 5 - VO2 Max,169,188
+persona_002,power,1,Active Recovery,0,156
+persona_002,power,2,Endurance,156,213
+persona_002,power,3,Tempo,213,256
+persona_002,power,4,Threshold,256,299
+persona_002,power,5,VO2 Max,299,342
+persona_002,power,6,Anaerobic,342,427
+persona_002,power,7,Neuromuscular,427,570
+persona_009,heart_rate,1,Zone 1 - Recovery,76,91
+persona_009,heart_rate,2,Zone 2 - Endurance,91,107
+persona_009,heart_rate,3,Zone 3 - Tempo,107,122
+persona_009,heart_rate,4,Zone 4 - Threshold,122,137
+persona_009,heart_rate,5,Zone 5 - VO2 Max,137,153
+persona_009,power,1,Active Recovery,0,92
+persona_009,power,2,Endurance,92,126
+persona_009,power,3,Tempo,126,151
+persona_009,power,4,Threshold,151,176
+persona_009,power,5,VO2 Max,176,201
+persona_009,power,6,Anaerobic,201,252
+persona_009,power,7,Neuromuscular,252,336
+persona_010,heart_rate,1,Zone 1 - Recovery,88,106
+persona_010,heart_rate,2,Zone 2 - Endurance,106,123
+persona_010,heart_rate,3,Zone 3 - Tempo,123,141
+persona_010,heart_rate,4,Zone 4 - Threshold,141,159
+persona_010,heart_rate,5,Zone 5 - VO2 Max,159,177
+persona_010,power,1,Active Recovery,0,81
+persona_010,power,2,Endurance,81,111
+persona_010,power,3,Tempo,111,134
+persona_010,power,4,Threshold,134,156
+persona_010,power,5,VO2 Max,156,178
+persona_010,power,6,Anaerobic,178,223
+persona_010,power,7,Neuromuscular,223,298
+persona_013,heart_rate,1,Zone 1 - Recovery,90,108
+persona_013,heart_rate,2,Zone 2 - Endurance,108,125
+persona_013,heart_rate,3,Zone 3 - Tempo,125,144
+persona_013,heart_rate,4,Zone 4 - Threshold,144,162
+persona_013,heart_rate,5,Zone 5 - VO2 Max,162,180
+persona_013,power,1,Active Recovery,0,130
+persona_013,power,2,Endurance,130,178
+persona_013,power,3,Tempo,178,214
+persona_013,power,4,Threshold,214,249
+persona_013,power,5,VO2 Max,249,285
+persona_013,power,6,Anaerobic,285,357
+persona_013,power,7,Neuromuscular,357,476
+persona_014,heart_rate,1,Zone 1 - Recovery,94,112
+persona_014,heart_rate,2,Zone 2 - Endurance,112,131
+persona_014,heart_rate,3,Zone 3 - Tempo,131,150
+persona_014,heart_rate,4,Zone 4 - Threshold,150,169
+persona_014,heart_rate,5,Zone 5 - VO2 Max,169,188
+persona_014,power,1,Active Recovery,0,72
+persona_014,power,2,Endurance,72,99
+persona_014,power,3,Tempo,99,118
+persona_014,power,4,Threshold,118,138
+persona_014,power,5,VO2 Max,138,158
+persona_014,power,6,Anaerobic,158,198
+persona_014,power,7,Neuromuscular,198,264
+persona_016,heart_rate,1,Zone 1 - Recovery,93,112
+persona_016,heart_rate,2,Zone 2 - Endurance,112,130
+persona_016,heart_rate,3,Zone 3 - Tempo,130,149
+persona_016,heart_rate,4,Zone 4 - Threshold,149,168
+persona_016,heart_rate,5,Zone 5 - VO2 Max,168,187
+persona_016,power,1,Active Recovery,0,90
+persona_016,power,2,Endurance,90,123
+persona_016,power,3,Tempo,123,148
+persona_016,power,4,Threshold,148,173
+persona_016,power,5,VO2 Max,173,198
+persona_016,power,6,Anaerobic,198,247
+persona_016,power,7,Neuromuscular,247,330
+persona_022,heart_rate,1,Zone 1 - Recovery,91,109
+persona_022,heart_rate,2,Zone 2 - Endurance,109,128
+persona_022,heart_rate,3,Zone 3 - Tempo,128,146
+persona_022,heart_rate,4,Zone 4 - Threshold,146,164
+persona_022,heart_rate,5,Zone 5 - VO2 Max,164,183
+persona_022,power,1,Active Recovery,0,89
+persona_022,power,2,Endurance,89,121
+persona_022,power,3,Tempo,121,145
+persona_022,power,4,Threshold,145,170
+persona_022,power,5,VO2 Max,170,194
+persona_022,power,6,Anaerobic,194,243
+persona_022,power,7,Neuromuscular,243,324
+persona_023,heart_rate,1,Zone 1 - Recovery,100,120
+persona_023,heart_rate,2,Zone 2 - Endurance,120,140
+persona_023,heart_rate,3,Zone 3 - Tempo,140,160
+persona_023,heart_rate,4,Zone 4 - Threshold,160,180
+persona_023,heart_rate,5,Zone 5 - VO2 Max,180,200
+persona_023,power,1,Active Recovery,0,126
+persona_023,power,2,Endurance,126,172
+persona_023,power,3,Tempo,172,207
+persona_023,power,4,Threshold,207,241
+persona_023,power,5,VO2 Max,241,276
+persona_023,power,6,Anaerobic,276,345
+persona_023,power,7,Neuromuscular,345,460
+persona_027,heart_rate,1,Zone 1 - Recovery,86,103
+persona_027,heart_rate,2,Zone 2 - Endurance,103,121
+persona_027,heart_rate,3,Zone 3 - Tempo,121,138
+persona_027,heart_rate,4,Zone 4 - Threshold,138,155
+persona_027,heart_rate,5,Zone 5 - VO2 Max,155,173
+persona_027,power,1,Active Recovery,0,127
+persona_027,power,2,Endurance,127,173
+persona_027,power,3,Tempo,173,207
+persona_027,power,4,Threshold,207,242
+persona_027,power,5,VO2 Max,242,277
+persona_027,power,6,Anaerobic,277,346
+persona_027,power,7,Neuromuscular,346,462
+persona_031,heart_rate,1,Zone 1 - Recovery,89,106
+persona_031,heart_rate,2,Zone 2 - Endurance,106,124
+persona_031,heart_rate,3,Zone 3 - Tempo,124,142
+persona_031,heart_rate,4,Zone 4 - Threshold,142,160
+persona_031,heart_rate,5,Zone 5 - VO2 Max,160,178
+persona_031,power,1,Active Recovery,0,85
+persona_031,power,2,Endurance,85,117
+persona_031,power,3,Tempo,117,140
+persona_031,power,4,Threshold,140,163
+persona_031,power,5,VO2 Max,163,187
+persona_031,power,6,Anaerobic,187,234
+persona_031,power,7,Neuromuscular,234,312

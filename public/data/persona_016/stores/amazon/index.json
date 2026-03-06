@@ -1,0 +1,161 @@
+{
+  "persona_id": "persona_016",
+  "store_id": "amazon",
+  "store_name": "Amazon",
+  "transaction_type": "orders",
+  "transaction_label": "orders",
+  "has_cost": true,
+  "summary": {
+    "total_count": 8,
+    "total_spent": 1552.67,
+    "first_date": "2025-11-08",
+    "last_date": "2026-02-16"
+  },
+  "items": [
+    {
+      "order_id": "ORDER-000050",
+      "status": "delivered",
+      "total": 210.17,
+      "item_count": 3,
+      "created_at": "2026-02-16T23:37:27",
+      "item_preview": "Hydro Flask Wide Mouth Water Bottle 32oz, Edifier R1280T Active Bookshelf, ..."
+    },
+    {
+      "order_id": "ORDER-000052",
+      "status": "delivered",
+      "total": 457.99,
+      "item_count": 3,
+      "created_at": "2026-02-13T10:34:09",
+      "item_preview": "Edifier R1280T Active Bookshelf, Ergotron LX Desk Monitor Arm, ..."
+    },
+    {
+      "order_id": "ORDER-000049",
+      "status": "delivered",
+      "total": 179.0,
+      "item_count": 1,
+      "created_at": "2026-02-06T14:27:28",
+      "item_preview": "Nespresso Vertuo Next Coffee Machine"
+    },
+    {
+      "order_id": "ORDER-000055",
+      "status": "delivered",
+      "total": 80.12,
+      "item_count": 1,
+      "created_at": "2026-02-03T01:37:13",
+      "item_preview": "Fluent Python by Luciano Ramalho"
+    },
+    {
+      "order_id": "ORDER-000053",
+      "status": "delivered",
+      "total": 199.9,
+      "item_count": 2,
+      "created_at": "2026-01-14T11:03:10",
+      "item_preview": "Orbitkey Desk Mat, Manduka PRO Yoga Mat 6mm"
+    },
+    {
+      "order_id": "ORDER-000048",
+      "status": "delivered",
+      "total": 46.11,
+      "item_count": 1,
+      "created_at": "2025-11-25T12:14:52",
+      "item_preview": "Automate the Boring Stuff with Python by Al Sweigart"
+    },
+    {
+      "order_id": "ORDER-000051",
+      "status": "delivered",
+      "total": 33.44,
+      "item_count": 1,
+      "created_at": "2025-11-20T00:03:35",
+      "item_preview": "The Midnight Library by Matt Haig"
+    },
+    {
+      "order_id": "ORDER-000054",
+      "status": "delivered",
+      "total": 345.94,
+      "item_count": 3,
+      "created_at": "2025-11-08T15:04:48",
+      "item_preview": "VTech VTech KidiBeats Drum Set, Ergotron LX Desk Monitor Arm, ..."
+    }
+  ],
+  "categories": [
+    {
+      "id": "orders",
+      "name": "Orders",
+      "type": "orders",
+      "label": "orders",
+      "has_cost": true,
+      "summary": {
+        "total_count": 8,
+        "total_spent": 1552.67,
+        "first_date": "2025-11-08",
+        "last_date": "2026-02-16"
+      },
+      "items": [
+        {
+          "order_id": "ORDER-000050",
+          "status": "delivered",
+          "total": 210.17,
+          "item_count": 3,
+          "created_at": "2026-02-16T23:37:27",
+          "item_preview": "Hydro Flask Wide Mouth Water Bottle 32oz, Edifier R1280T Active Bookshelf, ..."
+        },
+        {
+          "order_id": "ORDER-000052",
+          "status": "delivered",
+          "total": 457.99,
+          "item_count": 3,
+          "created_at": "2026-02-13T10:34:09",
+          "item_preview": "Edifier R1280T Active Bookshelf, Ergotron LX Desk Monitor Arm, ..."
+        },
+        {
+          "order_id": "ORDER-000049",
+          "status": "delivered",
+          "total": 179.0,
+          "item_count": 1,
+          "created_at": "2026-02-06T14:27:28",
+          "item_preview": "Nespresso Vertuo Next Coffee Machine"
+        },
+        {
+          "order_id": "ORDER-000055",
+          "status": "delivered",
+          "total": 80.12,
+          "item_count": 1,
+          "created_at": "2026-02-03T01:37:13",
+          "item_preview": "Fluent Python by Luciano Ramalho"
+        },
+        {
+          "order_id": "ORDER-000053",
+          "status": "delivered",
+          "total": 199.9,
+          "item_count": 2,
+          "created_at": "2026-01-14T11:03:10",
+          "item_preview": "Orbitkey Desk Mat, Manduka PRO Yoga Mat 6mm"
+        },
+        {
+          "order_id": "ORDER-000048",
+          "status": "delivered",
+          "total": 46.11,
+          "item_count": 1,
+          "created_at": "2025-11-25T12:14:52",
+          "item_preview": "Automate the Boring Stuff with Python by Al Sweigart"
+        },
+        {
+          "order_id": "ORDER-000051",
+          "status": "delivered",
+          "total": 33.44,
+          "item_count": 1,
+          "created_at": "2025-11-20T00:03:35",
+          "item_preview": "The Midnight Library by Matt Haig"
+        },
+        {
+          "order_id": "ORDER-000054",
+          "status": "delivered",
+          "total": 345.94,
+          "item_count": 3,
+          "created_at": "2025-11-08T15:04:48",
+          "item_preview": "VTech VTech KidiBeats Drum Set, Ergotron LX Desk Monitor Arm, ..."
+        }
+      ]
+    }
+  ]
+}

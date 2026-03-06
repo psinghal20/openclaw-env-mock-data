@@ -1,0 +1,35 @@
+{
+  "order_id": "LOC3592948674",
+  "persona_id": "persona_002",
+  "store_id": "logistics_tracking",
+  "tracking_number": "LOC3592948674",
+  "carrier": "Local Delivery",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "456 Tech Park Drive, San Jose, CA 95110",
+  "estimated_delivery": "2026-01-08",
+  "actual_delivery": "2026-01-08",
+  "created_at": "2026-01-06T07:59:57",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-01-06T07:59:57"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-01-08T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "456 Tech Park Drive, San Jose, CA 95110",
+      "timestamp": "2026-01-08T10:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

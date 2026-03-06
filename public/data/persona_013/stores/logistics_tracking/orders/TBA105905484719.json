@@ -1,0 +1,47 @@
+{
+  "order_id": "TBA105905484719",
+  "persona_id": "persona_013",
+  "store_id": "logistics_tracking",
+  "tracking_number": "TBA105905484719",
+  "carrier": "Amazon Logistics",
+  "status": "Delivered",
+  "origin": "Memphis, TN",
+  "destination": "555 Community Center Rd, Houston, TX 77001",
+  "estimated_delivery": "2026-02-02T09:02:19",
+  "actual_delivery": "2026-02-02T09:02:19",
+  "created_at": "2026-01-27T09:02:19",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Memphis, TN",
+      "timestamp": "2026-01-27T09:02:19"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Memphis, TN",
+      "timestamp": "2026-01-29T09:02:19"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Portland, OR",
+      "location": "Portland, OR",
+      "timestamp": "2026-01-30T09:02:19"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "555 Community Center Rd, Houston, TX 77001",
+      "timestamp": "2026-02-02T08:01:19"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "555 Community Center Rd, Houston, TX 77001",
+      "timestamp": "2026-02-02T09:02:19"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

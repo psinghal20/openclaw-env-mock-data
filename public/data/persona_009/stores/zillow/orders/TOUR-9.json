@@ -1,0 +1,26 @@
+{
+  "order_id": "TOUR-9",
+  "persona_id": "persona_009",
+  "store_id": "zillow",
+  "type": "tour",
+  "status": "completed",
+  "scheduled_time": "2025-11-13T9:00:00",
+  "notes": "Interested in the backyard",
+  "items": [
+    {
+      "product_id": "65",
+      "name": "890 Lake Travis Waterfront",
+      "address": "890 Lake Travis Waterfront",
+      "city": "",
+      "price": 2250000.0,
+      "bedrooms": "",
+      "bathrooms": "",
+      "sqft": "",
+      "home_type": "",
+      "quantity": 1,
+      "subtotal": 0
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

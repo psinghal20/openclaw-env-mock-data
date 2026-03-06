@@ -1,0 +1,47 @@
+{
+  "order_id": "1ZWUJEO93857007673",
+  "persona_id": "persona_010",
+  "store_id": "logistics_tracking",
+  "tracking_number": "1ZWUJEO93857007673",
+  "carrier": "UPS",
+  "status": "Delivered",
+  "origin": "Atlanta, GA",
+  "destination": "321 French Quarter Ave, New Orleans, LA 70116",
+  "estimated_delivery": "2026-02-22T16:26:53",
+  "actual_delivery": "2026-02-22T16:26:53",
+  "created_at": "2026-02-14T16:26:53",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-14T16:26:53"
+    },
+    {
+      "status": "InTransit",
+      "description": "Package picked up",
+      "location": "Atlanta, GA",
+      "timestamp": "2026-02-17T16:26:53"
+    },
+    {
+      "status": "InTransit",
+      "description": "In transit through Phoenix, AZ",
+      "location": "Phoenix, AZ",
+      "timestamp": "2026-02-18T16:26:53"
+    },
+    {
+      "status": "OutForDelivery",
+      "description": "Out for delivery",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2026-02-22T08:17:53"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "321 French Quarter Ave, New Orleans, LA 70116",
+      "timestamp": "2026-02-22T16:26:53"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

@@ -1,0 +1,54 @@
+{
+  "order_id": "FRD000034",
+  "persona_id": "persona_016",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2025-11-18T13:47:50",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "fd_1650",
+      "name": "Organic Valley White Onion",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.56,
+      "subtotal": 7.56
+    },
+    {
+      "product_id": "fd_378",
+      "name": "Premium Select Coconut Oil",
+      "category": "Pantry",
+      "quantity": 3,
+      "price": 6.49,
+      "subtotal": 19.47
+    },
+    {
+      "product_id": "fd_1724",
+      "name": "Organic Valley Golden Pineapple",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.81,
+      "subtotal": 4.81
+    },
+    {
+      "product_id": "fd_1307",
+      "name": "Spindrift Peppermint Tea",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 12.46,
+      "subtotal": 12.46
+    },
+    {
+      "product_id": "fd_091",
+      "name": "Mountain Fresh Papaya",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 3.04,
+      "subtotal": 3.04
+    }
+  ],
+  "total": 47.34,
+  "currency": "USD"
+}

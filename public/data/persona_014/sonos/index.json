@@ -1,0 +1,394 @@
+{
+  "persona_id": "persona_014",
+  "speakers": [
+    {
+      "room": "Bedroom",
+      "model": "Era 100",
+      "volume": 25,
+      "state": "PLAYING",
+      "now_playing": {
+        "title": "Butter",
+        "artist": "BTS",
+        "source": "Spotify"
+      }
+    },
+    {
+      "room": "Living Room",
+      "model": "Era 300",
+      "volume": 20,
+      "state": "STOPPED"
+    }
+  ],
+  "groups": [],
+  "favorites": [
+    {
+      "index": 1,
+      "title": "K-Pop Hits",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Butter",
+          "artist": "BTS",
+          "album": "Butter",
+          "duration_seconds": 165
+        },
+        {
+          "title": "How You Like That",
+          "artist": "BLACKPINK",
+          "album": "The Album",
+          "duration_seconds": 183
+        },
+        {
+          "title": "The Feels",
+          "artist": "TWICE",
+          "album": "Formula of Love",
+          "duration_seconds": 198
+        },
+        {
+          "title": "MIROH",
+          "artist": "Stray Kids",
+          "album": "Cl\u00e9 1: MIROH",
+          "duration_seconds": 210
+        },
+        {
+          "title": "Next Level",
+          "artist": "aespa",
+          "album": "Savage",
+          "duration_seconds": 236
+        },
+        {
+          "title": "Attention",
+          "artist": "NewJeans",
+          "album": "NewJeans 1st EP",
+          "duration_seconds": 181
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Lofi Study Beats",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Snowman",
+          "artist": "WYS",
+          "album": "Lo-Fi Chill",
+          "duration_seconds": 180
+        },
+        {
+          "title": "Coffee",
+          "artist": "beabadoobee",
+          "album": "Loveworm",
+          "duration_seconds": 197
+        },
+        {
+          "title": "Affection",
+          "artist": "Jinsang",
+          "album": "Life",
+          "duration_seconds": 154
+        },
+        {
+          "title": "Daydream",
+          "artist": "Tomppabeats",
+          "album": "Harbor",
+          "duration_seconds": 168
+        },
+        {
+          "title": "Just the Two of Us",
+          "artist": "Grover Washington Jr.",
+          "album": "Winelight",
+          "duration_seconds": 232
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Ambient Focus",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Weightless",
+          "artist": "Marconi Union",
+          "album": "Weightless",
+          "duration_seconds": 480
+        },
+        {
+          "title": "An Ending (Ascent)",
+          "artist": "Brian Eno",
+          "album": "Apollo",
+          "duration_seconds": 261
+        },
+        {
+          "title": "Spiegel im Spiegel",
+          "artist": "Arvo P\u00e4rt",
+          "album": "Alina",
+          "duration_seconds": 570
+        },
+        {
+          "title": "On the Nature of Daylight",
+          "artist": "Max Richter",
+          "album": "The Blue Notebooks",
+          "duration_seconds": 367
+        },
+        {
+          "title": "Horizon Variations",
+          "artist": "Max Richter",
+          "album": "The Blue Notebooks",
+          "duration_seconds": 225
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Indie Pop Rising",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Heat Waves",
+          "artist": "Glass Animals",
+          "album": "Dreamland",
+          "duration_seconds": 238
+        },
+        {
+          "title": "Sweater Weather",
+          "artist": "The Neighbourhood",
+          "album": "I Love You.",
+          "duration_seconds": 240
+        },
+        {
+          "title": "Electric Feel",
+          "artist": "MGMT",
+          "album": "Oracular Spectacular",
+          "duration_seconds": 229
+        },
+        {
+          "title": "Do I Wanna Know?",
+          "artist": "Arctic Monkeys",
+          "album": "AM",
+          "duration_seconds": 272
+        },
+        {
+          "title": "Somebody That I Used to Know",
+          "artist": "Gotye",
+          "album": "Making Mirrors",
+          "duration_seconds": 244
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "K-R&B Chill",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Love Sight",
+          "artist": "TXT",
+          "album": "Doom at Your Service OST",
+          "duration_seconds": 234
+        },
+        {
+          "title": "Through the Night",
+          "artist": "IU",
+          "album": "Palette",
+          "duration_seconds": 229
+        },
+        {
+          "title": "EYES, NOSE, LIPS",
+          "artist": "Taeyang",
+          "album": "Rise",
+          "duration_seconds": 250
+        },
+        {
+          "title": "Blue Hour",
+          "artist": "TXT",
+          "album": "minisode1: Blue Hour",
+          "duration_seconds": 207
+        },
+        {
+          "title": "Peaches",
+          "artist": "KAI",
+          "album": "Peaches",
+          "duration_seconds": 192
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "BTS Essentials",
+      "type": "artist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Dynamite",
+          "artist": "BTS",
+          "album": "BE",
+          "duration_seconds": 199
+        },
+        {
+          "title": "Butter",
+          "artist": "BTS",
+          "album": "Butter",
+          "duration_seconds": 165
+        },
+        {
+          "title": "Spring Day",
+          "artist": "BTS",
+          "album": "You Never Walk Alone",
+          "duration_seconds": 285
+        },
+        {
+          "title": "Boy With Luv",
+          "artist": "BTS ft. Halsey",
+          "album": "Map of the Soul: Persona",
+          "duration_seconds": 230
+        },
+        {
+          "title": "Life Goes On",
+          "artist": "BTS",
+          "album": "BE",
+          "duration_seconds": 208
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "BLACKPINK Radio",
+      "type": "radio",
+      "source": "Spotify",
+      "track_count": 0
+    },
+    {
+      "index": 8,
+      "title": "Design Thinking Ambient",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Intro",
+          "artist": "The xx",
+          "album": "xx",
+          "duration_seconds": 128
+        },
+        {
+          "title": "Teardrop",
+          "artist": "Massive Attack",
+          "album": "Mezzanine",
+          "duration_seconds": 327
+        },
+        {
+          "title": "Porcelain",
+          "artist": "Moby",
+          "album": "Play",
+          "duration_seconds": 238
+        },
+        {
+          "title": "Everything In Its Right Place",
+          "artist": "Radiohead",
+          "album": "Kid A",
+          "duration_seconds": 250
+        },
+        {
+          "title": "Breathe",
+          "artist": "T\u00e9l\u00e9popmusik",
+          "album": "Genetic World",
+          "duration_seconds": 288
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "title": "Japanese City Pop",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Plastic Love",
+          "artist": "Mariya Takeuchi",
+          "album": "Variety",
+          "duration_seconds": 488
+        },
+        {
+          "title": "Stay With Me",
+          "artist": "Miki Matsubara",
+          "album": "Pocket Park",
+          "duration_seconds": 264
+        },
+        {
+          "title": "Magic Ways",
+          "artist": "Tatsuro Yamashita",
+          "album": "For You",
+          "duration_seconds": 292
+        },
+        {
+          "title": "Ride on Time",
+          "artist": "Tatsuro Yamashita",
+          "album": "Ride on Time",
+          "duration_seconds": 279
+        },
+        {
+          "title": "Dress Down",
+          "artist": "Kaoru Akimoto",
+          "album": "Cologne",
+          "duration_seconds": 263
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "title": "Morning Motivation",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Good as Hell",
+          "artist": "Lizzo",
+          "album": "Cuz I Love You",
+          "duration_seconds": 161
+        },
+        {
+          "title": "Levitating",
+          "artist": "Dua Lipa",
+          "album": "Future Nostalgia",
+          "duration_seconds": 203
+        },
+        {
+          "title": "Don't Start Now",
+          "artist": "Dua Lipa",
+          "album": "Future Nostalgia",
+          "duration_seconds": 183
+        },
+        {
+          "title": "Blinding Lights",
+          "artist": "The Weeknd",
+          "album": "After Hours",
+          "duration_seconds": 200
+        },
+        {
+          "title": "Walking on Sunshine",
+          "artist": "Katrina and the Waves",
+          "album": "Walking on Sunshine",
+          "duration_seconds": 239
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "speaker_count": 2,
+    "favorite_count": 10,
+    "group_count": 0
+  }
+}

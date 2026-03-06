@@ -1,0 +1,35 @@
+{
+  "order_id": "IC9137431378",
+  "persona_id": "persona_031",
+  "store_id": "logistics_tracking",
+  "tracking_number": "IC9137431378",
+  "carrier": "Instacart",
+  "status": "Delivered",
+  "origin": "Indianapolis, IN",
+  "destination": "999 Suburban Lane, Phoenix, AZ 85001",
+  "estimated_delivery": "2026-02-18",
+  "actual_delivery": "2026-02-18",
+  "created_at": "2026-02-15T13:43:43",
+  "events": [
+    {
+      "status": "InfoReceived",
+      "description": "Shipping information received",
+      "location": "Indianapolis, IN",
+      "timestamp": "2026-02-15T13:43:43"
+    },
+    {
+      "status": "InTransit",
+      "description": "Out from local warehouse",
+      "location": "Indianapolis, IN",
+      "timestamp": "2026-02-18T07:00:00"
+    },
+    {
+      "status": "Delivered",
+      "description": "Delivered",
+      "location": "999 Suburban Lane, Phoenix, AZ 85001",
+      "timestamp": "2026-02-18T09:00:00"
+    }
+  ],
+  "total": 0,
+  "currency": "USD"
+}

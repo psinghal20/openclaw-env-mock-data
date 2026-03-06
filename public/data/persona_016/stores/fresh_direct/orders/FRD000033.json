@@ -1,0 +1,54 @@
+{
+  "order_id": "FRD000033",
+  "persona_id": "persona_016",
+  "store_id": "fresh_direct",
+  "status": "cancelled",
+  "created_at": "2026-01-08T00:20:56",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "fd_107",
+      "name": "Organic Choice Tomatoes",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.49,
+      "subtotal": 7.49
+    },
+    {
+      "product_id": "fd_1650",
+      "name": "Organic Valley White Onion",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.56,
+      "subtotal": 7.56
+    },
+    {
+      "product_id": "fd_1724",
+      "name": "Organic Valley Golden Pineapple",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.81,
+      "subtotal": 4.81
+    },
+    {
+      "product_id": "fd_1699",
+      "name": "Local Farm Fresh Green Beans",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 4.13,
+      "subtotal": 4.13
+    },
+    {
+      "product_id": "fd_861",
+      "name": "Premium Select Caesar Dressing",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 6.31,
+      "subtotal": 6.31
+    }
+  ],
+  "total": 30.3,
+  "currency": "USD"
+}

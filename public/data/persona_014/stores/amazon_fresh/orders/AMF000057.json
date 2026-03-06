@@ -1,0 +1,54 @@
+{
+  "order_id": "AMF000057",
+  "persona_id": "persona_014",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-01-23T05:01:01",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+  "items": [
+    {
+      "product_id": "af_383",
+      "name": "Mountain Fresh Organic Apple Cider Vinegar",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 5.19,
+      "subtotal": 5.19
+    },
+    {
+      "product_id": "af_1015",
+      "name": "Cal-Organic Chayote",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 2.89,
+      "subtotal": 2.89
+    },
+    {
+      "product_id": "af_0993",
+      "name": "Cal-Organic Rutabaga",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.2,
+      "subtotal": 5.2
+    },
+    {
+      "product_id": "af_279",
+      "name": "Mountain Fresh Organic Shrimp",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 19.09,
+      "subtotal": 19.09
+    },
+    {
+      "product_id": "af_591",
+      "name": "Country Best Organic Frozen Pot Pie",
+      "category": "Frozen",
+      "quantity": 1,
+      "price": 24.23,
+      "subtotal": 24.23
+    }
+  ],
+  "total": 56.6,
+  "currency": "USD"
+}

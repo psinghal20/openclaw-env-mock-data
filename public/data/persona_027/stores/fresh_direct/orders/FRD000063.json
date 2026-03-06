@@ -1,0 +1,38 @@
+{
+  "order_id": "FRD000063",
+  "persona_id": "persona_027",
+  "store_id": "fresh_direct",
+  "status": "cancelled",
+  "created_at": "2025-11-08T07:32:31",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "123 Jamaica Plain Rd, Boston, MA 02130",
+  "items": [
+    {
+      "product_id": "fd_292",
+      "name": "Heritage Foods Organic Crab Legs",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 33.54,
+      "subtotal": 33.54
+    },
+    {
+      "product_id": "fd_1051",
+      "name": "Organic Valley Almond Milk Unsweetened",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 10.33,
+      "subtotal": 10.33
+    },
+    {
+      "product_id": "fd_143",
+      "name": "Market Fresh Cauliflower",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 3.44,
+      "subtotal": 3.44
+    }
+  ],
+  "total": 47.31,
+  "currency": "USD"
+}

@@ -1,0 +1,38 @@
+{
+  "order_id": "AMF000037",
+  "persona_id": "persona_010",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-12-12T08:23:01",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+  "items": [
+    {
+      "product_id": "af_149",
+      "name": "Farm Fresh Eggplant",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.81,
+      "subtotal": 7.81
+    },
+    {
+      "product_id": "af_346",
+      "name": "Farm Fresh Quinoa",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 8.89,
+      "subtotal": 8.89
+    },
+    {
+      "product_id": "af_924",
+      "name": "Farm Fresh Plastic Wrap",
+      "category": "Household",
+      "quantity": 1,
+      "price": 3.43,
+      "subtotal": 3.43
+    }
+  ],
+  "total": 20.13,
+  "currency": "USD"
+}

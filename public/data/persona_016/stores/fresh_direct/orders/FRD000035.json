@@ -1,0 +1,78 @@
+{
+  "order_id": "FRD000035",
+  "persona_id": "persona_016",
+  "store_id": "fresh_direct",
+  "status": "delivered",
+  "created_at": "2026-01-13T13:53:40",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "fd_195",
+      "name": "Fresh Farms Organic Swiss Cheese",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 8.66,
+      "subtotal": 8.66
+    },
+    {
+      "product_id": "fd_1088",
+      "name": "Applegate Flank Steak",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 76.46,
+      "subtotal": 76.46
+    },
+    {
+      "product_id": "fd_616",
+      "name": "Fresh Farms Organic Bottled Water",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 1.7,
+      "subtotal": 1.7
+    },
+    {
+      "product_id": "fd_005",
+      "name": "Organic Whole Milk",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 5.95,
+      "subtotal": 5.95
+    },
+    {
+      "product_id": "fd_1029",
+      "name": "Cal-Organic Shiitake Mushrooms",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 7.59,
+      "subtotal": 7.59
+    },
+    {
+      "product_id": "fd_118",
+      "name": "Local Pride Sweet Potatoes",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.37,
+      "subtotal": 5.37
+    },
+    {
+      "product_id": "fd_061",
+      "name": "Market Fresh Peaches",
+      "category": "Produce",
+      "quantity": 2,
+      "price": 9.9,
+      "subtotal": 19.8
+    },
+    {
+      "product_id": "fd_1112",
+      "name": "Niman Ranch Ahi Tuna Steak",
+      "category": "Meat & Seafood",
+      "quantity": 1,
+      "price": 37.97,
+      "subtotal": 37.97
+    }
+  ],
+  "total": 163.5,
+  "currency": "USD"
+}

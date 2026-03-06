@@ -1,0 +1,54 @@
+{
+  "order_id": "AMF000069",
+  "persona_id": "persona_031",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2025-12-30T18:27:52",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "999 Suburban Lane, Phoenix, AZ 85001",
+  "items": [
+    {
+      "product_id": "af_858",
+      "name": "Mountain Fresh Italian Dressing",
+      "category": "Condiments & Spices",
+      "quantity": 1,
+      "price": 4.31,
+      "subtotal": 4.31
+    },
+    {
+      "product_id": "af_914",
+      "name": "Market Fresh Trash Bags",
+      "category": "Household",
+      "quantity": 1,
+      "price": 10.3,
+      "subtotal": 10.3
+    },
+    {
+      "product_id": "af_190",
+      "name": "Farm Fresh Mozzarella",
+      "category": "Dairy",
+      "quantity": 1,
+      "price": 7.73,
+      "subtotal": 7.73
+    },
+    {
+      "product_id": "af_1025",
+      "name": "Local Farm Fresh Dill",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.64,
+      "subtotal": 5.64
+    },
+    {
+      "product_id": "af_061",
+      "name": "Market Fresh Peaches",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 8.29,
+      "subtotal": 8.29
+    }
+  ],
+  "total": 36.27,
+  "currency": "USD"
+}

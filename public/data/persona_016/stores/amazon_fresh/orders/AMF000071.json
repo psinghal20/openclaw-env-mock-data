@@ -1,0 +1,54 @@
+{
+  "order_id": "AMF000071",
+  "persona_id": "persona_016",
+  "store_id": "amazon_fresh",
+  "status": "delivered",
+  "created_at": "2026-02-27T04:27:24",
+  "shipped_at": "",
+  "delivered_at": "",
+  "shipping_address": "222 Tech Campus Way, Austin, TX 78701",
+  "items": [
+    {
+      "product_id": "af_073",
+      "name": "Farm Fresh Raspberries",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 5.66,
+      "subtotal": 5.66
+    },
+    {
+      "product_id": "af_621",
+      "name": "Country Best Organic Apple Juice",
+      "category": "Beverages",
+      "quantity": 1,
+      "price": 6.93,
+      "subtotal": 6.93
+    },
+    {
+      "product_id": "af_489",
+      "name": "Local Pride Organic Tortillas",
+      "category": "Bakery",
+      "quantity": 1,
+      "price": 4.54,
+      "subtotal": 4.54
+    },
+    {
+      "product_id": "af_473",
+      "name": "Farm Fresh Applesauce",
+      "category": "Pantry",
+      "quantity": 1,
+      "price": 4.07,
+      "subtotal": 4.07
+    },
+    {
+      "product_id": "af_1017",
+      "name": "Organic Valley Turban Squash",
+      "category": "Produce",
+      "quantity": 1,
+      "price": 6.01,
+      "subtotal": 6.01
+    }
+  ],
+  "total": 27.21,
+  "currency": "USD"
+}

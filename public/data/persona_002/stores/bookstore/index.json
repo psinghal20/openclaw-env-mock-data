@@ -1,0 +1,129 @@
+{
+  "persona_id": "persona_002",
+  "store_id": "bookstore",
+  "store_name": "Bookstore",
+  "transaction_type": "purchases",
+  "transaction_label": "purchases",
+  "has_cost": true,
+  "summary": {
+    "total_count": 6,
+    "total_spent": 146.96,
+    "first_date": "2025-11-25",
+    "last_date": "2026-02-27"
+  },
+  "items": [
+    {
+      "order_id": "PUR-12",
+      "status": "completed",
+      "total": 17.0,
+      "item_count": 1,
+      "created_at": "2026-02-27T05:31:06",
+      "item_preview": "Inferno"
+    },
+    {
+      "order_id": "PUR-11",
+      "status": "completed",
+      "total": 59.99,
+      "item_count": 1,
+      "created_at": "2026-02-14T17:35:50",
+      "item_preview": "Design Patterns"
+    },
+    {
+      "order_id": "PUR-13",
+      "status": "completed",
+      "total": 17.0,
+      "item_count": 1,
+      "created_at": "2026-02-12T15:05:38",
+      "item_preview": "Inferno"
+    },
+    {
+      "order_id": "PUR-9",
+      "status": "completed",
+      "total": 16.99,
+      "item_count": 1,
+      "created_at": "2026-01-17T06:44:38",
+      "item_preview": "Mistborn: The Final Empire"
+    },
+    {
+      "order_id": "PUR-14",
+      "status": "completed",
+      "total": 17.99,
+      "item_count": 1,
+      "created_at": "2025-12-20T13:58:06",
+      "item_preview": "The Invisible Life of Addie LaRue"
+    },
+    {
+      "order_id": "PUR-10",
+      "status": "completed",
+      "total": 17.99,
+      "item_count": 1,
+      "created_at": "2025-11-25T04:15:07",
+      "item_preview": "The Invisible Life of Addie LaRue"
+    }
+  ],
+  "categories": [
+    {
+      "id": "purchases",
+      "name": "Purchases",
+      "type": "purchases",
+      "label": "purchases",
+      "has_cost": true,
+      "summary": {
+        "total_count": 6,
+        "total_spent": 146.96,
+        "first_date": "2025-11-25",
+        "last_date": "2026-02-27"
+      },
+      "items": [
+        {
+          "order_id": "PUR-12",
+          "status": "completed",
+          "total": 17.0,
+          "item_count": 1,
+          "created_at": "2026-02-27T05:31:06",
+          "item_preview": "Inferno"
+        },
+        {
+          "order_id": "PUR-11",
+          "status": "completed",
+          "total": 59.99,
+          "item_count": 1,
+          "created_at": "2026-02-14T17:35:50",
+          "item_preview": "Design Patterns"
+        },
+        {
+          "order_id": "PUR-13",
+          "status": "completed",
+          "total": 17.0,
+          "item_count": 1,
+          "created_at": "2026-02-12T15:05:38",
+          "item_preview": "Inferno"
+        },
+        {
+          "order_id": "PUR-9",
+          "status": "completed",
+          "total": 16.99,
+          "item_count": 1,
+          "created_at": "2026-01-17T06:44:38",
+          "item_preview": "Mistborn: The Final Empire"
+        },
+        {
+          "order_id": "PUR-14",
+          "status": "completed",
+          "total": 17.99,
+          "item_count": 1,
+          "created_at": "2025-12-20T13:58:06",
+          "item_preview": "The Invisible Life of Addie LaRue"
+        },
+        {
+          "order_id": "PUR-10",
+          "status": "completed",
+          "total": 17.99,
+          "item_count": 1,
+          "created_at": "2025-11-25T04:15:07",
+          "item_preview": "The Invisible Life of Addie LaRue"
+        }
+      ]
+    }
+  ]
+}

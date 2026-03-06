@@ -1,0 +1,399 @@
+{
+  "persona_id": "persona_002",
+  "speakers": [
+    {
+      "room": "Living Room",
+      "model": "Sonos Arc",
+      "volume": 30,
+      "state": "PAUSED",
+      "now_playing": {
+        "title": "Strobe",
+        "artist": "deadmau5",
+        "source": "Spotify"
+      }
+    },
+    {
+      "room": "Office",
+      "model": "Era 100",
+      "volume": 25,
+      "state": "PLAYING",
+      "now_playing": {
+        "title": "Midnight City",
+        "artist": "M83",
+        "source": "Spotify"
+      }
+    }
+  ],
+  "groups": [],
+  "favorites": [
+    {
+      "index": 1,
+      "title": "Electronic Essentials",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 6,
+      "tracks": [
+        {
+          "title": "Midnight City",
+          "artist": "M83",
+          "album": "Hurry Up, We're Dreaming",
+          "duration_seconds": 244
+        },
+        {
+          "title": "Innerbloom",
+          "artist": "R\u00dcF\u00dcS DU SOL",
+          "album": "Bloom",
+          "duration_seconds": 578
+        },
+        {
+          "title": "Say My Name",
+          "artist": "ODESZA",
+          "album": "In Return",
+          "duration_seconds": 263
+        },
+        {
+          "title": "Awake",
+          "artist": "Tycho",
+          "album": "Awake",
+          "duration_seconds": 236
+        },
+        {
+          "title": "Never Be Like You",
+          "artist": "Flume",
+          "album": "Skin",
+          "duration_seconds": 234
+        },
+        {
+          "title": "Shelter",
+          "artist": "Porter Robinson & Madeon",
+          "album": "Shelter",
+          "duration_seconds": 278
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Lo-Fi Beats",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Snowman",
+          "artist": "WYS",
+          "album": "Lo-Fi Chill",
+          "duration_seconds": 180
+        },
+        {
+          "title": "Coffee",
+          "artist": "beabadoobee",
+          "album": "Loveworm",
+          "duration_seconds": 197
+        },
+        {
+          "title": "Affection",
+          "artist": "Jinsang",
+          "album": "Life",
+          "duration_seconds": 154
+        },
+        {
+          "title": "Daydream",
+          "artist": "Tomppabeats",
+          "album": "Harbor",
+          "duration_seconds": 168
+        },
+        {
+          "title": "Moon",
+          "artist": "Idealism",
+          "album": "Contrasts",
+          "duration_seconds": 192
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Gaming Soundtracks",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Doom Eternal Main Theme",
+          "artist": "Mick Gordon",
+          "album": "Doom Eternal OST",
+          "duration_seconds": 312
+        },
+        {
+          "title": "Dragonborn",
+          "artist": "Jeremy Soule",
+          "album": "Skyrim OST",
+          "duration_seconds": 228
+        },
+        {
+          "title": "One Final Effort",
+          "artist": "Martin O'Donnell",
+          "album": "Halo 3 OST",
+          "duration_seconds": 183
+        },
+        {
+          "title": "Weight of the World",
+          "artist": "Keiichi Okabe",
+          "album": "NieR: Automata OST",
+          "duration_seconds": 367
+        },
+        {
+          "title": "BFG Division",
+          "artist": "Mick Gordon",
+          "album": "Doom 2016 OST",
+          "duration_seconds": 522
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Bass Arcade",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Bangarang",
+          "artist": "Skrillex",
+          "album": "Bangarang EP",
+          "duration_seconds": 215
+        },
+        {
+          "title": "Bonfire",
+          "artist": "Knife Party",
+          "album": "Rage Valley",
+          "duration_seconds": 295
+        },
+        {
+          "title": "Internet Friends",
+          "artist": "Knife Party",
+          "album": "100% No Modern Talking",
+          "duration_seconds": 317
+        },
+        {
+          "title": "Scary Monsters and Nice Sprites",
+          "artist": "Skrillex",
+          "album": "Scary Monsters",
+          "duration_seconds": 244
+        },
+        {
+          "title": "Bass Cannon",
+          "artist": "Flux Pavilion",
+          "album": "Lines in Wax",
+          "duration_seconds": 302
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Synthwave Retro",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Nightcall",
+          "artist": "Kavinsky",
+          "album": "OutRun",
+          "duration_seconds": 256
+        },
+        {
+          "title": "Tech Noir",
+          "artist": "Gunship",
+          "album": "Gunship",
+          "duration_seconds": 360
+        },
+        {
+          "title": "Turbo Killer",
+          "artist": "Carpenter Brut",
+          "album": "Trilogy",
+          "duration_seconds": 264
+        },
+        {
+          "title": "A Real Hero",
+          "artist": "College & Electric Youth",
+          "album": "Drive OST",
+          "duration_seconds": 284
+        },
+        {
+          "title": "Blinding Lights",
+          "artist": "The Weeknd",
+          "album": "After Hours",
+          "duration_seconds": 200
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "Coding Focus",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Intro",
+          "artist": "The xx",
+          "album": "xx",
+          "duration_seconds": 128
+        },
+        {
+          "title": "Teardrop",
+          "artist": "Massive Attack",
+          "album": "Mezzanine",
+          "duration_seconds": 327
+        },
+        {
+          "title": "Porcelain",
+          "artist": "Moby",
+          "album": "Play",
+          "duration_seconds": 238
+        },
+        {
+          "title": "Born Slippy",
+          "artist": "Underworld",
+          "album": "Second Toughest",
+          "duration_seconds": 570
+        },
+        {
+          "title": "Everything In Its Right Place",
+          "artist": "Radiohead",
+          "album": "Kid A",
+          "duration_seconds": 250
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Rock Climbing Pump-Up",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Lose Yourself",
+          "artist": "Eminem",
+          "album": "8 Mile OST",
+          "duration_seconds": 326
+        },
+        {
+          "title": "Till I Collapse",
+          "artist": "Eminem",
+          "album": "The Eminem Show",
+          "duration_seconds": 297
+        },
+        {
+          "title": "Remember the Name",
+          "artist": "Fort Minor",
+          "album": "The Rising Tied",
+          "duration_seconds": 228
+        },
+        {
+          "title": "Stronger",
+          "artist": "Kanye West",
+          "album": "Graduation",
+          "duration_seconds": 312
+        },
+        {
+          "title": "Power",
+          "artist": "Kanye West",
+          "album": "My Beautiful Dark Twisted Fantasy",
+          "duration_seconds": 292
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "title": "Hip-Hop Workout",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "HUMBLE.",
+          "artist": "Kendrick Lamar",
+          "album": "DAMN.",
+          "duration_seconds": 177
+        },
+        {
+          "title": "Sicko Mode",
+          "artist": "Travis Scott",
+          "album": "Astroworld",
+          "duration_seconds": 312
+        },
+        {
+          "title": "God's Plan",
+          "artist": "Drake",
+          "album": "Scorpion",
+          "duration_seconds": 199
+        },
+        {
+          "title": "All of the Lights",
+          "artist": "Kanye West",
+          "album": "My Beautiful Dark Twisted Fantasy",
+          "duration_seconds": 295
+        },
+        {
+          "title": "DNA.",
+          "artist": "Kendrick Lamar",
+          "album": "DAMN.",
+          "duration_seconds": 186
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "title": "Chillstep",
+      "type": "playlist",
+      "source": "Spotify",
+      "track_count": 5,
+      "tracks": [
+        {
+          "title": "Atlas",
+          "artist": "Faux Tales",
+          "album": "Atlas",
+          "duration_seconds": 283
+        },
+        {
+          "title": "Embrace",
+          "artist": "Sappheiros",
+          "album": "Embrace",
+          "duration_seconds": 221
+        },
+        {
+          "title": "Sonder",
+          "artist": "Sappheiros",
+          "album": "Escape",
+          "duration_seconds": 195
+        },
+        {
+          "title": "Memories",
+          "artist": "Blackmill",
+          "album": "Miracle",
+          "duration_seconds": 271
+        },
+        {
+          "title": "Let Go",
+          "artist": "Blackmill",
+          "album": "Reach for Glory",
+          "duration_seconds": 259
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "title": "KQED FM",
+      "type": "radio",
+      "source": "TuneIn",
+      "track_count": 0
+    }
+  ],
+  "summary": {
+    "speaker_count": 2,
+    "favorite_count": 10,
+    "group_count": 0
+  }
+}
