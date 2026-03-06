@@ -204,7 +204,8 @@ export default function StravaDashboard({ data }: StravaDashboardProps) {
                   border: "1px solid var(--border)",
                   borderRadius: "8px",
                 }}
-                formatter={(value: number, _name: string, props: { payload: { name: string; type: string } }) => [
+                // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                formatter={(value: any, _name: any, props: any) => [
                   `${value} cal — ${props.payload.name} (${props.payload.type})`,
                   "Calories",
                 ]}
