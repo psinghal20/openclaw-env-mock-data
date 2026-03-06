@@ -1,30 +1,30 @@
 {
-  "order_id": "TGT-000003",
-  "persona_id": "USR001",
-  "store_id": "target",
-  "status": "cancelled",
-  "created_at": "2026-02-26T01:53:42",
-  "shipped_at": "",
-  "delivered_at": "",
-  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
-  "items": [
-    {
-      "product_id": "TGT00001584",
-      "name": "Product TGT00001584",
-      "category": "",
-      "quantity": 1,
-      "price": 99.99,
-      "subtotal": 99.99
-    },
-    {
-      "product_id": "TGT00000182",
-      "name": "Product TGT00000182",
-      "category": "",
-      "quantity": 1,
-      "price": 238.85,
-      "subtotal": 238.85
-    }
-  ],
-  "total": 338.84,
-  "currency": "USD"
+    "order_id": "TGT-000003",
+    "persona_id": "USR001",
+    "store_id": "target",
+    "status": "cancelled",
+    "created_at": "2026-02-26T01:53:42",
+    "shipped_at": "",
+    "delivered_at": "",
+    "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+    "items": [
+        {
+            "product_id": "TGT00001584",
+            "name": "Edifier R1280T Active Bookshelf",
+            "category": "",
+            "quantity": 1,
+            "price": 99.99,
+            "subtotal": 99.99
+        },
+        {
+            "product_id": "TGT00000182",
+            "name": "Cuisinart 14-Cup Food Processor",
+            "category": "",
+            "quantity": 1,
+            "price": 238.85,
+            "subtotal": 238.85
+        }
+    ],
+    "total": 338.84,
+    "currency": "USD"
 }

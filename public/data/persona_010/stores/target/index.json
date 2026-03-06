@@ -1,193 +1,193 @@
 {
-  "persona_id": "persona_010",
-  "store_id": "target",
-  "store_name": "Target",
-  "transaction_type": "orders",
-  "transaction_label": "orders",
-  "has_cost": true,
-  "summary": {
-    "total_count": 10,
-    "total_spent": 1272.58,
-    "first_date": "2025-11-15",
-    "last_date": "2026-03-06"
-  },
-  "items": [
-    {
-      "order_id": "TGT-000025",
-      "status": "shipped",
-      "total": 10.96,
-      "item_count": 2,
-      "created_at": "2026-03-06T02:41:12",
-      "item_preview": "Product TGT00002717, Product TGT00002857"
-    },
-    {
-      "order_id": "TGT-000023",
-      "status": "cancelled",
-      "total": 7.5,
-      "item_count": 1,
-      "created_at": "2026-02-08T15:42:33",
-      "item_preview": "Product TGT00002735"
-    },
-    {
-      "order_id": "TGT-000029",
-      "status": "delivered",
-      "total": 238.85,
-      "item_count": 1,
-      "created_at": "2026-01-18T03:21:26",
-      "item_preview": "Product TGT00000182"
-    },
-    {
-      "order_id": "TGT-000027",
-      "status": "delivered",
-      "total": 89.95,
-      "item_count": 1,
-      "created_at": "2026-01-10T07:44:03",
-      "item_preview": "Product TGT00000828"
-    },
-    {
-      "order_id": "TGT-000032",
-      "status": "delivered",
-      "total": 136.25,
-      "item_count": 3,
-      "created_at": "2025-12-26T11:37:39",
-      "item_preview": "Product TGT00000749, Product TGT00003328, ..."
-    },
-    {
-      "order_id": "TGT-000024",
-      "status": "delivered",
-      "total": 71.37,
-      "item_count": 2,
-      "created_at": "2025-12-24T23:48:12",
-      "item_preview": "Product TGT00001505, Product TGT00002168"
-    },
-    {
-      "order_id": "TGT-000030",
-      "status": "delivered",
-      "total": 243.12,
-      "item_count": 2,
-      "created_at": "2025-12-14T00:08:56",
-      "item_preview": "Product TGT00003118, Product TGT00000182"
-    },
-    {
-      "order_id": "TGT-000026",
-      "status": "delivered",
-      "total": 168.85,
-      "item_count": 3,
-      "created_at": "2025-11-26T03:23:39",
-      "item_preview": "Product TGT00002168, Product TGT00000876, ..."
-    },
-    {
-      "order_id": "TGT-000028",
-      "status": "delivered",
-      "total": 39.99,
-      "item_count": 1,
-      "created_at": "2025-11-17T19:56:59",
-      "item_preview": "Product TGT00001778"
-    },
-    {
-      "order_id": "TGT-000031",
-      "status": "cancelled",
-      "total": 265.74,
-      "item_count": 2,
-      "created_at": "2025-11-15T07:33:32",
-      "item_preview": "Product TGT00001806, Product TGT00001505"
-    }
-  ],
-  "categories": [
-    {
-      "id": "orders",
-      "name": "Orders",
-      "type": "orders",
-      "label": "orders",
-      "has_cost": true,
-      "summary": {
+    "persona_id": "persona_010",
+    "store_id": "target",
+    "store_name": "Target",
+    "transaction_type": "orders",
+    "transaction_label": "orders",
+    "has_cost": true,
+    "summary": {
         "total_count": 10,
         "total_spent": 1272.58,
         "first_date": "2025-11-15",
         "last_date": "2026-03-06"
-      },
-      "items": [
+    },
+    "items": [
         {
-          "order_id": "TGT-000025",
-          "status": "shipped",
-          "total": 10.96,
-          "item_count": 2,
-          "created_at": "2026-03-06T02:41:12",
-          "item_preview": "Product TGT00002717, Product TGT00002857"
+            "order_id": "TGT-000025",
+            "status": "shipped",
+            "total": 10.96,
+            "item_count": 2,
+            "created_at": "2026-03-06T02:41:12",
+            "item_preview": "Classic Kitchen Focaccia, Classic Kitchen Oat Milk"
         },
         {
-          "order_id": "TGT-000023",
-          "status": "cancelled",
-          "total": 7.5,
-          "item_count": 1,
-          "created_at": "2026-02-08T15:42:33",
-          "item_preview": "Product TGT00002735"
+            "order_id": "TGT-000023",
+            "status": "cancelled",
+            "total": 7.5,
+            "item_count": 1,
+            "created_at": "2026-02-08T15:42:33",
+            "item_preview": "Classic Kitchen Trail Mix"
         },
         {
-          "order_id": "TGT-000029",
-          "status": "delivered",
-          "total": 238.85,
-          "item_count": 1,
-          "created_at": "2026-01-18T03:21:26",
-          "item_preview": "Product TGT00000182"
+            "order_id": "TGT-000029",
+            "status": "delivered",
+            "total": 238.85,
+            "item_count": 1,
+            "created_at": "2026-01-18T03:21:26",
+            "item_preview": "Cuisinart 14-Cup Food Processor"
         },
         {
-          "order_id": "TGT-000027",
-          "status": "delivered",
-          "total": 89.95,
-          "item_count": 1,
-          "created_at": "2026-01-10T07:44:03",
-          "item_preview": "Product TGT00000828"
+            "order_id": "TGT-000027",
+            "status": "delivered",
+            "total": 89.95,
+            "item_count": 1,
+            "created_at": "2026-01-10T07:44:03",
+            "item_preview": "Instant Pot Duo 7-in-1 Electric Pressure Cooker"
         },
         {
-          "order_id": "TGT-000032",
-          "status": "delivered",
-          "total": 136.25,
-          "item_count": 3,
-          "created_at": "2025-12-26T11:37:39",
-          "item_preview": "Product TGT00000749, Product TGT00003328, ..."
+            "order_id": "TGT-000032",
+            "status": "delivered",
+            "total": 136.25,
+            "item_count": 3,
+            "created_at": "2025-12-26T11:37:39",
+            "item_preview": "IRIS USA 53 Qt Stack & Pull Box (6 pack), Barilla Red Wine Vinegar, , ..."
         },
         {
-          "order_id": "TGT-000024",
-          "status": "delivered",
-          "total": 71.37,
-          "item_count": 2,
-          "created_at": "2025-12-24T23:48:12",
-          "item_preview": "Product TGT00001505, Product TGT00002168"
+            "order_id": "TGT-000024",
+            "status": "delivered",
+            "total": 71.37,
+            "item_count": 2,
+            "created_at": "2025-12-24T23:48:12",
+            "item_preview": "Cuisinart 4-Slice Metal Classic Toaster, Primal Kitchen Japanese Mayo"
         },
         {
-          "order_id": "TGT-000030",
-          "status": "delivered",
-          "total": 243.12,
-          "item_count": 2,
-          "created_at": "2025-12-14T00:08:56",
-          "item_preview": "Product TGT00003118, Product TGT00000182"
+            "order_id": "TGT-000030",
+            "status": "delivered",
+            "total": 243.12,
+            "item_count": 2,
+            "created_at": "2025-12-14T00:08:56",
+            "item_preview": "Classic Kitchen Dish Soap, Cuisinart 14-Cup Food Processor"
         },
         {
-          "order_id": "TGT-000026",
-          "status": "delivered",
-          "total": 168.85,
-          "item_count": 3,
-          "created_at": "2025-11-26T03:23:39",
-          "item_preview": "Product TGT00002168, Product TGT00000876, ..."
+            "order_id": "TGT-000026",
+            "status": "delivered",
+            "total": 168.85,
+            "item_count": 3,
+            "created_at": "2025-11-26T03:23:39",
+            "item_preview": "Primal Kitchen Japanese Mayo, Breville IQ Kettle Pure, , ..."
         },
         {
-          "order_id": "TGT-000028",
-          "status": "delivered",
-          "total": 39.99,
-          "item_count": 1,
-          "created_at": "2025-11-17T19:56:59",
-          "item_preview": "Product TGT00001778"
+            "order_id": "TGT-000028",
+            "status": "delivered",
+            "total": 39.99,
+            "item_count": 1,
+            "created_at": "2025-11-17T19:56:59",
+            "item_preview": "Black+Decker 4-Slice Toaster Oven"
         },
         {
-          "order_id": "TGT-000031",
-          "status": "cancelled",
-          "total": 265.74,
-          "item_count": 2,
-          "created_at": "2025-11-15T07:33:32",
-          "item_preview": "Product TGT00001806, Product TGT00001505"
+            "order_id": "TGT-000031",
+            "status": "cancelled",
+            "total": 265.74,
+            "item_count": 2,
+            "created_at": "2025-11-15T07:33:32",
+            "item_preview": "Baratza Encore ESP, Cuisinart 4-Slice Metal Classic Toaster"
         }
-      ]
-    }
-  ]
+    ],
+    "categories": [
+        {
+            "id": "orders",
+            "name": "Orders",
+            "type": "orders",
+            "label": "orders",
+            "has_cost": true,
+            "summary": {
+                "total_count": 10,
+                "total_spent": 1272.58,
+                "first_date": "2025-11-15",
+                "last_date": "2026-03-06"
+            },
+            "items": [
+                {
+                    "order_id": "TGT-000025",
+                    "status": "shipped",
+                    "total": 10.96,
+                    "item_count": 2,
+                    "created_at": "2026-03-06T02:41:12",
+                    "item_preview": "Classic Kitchen Focaccia, Classic Kitchen Oat Milk"
+                },
+                {
+                    "order_id": "TGT-000023",
+                    "status": "cancelled",
+                    "total": 7.5,
+                    "item_count": 1,
+                    "created_at": "2026-02-08T15:42:33",
+                    "item_preview": "Classic Kitchen Trail Mix"
+                },
+                {
+                    "order_id": "TGT-000029",
+                    "status": "delivered",
+                    "total": 238.85,
+                    "item_count": 1,
+                    "created_at": "2026-01-18T03:21:26",
+                    "item_preview": "Cuisinart 14-Cup Food Processor"
+                },
+                {
+                    "order_id": "TGT-000027",
+                    "status": "delivered",
+                    "total": 89.95,
+                    "item_count": 1,
+                    "created_at": "2026-01-10T07:44:03",
+                    "item_preview": "Instant Pot Duo 7-in-1 Electric Pressure Cooker"
+                },
+                {
+                    "order_id": "TGT-000032",
+                    "status": "delivered",
+                    "total": 136.25,
+                    "item_count": 3,
+                    "created_at": "2025-12-26T11:37:39",
+                    "item_preview": "IRIS USA 53 Qt Stack & Pull Box (6 pack), Barilla Red Wine Vinegar, , ..."
+                },
+                {
+                    "order_id": "TGT-000024",
+                    "status": "delivered",
+                    "total": 71.37,
+                    "item_count": 2,
+                    "created_at": "2025-12-24T23:48:12",
+                    "item_preview": "Cuisinart 4-Slice Metal Classic Toaster, Primal Kitchen Japanese Mayo"
+                },
+                {
+                    "order_id": "TGT-000030",
+                    "status": "delivered",
+                    "total": 243.12,
+                    "item_count": 2,
+                    "created_at": "2025-12-14T00:08:56",
+                    "item_preview": "Classic Kitchen Dish Soap, Cuisinart 14-Cup Food Processor"
+                },
+                {
+                    "order_id": "TGT-000026",
+                    "status": "delivered",
+                    "total": 168.85,
+                    "item_count": 3,
+                    "created_at": "2025-11-26T03:23:39",
+                    "item_preview": "Primal Kitchen Japanese Mayo, Breville IQ Kettle Pure, , ..."
+                },
+                {
+                    "order_id": "TGT-000028",
+                    "status": "delivered",
+                    "total": 39.99,
+                    "item_count": 1,
+                    "created_at": "2025-11-17T19:56:59",
+                    "item_preview": "Black+Decker 4-Slice Toaster Oven"
+                },
+                {
+                    "order_id": "TGT-000031",
+                    "status": "cancelled",
+                    "total": 265.74,
+                    "item_count": 2,
+                    "created_at": "2025-11-15T07:33:32",
+                    "item_preview": "Baratza Encore ESP, Cuisinart 4-Slice Metal Classic Toaster"
+                }
+            ]
+        }
+    ]
 }

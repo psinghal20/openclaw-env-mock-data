@@ -1,30 +1,30 @@
 {
-  "order_id": "TGT-000006",
-  "persona_id": "USR001",
-  "store_id": "target",
-  "status": "delivered",
-  "created_at": "2026-02-03T15:19:47",
-  "shipped_at": "2026-02-06T15:19:47",
-  "delivered_at": "2026-02-09T15:19:47",
-  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
-  "items": [
-    {
-      "product_id": "TGT00001511",
-      "name": "Product TGT00001511",
-      "category": "",
-      "quantity": 1,
-      "price": 44.55,
-      "subtotal": 44.55
-    },
-    {
-      "product_id": "TGT00000410",
-      "name": "Product TGT00000410",
-      "category": "",
-      "quantity": 1,
-      "price": 109.0,
-      "subtotal": 109.0
-    }
-  ],
-  "total": 153.55,
-  "currency": "USD"
+    "order_id": "TGT-000006",
+    "persona_id": "USR001",
+    "store_id": "target",
+    "status": "delivered",
+    "created_at": "2026-02-03T15:19:47",
+    "shipped_at": "2026-02-06T15:19:47",
+    "delivered_at": "2026-02-09T15:19:47",
+    "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+    "items": [
+        {
+            "product_id": "TGT00001511",
+            "name": "The Food Lab by J. Kenji Lopez-Alt",
+            "category": "",
+            "quantity": 1,
+            "price": 44.55,
+            "subtotal": 44.55
+        },
+        {
+            "product_id": "TGT00000410",
+            "name": "JDS Labs Atom Amp+",
+            "category": "",
+            "quantity": 1,
+            "price": 109.0,
+            "subtotal": 109.0
+        }
+    ],
+    "total": 153.55,
+    "currency": "USD"
 }

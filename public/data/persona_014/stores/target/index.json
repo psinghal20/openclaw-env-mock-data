@@ -1,97 +1,97 @@
 {
-  "persona_id": "persona_014",
-  "store_id": "target",
-  "store_name": "Target",
-  "transaction_type": "orders",
-  "transaction_label": "orders",
-  "has_cost": true,
-  "summary": {
-    "total_count": 4,
-    "total_spent": 1425.74,
-    "first_date": "2025-12-08",
-    "last_date": "2026-02-05"
-  },
-  "items": [
-    {
-      "order_id": "TGT-000042",
-      "status": "delivered",
-      "total": 90.03,
-      "item_count": 1,
-      "created_at": "2026-02-05T16:33:38",
-      "item_preview": "Product TGT00002880"
-    },
-    {
-      "order_id": "TGT-000041",
-      "status": "delivered",
-      "total": 96.49,
-      "item_count": 1,
-      "created_at": "2026-01-23T13:06:38",
-      "item_preview": "Product TGT00002161"
-    },
-    {
-      "order_id": "TGT-000039",
-      "status": "delivered",
-      "total": 437.22,
-      "item_count": 3,
-      "created_at": "2026-01-17T12:22:20",
-      "item_preview": "Product TGT00002343, Product TGT00000926, ..."
-    },
-    {
-      "order_id": "TGT-000040",
-      "status": "delivered",
-      "total": 802.0,
-      "item_count": 3,
-      "created_at": "2025-12-08T17:29:59",
-      "item_preview": "Product TGT00002343, Product TGT00001574, ..."
-    }
-  ],
-  "categories": [
-    {
-      "id": "orders",
-      "name": "Orders",
-      "type": "orders",
-      "label": "orders",
-      "has_cost": true,
-      "summary": {
+    "persona_id": "persona_014",
+    "store_id": "target",
+    "store_name": "Target",
+    "transaction_type": "orders",
+    "transaction_label": "orders",
+    "has_cost": true,
+    "summary": {
         "total_count": 4,
         "total_spent": 1425.74,
         "first_date": "2025-12-08",
         "last_date": "2026-02-05"
-      },
-      "items": [
+    },
+    "items": [
         {
-          "order_id": "TGT-000042",
-          "status": "delivered",
-          "total": 90.03,
-          "item_count": 1,
-          "created_at": "2026-02-05T16:33:38",
-          "item_preview": "Product TGT00002880"
+            "order_id": "TGT-000042",
+            "status": "delivered",
+            "total": 90.03,
+            "item_count": 1,
+            "created_at": "2026-02-05T16:33:38",
+            "item_preview": "Fashion Forward Chiffon Cardigan"
         },
         {
-          "order_id": "TGT-000041",
-          "status": "delivered",
-          "total": 96.49,
-          "item_count": 1,
-          "created_at": "2026-01-23T13:06:38",
-          "item_preview": "Product TGT00002161"
+            "order_id": "TGT-000041",
+            "status": "delivered",
+            "total": 96.49,
+            "item_count": 1,
+            "created_at": "2026-01-23T13:06:38",
+            "item_preview": "Artisan Apparel Jersey Slip Dress"
         },
         {
-          "order_id": "TGT-000039",
-          "status": "delivered",
-          "total": 437.22,
-          "item_count": 3,
-          "created_at": "2026-01-17T12:22:20",
-          "item_preview": "Product TGT00002343, Product TGT00000926, ..."
+            "order_id": "TGT-000039",
+            "status": "delivered",
+            "total": 437.22,
+            "item_count": 3,
+            "created_at": "2026-01-17T12:22:20",
+            "item_preview": "Fashion Forward Cashmere Trench Coat, Apple Magic Keyboard with Touch ID, , ..."
         },
         {
-          "order_id": "TGT-000040",
-          "status": "delivered",
-          "total": 802.0,
-          "item_count": 3,
-          "created_at": "2025-12-08T17:29:59",
-          "item_preview": "Product TGT00002343, Product TGT00001574, ..."
+            "order_id": "TGT-000040",
+            "status": "delivered",
+            "total": 802.0,
+            "item_count": 3,
+            "created_at": "2025-12-08T17:29:59",
+            "item_preview": "Fashion Forward Cashmere Trench Coat, Keychron Keychron Q1 Pro Keyboard, , ..."
         }
-      ]
-    }
-  ]
+    ],
+    "categories": [
+        {
+            "id": "orders",
+            "name": "Orders",
+            "type": "orders",
+            "label": "orders",
+            "has_cost": true,
+            "summary": {
+                "total_count": 4,
+                "total_spent": 1425.74,
+                "first_date": "2025-12-08",
+                "last_date": "2026-02-05"
+            },
+            "items": [
+                {
+                    "order_id": "TGT-000042",
+                    "status": "delivered",
+                    "total": 90.03,
+                    "item_count": 1,
+                    "created_at": "2026-02-05T16:33:38",
+                    "item_preview": "Fashion Forward Chiffon Cardigan"
+                },
+                {
+                    "order_id": "TGT-000041",
+                    "status": "delivered",
+                    "total": 96.49,
+                    "item_count": 1,
+                    "created_at": "2026-01-23T13:06:38",
+                    "item_preview": "Artisan Apparel Jersey Slip Dress"
+                },
+                {
+                    "order_id": "TGT-000039",
+                    "status": "delivered",
+                    "total": 437.22,
+                    "item_count": 3,
+                    "created_at": "2026-01-17T12:22:20",
+                    "item_preview": "Fashion Forward Cashmere Trench Coat, Apple Magic Keyboard with Touch ID, , ..."
+                },
+                {
+                    "order_id": "TGT-000040",
+                    "status": "delivered",
+                    "total": 802.0,
+                    "item_count": 3,
+                    "created_at": "2025-12-08T17:29:59",
+                    "item_preview": "Fashion Forward Cashmere Trench Coat, Keychron Keychron Q1 Pro Keyboard, , ..."
+                }
+            ]
+        }
+    ]
 }

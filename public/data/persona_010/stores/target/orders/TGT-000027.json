@@ -1,22 +1,22 @@
 {
-  "order_id": "TGT-000027",
-  "persona_id": "persona_010",
-  "store_id": "target",
-  "status": "delivered",
-  "created_at": "2026-01-10T07:44:03",
-  "shipped_at": "2026-01-13T07:44:03",
-  "delivered_at": "2026-01-15T07:44:03",
-  "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
-  "items": [
-    {
-      "product_id": "TGT00000828",
-      "name": "Product TGT00000828",
-      "category": "",
-      "quantity": 1,
-      "price": 89.95,
-      "subtotal": 89.95
-    }
-  ],
-  "total": 89.95,
-  "currency": "USD"
+    "order_id": "TGT-000027",
+    "persona_id": "persona_010",
+    "store_id": "target",
+    "status": "delivered",
+    "created_at": "2026-01-10T07:44:03",
+    "shipped_at": "2026-01-13T07:44:03",
+    "delivered_at": "2026-01-15T07:44:03",
+    "shipping_address": "321 French Quarter Ave, New Orleans, LA 70116",
+    "items": [
+        {
+            "product_id": "TGT00000828",
+            "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker",
+            "category": "",
+            "quantity": 1,
+            "price": 89.95,
+            "subtotal": 89.95
+        }
+    ],
+    "total": 89.95,
+    "currency": "USD"
 }

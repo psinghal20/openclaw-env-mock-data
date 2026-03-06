@@ -1,22 +1,22 @@
 {
-  "order_id": "TGT-000010",
-  "persona_id": "persona_002",
-  "store_id": "target",
-  "status": "delivered",
-  "created_at": "2025-12-03T15:58:28",
-  "shipped_at": "2025-12-05T15:58:28",
-  "delivered_at": "2025-12-08T15:58:28",
-  "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
-  "items": [
-    {
-      "product_id": "TGT00000246",
-      "name": "Product TGT00000246",
-      "category": "",
-      "quantity": 1,
-      "price": 109.0,
-      "subtotal": 109.0
-    }
-  ],
-  "total": 109.0,
-  "currency": "USD"
+    "order_id": "TGT-000010",
+    "persona_id": "persona_002",
+    "store_id": "target",
+    "status": "delivered",
+    "created_at": "2025-12-03T15:58:28",
+    "shipped_at": "2025-12-05T15:58:28",
+    "delivered_at": "2025-12-08T15:58:28",
+    "shipping_address": "456 Tech Park Drive, San Jose, CA 95110",
+    "items": [
+        {
+            "product_id": "TGT00000246",
+            "name": "BenQ ScreenBar Monitor Light",
+            "category": "",
+            "quantity": 1,
+            "price": 109.0,
+            "subtotal": 109.0
+        }
+    ],
+    "total": 109.0,
+    "currency": "USD"
 }

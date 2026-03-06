@@ -1,38 +1,38 @@
 {
-  "order_id": "TGT-000001",
-  "persona_id": "USR001",
-  "store_id": "target",
-  "status": "delivered",
-  "created_at": "2026-02-27T05:53:15",
-  "shipped_at": "2026-03-02T05:53:15",
-  "delivered_at": "2026-03-05T05:53:15",
-  "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
-  "items": [
-    {
-      "product_id": "TGT00003556",
-      "name": "Product TGT00003556",
-      "category": "",
-      "quantity": 1,
-      "price": 1.77,
-      "subtotal": 1.77
-    },
-    {
-      "product_id": "TGT00000149",
-      "name": "Product TGT00000149",
-      "category": "",
-      "quantity": 1,
-      "price": 159.99,
-      "subtotal": 159.99
-    },
-    {
-      "product_id": "TGT00000148",
-      "name": "Product TGT00000148",
-      "category": "",
-      "quantity": 1,
-      "price": 239.18,
-      "subtotal": 239.18
-    }
-  ],
-  "total": 400.94,
-  "currency": "USD"
+    "order_id": "TGT-000001",
+    "persona_id": "USR001",
+    "store_id": "target",
+    "status": "delivered",
+    "created_at": "2026-02-27T05:53:15",
+    "shipped_at": "2026-03-02T05:53:15",
+    "delivered_at": "2026-03-05T05:53:15",
+    "shipping_address": "123 Main Street, Apt 4B, San Francisco, CA 94102",
+    "items": [
+        {
+            "product_id": "TGT00003556",
+            "name": "Heritage Foods Organic Cat Food Wet",
+            "category": "",
+            "quantity": 1,
+            "price": 1.77,
+            "subtotal": 1.77
+        },
+        {
+            "product_id": "TGT00000149",
+            "name": "HyperX QuadCast S",
+            "category": "",
+            "quantity": 1,
+            "price": 159.99,
+            "subtotal": 159.99
+        },
+        {
+            "product_id": "TGT00000148",
+            "name": "KitchenAid K400 Variable Speed Blender",
+            "category": "",
+            "quantity": 1,
+            "price": 239.18,
+            "subtotal": 239.18
+        }
+    ],
+    "total": 400.94,
+    "currency": "USD"
 }

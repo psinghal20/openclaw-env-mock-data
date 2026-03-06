@@ -1,22 +1,22 @@
 {
-  "order_id": "TGT-000016",
-  "persona_id": "persona_009",
-  "store_id": "target",
-  "status": "delivered",
-  "created_at": "2026-01-06T22:27:53",
-  "shipped_at": "2026-01-08T22:27:53",
-  "delivered_at": "2026-01-10T22:27:53",
-  "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
-  "items": [
-    {
-      "product_id": "TGT00000040",
-      "name": "Product TGT00000040",
-      "category": "",
-      "quantity": 3,
-      "price": 16.95,
-      "subtotal": 50.85
-    }
-  ],
-  "total": 50.85,
-  "currency": "USD"
+    "order_id": "TGT-000016",
+    "persona_id": "persona_009",
+    "store_id": "target",
+    "status": "delivered",
+    "created_at": "2026-01-06T22:27:53",
+    "shipped_at": "2026-01-08T22:27:53",
+    "delivered_at": "2026-01-10T22:27:53",
+    "shipping_address": "789 Veterans Blvd, Tampa, FL 33602",
+    "items": [
+        {
+            "product_id": "TGT00000040",
+            "name": "Fox Farm Ocean Forest Potting Soil 12 qt",
+            "category": "",
+            "quantity": 3,
+            "price": 16.95,
+            "subtotal": 50.85
+        }
+    ],
+    "total": 50.85,
+    "currency": "USD"
 }

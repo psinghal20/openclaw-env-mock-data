@@ -1,38 +1,38 @@
 {
-  "order_id": "TGT-000039",
-  "persona_id": "persona_014",
-  "store_id": "target",
-  "status": "delivered",
-  "created_at": "2026-01-17T12:22:20",
-  "shipped_at": "2026-01-18T12:22:20",
-  "delivered_at": "2026-01-23T12:22:20",
-  "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
-  "items": [
-    {
-      "product_id": "TGT00002343",
-      "name": "Product TGT00002343",
-      "category": "",
-      "quantity": 1,
-      "price": 234.72,
-      "subtotal": 234.72
-    },
-    {
-      "product_id": "TGT00000926",
-      "name": "Product TGT00000926",
-      "category": "",
-      "quantity": 1,
-      "price": 199.0,
-      "subtotal": 199.0
-    },
-    {
-      "product_id": "TGT00003019",
-      "name": "Product TGT00003019",
-      "category": "",
-      "quantity": 1,
-      "price": 3.5,
-      "subtotal": 3.5
-    }
-  ],
-  "total": 437.22,
-  "currency": "USD"
+    "order_id": "TGT-000039",
+    "persona_id": "persona_014",
+    "store_id": "target",
+    "status": "delivered",
+    "created_at": "2026-01-17T12:22:20",
+    "shipped_at": "2026-01-18T12:22:20",
+    "delivered_at": "2026-01-23T12:22:20",
+    "shipping_address": "888 Design District Ln, San Francisco, CA 94102",
+    "items": [
+        {
+            "product_id": "TGT00002343",
+            "name": "Fashion Forward Cashmere Trench Coat",
+            "category": "",
+            "quantity": 1,
+            "price": 234.72,
+            "subtotal": 234.72
+        },
+        {
+            "product_id": "TGT00000926",
+            "name": "Apple Magic Keyboard with Touch ID",
+            "category": "",
+            "quantity": 1,
+            "price": 199.0,
+            "subtotal": 199.0
+        },
+        {
+            "product_id": "TGT00003019",
+            "name": "Simply Good Organic Eggplant",
+            "category": "",
+            "quantity": 1,
+            "price": 3.5,
+            "subtotal": 3.5
+        }
+    ],
+    "total": 437.22,
+    "currency": "USD"
 }

@@ -1,129 +1,129 @@
 {
-  "persona_id": "persona_013",
-  "store_id": "target",
-  "store_name": "Target",
-  "transaction_type": "orders",
-  "transaction_label": "orders",
-  "has_cost": true,
-  "summary": {
-    "total_count": 6,
-    "total_spent": 918.15,
-    "first_date": "2025-11-07",
-    "last_date": "2026-02-05"
-  },
-  "items": [
-    {
-      "order_id": "TGT-000038",
-      "status": "cancelled",
-      "total": 205.64,
-      "item_count": 2,
-      "created_at": "2026-02-05T09:27:49",
-      "item_preview": "Product TGT00000202, Product TGT00002432"
-    },
-    {
-      "order_id": "TGT-000036",
-      "status": "delivered",
-      "total": 132.05,
-      "item_count": 1,
-      "created_at": "2026-01-01T13:01:58",
-      "item_preview": "Product TGT00002432"
-    },
-    {
-      "order_id": "TGT-000034",
-      "status": "delivered",
-      "total": 24.53,
-      "item_count": 1,
-      "created_at": "2025-12-17T15:09:32",
-      "item_preview": "Product TGT00000202"
-    },
-    {
-      "order_id": "TGT-000037",
-      "status": "delivered",
-      "total": 166.74,
-      "item_count": 2,
-      "created_at": "2025-11-19T19:50:03",
-      "item_preview": "Product TGT00002432, Product TGT00000884"
-    },
-    {
-      "order_id": "TGT-000033",
-      "status": "delivered",
-      "total": 260.44,
-      "item_count": 2,
-      "created_at": "2025-11-17T19:55:42",
-      "item_preview": "Product TGT00002236, Product TGT00000769"
-    },
-    {
-      "order_id": "TGT-000035",
-      "status": "delivered",
-      "total": 128.75,
-      "item_count": 3,
-      "created_at": "2025-11-07T12:43:31",
-      "item_preview": "Product TGT00000767, Product TGT00002190, ..."
-    }
-  ],
-  "categories": [
-    {
-      "id": "orders",
-      "name": "Orders",
-      "type": "orders",
-      "label": "orders",
-      "has_cost": true,
-      "summary": {
+    "persona_id": "persona_013",
+    "store_id": "target",
+    "store_name": "Target",
+    "transaction_type": "orders",
+    "transaction_label": "orders",
+    "has_cost": true,
+    "summary": {
         "total_count": 6,
         "total_spent": 918.15,
         "first_date": "2025-11-07",
         "last_date": "2026-02-05"
-      },
-      "items": [
+    },
+    "items": [
         {
-          "order_id": "TGT-000038",
-          "status": "cancelled",
-          "total": 205.64,
-          "item_count": 2,
-          "created_at": "2026-02-05T09:27:49",
-          "item_preview": "Product TGT00000202, Product TGT00002432"
+            "order_id": "TGT-000038",
+            "status": "cancelled",
+            "total": 205.64,
+            "item_count": 2,
+            "created_at": "2026-02-05T09:27:49",
+            "item_preview": "Hohner Hohner Kids Glockenspiel, On Cloudsurfer"
         },
         {
-          "order_id": "TGT-000036",
-          "status": "delivered",
-          "total": 132.05,
-          "item_count": 1,
-          "created_at": "2026-01-01T13:01:58",
-          "item_preview": "Product TGT00002432"
+            "order_id": "TGT-000036",
+            "status": "delivered",
+            "total": 132.05,
+            "item_count": 1,
+            "created_at": "2026-01-01T13:01:58",
+            "item_preview": "On Cloudsurfer"
         },
         {
-          "order_id": "TGT-000034",
-          "status": "delivered",
-          "total": 24.53,
-          "item_count": 1,
-          "created_at": "2025-12-17T15:09:32",
-          "item_preview": "Product TGT00000202"
+            "order_id": "TGT-000034",
+            "status": "delivered",
+            "total": 24.53,
+            "item_count": 1,
+            "created_at": "2025-12-17T15:09:32",
+            "item_preview": "Hohner Hohner Kids Glockenspiel"
         },
         {
-          "order_id": "TGT-000037",
-          "status": "delivered",
-          "total": 166.74,
-          "item_count": 2,
-          "created_at": "2025-11-19T19:50:03",
-          "item_preview": "Product TGT00002432, Product TGT00000884"
+            "order_id": "TGT-000037",
+            "status": "delivered",
+            "total": 166.74,
+            "item_count": 2,
+            "created_at": "2025-11-19T19:50:03",
+            "item_preview": "On Cloudsurfer, SKLZ SKLZ Pro Mini Hoop"
         },
         {
-          "order_id": "TGT-000033",
-          "status": "delivered",
-          "total": 260.44,
-          "item_count": 2,
-          "created_at": "2025-11-17T19:55:42",
-          "item_preview": "Product TGT00002236, Product TGT00000769"
+            "order_id": "TGT-000033",
+            "status": "delivered",
+            "total": 260.44,
+            "item_count": 2,
+            "created_at": "2025-11-17T19:55:42",
+            "item_preview": "Shokz Aftershokz OpenRun Pro, Hasbro Trivial Pursuit Family Edition"
         },
         {
-          "order_id": "TGT-000035",
-          "status": "delivered",
-          "total": 128.75,
-          "item_count": 3,
-          "created_at": "2025-11-07T12:43:31",
-          "item_preview": "Product TGT00000767, Product TGT00002190, ..."
+            "order_id": "TGT-000035",
+            "status": "delivered",
+            "total": 128.75,
+            "item_count": 3,
+            "created_at": "2025-11-07T12:43:31",
+            "item_preview": "Celestron Celestron Telescope for Kids, Balega Balega Hidden Comfort Socks, , ..."
         }
-      ]
-    }
-  ]
+    ],
+    "categories": [
+        {
+            "id": "orders",
+            "name": "Orders",
+            "type": "orders",
+            "label": "orders",
+            "has_cost": true,
+            "summary": {
+                "total_count": 6,
+                "total_spent": 918.15,
+                "first_date": "2025-11-07",
+                "last_date": "2026-02-05"
+            },
+            "items": [
+                {
+                    "order_id": "TGT-000038",
+                    "status": "cancelled",
+                    "total": 205.64,
+                    "item_count": 2,
+                    "created_at": "2026-02-05T09:27:49",
+                    "item_preview": "Hohner Hohner Kids Glockenspiel, On Cloudsurfer"
+                },
+                {
+                    "order_id": "TGT-000036",
+                    "status": "delivered",
+                    "total": 132.05,
+                    "item_count": 1,
+                    "created_at": "2026-01-01T13:01:58",
+                    "item_preview": "On Cloudsurfer"
+                },
+                {
+                    "order_id": "TGT-000034",
+                    "status": "delivered",
+                    "total": 24.53,
+                    "item_count": 1,
+                    "created_at": "2025-12-17T15:09:32",
+                    "item_preview": "Hohner Hohner Kids Glockenspiel"
+                },
+                {
+                    "order_id": "TGT-000037",
+                    "status": "delivered",
+                    "total": 166.74,
+                    "item_count": 2,
+                    "created_at": "2025-11-19T19:50:03",
+                    "item_preview": "On Cloudsurfer, SKLZ SKLZ Pro Mini Hoop"
+                },
+                {
+                    "order_id": "TGT-000033",
+                    "status": "delivered",
+                    "total": 260.44,
+                    "item_count": 2,
+                    "created_at": "2025-11-17T19:55:42",
+                    "item_preview": "Shokz Aftershokz OpenRun Pro, Hasbro Trivial Pursuit Family Edition"
+                },
+                {
+                    "order_id": "TGT-000035",
+                    "status": "delivered",
+                    "total": 128.75,
+                    "item_count": 3,
+                    "created_at": "2025-11-07T12:43:31",
+                    "item_preview": "Celestron Celestron Telescope for Kids, Balega Balega Hidden Comfort Socks, , ..."
+                }
+            ]
+        }
+    ]
 }

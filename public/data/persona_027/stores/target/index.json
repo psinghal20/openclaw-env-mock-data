@@ -1,113 +1,113 @@
 {
-  "persona_id": "persona_027",
-  "store_id": "target",
-  "store_name": "Target",
-  "transaction_type": "orders",
-  "transaction_label": "orders",
-  "has_cost": true,
-  "summary": {
-    "total_count": 5,
-    "total_spent": 1026.88,
-    "first_date": "2025-11-20",
-    "last_date": "2026-01-20"
-  },
-  "items": [
-    {
-      "order_id": "TGT-000060",
-      "status": "delivered",
-      "total": 557.0,
-      "item_count": 2,
-      "created_at": "2026-01-20T02:35:21",
-      "item_preview": "Product TGT00000758, Product TGT00000004"
-    },
-    {
-      "order_id": "TGT-000056",
-      "status": "delivered",
-      "total": 199.99,
-      "item_count": 1,
-      "created_at": "2026-01-02T17:31:18",
-      "item_preview": "Product TGT00000442"
-    },
-    {
-      "order_id": "TGT-000059",
-      "status": "delivered",
-      "total": 39.96,
-      "item_count": 1,
-      "created_at": "2025-12-22T22:20:34",
-      "item_preview": "Product TGT00000425"
-    },
-    {
-      "order_id": "TGT-000058",
-      "status": "delivered",
-      "total": 79.99,
-      "item_count": 1,
-      "created_at": "2025-12-06T13:42:21",
-      "item_preview": "Product TGT00001900"
-    },
-    {
-      "order_id": "TGT-000057",
-      "status": "delivered",
-      "total": 149.94,
-      "item_count": 2,
-      "created_at": "2025-11-20T03:33:43",
-      "item_preview": "Product TGT00001978, Product TGT00000083"
-    }
-  ],
-  "categories": [
-    {
-      "id": "orders",
-      "name": "Orders",
-      "type": "orders",
-      "label": "orders",
-      "has_cost": true,
-      "summary": {
+    "persona_id": "persona_027",
+    "store_id": "target",
+    "store_name": "Target",
+    "transaction_type": "orders",
+    "transaction_label": "orders",
+    "has_cost": true,
+    "summary": {
         "total_count": 5,
         "total_spent": 1026.88,
         "first_date": "2025-11-20",
         "last_date": "2026-01-20"
-      },
-      "items": [
+    },
+    "items": [
         {
-          "order_id": "TGT-000060",
-          "status": "delivered",
-          "total": 557.0,
-          "item_count": 2,
-          "created_at": "2026-01-20T02:35:21",
-          "item_preview": "Product TGT00000758, Product TGT00000004"
+            "order_id": "TGT-000060",
+            "status": "delivered",
+            "total": 557.0,
+            "item_count": 2,
+            "created_at": "2026-01-20T02:35:21",
+            "item_preview": "DEWALT 20V MAX Circular Saw, DEWALT 20V MAX Jigsaw"
         },
         {
-          "order_id": "TGT-000056",
-          "status": "delivered",
-          "total": 199.99,
-          "item_count": 1,
-          "created_at": "2026-01-02T17:31:18",
-          "item_preview": "Product TGT00000442"
+            "order_id": "TGT-000056",
+            "status": "delivered",
+            "total": 199.99,
+            "item_count": 1,
+            "created_at": "2026-01-02T17:31:18",
+            "item_preview": "Rockler Router Table"
         },
         {
-          "order_id": "TGT-000059",
-          "status": "delivered",
-          "total": 39.96,
-          "item_count": 1,
-          "created_at": "2025-12-22T22:20:34",
-          "item_preview": "Product TGT00000425"
+            "order_id": "TGT-000059",
+            "status": "delivered",
+            "total": 39.96,
+            "item_count": 1,
+            "created_at": "2025-12-22T22:20:34",
+            "item_preview": "Flex Seal Liquid Rubber Sealant 16 oz"
         },
         {
-          "order_id": "TGT-000058",
-          "status": "delivered",
-          "total": 79.99,
-          "item_count": 1,
-          "created_at": "2025-12-06T13:42:21",
-          "item_preview": "Product TGT00001900"
+            "order_id": "TGT-000058",
+            "status": "delivered",
+            "total": 79.99,
+            "item_count": 1,
+            "created_at": "2025-12-06T13:42:21",
+            "item_preview": "Weber iGrill 2 Thermometer"
         },
         {
-          "order_id": "TGT-000057",
-          "status": "delivered",
-          "total": 149.94,
-          "item_count": 2,
-          "created_at": "2025-11-20T03:33:43",
-          "item_preview": "Product TGT00001978, Product TGT00000083"
+            "order_id": "TGT-000057",
+            "status": "delivered",
+            "total": 149.94,
+            "item_count": 2,
+            "created_at": "2025-11-20T03:33:43",
+            "item_preview": "Sherwin-Williams Duration Home Interior 1 Gal, Pso-Rite Psoas Muscle Release Tool"
         }
-      ]
-    }
-  ]
+    ],
+    "categories": [
+        {
+            "id": "orders",
+            "name": "Orders",
+            "type": "orders",
+            "label": "orders",
+            "has_cost": true,
+            "summary": {
+                "total_count": 5,
+                "total_spent": 1026.88,
+                "first_date": "2025-11-20",
+                "last_date": "2026-01-20"
+            },
+            "items": [
+                {
+                    "order_id": "TGT-000060",
+                    "status": "delivered",
+                    "total": 557.0,
+                    "item_count": 2,
+                    "created_at": "2026-01-20T02:35:21",
+                    "item_preview": "DEWALT 20V MAX Circular Saw, DEWALT 20V MAX Jigsaw"
+                },
+                {
+                    "order_id": "TGT-000056",
+                    "status": "delivered",
+                    "total": 199.99,
+                    "item_count": 1,
+                    "created_at": "2026-01-02T17:31:18",
+                    "item_preview": "Rockler Router Table"
+                },
+                {
+                    "order_id": "TGT-000059",
+                    "status": "delivered",
+                    "total": 39.96,
+                    "item_count": 1,
+                    "created_at": "2025-12-22T22:20:34",
+                    "item_preview": "Flex Seal Liquid Rubber Sealant 16 oz"
+                },
+                {
+                    "order_id": "TGT-000058",
+                    "status": "delivered",
+                    "total": 79.99,
+                    "item_count": 1,
+                    "created_at": "2025-12-06T13:42:21",
+                    "item_preview": "Weber iGrill 2 Thermometer"
+                },
+                {
+                    "order_id": "TGT-000057",
+                    "status": "delivered",
+                    "total": 149.94,
+                    "item_count": 2,
+                    "created_at": "2025-11-20T03:33:43",
+                    "item_preview": "Sherwin-Williams Duration Home Interior 1 Gal, Pso-Rite Psoas Muscle Release Tool"
+                }
+            ]
+        }
+    ]
 }
