@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const isProd = process.env.NODE_ENV === "production";
-const basePath = isProd ? "/openclaw-mock-data" : "";
+const basePath = isProd ? "/openclaw-env-mock-data" : "";
 
 const nextConfig: NextConfig = {
   output: "export",
