@@ -30,10 +30,9 @@ jobs:
           cache: 'npm'
 
       - name: Install dependencies
-        run: npm ci
-
-      - name: Install lightningcss platform binary
-        run: npm install --no-save lightningcss-linux-x64-gnu
+        run: |
+          npm ci
+          npm install --no-save @tailwindcss/oxide-linux-x64-gnu lightningcss-linux-x64-gnu
 
       - name: Build static site
         run: npm run build
