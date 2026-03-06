@@ -55,68 +55,6 @@
       ]
     },
     {
-      "id": "toy_store",
-      "name": "Toy Store",
-      "item_count": 27,
-      "total_spent": 650.84,
-      "transaction_type": "orders",
-      "transaction_label": "orders",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "orders",
-          "name": "Orders",
-          "type": "orders",
-          "item_count": 8,
-          "total_spent": 650.84,
-          "has_cost": true
-        },
-        {
-          "id": "wishlists",
-          "name": "Wishlists",
-          "type": "wishlists",
-          "item_count": 19,
-          "total_spent": 0,
-          "has_cost": false
-        }
-      ]
-    },
-    {
-      "id": "pet_store",
-      "name": "Pet Store",
-      "item_count": 13,
-      "total_spent": 388.9,
-      "transaction_type": "purchases",
-      "transaction_label": "purchases",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "purchases",
-          "name": "Purchases",
-          "type": "purchases",
-          "item_count": 8,
-          "total_spent": 188.9,
-          "has_cost": true
-        },
-        {
-          "id": "grooming",
-          "name": "Grooming Appointments",
-          "type": "grooming",
-          "item_count": 3,
-          "total_spent": 200.0,
-          "has_cost": true
-        },
-        {
-          "id": "pets",
-          "name": "Pet Profiles",
-          "type": "pets",
-          "item_count": 2,
-          "total_spent": 0,
-          "has_cost": false
-        }
-      ]
-    },
-    {
       "id": "amazon",
       "name": "Amazon",
       "item_count": 11,
@@ -193,52 +131,6 @@
       ]
     },
     {
-      "id": "bakery",
-      "name": "Bakery",
-      "item_count": 7,
-      "total_spent": 190.94,
-      "transaction_type": "purchases",
-      "transaction_label": "purchases",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "purchases",
-          "name": "Purchases",
-          "type": "purchases",
-          "item_count": 5,
-          "total_spent": 26.94,
-          "has_cost": true
-        },
-        {
-          "id": "preorders",
-          "name": "Custom Cake Preorders",
-          "type": "preorders",
-          "item_count": 2,
-          "total_spent": 164.0,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "pharmacy",
-      "name": "Pharmacy",
-      "item_count": 6,
-      "total_spent": 140.92,
-      "transaction_type": "purchases",
-      "transaction_label": "purchases",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "purchases",
-          "name": "Purchases",
-          "type": "purchases",
-          "item_count": 6,
-          "total_spent": 140.92,
-          "has_cost": true
-        }
-      ]
-    },
-    {
       "id": "ticketmaster",
       "name": "Ticketmaster",
       "item_count": 5,
@@ -275,69 +167,12 @@
           "has_cost": true
         }
       ]
-    },
-    {
-      "id": "sephora",
-      "name": "Sephora",
-      "item_count": 4,
-      "total_spent": 245.65,
-      "transaction_type": "orders",
-      "transaction_label": "orders",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "orders",
-          "name": "Orders",
-          "type": "orders",
-          "item_count": 4,
-          "total_spent": 245.65,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "fashion",
-      "name": "Fashion",
-      "item_count": 2,
-      "total_spent": 533.66,
-      "transaction_type": "orders",
-      "transaction_label": "orders",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "orders",
-          "name": "Orders",
-          "type": "orders",
-          "item_count": 2,
-          "total_spent": 533.66,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "movie_theater",
-      "name": "Movie Theater",
-      "item_count": 2,
-      "total_spent": 147.94,
-      "transaction_type": "bookings",
-      "transaction_label": "bookings",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "bookings",
-          "name": "Bookings",
-          "type": "bookings",
-          "item_count": 2,
-          "total_spent": 147.94,
-          "has_cost": true
-        }
-      ]
     }
   ],
   "stats": {
-    "total_orders": 146,
-    "total_spent": 7993.83,
-    "stores_count": 14
+    "total_orders": 85,
+    "total_spent": 5694.98,
+    "stores_count": 7
   },
   "health_profile": {
     "demographics": {
@@ -772,20 +607,6 @@
         ]
       },
       {
-        "id": "librelink",
-        "name": "LibreLink CGM",
-        "item_count": 91,
-        "category_count": 1,
-        "primary_category": "Glucose Readings",
-        "categories": [
-          {
-            "id": "glucose",
-            "name": "Glucose Readings",
-            "count": 91
-          }
-        ]
-      },
-      {
         "id": "strava",
         "name": "Strava",
         "item_count": 80,
@@ -812,98 +633,11 @@
             "count": 31
           }
         ]
-      },
-      {
-        "id": "genetics",
-        "name": "Genetics",
-        "item_count": 15,
-        "category_count": 4,
-        "primary_category": "Health Risks",
-        "categories": [
-          {
-            "id": "health_risks",
-            "name": "Health Risks",
-            "count": 5
-          },
-          {
-            "id": "pharmacogenomics",
-            "name": "Pharmacogenomics",
-            "count": 4
-          },
-          {
-            "id": "carrier_status",
-            "name": "Carrier Status",
-            "count": 3
-          },
-          {
-            "id": "screenings",
-            "name": "Recommended Screenings",
-            "count": 3
-          }
-        ]
-      },
-      {
-        "id": "athenahealth",
-        "name": "Athenahealth EHR",
-        "item_count": 14,
-        "category_count": 7,
-        "primary_category": "Medical Conditions",
-        "categories": [
-          {
-            "id": "conditions",
-            "name": "Medical Conditions",
-            "count": 2
-          },
-          {
-            "id": "prescriptions",
-            "name": "Prescriptions",
-            "count": 1
-          },
-          {
-            "id": "allergies",
-            "name": "Allergies",
-            "count": 1
-          },
-          {
-            "id": "appointments",
-            "name": "Appointments",
-            "count": 2
-          },
-          {
-            "id": "encounters",
-            "name": "Encounters",
-            "count": 1
-          },
-          {
-            "id": "vitals",
-            "name": "Vitals",
-            "count": 3
-          },
-          {
-            "id": "labs",
-            "name": "Lab Results",
-            "count": 4
-          }
-        ]
-      },
-      {
-        "id": "pharmacy",
-        "name": "Pharmacy",
-        "item_count": 6,
-        "category_count": 1,
-        "primary_category": "Purchases",
-        "categories": [
-          {
-            "id": "purchases",
-            "name": "Purchases",
-            "count": 6
-          }
-        ]
       }
     ],
     "stats": {
-      "total_items": 2752,
-      "servers_count": 12
+      "total_items": 2626,
+      "servers_count": 8
     }
   },
   "obsidian": {

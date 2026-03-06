@@ -130,101 +130,6 @@
       ]
     },
     {
-      "id": "pc_parts",
-      "name": "PC Parts",
-      "item_count": 6,
-      "total_spent": 2064.87,
-      "transaction_type": "orders",
-      "transaction_label": "orders",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "orders",
-          "name": "Orders",
-          "type": "orders",
-          "item_count": 6,
-          "total_spent": 2064.87,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "bookstore",
-      "name": "Bookstore",
-      "item_count": 6,
-      "total_spent": 146.96,
-      "transaction_type": "purchases",
-      "transaction_label": "purchases",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "purchases",
-          "name": "Purchases",
-          "type": "purchases",
-          "item_count": 6,
-          "total_spent": 146.96,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "sporting_goods",
-      "name": "Sporting Goods",
-      "item_count": 4,
-      "total_spent": 979.94,
-      "transaction_type": "orders",
-      "transaction_label": "orders",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "orders",
-          "name": "Orders",
-          "type": "orders",
-          "item_count": 4,
-          "total_spent": 979.94,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "coffee_roaster",
-      "name": "Coffee Roaster",
-      "item_count": 4,
-      "total_spent": 215.5,
-      "transaction_type": "purchases",
-      "transaction_label": "purchases",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "purchases",
-          "name": "Purchases",
-          "type": "purchases",
-          "item_count": 4,
-          "total_spent": 215.5,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "movie_theater",
-      "name": "Movie Theater",
-      "item_count": 4,
-      "total_spent": 158.42,
-      "transaction_type": "bookings",
-      "transaction_label": "bookings",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "bookings",
-          "name": "Bookings",
-          "type": "bookings",
-          "item_count": 4,
-          "total_spent": 158.42,
-          "has_cost": true
-        }
-      ]
-    },
-    {
       "id": "ticketmaster",
       "name": "Ticketmaster",
       "item_count": 4,
@@ -242,58 +147,12 @@
           "has_cost": true
         }
       ]
-    },
-    {
-      "id": "electronics_store",
-      "name": "Electronics Store",
-      "item_count": 3,
-      "total_spent": 1579.95,
-      "transaction_type": "orders",
-      "transaction_label": "orders",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "orders",
-          "name": "Orders",
-          "type": "orders",
-          "item_count": 3,
-          "total_spent": 1579.95,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "car_deals",
-      "name": "Car Deals",
-      "item_count": 2,
-      "total_spent": 0,
-      "transaction_type": "inquiries",
-      "transaction_label": "inquiries",
-      "has_cost": false,
-      "categories": [
-        {
-          "id": "inquiries",
-          "name": "Inquiries",
-          "type": "inquiries",
-          "item_count": 1,
-          "total_spent": 0,
-          "has_cost": false
-        },
-        {
-          "id": "test_drives",
-          "name": "Test Drives",
-          "type": "test_drives",
-          "item_count": 1,
-          "total_spent": 0,
-          "has_cost": false
-        }
-      ]
     }
   ],
   "stats": {
-    "total_orders": 95,
-    "total_spent": 12849.46,
-    "stores_count": 13
+    "total_orders": 66,
+    "total_spent": 7703.82,
+    "stores_count": 6
   },
   "health_profile": {
     "demographics": {
@@ -746,79 +605,11 @@
             "count": 28
           }
         ]
-      },
-      {
-        "id": "genetics",
-        "name": "Genetics",
-        "item_count": 12,
-        "category_count": 4,
-        "primary_category": "Health Risks",
-        "categories": [
-          {
-            "id": "health_risks",
-            "name": "Health Risks",
-            "count": 4
-          },
-          {
-            "id": "pharmacogenomics",
-            "name": "Pharmacogenomics",
-            "count": 4
-          },
-          {
-            "id": "carrier_status",
-            "name": "Carrier Status",
-            "count": 3
-          },
-          {
-            "id": "screenings",
-            "name": "Recommended Screenings",
-            "count": 1
-          }
-        ]
-      },
-      {
-        "id": "athenahealth",
-        "name": "Athenahealth EHR",
-        "item_count": 8,
-        "category_count": 6,
-        "primary_category": "Medical Conditions",
-        "categories": [
-          {
-            "id": "conditions",
-            "name": "Medical Conditions",
-            "count": 1
-          },
-          {
-            "id": "prescriptions",
-            "name": "Prescriptions",
-            "count": 1
-          },
-          {
-            "id": "allergies",
-            "name": "Allergies",
-            "count": 1
-          },
-          {
-            "id": "encounters",
-            "name": "Encounters",
-            "count": 1
-          },
-          {
-            "id": "vitals",
-            "name": "Vitals",
-            "count": 2
-          },
-          {
-            "id": "labs",
-            "name": "Lab Results",
-            "count": 2
-          }
-        ]
       }
     ],
     "stats": {
-      "total_items": 2708,
-      "servers_count": 10
+      "total_items": 2688,
+      "servers_count": 8
     }
   },
   "obsidian": {

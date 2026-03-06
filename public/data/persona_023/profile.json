@@ -53,33 +53,6 @@
       ]
     },
     {
-      "id": "toy_store",
-      "name": "Toy Store",
-      "item_count": 7,
-      "total_spent": 199.99,
-      "transaction_type": "orders",
-      "transaction_label": "orders",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "orders",
-          "name": "Orders",
-          "type": "orders",
-          "item_count": 1,
-          "total_spent": 199.99,
-          "has_cost": true
-        },
-        {
-          "id": "wishlists",
-          "name": "Wishlists",
-          "type": "wishlists",
-          "item_count": 6,
-          "total_spent": 0,
-          "has_cost": false
-        }
-      ]
-    },
-    {
       "id": "amazon",
       "name": "Amazon",
       "item_count": 4,
@@ -137,25 +110,6 @@
       ]
     },
     {
-      "id": "electronics_store",
-      "name": "Electronics Store",
-      "item_count": 3,
-      "total_spent": 329.95,
-      "transaction_type": "orders",
-      "transaction_label": "orders",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "orders",
-          "name": "Orders",
-          "type": "orders",
-          "item_count": 3,
-          "total_spent": 329.95,
-          "has_cost": true
-        }
-      ]
-    },
-    {
       "id": "walmart",
       "name": "Walmart",
       "item_count": 2,
@@ -170,25 +124,6 @@
           "type": "orders",
           "item_count": 2,
           "total_spent": 13.84,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "sporting_goods",
-      "name": "Sporting Goods",
-      "item_count": 2,
-      "total_spent": 109.98,
-      "transaction_type": "orders",
-      "transaction_label": "orders",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "orders",
-          "name": "Orders",
-          "type": "orders",
-          "item_count": 2,
-          "total_spent": 109.98,
           "has_cost": true
         }
       ]
@@ -211,69 +146,12 @@
           "has_cost": true
         }
       ]
-    },
-    {
-      "id": "pc_parts",
-      "name": "PC Parts",
-      "item_count": 1,
-      "total_spent": 289.98,
-      "transaction_type": "orders",
-      "transaction_label": "orders",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "orders",
-          "name": "Orders",
-          "type": "orders",
-          "item_count": 1,
-          "total_spent": 289.98,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "bookstore",
-      "name": "Bookstore",
-      "item_count": 1,
-      "total_spent": 20.99,
-      "transaction_type": "purchases",
-      "transaction_label": "purchases",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "purchases",
-          "name": "Purchases",
-          "type": "purchases",
-          "item_count": 1,
-          "total_spent": 20.99,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "movie_theater",
-      "name": "Movie Theater",
-      "item_count": 1,
-      "total_spent": 53.98,
-      "transaction_type": "bookings",
-      "transaction_label": "bookings",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "bookings",
-          "name": "Bookings",
-          "type": "bookings",
-          "item_count": 1,
-          "total_spent": 53.98,
-          "has_cost": true
-        }
-      ]
     }
   ],
   "stats": {
-    "total_orders": 39,
-    "total_spent": 2348.71,
-    "stores_count": 12
+    "total_orders": 24,
+    "total_spent": 1343.84,
+    "stores_count": 6
   },
   "health_profile": {
     "demographics": {
@@ -699,74 +577,11 @@
             "count": 28
           }
         ]
-      },
-      {
-        "id": "genetics",
-        "name": "Genetics",
-        "item_count": 12,
-        "category_count": 4,
-        "primary_category": "Health Risks",
-        "categories": [
-          {
-            "id": "health_risks",
-            "name": "Health Risks",
-            "count": 4
-          },
-          {
-            "id": "pharmacogenomics",
-            "name": "Pharmacogenomics",
-            "count": 4
-          },
-          {
-            "id": "carrier_status",
-            "name": "Carrier Status",
-            "count": 3
-          },
-          {
-            "id": "screenings",
-            "name": "Recommended Screenings",
-            "count": 1
-          }
-        ]
-      },
-      {
-        "id": "athenahealth",
-        "name": "Athenahealth EHR",
-        "item_count": 9,
-        "category_count": 5,
-        "primary_category": "Medical Conditions",
-        "categories": [
-          {
-            "id": "conditions",
-            "name": "Medical Conditions",
-            "count": 1
-          },
-          {
-            "id": "allergies",
-            "name": "Allergies",
-            "count": 1
-          },
-          {
-            "id": "encounters",
-            "name": "Encounters",
-            "count": 1
-          },
-          {
-            "id": "vitals",
-            "name": "Vitals",
-            "count": 2
-          },
-          {
-            "id": "labs",
-            "name": "Lab Results",
-            "count": 4
-          }
-        ]
       }
     ],
     "stats": {
-      "total_items": 2703,
-      "servers_count": 10
+      "total_items": 2682,
+      "servers_count": 8
     }
   },
   "obsidian": {

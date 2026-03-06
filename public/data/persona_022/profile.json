@@ -72,33 +72,6 @@
       ]
     },
     {
-      "id": "bakery",
-      "name": "Bakery",
-      "item_count": 11,
-      "total_spent": 199.36,
-      "transaction_type": "purchases",
-      "transaction_label": "purchases",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "purchases",
-          "name": "Purchases",
-          "type": "purchases",
-          "item_count": 10,
-          "total_spent": 109.36,
-          "has_cost": true
-        },
-        {
-          "id": "preorders",
-          "name": "Custom Cake Preorders",
-          "type": "preorders",
-          "item_count": 1,
-          "total_spent": 90.0,
-          "has_cost": true
-        }
-      ]
-    },
-    {
       "id": "walmart",
       "name": "Walmart",
       "item_count": 9,
@@ -137,41 +110,6 @@
       ]
     },
     {
-      "id": "pet_store",
-      "name": "Pet Store",
-      "item_count": 8,
-      "total_spent": 199.94,
-      "transaction_type": "purchases",
-      "transaction_label": "purchases",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "purchases",
-          "name": "Purchases",
-          "type": "purchases",
-          "item_count": 6,
-          "total_spent": 124.94,
-          "has_cost": true
-        },
-        {
-          "id": "grooming",
-          "name": "Grooming Appointments",
-          "type": "grooming",
-          "item_count": 1,
-          "total_spent": 75.0,
-          "has_cost": true
-        },
-        {
-          "id": "pets",
-          "name": "Pet Profiles",
-          "type": "pets",
-          "item_count": 1,
-          "total_spent": 0,
-          "has_cost": false
-        }
-      ]
-    },
-    {
       "id": "fresh_direct",
       "name": "FreshDirect",
       "item_count": 7,
@@ -186,44 +124,6 @@
           "type": "orders",
           "item_count": 7,
           "total_spent": 372.54,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "pharmacy",
-      "name": "Pharmacy",
-      "item_count": 7,
-      "total_spent": 144.92,
-      "transaction_type": "purchases",
-      "transaction_label": "purchases",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "purchases",
-          "name": "Purchases",
-          "type": "purchases",
-          "item_count": 7,
-          "total_spent": 144.92,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "bookstore",
-      "name": "Bookstore",
-      "item_count": 6,
-      "total_spent": 96.95,
-      "transaction_type": "purchases",
-      "transaction_label": "purchases",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "purchases",
-          "name": "Purchases",
-          "type": "purchases",
-          "item_count": 6,
-          "total_spent": 96.95,
           "has_cost": true
         }
       ]
@@ -265,58 +165,12 @@
           "has_cost": true
         }
       ]
-    },
-    {
-      "id": "sephora",
-      "name": "Sephora",
-      "item_count": 3,
-      "total_spent": 190.9,
-      "transaction_type": "orders",
-      "transaction_label": "orders",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "orders",
-          "name": "Orders",
-          "type": "orders",
-          "item_count": 3,
-          "total_spent": 190.9,
-          "has_cost": true
-        }
-      ]
-    },
-    {
-      "id": "florist",
-      "name": "Florist",
-      "item_count": 3,
-      "total_spent": 459.95,
-      "transaction_type": "orders",
-      "transaction_label": "orders",
-      "has_cost": true,
-      "categories": [
-        {
-          "id": "orders",
-          "name": "Orders",
-          "type": "orders",
-          "item_count": 2,
-          "total_spent": 359.96,
-          "has_cost": true
-        },
-        {
-          "id": "subscriptions",
-          "name": "Subscriptions",
-          "type": "subscriptions",
-          "item_count": 1,
-          "total_spent": 99.99,
-          "has_cost": true
-        }
-      ]
     }
   ],
   "stats": {
-    "total_orders": 120,
-    "total_spent": 5541.42,
-    "stores_count": 13
+    "total_orders": 82,
+    "total_spent": 4249.4,
+    "stores_count": 7
   },
   "health_profile": {
     "demographics": {
@@ -796,98 +650,11 @@
             "count": 30
           }
         ]
-      },
-      {
-        "id": "athenahealth",
-        "name": "Athenahealth EHR",
-        "item_count": 12,
-        "category_count": 7,
-        "primary_category": "Medical Conditions",
-        "categories": [
-          {
-            "id": "conditions",
-            "name": "Medical Conditions",
-            "count": 2
-          },
-          {
-            "id": "prescriptions",
-            "name": "Prescriptions",
-            "count": 2
-          },
-          {
-            "id": "allergies",
-            "name": "Allergies",
-            "count": 2
-          },
-          {
-            "id": "appointments",
-            "name": "Appointments",
-            "count": 1
-          },
-          {
-            "id": "encounters",
-            "name": "Encounters",
-            "count": 1
-          },
-          {
-            "id": "vitals",
-            "name": "Vitals",
-            "count": 2
-          },
-          {
-            "id": "labs",
-            "name": "Lab Results",
-            "count": 2
-          }
-        ]
-      },
-      {
-        "id": "genetics",
-        "name": "Genetics",
-        "item_count": 12,
-        "category_count": 4,
-        "primary_category": "Health Risks",
-        "categories": [
-          {
-            "id": "health_risks",
-            "name": "Health Risks",
-            "count": 4
-          },
-          {
-            "id": "pharmacogenomics",
-            "name": "Pharmacogenomics",
-            "count": 4
-          },
-          {
-            "id": "carrier_status",
-            "name": "Carrier Status",
-            "count": 3
-          },
-          {
-            "id": "screenings",
-            "name": "Recommended Screenings",
-            "count": 1
-          }
-        ]
-      },
-      {
-        "id": "pharmacy",
-        "name": "Pharmacy",
-        "item_count": 7,
-        "category_count": 1,
-        "primary_category": "Purchases",
-        "categories": [
-          {
-            "id": "purchases",
-            "name": "Purchases",
-            "count": 7
-          }
-        ]
       }
     ],
     "stats": {
-      "total_items": 2675,
-      "servers_count": 11
+      "total_items": 2644,
+      "servers_count": 8
     }
   },
   "obsidian": {
