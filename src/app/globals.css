@@ -1,6 +1,23 @@
 @import "tailwindcss";
 
 :root {
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+  --card: #f9fafb;
+  --card-hover: #f3f4f6;
+  --border: #e5e7eb;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --muted: #6b7280;
+  --success: #16a34a;
+  --warning: #d97706;
+  --error: #dc2626;
+  --code-bg: #f1f5f9;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --overlay-bg: rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="dark"] {
   --background: #0a0a0a;
   --foreground: #ededed;
   --card: #141414;
@@ -8,10 +25,13 @@
   --border: #2a2a2a;
   --accent: #3b82f6;
   --accent-hover: #2563eb;
-  --muted: #6b7280;
+  --muted: #9ca3af;
   --success: #22c55e;
   --warning: #f59e0b;
   --error: #ef4444;
+  --code-bg: #0d0d0d;
+  --shadow-color: rgba(0, 0, 0, 0.4);
+  --overlay-bg: rgba(0, 0, 0, 0.8);
 }
 
 @theme inline {
@@ -267,7 +287,7 @@ a {
 
 .category-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 8px 20px var(--shadow-color);
   border-color: var(--border);
 }
 
@@ -337,7 +357,7 @@ a {
 }
 
 .server-header:hover {
-  background: #252525;
+  background: var(--card);
 }
 
 .server-title {
@@ -479,12 +499,12 @@ a {
   padding: 1.5rem;
   padding-left: 2.5rem;
   overflow-x: auto;
-  background: #0d0d0d;
+  background: var(--code-bg);
   margin: 0;
 }
 
 .json-display code {
-  color: #9cdcfe;
+  color: var(--foreground);
   font-family: 'Fira Code', 'SF Mono', 'Consolas', 'Monaco', monospace;
   font-size: 0.8rem;
   white-space: pre;
@@ -569,7 +589,7 @@ a {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(0, 0, 0, 0.8);
+  background: var(--overlay-bg);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -587,7 +607,7 @@ a {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 20px 60px var(--shadow-color);
 }
 
 .modal-header {
@@ -843,7 +863,7 @@ a {
 .server-card:hover {
   transform: translateY(-3px);
   border-color: var(--accent);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 6px 16px var(--shadow-color);
 }
 
 .server-card-name {
@@ -1027,7 +1047,7 @@ a {
 }
 
 .obsidian-content tr:nth-child(even) {
-  background: rgba(255, 255, 255, 0.02);
+  background: var(--card-hover);
 }
 
 /* Obsidian Code */
@@ -1041,7 +1061,7 @@ a {
 }
 
 .obsidian-code-block {
-  background: #0d0d0d;
+  background: var(--code-bg);
   border: 1px solid var(--border);
   border-radius: 8px;
   padding: 1rem;

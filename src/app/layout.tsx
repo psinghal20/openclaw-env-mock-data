@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Link from "next/link";
+import ThemeToggle from "@/components/ThemeToggle";
 import "./globals.css";
 
 const inter = Inter({
@@ -12,13 +13,23 @@ export const metadata: Metadata = {
   description: "Browse persona data and MCP tool definitions",
 };
 
+const themeScript = `
+  (function() {
+    var theme = localStorage.getItem('theme') || 'light';
+    document.documentElement.setAttribute('data-theme', theme);
+  })();
+`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body className={`${inter.className} antialiased`}>
         <header className="border-b border-[var(--border)] sticky top-0 bg-[var(--background)] z-50">
           <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
@@ -35,6 +46,7 @@ export default function RootLayout({
               <Link href="/skills" className="text-[var(--muted)] hover:text-[var(--foreground)] transition-colors">
                 Skills
               </Link>
+              <ThemeToggle />
             </nav>
           </div>
         </header>
